@@ -1,0 +1,117 @@
+{
+  "fund_name": "Aurelia Quant",
+  "currency": "EUR",
+  "initial_capital": 1000.0,
+  "commission_per_trade": 1.0,
+  "strategy": {
+    "min_order_eur": 50.0,
+    "target_position_weight_pct": 18.0,
+    "max_position_weight_pct": 25.0,
+    "max_open_positions": 5,
+    "max_trades_per_run": 2,
+    "stop_loss_pct": 6.0,
+    "take_profit_pct": 12.0,
+    "buy_score_threshold": 0.28,
+    "sell_score_threshold": -0.25,
+    "min_hold_hours": 12,
+    "rebuy_cooldown_hours": 24,
+    "weights": {
+      "trend": 0.35,
+      "rsi": 0.25,
+      "momentum": 0.20,
+      "sentiment": 0.20
+    }
+  },
+  "assets": [
+    {
+      "ticker": "SPY",
+      "name": "SPDR S&P 500 ETF",
+      "category": "ETF EEUU",
+      "currency": "USD",
+      "keywords": ["s&p 500", "sp500", "spy", "wall street", "us stocks", "fed", "federal reserve", "bolsa americana"]
+    },
+    {
+      "ticker": "QQQ",
+      "name": "Invesco QQQ (Nasdaq 100)",
+      "category": "ETF Tech",
+      "currency": "USD",
+      "keywords": ["nasdaq", "qqq", "big tech", "ai stocks", "semiconductor", "tecnológicas"]
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "category": "Tech EEUU",
+      "currency": "USD",
+      "keywords": ["apple", "aapl", "iphone", "macbook", "tim cook", "app store"]
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft Corp.",
+      "category": "Tech EEUU",
+      "currency": "USD",
+      "keywords": ["microsoft", "msft", "azure", "copilot", "satya nadella", "openai"]
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp.",
+      "category": "Semiconductores",
+      "currency": "USD",
+      "keywords": ["nvidia", "nvda", "gpu", "jensen huang", "blackwell", "ai chip", "chips"]
+    },
+    {
+      "ticker": "SAN.MC",
+      "name": "Banco Santander",
+      "category": "IBEX 35",
+      "currency": "EUR",
+      "keywords": ["santander", "san.mc", "ana botín", "banca española", "ibex", "bce", "ecb"]
+    },
+    {
+      "ticker": "ITX.MC",
+      "name": "Inditex",
+      "category": "IBEX 35",
+      "currency": "EUR",
+      "keywords": ["inditex", "itx.mc", "zara", "marta ortega", "ibex", "retail"]
+    },
+    {
+      "ticker": "IBE.MC",
+      "name": "Iberdrola",
+      "category": "IBEX 35",
+      "currency": "EUR",
+      "keywords": ["iberdrola", "ibe.mc", "energía", "renovables", "eléctricas", "ibex"]
+    },
+    {
+      "ticker": "ASML.AS",
+      "name": "ASML Holding",
+      "category": "EuroStoxx",
+      "currency": "EUR",
+      "keywords": ["asml", "lithography", "litografía", "semiconductores", "europa"]
+    },
+    {
+      "ticker": "BTC-EUR",
+      "name": "Bitcoin (EUR)",
+      "category": "Cripto",
+      "currency": "EUR",
+      "keywords": ["bitcoin", "btc", "crypto", "criptomonedas", "etf bitcoin"]
+    }
+  ],
+  "rss_feeds": [
+    {
+      "name": "Yahoo Finance",
+      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=SPY,QQQ,AAPL,MSFT,NVDA&region=US&lang=en-US"
+    },
+    {
+      "name": "MarketWatch",
+      "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories"
+    },
+    {
+      "name": "Investing.com ES",
+      "url": "https://es.investing.com/rss/news.rss"
+    },
+    {
+      "name": "Expansión Mercados",
+      "url": "https://e00-expansion.uecdn.es/rss/mercados.xml"
+    }
+  ],
+  "max_news_items": 25,
+  "max_history_snapshots": 2000
+}

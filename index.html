@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurelia Quant — Fondo de Inversión Autónomo Simulado</title>
+  <meta name="description" content="Dashboard en tiempo real de un fondo de inversión cuantitativo autónomo en bolsa real con capital inicial de 1.000 € y comisión fija de 1 € por operación." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+  <script src="./assets/app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="brand-group">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.6" opacity="0.35"/>
+            <path d="M6.5 15.5L10 11.5L13 13.5L17.5 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="17.5" cy="8" r="1.75" fill="currentColor"/>
+          </svg>
+        </div>
+        <div>
+          <h1 id="fund-name" class="brand-title">Aurelia Quant</h1>
+          <p class="brand-subtitle">Fondo Autónomo Simulado · Capital inicial 1.000,00 € · Comisión 1,00 €/op</p>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <div class="sync-status" id="sync-status" title="Última actualización automática desde GitHub Actions">
+          <span class="status-dot" id="status-dot"></span>
+          <div class="sync-meta">
+            <span class="sync-label">Última actualización automática</span>
+            <span class="sync-time mono" id="last-updated-text">Cargando...</span>
+          </div>
+        </div>
+        <button type="button" id="reload-btn" class="btn-reload" aria-label="Recargar datos JSON">
+          <svg class="reload-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12a9 9 0 1 1-2.64-6.36L21 8"/>
+            <path d="M21 3v5h-5"/>
+          </svg>
+          <span>Recargar datos</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Error banner (hidden by default) -->
+    <div id="error-banner" class="error-banner" role="alert" hidden></div>
+
+    <!-- Primary KPI Summary -->
+    <section class="kpi-grid" aria-label="Resumen principal de cartera">
+      <article class="kpi-card kpi-primary">
+        <div class="kpi-header">
+          <span class="kpi-label">Valor Total de la Cartera</span>
+          <span class="kpi-tag mono" id="fx-rate-badge">EUR/USD —</span>
+        </div>
+        <div class="kpi-value mono" id="kpi-total-value">1.000,00 €</div>
+        <div class="kpi-sub">
+          <span>Invertido: <strong class="mono" id="kpi-positions-value">0,00 €</strong></span>
+        </div>
+      </article>
+
+      <article class="kpi-card">
+        <div class="kpi-header">
+          <span class="kpi-label">Rentabilidad Total</span>
+        </div>
+        <div class="kpi-value mono" id="kpi-return-eur">0,00 €</div>
+        <div class="kpi-sub">
+          <span class="delta-badge mono" id="kpi-return-pct">0,00%</span>
+          <span class="muted">vs 1.000,00 € inicial</span>
+        </div>
+      </article>
+
+      <article class="kpi-card">
+        <div class="kpi-header">
+          <span class="kpi-label">Efectivo Disponible</span>
+        </div>
+        <div class="kpi-value mono" id="kpi-cash">1.000,00 €</div>
+        <div class="kpi-sub">
+          <span class="mono" id="kpi-cash-pct">100,0%</span>
+          <span class="muted">en liquidez</span>
+        </div>
+      </article>
+
+      <article class="kpi-card">
+        <div class="kpi-header">
+          <span class="kpi-label">Comisiones Acumuladas</span>
+        </div>
+        <div class="kpi-value mono" id="kpi-commissions">0,00 €</div>
+        <div class="kpi-sub">
+          <span class="muted">Tarifa fija de 1,00 € por operación</span>
+        </div>
+      </article>
+
+      <article class="kpi-card">
+        <div class="kpi-header">
+          <span class="kpi-label">Operaciones Ejecutadas</span>
+        </div>
+        <div class="kpi-value mono" id="kpi-trades">0</div>
+        <div class="kpi-sub">
+          <span class="muted" id="kpi-win-loss">Sin ventas cerradas</span>
+        </div>
+      </article>
+    </section>
+
+    <!-- Main Analytical Section: Chart + Allocation/Status -->
+    <section class="main-grid">
+      <article class="panel chart-panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title">Evolución Histórica de la Cartera</h2>
+            <p class="panel-subtitle">Valor total (€) frente al capital inicial de referencia (1.000,00 €)</p>
+          </div>
+          <div class="range-tabs" role="tablist" aria-label="Rango temporal del gráfico">
+            <button type="button" class="range-btn active" data-range="ALL">Todo</button>
+            <button type="button" class="range-btn" data-range="7D">7D</button>
+            <button type="button" class="range-btn" data-range="30D">30D</button>
+            <button type="button" class="range-btn" data-range="90D">90D</button>
+          </div>
+        </div>
+        <div class="chart-wrapper">
+          <canvas id="equity-chart"></canvas>
+        </div>
+        <p class="chart-footnote" id="chart-footnote"></p>
+      </article>
+
+      <aside class="panel side-panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title">Asignación y Estado del Motor</h2>
+            <p class="panel-subtitle">Distribución actual y resumen de la última ejecución</p>
+          </div>
+        </div>
+
+        <div class="run-summary-box">
+          <div class="run-summary-head">
+            <span class="run-badge" id="run-status-badge">INITIALIZED</span>
+            <span class="muted mono" id="run-relative-time"></span>
+          </div>
+          <p class="run-summary-text" id="last-run-summary">Cargando estado del motor autónomo...</p>
+        </div>
+
+        <div class="allocation-section">
+          <h3 class="section-mini-title">Distribución de Capital</h3>
+          <div id="allocation-bars" class="allocation-bars"></div>
+        </div>
+
+        <div class="rules-grid" aria-label="Reglas activas de gestión de riesgo">
+          <div class="rule-item">
+            <span class="rule-label">Orden mínima</span>
+            <span class="rule-val mono">50,00 €</span>
+          </div>
+          <div class="rule-item">
+            <span class="rule-label">Máx. por activo</span>
+            <span class="rule-val mono">25%</span>
+          </div>
+          <div class="rule-item">
+            <span class="rule-label">Stop-Loss</span>
+            <span class="rule-val mono negative">-6,0%</span>
+          </div>
+          <div class="rule-item">
+            <span class="rule-label">Take-Profit</span>
+            <span class="rule-val mono positive">+12,0%</span>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Open Positions Table -->
+    <section class="panel" aria-label="Posiciones abiertas">
+      <div class="panel-header">
+        <div>
+          <h2 class="panel-title">Posiciones Abiertas</h2>
+          <p class="panel-subtitle">Activos actualmente en cartera valorados en EUR con tipo de cambio actualizado</p>
+        </div>
+        <span class="count-pill mono" id="positions-count-pill">0 activas</span>
+      </div>
+
+      <div class="table-scroll">
+        <table class="data-table" id="positions-table">
+          <thead>
+            <tr>
+              <th>Activo</th>
+              <th class="num">Cantidad</th>
+              <th class="num">Precio Medio</th>
+              <th class="num">Precio Actual</th>
+              <th class="num">Valor Total</th>
+              <th class="num">Ganancia / Pérdida</th>
+              <th class="num">Peso</th>
+            </tr>
+          </thead>
+          <tbody id="positions-tbody">
+            <tr>
+              <td colspan="7" class="empty-cell">Cargando posiciones...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Market Radar (populated after first bot run) -->
+    <section class="panel" id="radar-section" aria-label="Radar cuantitativo de activos" hidden>
+      <div class="panel-header">
+        <div>
+          <h2 class="panel-title">Radar Cuantitativo de Activos</h2>
+          <p class="panel-subtitle">Puntuación combinada (tendencia + RSI + momentum + noticias) de la última ejecución</p>
+        </div>
+      </div>
+      <div class="radar-grid" id="radar-grid"></div>
+    </section>
+
+    <!-- Bottom Grid: Trade History + Economic News -->
+    <section class="bottom-grid">
+      <!-- Trade History -->
+      <article class="panel trades-panel">
+        <div class="panel-header panel-header-wrap">
+          <div>
+            <h2 class="panel-title">Historial de Operaciones</h2>
+            <p class="panel-subtitle">Registro auditado con comisiones y motivo cuantitativo de cada orden</p>
+          </div>
+          <div class="table-controls">
+            <div class="filter-pills" role="tablist" aria-label="Filtrar operaciones">
+              <button type="button" class="filter-btn active" data-filter="ALL">Todas</button>
+              <button type="button" class="filter-btn" data-filter="COMPRA">Compras</button>
+              <button type="button" class="filter-btn" data-filter="VENTA">Ventas</button>
+            </div>
+            <input type="search" id="trade-search" class="search-input" placeholder="Buscar ticker o motivo..." aria-label="Buscar operaciones" />
+          </div>
+        </div>
+
+        <div class="table-scroll">
+          <table class="data-table trades-table" id="trades-table">
+            <thead>
+              <tr>
+                <th>Fecha / Hora</th>
+                <th>Tipo</th>
+                <th>Activo</th>
+                <th class="num">Cantidad</th>
+                <th class="num">Precio</th>
+                <th class="num">Comisión</th>
+                <th>Motivo de la decisión</th>
+              </tr>
+            </thead>
+            <tbody id="trades-tbody">
+              <tr>
+                <td colspan="7" class="empty-cell">Cargando historial...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <!-- News & Sentiment Panel -->
+      <aside class="panel news-panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title">Noticias Analizadas</h2>
+            <p class="panel-subtitle">Titulares financieros procesados en la última ejecución</p>
+          </div>
+          <span class="sentiment-summary-badge" id="overall-sentiment-badge">Neutral</span>
+        </div>
+
+        <div class="news-list" id="news-list">
+          <p class="empty-state-text">Cargando titulares económicos...</p>
+        </div>
+      </aside>
+    </section>
+
+    <footer class="footer">
+      <p>
+        Simulador educativo de gestión cuantitativa automatizada con GitHub Actions y GitHub Pages.
+        Los datos de mercado y noticias proceden de fuentes públicas gratuitas y no constituyen asesoramiento financiero.
+      </p>
+    </footer>
+  </div>
+</body>
+</html>

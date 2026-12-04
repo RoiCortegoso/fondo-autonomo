@@ -1,0 +1,21 @@
+{
+  "fund_name": "Aurelia Quant",
+  "currency": "EUR",
+  "initial_capital": 1000.0,
+  "commission_per_trade": 1.0,
+  "cash": 1000.0,
+  "positions_value": 0.0,
+  "total_value": 1000.0,
+  "total_return_eur": 0.0,
+  "total_return_pct": 0.0,
+  "total_commissions": 0.0,
+  "total_trades": 0,
+  "winning_trades": 0,
+  "losing_trades": 0,
+  "eur_usd_rate": 1.08,
+  "last_updated": "2026-12-04T17:00:00Z",
+  "last_run_status": "INITIALIZED",
+  "last_run_summary": "Cartera inicializada con 1.000,00 € en efectivo y 0 posiciones. Lista para la primera ejecución automática en GitHub Actions.",
+  "positions": [],
+  "market_snapshot": []
+}
