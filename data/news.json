@@ -1,13 +1,33 @@
 {
-  "last_updated": "2026-12-04T17:38:46Z",
-  "overall_sentiment": 0.033,
-  "overall_sentiment_label": "Neutral",
+  "last_updated": "2026-12-04T17:46:54Z",
+  "overall_sentiment": -0.161,
+  "overall_sentiment_label": "Negativo",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Jefferies elige sus valores favoritos del sector maquinaria de EE.UU. para 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-04T17:46:54Z",
+      "link": "https://es.investing.com/news/stock-market-news/jefferies-elige-sus-valores-favoritos-del-sector-maquinaria-de-eeuu-para-2027-3954196",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Western Alliance Bancorp alcanza un mínimos de 52 semanas en 65,8 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-04T17:46:54Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-western-alliance-bancorp-alcanza-un-minimos-de-52-semanas-en-658-dolares-93CH-3954194",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "La acción de AtriCure alcanza un máximo de 52 semanas en 66,04 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-04T17:38:46Z",
+      "published": "2026-12-04T17:46:54Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-atricure-alcanza-un-maximo-de-52-semanas-en-6604-dolares-93CH-3954191",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +37,7 @@
     {
       "title": "Las acciones de Park Hotels & Resorts alcanzan un máximo de 52 semanas en 17,18 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-04T17:38:46Z",
+      "published": "2026-12-04T17:46:54Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-park-hotels--resorts-alcanzan-un-maximo-de-52-semanas-en-1718-dolares-93CH-3954190",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +47,7 @@
     {
       "title": "Raymond James reitera su calificación de Weyerhaeuser en plena desaceleración inmobiliaria",
       "source": "Investing.com ES",
-      "published": "2026-12-04T17:38:46Z",
+      "published": "2026-12-04T17:46:54Z",
       "link": "https://es.investing.com/news/analyst-ratings/raymond-james-reitera-su-calificacion-de-weyerhaeuser-en-plena-desaceleracion-inmobiliaria-93CH-3954189",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +57,7 @@
     {
       "title": "Alimentation Couche-Tard negocia la compra de Cumberland Farms",
       "source": "Investing.com ES",
-      "published": "2026-12-04T17:38:46Z",
+      "published": "2026-12-04T17:46:54Z",
       "link": "https://es.investing.com/news/stock-market-news/alimentation-couchetard-negocia-la-compra-de-cumberland-farms-3954183",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,7 +67,7 @@
     {
       "title": "Legrand recomprará hasta 250.000 acciones a partir del 7 de diciembre",
       "source": "Investing.com ES",
-      "published": "2026-12-04T17:38:46Z",
+      "published": "2026-12-04T17:46:54Z",
       "link": "https://es.investing.com/news/company-news/legrand-recomprara-hasta-250000-acciones-a-partir-del-7-de-diciembre-93CH-3954176",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -57,7 +77,7 @@
     {
       "title": "¿Por qué se desploma hoy la acción de Icahn Enterprises?",
       "source": "Investing.com ES",
-      "published": "2026-12-04T17:38:46Z",
+      "published": "2026-12-04T17:46:54Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-icahn-enterprises-93CH-3954173",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -67,7 +87,7 @@
     {
       "title": "Standard Chartered recorta previsiones de Bitcoin hasta 2030 por riesgos de IA",
       "source": "Investing.com ES",
-      "published": "2026-12-04T17:38:46Z",
+      "published": "2026-12-04T17:46:54Z",
       "link": "https://es.investing.com/news/cryptocurrency-news/standard-chartered-recorta-previsiones-de-bitcoin-hasta-2030-por-riesgos-de-ia-3954174",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -80,7 +100,7 @@
     {
       "title": "¿Por qué las acciones de Wealthfront se disparan hoy?",
       "source": "Investing.com ES",
-      "published": "2026-12-04T17:38:46Z",
+      "published": "2026-12-04T17:46:54Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-wealthfront-se-disparan-hoy-93CH-3954170",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -88,24 +108,62 @@
       "summary": ""
     },
     {
-      "title": "TWFG nombra a Matthew Acosta como director de contabilidad",
-      "source": "Investing.com ES",
-      "published": "2026-12-04T17:38:46Z",
-      "link": "https://es.investing.com/news/company-news/twfg-nombra-a-matthew-acosta-como-director-de-contabilidad-93CH-3954169",
+      "title": "Musk Says Tesla’s AI5 Chip “Hopefully Reaches Volume Production in Q2 Next Year.” Optimus Gets It First",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04T17:34:57Z",
+      "link": "https://www.tikr.com/blog/musk-says-teslas-ai5-chip-hopefully-reaches-volume-production-in-q2-next-year-optimus-gets-it-first?ref=yahoofinance&tlnk=yf-261204-4g7q4rj6&.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "TSLA",
+        "AVGO",
+        "LLY",
+        "TSM"
+      ],
+      "summary": "Key TakeawaysElon Musk said Tesla’s AI5 chip should reach volume production in the second quarter of 2027, and Optimus robots will get it first. Taiwan Semiconductor Manufacturing and Samsung Electronics are both buil..."
     },
     {
-      "title": "¿Por qué se dispara hoy la acción de AtriCure?",
-      "source": "Investing.com ES",
-      "published": "2026-12-04T17:38:46Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-atricure-93CH-3954168",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "Prediction: The AI Boom Is Just Getting Started for This Magnificent 7 Stock",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04T17:33:58Z",
+      "link": "https://247wallst.com/investing/2026/12/04/prediction-the-ai-boom-is-just-getting-started-for-this-magnificent-7-stock/?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "MSFT",
+        "GOOGL",
+        "AMZN"
+      ],
+      "summary": "Alphabet's cloud unit is outgrowing Microsoft and Amazon, yet the stock trades at a fraction of their earnings multiples. A fall sell-off opened a strange gap, and one risk in the spending numbers could keep it from c..."
+    },
+    {
+      "title": "This Fidelity Value ETF Counts Nvidia, Apple and Microsoft as Its Top Three Holdings and Trades at About 17 Times Earnings",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04T17:33:17Z",
+      "link": "https://247wallst.com/investing/etf/2026/12/04/this-fidelity-value-etf-counts-nvidia-apple-and-microsoft-as-its-top-three-holdings-and-trades-at-about-17-times-earnings/?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "AAPL",
+        "MSFT",
+        "NVDA",
+        "XOM",
+        "TTE.PA"
+      ],
+      "summary": "Most people expect a value fund to be full of banks and oil producers. This one leans on the market's biggest tech names yet still undercuts the S&P 500 on price, and the tradeoffs are easy to miss."
+    },
+    {
+      "title": "U.S. Stocks Fall as OpenAI Slowdown Sparks Tech Slide",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04T17:30:00Z",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505?.tsrc=rss",
+      "sentiment_score": -0.333,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "MSFT"
+      ],
+      "summary": "U.S. stocks fell after signs of slowing growth at OpenAI put tech stocks under pressure."
     },
     {
       "title": "Nvidia is 2026's worst chip stock as Micron races ahead",
@@ -121,6 +179,22 @@
       "summary": "Micron's memory boom and Nvidia's Washington troubles have flipped the chip trade."
     },
     {
+      "title": "AMD shares slide 8% as OpenAI revenue concerns trigger AI sector selloff",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04T17:27:00Z",
+      "link": "https://www.proactiveinvestors.com/companies/news/1103012/amd-shares-slide-8-as-openai-revenue-concerns-trigger-ai-sector-selloff-1103012.html?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "QQQ",
+        "MSFT",
+        "TSLA",
+        "AVGO",
+        "AMD"
+      ],
+      "summary": "Advanced Micro Devices Inc (NASDAQ:AMD, XETRA:AMD), the United States semiconductor company, fell 8% to $452.73 in midday trading on December 4 as concerns over artificial intelligence spending triggered a broader sec..."
+    },
+    {
       "title": "King Charles worked with Silicon Valley on 10 AI guardrails days after the UK's PM warned of a 'dangerous tipping point'",
       "source": "Yahoo Finance",
       "published": "2026-12-04T17:25:00Z",
@@ -134,6 +208,18 @@
         "TSLA"
       ],
       "summary": "The 78-year-old monarch developed the principles with Nvidia, OpenAI, Google DeepMind and Anthropic."
+    },
+    {
+      "title": "Musk Says Tesla’s FSD Is “7 Times Safer” Than Human Drivers. That’s a Long-Term Risk for Progressive and Allstate",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04T17:24:27Z",
+      "link": "https://www.tikr.com/blog/musk-says-teslas-fsd-is-7-times-safer-than-human-drivers-thats-a-long-term-risk-for-progressive-and-allstate?ref=yahoofinance&tlnk=yf-261204-8xvxpj6x&.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "TSLA"
+      ],
+      "summary": "Key TakeawaysElon Musk told Tesla shareholders on Thursday that supervised Full Self-Driving is “7 times safer” than a person driving alone, and he expects that to pass 10x. Fewer crashes mean fewer claims and, eventu..."
     },
     {
       "title": "NVDA Stock Drops On Another 10-Q Delay: ‘No Explanation Will Make It Look Good,’ Says Futurum Chief Analyst",
@@ -195,77 +281,6 @@
       "summary": "AI will decimate jobs. But these two stocks could capitalize on a field that will grow thanks to the AI trade."
     },
     {
-      "title": "Amazon vs. Alphabet: Which Is the Better AI Stock to Own for the Next 10 Years?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-04T17:05:02Z",
-      "link": "https://www.fool.com/investing/2026/12/04/amazon-vs-alphabet-which-is-the-better-ai-stock-to-own-for-the-next-10-years/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "GOOGL",
-        "AMZN"
-      ],
-      "summary": "Amazon and Alphabet are two of the largest cloud platforms, but one of them is clearly growing faster than the other."
-    },
-    {
-      "title": "Nvidia's red-hot stock just hit a paperwork snag: Its quarterly filing is reportedly delayed, and the Nasdaq is sinking",
-      "source": "Yahoo Finance",
-      "published": "2026-12-04T17:05:00Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidias-red-hot-stock-just-170500926.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "QQQ",
-        "MSFT",
-        "NVDA",
-        "TSLA"
-      ],
-      "summary": "The news piled onto AI worries after a Wall Street Journal report said ChatGPT maker OpenAI is falling behind its fourth-quarter revenue targets."
-    },
-    {
-      "title": "Why Nvidia, Oracle, Micron, Intel, AMD, and Broadcom All Getting Clobbered Today (And What It Means for Investors)",
-      "source": "Yahoo Finance",
-      "published": "2026-12-04T17:04:25Z",
-      "link": "https://www.fool.com/investing/2026/12/04/why-nvidia-oracle-micron-intel-amd-and-broadcom-all-getting-clobbered-today-and-what-it-means-for-investors/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA",
-        "AVGO",
-        "AMD"
-      ],
-      "summary": "One report about one private company knocked billions off six public ones. Here's the thread that connects them, and why the damage isn't equal."
-    },
-    {
-      "title": "Update: Market Chatter: Nvidia May Delay Quarterly Filing With US SEC",
-      "source": "Yahoo Finance",
-      "published": "2026-12-04T17:03:35Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-nvidia-may-delay-170335023.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "(Updates with additional details on the delay in the second and third paragraphs, and the latest sto"
-    },
-    {
-      "title": "Stock Market Review: Nasdaq Slashes Weekly Gains On Nvidia, OpenAI Reports; Cybersecurity Strong",
-      "source": "Yahoo Finance",
-      "published": "2026-12-04T17:03:17Z",
-      "link": "https://finance.yahoo.com/m/76064bf5-8525-30cd-9595-517acadff467/stock-market-review%3A-nasdaq.html?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "QQQ",
-        "MSFT",
-        "NVDA",
-        "TSLA"
-      ],
-      "summary": "The stock market indexes rose for the week, but the S&P 500 and Nasdaq lost key levels Friday on OpenAI and Nvidia news."
-    },
-    {
       "title": "S&P 500 changes are coming. These companies are top picks to join the index.",
       "source": "MarketWatch",
       "published": "2026-12-04T17:01:00Z",
@@ -276,16 +291,6 @@
         "SPY"
       ],
       "summary": "Cheniere Energy, Astera Labs and Atlassian are among the large eligible contenders."
-    },
-    {
-      "title": "Salesforce is trying to reinvent itself. Here’s what CX leaders should know.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-04T17:00:00Z",
-      "link": "https://www.customerexperiencedive.com/news/salesforce-trying-reinvent-itself-here-is-what-cx-leaders-should-know/876353/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": "Salesforce bought eight CX-related companies in the past year. CX leaders stand to gain with increased AI capabilities, but they should also make sure their data is protected."
     },
     {
       "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
