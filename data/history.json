@@ -7,7 +7,48 @@
       "positions_value": 0.0,
       "benchmark_value": 1000.0,
       "return_pct": 0.0
+    },
+    {
+      "timestamp": "2026-12-04T17:26:44Z",
+      "total_value": 998.0,
+      "cash": 638.18,
+      "positions_value": 359.82,
+      "benchmark_value": 1000.0,
+      "return_pct": -0.2
     }
   ],
-  "trades": []
+  "trades": [
+    {
+      "id": "TRD-0001",
+      "timestamp": "2026-12-04T17:26:44Z",
+      "type": "COMPRA",
+      "ticker": "IBE.MC",
+      "name": "Iberdrola",
+      "quantity": 7.556675,
+      "price": 23.82,
+      "gross_amount": 180.0,
+      "commission": 1.0,
+      "net_cash_flow": -181.0,
+      "realized_pnl_eur": null,
+      "realized_pnl_pct": null,
+      "reason": "Señal alcista (+0.38 >= +0.28): precio > SMA20, RSI 70.4, mom. 5d +2.63%, sentimiento noticias +0.04.",
+      "score": 0.383
+    },
+    {
+      "id": "TRD-0002",
+      "timestamp": "2026-12-04T17:26:44Z",
+      "type": "COMPRA",
+      "ticker": "ITX.MC",
+      "name": "Inditex",
+      "quantity": 3.01408,
+      "price": 59.66,
+      "gross_amount": 179.82,
+      "commission": 1.0,
+      "net_cash_flow": -180.82,
+      "realized_pnl_eur": null,
+      "realized_pnl_pct": null,
+      "reason": "Señal alcista (+0.29 >= +0.28): precio > SMA20, RSI 59.4, mom. 5d +1.74%, sentimiento noticias +0.04.",
+      "score": 0.291
+    }
+  ]
 }
