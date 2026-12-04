@@ -15,6 +15,14 @@
       "positions_value": 359.82,
       "benchmark_value": 1000.0,
       "return_pct": -0.2
+    },
+    {
+      "timestamp": "2026-12-04T17:38:46Z",
+      "total_value": 996.0,
+      "cash": 277.08,
+      "positions_value": 718.92,
+      "benchmark_value": 1000.0,
+      "return_pct": -0.4
     }
   ],
   "trades": [
@@ -49,6 +57,38 @@
       "realized_pnl_pct": null,
       "reason": "Señal alcista (+0.29 >= +0.28): precio > SMA20, RSI 59.4, mom. 5d +1.74%, sentimiento noticias +0.04.",
       "score": 0.291
+    },
+    {
+      "id": "TRD-0003",
+      "timestamp": "2026-12-04T17:38:46Z",
+      "type": "COMPRA",
+      "ticker": "TSLA",
+      "name": "Tesla Inc.",
+      "quantity": 0.473537,
+      "price": 379.3577,
+      "gross_amount": 179.64,
+      "commission": 1.0,
+      "net_cash_flow": -180.64,
+      "realized_pnl_eur": null,
+      "realized_pnl_pct": null,
+      "reason": "Señal alcista (+0.52 >= +0.28): precio > SMA20, RSI 56.8, mom. 5d +2.78%, sentimiento noticias +0.12.",
+      "score": 0.516
+    },
+    {
+      "id": "TRD-0004",
+      "timestamp": "2026-12-04T17:38:46Z",
+      "type": "COMPRA",
+      "ticker": "V",
+      "name": "Visa Inc.",
+      "quantity": 0.450834,
+      "price": 398.0623,
+      "gross_amount": 179.46,
+      "commission": 1.0,
+      "net_cash_flow": -180.46,
+      "realized_pnl_eur": null,
+      "realized_pnl_pct": null,
+      "reason": "Señal alcista (+0.42 >= +0.28): precio > SMA20, RSI 60.8, mom. 5d +0.42%, sentimiento noticias +0.03.",
+      "score": 0.421
     }
   ]
 }
