@@ -604,7 +604,89 @@
     }
   }
 
+  const TRIGGER_ENDPOINT =
+    "https://fondo-autonomo-cron.roicortegosoperez.workers.dev/trigger";
+
+  function showToast(message, variant = "") {
+    const el = document.getElementById("bot-toast");
+    if (!el) return;
+    if (!message) {
+      el.hidden = true;
+      return;
+    }
+    el.textContent = message;
+    el.className = `bot-toast${variant ? ` ${variant}` : ""}`;
+    el.hidden = false;
+  }
+
+  async function triggerBotNow() {
+    const btn = document.getElementById("trigger-bot-btn");
+    const label = document.getElementById("trigger-bot-label");
+    if (!btn || btn.disabled) return;
+
+    const previousUpdated = state.portfolio?.last_updated || "";
+    btn.disabled = true;
+    btn.classList.add("running");
+    if (label) label.textContent = "Lanzando bot...";
+    showToast("Enviando orden al bot en GitHub Actions...");
+
+    try {
+      const resp = await fetch(TRIGGER_ENDPOINT, { method: "POST" });
+      const data = await resp.json().catch(() => ({}));
+
+      if (resp.status === 429) {
+        showToast(
+          data.error || "Espera unos segundos antes de volver a ejecutar el bot.",
+          "warn"
+        );
+        return;
+      }
+      if (!resp.ok || !data.ok) {
+        throw new Error(data.error || `HTTP ${resp.status}`);
+      }
+
+      if (label) label.textContent = "Bot ejecutándose...";
+      showToast(
+        "Bot activado correctamente. Consultando precios en tiempo real y noticias (~45-70s); la web se actualizará sola al terminar."
+      );
+
+      // Poll portfolio.json every 8s up to 120s until last_updated changes
+      const deadline = Date.now() + 120_000;
+      while (Date.now() < deadline) {
+        await new Promise((r) => setTimeout(r, 8_000));
+        try {
+          const latest = await fetchJson("./data/portfolio.json");
+          if (latest.last_updated && latest.last_updated !== previousUpdated) {
+            await loadAllData();
+            showToast(
+              `¡Actualización completada! Último dato: ${formatDateTime(latest.last_updated)}.`,
+              "success"
+            );
+            setTimeout(() => showToast(""), 10_000);
+            return;
+          }
+        } catch (_) {
+          // ignore transient fetch errors while GitHub Pages rebuilds
+        }
+      }
+
+      await loadAllData();
+      showToast(
+        "El bot terminó o GitHub Pages aún está publicando los datos. Se recargará automáticamente en 60s.",
+        "warn"
+      );
+    } catch (err) {
+      console.error(err);
+      showToast(`No se pudo activar el bot (${err.message}).`, "warn");
+    } finally {
+      btn.disabled = false;
+      btn.classList.remove("running");
+      if (label) label.textContent = "Ejecutar bot ahora";
+    }
+  }
+
   function bindEvents() {
+    document.getElementById("trigger-bot-btn")?.addEventListener("click", triggerBotNow);
     document.getElementById("reload-btn")?.addEventListener("click", loadAllData);
 
     document.querySelectorAll(".range-btn").forEach((btn) => {

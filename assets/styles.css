@@ -212,6 +212,61 @@ body {
   }
 }
 
+.btn-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: rgba(56, 189, 248, 0.14);
+  color: var(--accent);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  border-radius: var(--radius-md);
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+}
+
+.btn-trigger:hover:not(:disabled) {
+  background: rgba(56, 189, 248, 0.22);
+  border-color: rgba(56, 189, 248, 0.55);
+}
+
+.btn-trigger:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.btn-trigger:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.btn-trigger.running .trigger-icon {
+  animation: spin 1s linear infinite;
+}
+
+.bot-toast {
+  padding: 11px 16px;
+  background: var(--accent-soft);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-size: 0.85rem;
+}
+
+.bot-toast.success {
+  background: var(--positive-soft);
+  border-color: rgba(16, 185, 129, 0.32);
+  color: #a7f3d0;
+}
+
+.bot-toast.warn {
+  background: var(--neutral-soft);
+  border-color: rgba(245, 158, 11, 0.32);
+  color: #fde68a;
+}
+
 .error-banner {
   padding: 12px 16px;
   background: var(--negative-soft);

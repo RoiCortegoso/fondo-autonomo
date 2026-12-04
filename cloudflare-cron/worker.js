@@ -2,6 +2,22 @@ const OWNER = "RoiCortegoso";
 const REPO = "fondo-autonomo";
 const WORKFLOW_FILE = "trade.yml";
 const REF = "main";
+const ALLOWED_ORIGIN = "https://roicortegoso.github.io";
+const MANUAL_COOLDOWN_MS = 60_000;
+
+let lastManualTriggerMs = 0;
+
+function corsHeaders(request) {
+  const origin = request.headers.get("Origin") || "";
+  const allowOrigin = origin === ALLOWED_ORIGIN ? ALLOWED_ORIGIN : ALLOWED_ORIGIN;
+  return {
+    "Access-Control-Allow-Origin": allowOrigin,
+    "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
+    "Access-Control-Allow-Headers": "Content-Type",
+    "Access-Control-Max-Age": "86400",
+    Vary: "Origin",
+  };
+}
 
 async function dispatchWorkflow(env, triggerSource) {
   if (!env.GITHUB_TOKEN) {
@@ -22,7 +38,7 @@ async function dispatchWorkflow(env, triggerSource) {
       Authorization: `Bearer ${env.GITHUB_TOKEN}`,
       Accept: "application/vnd.github+json",
       "X-GitHub-Api-Version": "2022-11-28",
-      "User-Agent": "aurelia-quant-cloudflare-cron/1.0",
+      "User-Agent": "aurelia-quant-cloudflare-cron/1.1",
       "Content-Type": "application/json",
     },
     body: JSON.stringify({ ref: REF }),
@@ -59,17 +75,41 @@ export default {
   },
 
   async fetch(request, env) {
-    const url = new URL(request.url);
-    if (url.pathname === "/trigger" && request.method === "POST") {
-      const result = await dispatchWorkflow(env, "http_manual");
-      return Response.json(result, { status: result.ok ? 200 : 500 });
+    const headers = corsHeaders(request);
+
+    if (request.method === "OPTIONS") {
+      return new Response(null, { status: 204, headers });
     }
 
-    return Response.json({
-      service: "fondo-autonomo-cron",
-      target: `${OWNER}/${REPO}/${WORKFLOW_FILE}`,
-      schedule: "*/10 * * * *",
-      github_token_configured: Boolean(env.GITHUB_TOKEN),
-    });
+    const url = new URL(request.url);
+    if (url.pathname === "/trigger" && request.method === "POST") {
+      const now = Date.now();
+      const elapsed = now - lastManualTriggerMs;
+      if (elapsed < MANUAL_COOLDOWN_MS) {
+        const retryAfter = Math.ceil((MANUAL_COOLDOWN_MS - elapsed) / 1000);
+        return Response.json(
+          {
+            ok: false,
+            error: `Espera ${retryAfter}s antes de lanzar otra ejecución manual.`,
+            retry_after_seconds: retryAfter,
+          },
+          { status: 429, headers }
+        );
+      }
+
+      lastManualTriggerMs = now;
+      const result = await dispatchWorkflow(env, "web_dashboard_button");
+      return Response.json(result, { status: result.ok ? 200 : 500, headers });
+    }
+
+    return Response.json(
+      {
+        service: "fondo-autonomo-cron",
+        target: `${OWNER}/${REPO}/${WORKFLOW_FILE}`,
+        schedule: "*/10 * * * *",
+        github_token_configured: Boolean(env.GITHUB_TOKEN),
+      },
+      { headers }
+    );
   },
 };

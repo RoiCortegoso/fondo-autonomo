@@ -195,15 +195,82 @@ def _extract_close_series(batch_df: Any, ticker: str, single_ticker: bool) -> pd
     return None
 
 
+KRAKEN_PAIR_MAP = {
+    "BTC-EUR": ("XBTEUR", "XXBTZEUR"),
+    "ETH-EUR": ("ETHEUR", "XETHZEUR"),
+    "SOL-EUR": ("SOLEUR", "SOLEUR"),
+    "XRP-EUR": ("XRPEUR", "XXRPZEUR"),
+    "ADA-EUR": ("ADAEUR", "ADAEUR"),
+    "LINK-EUR": ("LINKEUR", "LINKEUR"),
+}
+
+
+def fetch_kraken_live_crypto_eur() -> dict[str, float]:
+    """Fetch real-time second-by-second EUR spot prices from Kraken public API."""
+    live_prices: dict[str, float] = {}
+    pairs_param = ",".join(pair[0] for pair in KRAKEN_PAIR_MAP.values())
+    try:
+        resp = requests.get(
+            f"https://api.kraken.com/0/public/Ticker?pair={pairs_param}",
+            headers=HTTP_HEADERS,
+            timeout=8,
+        )
+        resp.raise_for_status()
+        payload = resp.json()
+        result = payload.get("result", {})
+        for ticker, (req_pair, resp_key) in KRAKEN_PAIR_MAP.items():
+            entry = result.get(resp_key) or result.get(req_pair)
+            if entry and "c" in entry and entry["c"]:
+                val = float(entry["c"][0])
+                if val > 0:
+                    live_prices[ticker] = val
+        if live_prices:
+            logger.info("Precios cripto en tiempo real (Kraken): %d activos", len(live_prices))
+    except Exception as exc:
+        logger.warning("No se pudo consultar Kraken en tiempo real (%s).", exc)
+    return live_prices
+
+
+def fetch_intraday_live_prices(tickers: list[str]) -> dict[str, float]:
+    """Fetch 1-minute live intraday (including pre/post-market) prices via yfinance."""
+    live_map: dict[str, float] = {}
+    chunk_size = 50
+    for i in range(0, len(tickers), chunk_size):
+        chunk = tickers[i : i + chunk_size]
+        single = len(chunk) == 1
+        try:
+            df = yf.download(
+                tickers=chunk,
+                period="1d",
+                interval="1m",
+                prepost=True,
+                group_by="ticker",
+                threads=True,
+                progress=False,
+                auto_adjust=True,
+            )
+            for t in chunk:
+                s = _extract_close_series(df, t, single)
+                if s is not None and len(s) > 0:
+                    val = float(s.iloc[-1])
+                    if val > 0 and not np.isnan(val):
+                        live_map[t] = val
+        except Exception as exc:
+            logger.warning("Descarga intradía 1m lote %d falló (%s).", i // chunk_size + 1, exc)
+    if live_map:
+        logger.info("Precios intradía 1m actualizados: %d activos", len(live_map))
+    return live_map
+
+
 def fetch_market_data(
     assets: list[dict[str, Any]], eur_usd_rate: float
 ) -> dict[str, dict[str, Any]]:
-    """Fetch price history and compute quantitative indicators for all assets."""
+    """Fetch price history + real-time spot/intraday prices and compute indicators."""
     market_data: dict[str, dict[str, Any]] = {}
     if not assets:
         return market_data
 
-    # Download in chunks of 50 tickers to stay fast and avoid Yahoo batch limits
+    # 1. Daily 4-month bars in chunks of 50 for SMA / RSI / Momentum
     chunk_size = 50
     closes_map: dict[str, pd.Series] = {}
     all_tickers = [a["ticker"] for a in assets]
@@ -227,6 +294,10 @@ def fetch_market_data(
         except Exception as exc:
             logger.warning("Descarga en lote %d falló (%s).", i // chunk_size + 1, exc)
 
+    # 2. Real-time spot/intraday layer (Kraken for crypto + Yahoo 1m prepost for stocks/ETFs)
+    kraken_live = fetch_kraken_live_crypto_eur()
+    intraday_live = fetch_intraday_live_prices(all_tickers)
+
     for asset in assets:
         ticker = asset["ticker"]
         currency = asset.get("currency", "EUR").upper()
@@ -240,6 +311,11 @@ def fetch_market_data(
             if closes is None or len(closes) < 20:
                 logger.warning("Datos insuficientes para %s", ticker)
                 continue
+
+            closes = closes.copy()
+            live_override = kraken_live.get(ticker) or intraday_live.get(ticker)
+            if live_override and live_override > 0:
+                closes.iloc[-1] = live_override
 
             native_price = float(closes.iloc[-1])
             prev_close = float(closes.iloc[-2]) if len(closes) >= 2 else native_price

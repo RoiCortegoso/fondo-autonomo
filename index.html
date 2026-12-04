@@ -38,6 +38,12 @@
             <span class="sync-time mono" id="last-updated-text">Cargando...</span>
           </div>
         </div>
+        <button type="button" id="trigger-bot-btn" class="btn-trigger" aria-label="Ejecutar bot de precios y trading ahora">
+          <svg class="trigger-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="6 3 20 12 6 21 6 3"/>
+          </svg>
+          <span id="trigger-bot-label">Ejecutar bot ahora</span>
+        </button>
         <button type="button" id="reload-btn" class="btn-reload" aria-label="Recargar datos JSON">
           <svg class="reload-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 12a9 9 0 1 1-2.64-6.36L21 8"/>
@@ -48,7 +54,8 @@
       </div>
     </header>
 
-    <!-- Error banner (hidden by default) -->
+    <!-- Status toast / Error banner (hidden by default) -->
+    <div id="bot-toast" class="bot-toast" role="status" hidden></div>
     <div id="error-banner" class="error-banner" role="alert" hidden></div>
 
     <!-- Primary KPI Summary -->
