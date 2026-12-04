@@ -1,106 +1,55 @@
 {
-  "last_updated": "2026-12-04T21:41:08Z",
-  "overall_sentiment": 0.076,
+  "last_updated": "2026-12-04T21:47:08Z",
+  "overall_sentiment": 0.0,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Fathom Holdings será excluida de Nasdaq tras impago y cambio de liderazgo",
+      "title": "Datavault AI recibe nueva advertencia de exclusión de Nasdaq por retraso en 10-Q",
       "source": "Investing.com ES",
-      "published": "2026-12-04T21:41:08Z",
-      "link": "https://es.investing.com/news/sec-filings/fathom-holdings-sera-excluida-de-nasdaq-tras-impago-y-cambio-de-liderazgo-93CH-3954301",
+      "published": "2026-12-04T21:47:08Z",
+      "link": "https://es.investing.com/news/company-news/datavault-ai-recibe-nueva-advertencia-de-exclusion-de-nasdaq-por-retraso-en-10q-93CH-3954330",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "QQQ"
+        "QQQ",
+        "XLK",
+        "PLTR"
       ],
       "summary": ""
     },
     {
-      "title": "Los accionistas de Accendra Health aprueban un contrasplit de 1 por 30",
+      "title": "Shuttle Pharmaceuticals incumple requisitos de Nasdaq por retraso en el 10-Q",
       "source": "Investing.com ES",
-      "published": "2026-12-04T21:41:08Z",
-      "link": "https://es.investing.com/news/sec-filings/los-accionistas-de-accendra-health-aprueban-un-contrasplit-de-1-por-30-93CH-3954299",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de Newegg Zhitao He vende acciones por 637.900 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-04T21:41:08Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-newegg-zhitao-he-vende-acciones-por-637900-dolares-93CH-3954297",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Gold Runner planea una colocación privada de 1.000.000 de dólares para perforación en 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-04T21:41:08Z",
-      "link": "https://es.investing.com/news/company-news/gold-runner-planea-una-colocacion-privada-de-1000000-de-dolares-para-perforacion-en-2027-93CH-3954296",
+      "published": "2026-12-04T21:47:08Z",
+      "link": "https://es.investing.com/news/company-news/shuttle-pharmaceuticals-incumple-requisitos-de-nasdaq-por-retraso-en-el-10q-93CH-3954329",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "GLD",
-        "ADA-EUR"
+        "QQQ",
+        "XLV",
+        "JNJ",
+        "SAN.PA"
       ],
       "summary": ""
     },
     {
-      "title": "WEBTOON llega a un acuerdo en demanda derivada sobre su OPV de 2024",
+      "title": "Power Integrations actualiza los acuerdos de indemnización ejecutiva tras la aprobación del consejo",
       "source": "Investing.com ES",
-      "published": "2026-12-04T21:41:08Z",
-      "link": "https://es.investing.com/news/company-news/webtoon-llega-a-un-acuerdo-en-demanda-derivada-sobre-su-opv-de-2024-93CH-3954295",
+      "published": "2026-12-04T21:47:08Z",
+      "link": "https://es.investing.com/news/sec-filings/power-integrations-actualiza-los-acuerdos-de-indemnizacion-ejecutiva-tras-la-aprobacion-del-consejo-93CH-3954328",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "ADA-EUR"
+        "BAC"
       ],
       "summary": ""
     },
     {
-      "title": "Galloper Gold planea una colocación privada flow-through de 150.000 dólares",
+      "title": "¿Por qué las acciones de Modexus Solutions se disparan tras el cierre?",
       "source": "Investing.com ES",
-      "published": "2026-12-04T21:41:08Z",
-      "link": "https://es.investing.com/news/company-news/galloper-gold-planea-una-colocacion-privada-flowthrough-de-150000-dolares-93CH-3954294",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "GLD",
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Los accionistas de Paylocity aprueban el plan de acciones y la junta directiva en la reunión anual",
-      "source": "Investing.com ES",
-      "published": "2026-12-04T21:41:08Z",
-      "link": "https://es.investing.com/news/sec-filings/los-accionistas-de-paylocity-aprueban-el-plan-de-acciones-y-la-junta-directiva-en-la-reunion-anual-93CH-3954293",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El Bitcoin pierde un 10% en un día en el que predominan los números rojos",
-      "source": "Investing.com ES",
-      "published": "2026-12-04T21:41:08Z",
-      "link": "https://es.investing.com/news/cryptocurrency-news/el-bitcoin-pierde-un-10-en-un-dia-en-el-que-predominan-los-numeros-rojos-3954292",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "BTC-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Oklo y Deep Isolation prueban contenedor de residuos nucleares en Oklahoma",
-      "source": "Investing.com ES",
-      "published": "2026-12-04T21:41:08Z",
-      "link": "https://es.investing.com/news/company-news/oklo-y-deep-isolation-prueban-contenedor-de-residuos-nucleares-en-oklahoma-93CH-3954288",
+      "published": "2026-12-04T21:47:08Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-modexus-solutions-se-disparan-tras-el-cierre-93CH-3954327",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
@@ -109,18 +58,182 @@
       "summary": ""
     },
     {
-      "title": "Crescent Biopharma cierra una oferta pública de 287,5 millones de dólares",
+      "title": "El director ejecutivo de Solid Biosciences, Alexander Cumbo, vende 97.783 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-04T21:41:08Z",
-      "link": "https://es.investing.com/news/company-news/crescent-biopharma-cierra-una-oferta-publica-de-2875-millones-de-dolares-93CH-3954287",
+      "published": "2026-12-04T21:47:08Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-solid-biosciences-alexander-cumbo-vende-97783-dolares-en-acciones-93CH-3954326",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "XLV",
-        "JNJ",
-        "SAN.PA"
+        "SOL-EUR"
       ],
       "summary": ""
+    },
+    {
+      "title": "Directora de Financial Institutions compra acciones por 37.921 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-04T21:47:08Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directora-de-financial-institutions-compra-acciones-por-37921-dolares-93CH-3954324",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de Ecovyst Bryan K. Brown compra 9.924 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-04T21:47:08Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-ecovyst-bryan-k-brown-compra-9924-dolares-en-acciones-93CH-3954323",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Ejecutivo de Entergy Haley Fisackerly vende acciones por 163.905 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-04T21:47:08Z",
+      "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-entergy-haley-fisackerly-vende-acciones-por-163905-dolares-93CH-3954322",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "BioAtla emite un pagaré de 300.000 dólares a Inversagen AI con condiciones de parte vinculada",
+      "source": "Investing.com ES",
+      "published": "2026-12-04T21:47:08Z",
+      "link": "https://es.investing.com/news/sec-filings/bioatla-emite-un-pagare-de-300000-dolares-a-inversagen-ai-con-condiciones-de-parte-vinculada-93CH-3954319",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "HII completa las pruebas en mar del submarino Virginia-class Arkansas",
+      "source": "Investing.com ES",
+      "published": "2026-12-04T21:47:08Z",
+      "link": "https://es.investing.com/news/company-news/hii-completa-las-pruebas-en-mar-del-submarino-virginiaclass-arkansas-93CH-3954317",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
+      "source": "MarketWatch",
+      "published": "2026-12-04T21:44:00Z",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "The company has an opportunity to delay the filing under SEC rules, although doing so could increase scrutiny of its accounting, according to an expert."
+    },
+    {
+      "title": "How OpenAI reminded Wall Street about AI's concentration problem",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04T21:41:59Z",
+      "link": "https://finance.yahoo.com/video/how-openai-reminded-wall-street-about-ais-concentration-problem-214159970.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLK",
+        "MSFT",
+        "PLTR"
+      ],
+      "summary": "The Wall Street Journal recently reported that OpenAI's (OPAI.PVT) annualized revenue came in flat, at $50 billion through November. Deirdre Bosa takes a closer look at the story."
+    },
+    {
+      "title": "Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging.",
+      "source": "MarketWatch",
+      "published": "2026-12-04T21:41:00Z",
+      "link": "https://www.marketwatch.com/story/kazakh-billionaire-and-chess-chief-hit-with-sec-fraud-charges-his-companys-nasdaq-listed-stock-is-plunging-2b8c2589?mod=mw_rss_topstories",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "Freedom Holding Corp.’s stock falls 25% as SEC alleges fraud against the company and its CEO."
+    },
+    {
+      "title": "Update: AI Stock Sell-Off Drives Worst Nasdaq Composite Day in 2 Weeks",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04T21:40:24Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/ai-stock-sell-off-drives-214024795.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "(Updates with market moves at the end of the day, and other changes, if any.) The Nasdaq Composit"
+    },
+    {
+      "title": "Will Stocks Rally in December, or Is a Stock Market Crash Coming? What History Says Is Most Likely.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04T21:40:02Z",
+      "link": "https://www.fool.com/investing/2026/12/04/will-stocks-rally-in-december-or-is-a-stock-market-crash-coming-what-history-says-is-most-likely/?.tsrc=rss",
+      "sentiment_score": 0.333,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "LLY"
+      ],
+      "summary": "December is historically a strong month for stocks."
+    },
+    {
+      "title": "Dow Jones Futures: S&P 500 Breaks Support On OpenAI, Nvidia; Fed Rate Hike, 23-Hour Trading Ahead",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04T21:36:41Z",
+      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "QQQ",
+        "DIA",
+        "XLK",
+        "MSFT",
+        "NVDA",
+        "PLTR",
+        "LLY"
+      ],
+      "summary": "The major indexes essentially erased weekly stock market gains as Nvidia and OpenAI slammed AI stocks on Friday."
+    },
+    {
+      "title": "Nvidia Reportedly Delays 10-Q Filing After Huang's Congressional Grilling",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04T21:35:45Z",
+      "link": "https://finance.yahoo.com/m/d78de4df-5009-3ae1-98b5-ea1adfa47fbd/nvidia-reportedly-delays-10-q.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "Nvidia stock plummeted early Friday on reports the company is delaying its 10-Q filing."
+    },
+    {
+      "title": "Why Arm Holdings Stock Was Falling Today",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04T21:31:07Z",
+      "link": "https://www.fool.com/investing/2026/12/04/why-arm-holdings-stock-was-falling-today/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "A short-seller report said SoftBank was inflating Arm's revenue. Here's what it means for investors."
     },
     {
       "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances",
@@ -142,6 +255,39 @@
       "summary": "A report from the Wall Street Journal says that the ChatGPT creator has fallen behind internal projections on a closely watched financial metric."
     },
     {
+      "title": "Stock Market Today: Nasdaq Sinks As S&P 500 Breaks A Key Level; Nvidia, Taiwan Semi Tumble (Live Coverage)",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04T21:28:19Z",
+      "link": "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-nasdaq.html?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "QQQ",
+        "DIA",
+        "XLK",
+        "MSFT",
+        "NVDA",
+        "PLTR",
+        "SOL-EUR"
+      ],
+      "summary": "The Dow slipped and the Nasdaq dived as AI stocks sold off on OpenAI and Nvidia reports. Jobs unexpectedly fell in November."
+    },
+    {
+      "title": "US Equity Indexes Edge Up Following Huang's Testimony, Mixed Macroeconomic Data This Week",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04T21:23:02Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-edge-following-212302906.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "US equity indexes eked out a gain after Jensen Huang, Nvidia's (NVDA) chief executive officer, testi"
+    },
+    {
       "title": "The winners and losers of November’s job market, in 3 charts",
       "source": "MarketWatch",
       "published": "2026-12-04T21:21:00Z",
@@ -150,18 +296,6 @@
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": "The Bureau of Labor Statistics’ jobs report released Friday estimates 6,000 job losses"
-    },
-    {
-      "title": "Tesla Stock (TSLA) Could Command Over $500 in a SpaceX (SPCX) Merger",
-      "source": "Yahoo Finance",
-      "published": "2026-12-04T21:19:00Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-tsla-could-command-211900676.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TSLA"
-      ],
-      "summary": "Tesla (TSLA) could command over $500 per share in an all-stock merger with SpaceX (SPCX), in my view. The electric vehicle (EV) manufacturer and energy giant has seen its shares climb toward the low-$400s, as negotiat..."
     },
     {
       "title": "Microsoft’s (MSFT) Cloud Momentum Appears Priced In for 2027",
@@ -175,6 +309,23 @@
         "ORCL"
       ],
       "summary": "Microsoft’s (MSFT) strong cloud momentum appears adequately priced heading into 2027. Shares of the software and cloud services giant have recovered from their early-2026 lows, which were driven by fears of artificial..."
+    },
+    {
+      "title": "Rocky Huang hearing is a big setback for Nvidia, experts say",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04T21:15:43Z",
+      "link": "https://www.cbsnews.com/news/jensen-huang-senate-hearing-nvidia-china-megaspeed/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLK",
+        "NVDA",
+        "PLTR",
+        "BAC"
+      ],
+      "summary": "If the Nvidia CEO hoped his trip to Capitol Hill would defuse the scandal, he was wrong. \"The knives are going to get sharpened,\" one Wall Street analyst said."
     },
     {
       "title": "Tesla's Robotaxi Bet Only Pays Off if These Things Are True",
@@ -206,36 +357,6 @@
       "summary": "Prediction-market traders have nearly priced in a deal. But the bet covers a signed agreement, not an actual merger."
     },
     {
-      "title": "5 Most Popular Cloud Computing Stocks Among Hedge Funds Heading into 2027",
-      "source": "Yahoo Finance",
-      "published": "2026-12-04T21:07:43Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/5-most-popular-cloud-computing-210743922.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "QQQ",
-        "XLK",
-        "ORCL",
-        "PLTR",
-        "LINK-EUR"
-      ],
-      "summary": "Reuters reported on December 1, 2026 that the S&P 500 closed up 0.81% at 7,404.20 and the Nasdaq gained 1.31% to 24,800.05, as AI-linked shares extended their recovery into a third consecutive session. The agency tied..."
-    },
-    {
-      "title": "What Snowflake's Planned Billions in Azure Spending Say About Growth",
-      "source": "Yahoo Finance",
-      "published": "2026-12-04T21:07:24Z",
-      "link": "https://www.fool.com/investing/2026/12/04/what-snowflake-s-planned-billions-in-azure-spending-say-about-growth/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "MSFT",
-        "ORCL"
-      ],
-      "summary": "A bigger Microsoft cloud commitment signals confidence in demand, but margins are slipping."
-    },
-    {
       "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
       "source": "MarketWatch",
       "published": "2026-12-04T21:07:00Z",
@@ -249,91 +370,6 @@
         "PLTR"
       ],
       "summary": "The recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”"
-    },
-    {
-      "title": "Stocks Plummet as OpenAI and Nvidia Drag the Market and Bring Renewed Jitters to the AI Trade",
-      "source": "Yahoo Finance",
-      "published": "2026-12-04T21:03:08Z",
-      "link": "https://www.ibtimes.com/stocks-slide-nvidia-openai-ai-trade-jitters-3810540?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "A report claimed that OpenAI's annualized revenue was 20% below its internal fourth-quarter target. And Nvidia is missing the deadline to file its quarterly financial report."
-    },
-    {
-      "title": "3 Ways to Invest in AI Chips Without Buying Nvidia Stock",
-      "source": "Yahoo Finance",
-      "published": "2026-12-04T21:00:02Z",
-      "link": "https://www.fool.com/investing/2026/12/04/3-ways-to-invest-in-ai-chips-without-buying-nvidia-stock/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "AVGO",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": "Broadcom, TSMC, and Cadence each get a different piece of the money spent on new chips."
-    },
-    {
-      "title": "Grifols Has Another Trust Problem to Fix",
-      "source": "Yahoo Finance",
-      "published": "2026-12-04T20:58:49Z",
-      "link": "https://app.moby.co/home/news/news-grifols-has-another-trust-problem-to-fix?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "The unexpected decision to replace CEO Nacho Abia has reminded investors how quickly confidence in the Spanish plasma group can still unravel."
-    },
-    {
-      "title": "Amazon bets on trust to get businesses using AI agents",
-      "source": "Yahoo Finance",
-      "published": "2026-12-04T20:54:37Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/amazon-bets-trust-businesses-using-205437059.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "AMZN",
-        "PLTR"
-      ],
-      "summary": "Tech companies are promising that AI agents can now handle almost any task, but security worries are keeping many businesses from trusting them with real responsibility.\"You can trust it with all of your sensitive bus..."
-    },
-    {
-      "title": "AMD Stock Is Down Around 30% From Its All-Time High. Is It Time to Buy This Beaten-Down AI Giant?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-04T20:53:02Z",
-      "link": "https://www.fool.com/investing/2026/12/04/amd-stock-is-down-around-30-from-its-all-time-high-is-it-time-to-buy-this-beaten-down-ai-giant/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "DIA",
-        "XLK",
-        "AMD",
-        "PLTR"
-      ],
-      "summary": "AMD is expensive compared to its peers."
-    },
-    {
-      "title": "On the Day He Died, Warren Buffett Still Had About $156 Billion of His Fortune in Berkshire Hathaway Stock",
-      "source": "Yahoo Finance",
-      "published": "2026-12-04T20:50:02Z",
-      "link": "https://www.fool.com/investing/2026/12/04/on-the-day-he-died-warren-buffett-still-had-about-usd156-billion-of-his-fortune-in-berkshire-hathaway-stock/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "BRK-B"
-      ],
-      "summary": "Even after his recent $5.5 billion donation, Buffett’s Berkshire stake was worth a massive amount at the time of his death."
     },
     {
       "title": "AI isn’t coming for your job. It’s creating new ones instead.",
@@ -401,18 +437,6 @@
       "summary": "Healthcare and small-cap stocks have been outperforming as the broader market has weakened, and these three stocks that are part of both groups stand out, a fund manager says."
     },
     {
-      "title": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
-      "source": "MarketWatch",
-      "published": "2026-12-04T19:30:00Z",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "The company has an opportunity to delay the filing under SEC rules, although doing so could increase scrutiny of its accounting, according to an expert."
-    },
-    {
       "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
       "source": "MarketWatch",
       "published": "2026-12-04T19:15:00Z",
@@ -440,19 +464,6 @@
         "ADA-EUR"
       ],
       "summary": "La actual presidenta del BCE dice, en un correo a la plantilla al que ha tenido acceso EXPANSIÓN, que se siente \"honrada\" por la nominación, aunque supedita la aceptación del cargo al visto bueno del Comité de Ética d..."
-    },
-    {
-      "title": "Why has the stock market’s most famous predictor failed?",
-      "source": "MarketWatch",
-      "published": "2026-12-04T18:35:00Z",
-      "link": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "The market might not be as overvalued as we thought, but it’s not all good news"
     },
     {
       "title": "Euríbor hoy, 4 de diciembre: repite en el 3,359%",
