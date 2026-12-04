@@ -200,31 +200,38 @@ def fetch_market_data(
 ) -> dict[str, dict[str, Any]]:
     """Fetch price history and compute quantitative indicators for all assets."""
     market_data: dict[str, dict[str, Any]] = {}
-    tickers = [a["ticker"] for a in assets]
-    if not tickers:
+    if not assets:
         return market_data
 
-    batch_df = None
-    try:
-        batch_df = yf.download(
-            tickers=tickers,
-            period="4mo",
-            interval="1d",
-            group_by="ticker",
-            threads=True,
-            progress=False,
-            auto_adjust=True,
-        )
-    except Exception as exc:
-        logger.warning("Descarga en lote falló (%s). Usando descarga individual.", exc)
-
-    single_ticker = len(tickers) == 1
+    # Download in chunks of 50 tickers to stay fast and avoid Yahoo batch limits
+    chunk_size = 50
+    closes_map: dict[str, pd.Series] = {}
+    all_tickers = [a["ticker"] for a in assets]
+    for i in range(0, len(all_tickers), chunk_size):
+        chunk = all_tickers[i : i + chunk_size]
+        single = len(chunk) == 1
+        try:
+            batch_df = yf.download(
+                tickers=chunk,
+                period="4mo",
+                interval="1d",
+                group_by="ticker",
+                threads=True,
+                progress=False,
+                auto_adjust=True,
+            )
+            for t in chunk:
+                s = _extract_close_series(batch_df, t, single)
+                if s is not None and len(s) >= 20:
+                    closes_map[t] = s
+        except Exception as exc:
+            logger.warning("Descarga en lote %d falló (%s).", i // chunk_size + 1, exc)
 
     for asset in assets:
         ticker = asset["ticker"]
         currency = asset.get("currency", "EUR").upper()
         try:
-            closes = _extract_close_series(batch_df, ticker, single_ticker)
+            closes = closes_map.get(ticker)
             if closes is None or len(closes) < 20:
                 hist = yf.Ticker(ticker).history(period="4mo", interval="1d")
                 if hist is not None and not hist.empty and "Close" in hist:
