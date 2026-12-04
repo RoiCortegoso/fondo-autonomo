@@ -7,7 +7,7 @@
     "min_order_eur": 50.0,
     "target_position_weight_pct": 18.0,
     "max_position_weight_pct": 25.0,
-    "max_open_positions": 5,
+    "max_open_positions": 6,
     "max_trades_per_run": 2,
     "stop_loss_pct": 6.0,
     "take_profit_pct": 12.0,
@@ -23,81 +23,66 @@
     }
   },
   "assets": [
-    {
-      "ticker": "SPY",
-      "name": "SPDR S&P 500 ETF",
-      "category": "ETF EEUU",
-      "currency": "USD",
-      "keywords": ["s&p 500", "sp500", "spy", "wall street", "us stocks", "fed", "federal reserve", "bolsa americana"]
-    },
-    {
-      "ticker": "QQQ",
-      "name": "Invesco QQQ (Nasdaq 100)",
-      "category": "ETF Tech",
-      "currency": "USD",
-      "keywords": ["nasdaq", "qqq", "big tech", "ai stocks", "semiconductor", "tecnológicas"]
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Apple Inc.",
-      "category": "Tech EEUU",
-      "currency": "USD",
-      "keywords": ["apple", "aapl", "iphone", "macbook", "tim cook", "app store"]
-    },
-    {
-      "ticker": "MSFT",
-      "name": "Microsoft Corp.",
-      "category": "Tech EEUU",
-      "currency": "USD",
-      "keywords": ["microsoft", "msft", "azure", "copilot", "satya nadella", "openai"]
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corp.",
-      "category": "Semiconductores",
-      "currency": "USD",
-      "keywords": ["nvidia", "nvda", "gpu", "jensen huang", "blackwell", "ai chip", "chips"]
-    },
-    {
-      "ticker": "SAN.MC",
-      "name": "Banco Santander",
-      "category": "IBEX 35",
-      "currency": "EUR",
-      "keywords": ["santander", "san.mc", "ana botín", "banca española", "ibex", "bce", "ecb"]
-    },
-    {
-      "ticker": "ITX.MC",
-      "name": "Inditex",
-      "category": "IBEX 35",
-      "currency": "EUR",
-      "keywords": ["inditex", "itx.mc", "zara", "marta ortega", "ibex", "retail"]
-    },
-    {
-      "ticker": "IBE.MC",
-      "name": "Iberdrola",
-      "category": "IBEX 35",
-      "currency": "EUR",
-      "keywords": ["iberdrola", "ibe.mc", "energía", "renovables", "eléctricas", "ibex"]
-    },
-    {
-      "ticker": "ASML.AS",
-      "name": "ASML Holding",
-      "category": "EuroStoxx",
-      "currency": "EUR",
-      "keywords": ["asml", "lithography", "litografía", "semiconductores", "europa"]
-    },
-    {
-      "ticker": "BTC-EUR",
-      "name": "Bitcoin (EUR)",
-      "category": "Cripto",
-      "currency": "EUR",
-      "keywords": ["bitcoin", "btc", "crypto", "criptomonedas", "etf bitcoin"]
-    }
+    {"ticker": "SPY", "name": "SPDR S&P 500 ETF", "category": "ETF Global", "currency": "USD", "keywords": ["s&p 500", "sp500", "spy", "wall street", "fed", "federal reserve"]},
+    {"ticker": "QQQ", "name": "Invesco QQQ (Nasdaq 100)", "category": "ETF Global", "currency": "USD", "keywords": ["nasdaq", "qqq", "big tech", "ai stocks", "tecnológicas"]},
+    {"ticker": "IWM", "name": "iShares Russell 2000", "category": "ETF Global", "currency": "USD", "keywords": ["russell 2000", "small caps", "iwm"]},
+    {"ticker": "VWCE.DE", "name": "Vanguard FTSE All-World", "category": "ETF Global", "currency": "EUR", "keywords": ["global stocks", "world stocks", "vwce", "bolsas mundiales"]},
+    {"ticker": "EXS1.DE", "name": "iShares Core DAX", "category": "ETF Global", "currency": "EUR", "keywords": ["dax", "germany", "alemania", "frankfurt"]},
+    {"ticker": "EEM", "name": "MSCI Emerging Markets", "category": "ETF Global", "currency": "USD", "keywords": ["emerging markets", "mercados emergentes", "eem"]},
+    {"ticker": "EWJ", "name": "MSCI Japan ETF", "category": "ETF Global", "currency": "USD", "keywords": ["nikkei", "japan", "japón", "boj", "yen"]},
+    {"ticker": "GLD", "name": "SPDR Gold Shares (Oro)", "category": "Materias Primas", "currency": "USD", "keywords": ["gold", "oro", "bullion", "gld", "precious metals"]},
+    {"ticker": "SLV", "name": "iShares Silver Trust (Plata)", "category": "Materias Primas", "currency": "USD", "keywords": ["silver", "plata", "slv"]},
+    {"ticker": "TLT", "name": "US Treasury 20+ Yr Bond", "category": "Renta Fija", "currency": "USD", "keywords": ["treasury", "bond yields", "bonos", "tipos de interés", "tlt"]},
+
+    {"ticker": "AAPL", "name": "Apple Inc.", "category": "Tech EEUU", "currency": "USD", "keywords": ["apple", "aapl", "iphone", "tim cook", "app store"]},
+    {"ticker": "MSFT", "name": "Microsoft Corp.", "category": "Tech EEUU", "currency": "USD", "keywords": ["microsoft", "msft", "azure", "copilot", "openai"]},
+    {"ticker": "NVDA", "name": "NVIDIA Corp.", "category": "Tech EEUU", "currency": "USD", "keywords": ["nvidia", "nvda", "gpu", "jensen huang", "blackwell", "ai chip"]},
+    {"ticker": "GOOGL", "name": "Alphabet Inc.", "category": "Tech EEUU", "currency": "USD", "keywords": ["google", "alphabet", "googl", "gemini", "youtube"]},
+    {"ticker": "AMZN", "name": "Amazon.com Inc.", "category": "Tech EEUU", "currency": "USD", "keywords": ["amazon", "amzn", "aws", "prime"]},
+    {"ticker": "META", "name": "Meta Platforms", "category": "Tech EEUU", "currency": "USD", "keywords": ["meta", "facebook", "instagram", "zuckerberg"]},
+    {"ticker": "TSLA", "name": "Tesla Inc.", "category": "Tech EEUU", "currency": "USD", "keywords": ["tesla", "tsla", "elon musk", "ev", "robotaxi"]},
+    {"ticker": "AVGO", "name": "Broadcom Inc.", "category": "Tech EEUU", "currency": "USD", "keywords": ["broadcom", "avgo", "semiconductor", "chips"]},
+    {"ticker": "AMD", "name": "Advanced Micro Devices", "category": "Tech EEUU", "currency": "USD", "keywords": ["amd", "lisa su", "ryzen", "epyc", "chips"]},
+    {"ticker": "NFLX", "name": "Netflix Inc.", "category": "Tech EEUU", "currency": "USD", "keywords": ["netflix", "nflx", "streaming"]},
+
+    {"ticker": "JPM", "name": "JPMorgan Chase", "category": "EEUU Blue Chip", "currency": "USD", "keywords": ["jpmorgan", "jpm", "jamie dimon", "us banks"]},
+    {"ticker": "V", "name": "Visa Inc.", "category": "EEUU Blue Chip", "currency": "USD", "keywords": ["visa", "payments", "pagos"]},
+    {"ticker": "BRK-B", "name": "Berkshire Hathaway", "category": "EEUU Blue Chip", "currency": "USD", "keywords": ["berkshire", "warren buffett", "brk"]},
+    {"ticker": "LLY", "name": "Eli Lilly & Co.", "category": "EEUU Blue Chip", "currency": "USD", "keywords": ["eli lilly", "lly", "zepbound", "mounjaro", "pharma"]},
+    {"ticker": "UNH", "name": "UnitedHealth Group", "category": "EEUU Blue Chip", "currency": "USD", "keywords": ["unitedhealth", "unh", "healthcare"]},
+    {"ticker": "JNJ", "name": "Johnson & Johnson", "category": "EEUU Blue Chip", "currency": "USD", "keywords": ["johnson & johnson", "jnj", "pharma"]},
+    {"ticker": "WMT", "name": "Walmart Inc.", "category": "EEUU Blue Chip", "currency": "USD", "keywords": ["walmart", "wmt", "retail sales"]},
+    {"ticker": "KO", "name": "Coca-Cola Co.", "category": "EEUU Blue Chip", "currency": "USD", "keywords": ["coca-cola", "coke", "consumer staples"]},
+    {"ticker": "XOM", "name": "Exxon Mobil", "category": "EEUU Blue Chip", "currency": "USD", "keywords": ["exxon", "xom", "oil", "crude", "petróleo", "opec"]},
+    {"ticker": "CAT", "name": "Caterpillar Inc.", "category": "EEUU Blue Chip", "currency": "USD", "keywords": ["caterpillar", "cat", "industrial", "infrastructure"]},
+
+    {"ticker": "ASML.AS", "name": "ASML Holding", "category": "Europa", "currency": "EUR", "keywords": ["asml", "lithography", "litografía", "semiconductores"]},
+    {"ticker": "MC.PA", "name": "LVMH Moët Hennessy", "category": "Europa", "currency": "EUR", "keywords": ["lvmh", "arnault", "luxury", "lujo", "cac 40"]},
+    {"ticker": "SAP.DE", "name": "SAP SE", "category": "Europa", "currency": "EUR", "keywords": ["sap", "enterprise software", "dax"]},
+    {"ticker": "SIE.DE", "name": "Siemens AG", "category": "Europa", "currency": "EUR", "keywords": ["siemens", "dax", "industrial"]},
+    {"ticker": "AIR.PA", "name": "Airbus SE", "category": "Europa", "currency": "EUR", "keywords": ["airbus", "aviation", "aerospace"]},
+    {"ticker": "TTE.PA", "name": "TotalEnergies SE", "category": "Europa", "currency": "EUR", "keywords": ["totalenergies", "oil", "petróleo", "energía"]},
+    {"ticker": "OR.PA", "name": "L'Oréal S.A.", "category": "Europa", "currency": "EUR", "keywords": ["loreal", "l'oréal", "cosmetics", "cac 40"]},
+    {"ticker": "ALV.DE", "name": "Allianz SE", "category": "Europa", "currency": "EUR", "keywords": ["allianz", "insurance", "seguros", "dax"]},
+    {"ticker": "SU.PA", "name": "Schneider Electric", "category": "Europa", "currency": "EUR", "keywords": ["schneider electric", "electrification", "data center"]},
+    {"ticker": "RACE.MI", "name": "Ferrari N.V.", "category": "Europa", "currency": "EUR", "keywords": ["ferrari", "race", "luxury cars"]},
+
+    {"ticker": "ITX.MC", "name": "Inditex", "category": "IBEX 35", "currency": "EUR", "keywords": ["inditex", "itx.mc", "zara", "ibex"]},
+    {"ticker": "IBE.MC", "name": "Iberdrola", "category": "IBEX 35", "currency": "EUR", "keywords": ["iberdrola", "ibe.mc", "renovables", "ibex"]},
+    {"ticker": "SAN.MC", "name": "Banco Santander", "category": "IBEX 35", "currency": "EUR", "keywords": ["santander", "san.mc", "banca", "bce", "ecb"]},
+    {"ticker": "BBVA.MC", "name": "BBVA", "category": "IBEX 35", "currency": "EUR", "keywords": ["bbva", "banca", "bce", "ecb", "ibex"]},
+    {"ticker": "AMS.MC", "name": "Amadeus IT Group", "category": "IBEX 35", "currency": "EUR", "keywords": ["amadeus", "travel", "turismo", "ibex"]},
+
+    {"ticker": "TSM", "name": "TSMC (Taiwan Semi)", "category": "Asia / Global", "currency": "USD", "keywords": ["tsmc", "taiwan semiconductor", "foundry", "chips"]},
+    {"ticker": "NVO", "name": "Novo Nordisk", "category": "Europa", "currency": "USD", "keywords": ["novo nordisk", "ozempic", "wegovy", "nvo"]},
+    {"ticker": "BABA", "name": "Alibaba Group", "category": "Asia / Global", "currency": "USD", "keywords": ["alibaba", "baba", "china stocks", "hang seng"]},
+    {"ticker": "BTC-EUR", "name": "Bitcoin (EUR)", "category": "Cripto", "currency": "EUR", "keywords": ["bitcoin", "btc", "crypto", "criptomonedas"]},
+    {"ticker": "ETH-EUR", "name": "Ethereum (EUR)", "category": "Cripto", "currency": "EUR", "keywords": ["ethereum", "eth", "crypto", "criptomonedas"]}
   ],
   "rss_feeds": [
     {
       "name": "Yahoo Finance",
-      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=SPY,QQQ,AAPL,MSFT,NVDA&region=US&lang=en-US"
+      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=SPY,QQQ,AAPL,MSFT,NVDA,TSLA,GLD,BTC-USD&region=US&lang=en-US"
     },
     {
       "name": "MarketWatch",
@@ -112,6 +97,6 @@
       "url": "https://e00-expansion.uecdn.es/rss/mercados.xml"
     }
   ],
-  "max_news_items": 25,
+  "max_news_items": 30,
   "max_history_snapshots": 2000
 }

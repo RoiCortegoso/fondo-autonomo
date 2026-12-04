@@ -11,6 +11,7 @@
     chartRange: "ALL",
     tradeFilter: "ALL",
     tradeQuery: "",
+    radarQuery: "",
   };
 
   const eurFmt = new Intl.NumberFormat("es-ES", {
@@ -406,6 +407,7 @@
   function renderRadar() {
     const section = document.getElementById("radar-section");
     const grid = document.getElementById("radar-grid");
+    const pill = document.getElementById("radar-count-pill");
     const snapshot = state.portfolio?.market_snapshot || [];
 
     if (!snapshot.length) {
@@ -414,19 +416,38 @@
     }
 
     section.hidden = false;
-    grid.innerHTML = snapshot
+    const q = state.radarQuery.toLowerCase();
+    const filtered = q
+      ? snapshot.filter((item) =>
+          `${item.ticker} ${item.name} ${item.category}`.toLowerCase().includes(q)
+        )
+      : snapshot;
+
+    if (pill) {
+      pill.textContent =
+        q && filtered.length !== snapshot.length
+          ? `${filtered.length} / ${snapshot.length} activos`
+          : `${snapshot.length} activos`;
+    }
+
+    if (filtered.length === 0) {
+      grid.innerHTML = `<p class="empty-state-text" style="grid-column: 1 / -1">Ningún activo coincide con "${escapeHtml(state.radarQuery)}".</p>`;
+      return;
+    }
+
+    grid.innerHTML = filtered
       .map((item) => {
         const chg = Number(item.change_1d_pct || 0);
         const chgCls = chg > 0 ? "positive" : chg < 0 ? "negative" : "";
         const score = Number(item.score || 0);
         const scoreCls = score >= 0.25 ? "positive" : score <= -0.25 ? "negative" : "";
         return `
-        <div class="radar-item">
+        <div class="radar-item" title="${escapeHtml(item.name)} (${escapeHtml(item.category)})">
           <div class="radar-top">
             <span class="radar-ticker mono">${escapeHtml(item.ticker)}</span>
             <span class="mono ${chgCls}" style="font-size:0.78rem">${formatSignedPct(chg)}</span>
           </div>
-          <div class="radar-price mono">${formatEur(item.price_eur)}</div>
+          <div class="radar-price mono">${formatEur(item.price_eur)} <span class="muted" style="font-size:0.7rem">· ${escapeHtml(item.category || "")}</span></div>
           <div class="radar-metrics mono">
             <span>RSI ${Number(item.rsi_14 || 50).toFixed(0)}</span>
             <span class="${scoreCls}">Score ${score >= 0 ? "+" : ""}${score.toFixed(2)}</span>
@@ -607,6 +628,11 @@
     document.getElementById("trade-search")?.addEventListener("input", (e) => {
       state.tradeQuery = e.target.value.trim();
       renderTrades();
+    });
+
+    document.getElementById("radar-search")?.addEventListener("input", (e) => {
+      state.radarQuery = e.target.value.trim();
+      renderRadar();
     });
   }
 

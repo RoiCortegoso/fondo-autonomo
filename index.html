@@ -204,10 +204,14 @@
 
     <!-- Market Radar (populated after first bot run) -->
     <section class="panel" id="radar-section" aria-label="Radar cuantitativo de activos" hidden>
-      <div class="panel-header">
+      <div class="panel-header panel-header-wrap">
         <div>
           <h2 class="panel-title">Radar Cuantitativo de Activos</h2>
           <p class="panel-subtitle">Puntuación combinada (tendencia + RSI + momentum + noticias) de la última ejecución</p>
+        </div>
+        <div class="table-controls">
+          <span class="count-pill mono" id="radar-count-pill">0 activos</span>
+          <input type="search" id="radar-search" class="search-input" placeholder="Filtrar ticker o categoría..." aria-label="Filtrar activos del radar" />
         </div>
       </div>
       <div class="radar-grid" id="radar-grid"></div>

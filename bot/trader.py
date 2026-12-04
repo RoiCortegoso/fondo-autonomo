@@ -175,24 +175,63 @@ def compute_rsi(closes: pd.Series, period: int = 14) -> float:
     return float(100.0 - (100.0 / (1.0 + rs)))
 
 
+def _extract_close_series(batch_df: Any, ticker: str, single_ticker: bool) -> pd.Series | None:
+    if batch_df is None or getattr(batch_df, "empty", True):
+        return None
+    try:
+        if single_ticker:
+            if "Close" in batch_df:
+                return batch_df["Close"].dropna()
+            return None
+        if isinstance(batch_df.columns, pd.MultiIndex):
+            if ticker in batch_df.columns.get_level_values(0):
+                sub = batch_df[ticker]
+                if "Close" in sub:
+                    return sub["Close"].dropna()
+        elif "Close" in batch_df:
+            return batch_df["Close"].dropna()
+    except Exception:
+        return None
+    return None
+
+
 def fetch_market_data(
     assets: list[dict[str, Any]], eur_usd_rate: float
 ) -> dict[str, dict[str, Any]]:
     """Fetch price history and compute quantitative indicators for all assets."""
     market_data: dict[str, dict[str, Any]] = {}
+    tickers = [a["ticker"] for a in assets]
+    if not tickers:
+        return market_data
+
+    batch_df = None
+    try:
+        batch_df = yf.download(
+            tickers=tickers,
+            period="4mo",
+            interval="1d",
+            group_by="ticker",
+            threads=True,
+            progress=False,
+            auto_adjust=True,
+        )
+    except Exception as exc:
+        logger.warning("Descarga en lote falló (%s). Usando descarga individual.", exc)
+
+    single_ticker = len(tickers) == 1
 
     for asset in assets:
         ticker = asset["ticker"]
         currency = asset.get("currency", "EUR").upper()
         try:
-            hist = yf.Ticker(ticker).history(period="4mo", interval="1d")
-            if hist is None or hist.empty or "Close" not in hist:
-                logger.warning("Sin datos históricos para %s", ticker)
-                continue
+            closes = _extract_close_series(batch_df, ticker, single_ticker)
+            if closes is None or len(closes) < 20:
+                hist = yf.Ticker(ticker).history(period="4mo", interval="1d")
+                if hist is not None and not hist.empty and "Close" in hist:
+                    closes = hist["Close"].dropna()
 
-            closes = hist["Close"].dropna()
-            if len(closes) < 20:
-                logger.warning("Datos insuficientes (%d barras) para %s", len(closes), ticker)
+            if closes is None or len(closes) < 20:
+                logger.warning("Datos insuficientes para %s", ticker)
                 continue
 
             native_price = float(closes.iloc[-1])
