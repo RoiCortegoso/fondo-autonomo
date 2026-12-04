@@ -31,6 +31,14 @@
       "positions_value": 857.71,
       "benchmark_value": 1000.0,
       "return_pct": -0.57
+    },
+    {
+      "timestamp": "2026-12-04T17:56:05Z",
+      "total_value": 993.1,
+      "cash": 0.0,
+      "positions_value": 993.1,
+      "benchmark_value": 1000.0,
+      "return_pct": -0.69
     }
   ],
   "trades": [
@@ -129,6 +137,22 @@
       "realized_pnl_pct": null,
       "reason": "Señal alcista (+0.39 >= +0.28): precio > SMA20, RSI 61.2, mom. 5d +0.56%, sentimiento noticias -0.16.",
       "score": 0.386
+    },
+    {
+      "id": "TRD-0007",
+      "timestamp": "2026-12-04T17:56:05Z",
+      "type": "COMPRA",
+      "ticker": "MA",
+      "name": "Mastercard Inc.",
+      "quantity": 0.219884,
+      "price": 616.5528,
+      "gross_amount": 135.57,
+      "commission": 1.0,
+      "net_cash_flow": -136.57,
+      "realized_pnl_eur": null,
+      "realized_pnl_pct": null,
+      "reason": "Señal alcista (+0.38 >= +0.28): precio > SMA20, RSI 60.9, mom. 5d +0.13%, sentimiento noticias -0.14.",
+      "score": 0.376
     }
   ]
 }

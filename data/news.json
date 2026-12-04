@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-04T17:46:54Z",
-  "overall_sentiment": -0.161,
-  "overall_sentiment_label": "Negativo",
+  "last_updated": "2026-12-04T17:56:05Z",
+  "overall_sentiment": -0.143,
+  "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
       "title": "Jefferies elige sus valores favoritos del sector maquinaria de EE.UU. para 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-04T17:46:54Z",
+      "published": "2026-12-04T17:56:05Z",
       "link": "https://es.investing.com/news/stock-market-news/jefferies-elige-sus-valores-favoritos-del-sector-maquinaria-de-eeuu-para-2027-3954196",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +17,7 @@
     {
       "title": "La acción de Western Alliance Bancorp alcanza un mínimos de 52 semanas en 65,8 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-04T17:46:54Z",
+      "published": "2026-12-04T17:56:05Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-western-alliance-bancorp-alcanza-un-minimos-de-52-semanas-en-658-dolares-93CH-3954194",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -27,7 +27,7 @@
     {
       "title": "La acción de AtriCure alcanza un máximo de 52 semanas en 66,04 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-04T17:46:54Z",
+      "published": "2026-12-04T17:56:05Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-atricure-alcanza-un-maximo-de-52-semanas-en-6604-dolares-93CH-3954191",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +37,7 @@
     {
       "title": "Las acciones de Park Hotels & Resorts alcanzan un máximo de 52 semanas en 17,18 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-04T17:46:54Z",
+      "published": "2026-12-04T17:56:05Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-park-hotels--resorts-alcanzan-un-maximo-de-52-semanas-en-1718-dolares-93CH-3954190",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,17 +47,19 @@
     {
       "title": "Raymond James reitera su calificación de Weyerhaeuser en plena desaceleración inmobiliaria",
       "source": "Investing.com ES",
-      "published": "2026-12-04T17:46:54Z",
+      "published": "2026-12-04T17:56:05Z",
       "link": "https://es.investing.com/news/analyst-ratings/raymond-james-reitera-su-calificacion-de-weyerhaeuser-en-plena-desaceleracion-inmobiliaria-93CH-3954189",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
+      "matched_tickers": [
+        "VNQ"
+      ],
       "summary": ""
     },
     {
       "title": "Alimentation Couche-Tard negocia la compra de Cumberland Farms",
       "source": "Investing.com ES",
-      "published": "2026-12-04T17:46:54Z",
+      "published": "2026-12-04T17:56:05Z",
       "link": "https://es.investing.com/news/stock-market-news/alimentation-couchetard-negocia-la-compra-de-cumberland-farms-3954183",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -67,7 +69,7 @@
     {
       "title": "Legrand recomprará hasta 250.000 acciones a partir del 7 de diciembre",
       "source": "Investing.com ES",
-      "published": "2026-12-04T17:46:54Z",
+      "published": "2026-12-04T17:56:05Z",
       "link": "https://es.investing.com/news/company-news/legrand-recomprara-hasta-250000-acciones-a-partir-del-7-de-diciembre-93CH-3954176",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -77,7 +79,7 @@
     {
       "title": "¿Por qué se desploma hoy la acción de Icahn Enterprises?",
       "source": "Investing.com ES",
-      "published": "2026-12-04T17:46:54Z",
+      "published": "2026-12-04T17:56:05Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-icahn-enterprises-93CH-3954173",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -87,12 +89,11 @@
     {
       "title": "Standard Chartered recorta previsiones de Bitcoin hasta 2030 por riesgos de IA",
       "source": "Investing.com ES",
-      "published": "2026-12-04T17:46:54Z",
+      "published": "2026-12-04T17:56:05Z",
       "link": "https://es.investing.com/news/cryptocurrency-news/standard-chartered-recorta-previsiones-de-bitcoin-hasta-2030-por-riesgos-de-ia-3954174",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "TSLA",
         "BTC-EUR"
       ],
       "summary": ""
@@ -100,12 +101,94 @@
     {
       "title": "¿Por qué las acciones de Wealthfront se disparan hoy?",
       "source": "Investing.com ES",
-      "published": "2026-12-04T17:46:54Z",
+      "published": "2026-12-04T17:56:05Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-wealthfront-se-disparan-hoy-93CH-3954170",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
+    },
+    {
+      "title": "This hedge-fund manager says these two stocks could be the real AI play",
+      "source": "MarketWatch",
+      "published": "2026-12-04T17:49:00Z",
+      "link": "https://www.marketwatch.com/story/this-hedge-fund-manager-says-these-two-stocks-could-be-the-real-ai-play-54a57746?mod=mw_rss_topstories",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "AI will decimate jobs. But these two stocks could capitalize on a field that will grow thanks to the AI trade."
+    },
+    {
+      "title": "Why Nvidia Stock Just Dropped Again",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04T17:45:02Z",
+      "link": "https://www.fool.com/investing/2026/12/04/why-nvidia-just-dropped-again/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Nvidia stock is sliding on a string of bad news."
+    },
+    {
+      "title": "Stock Market Midday, Dec. 4: Nasdaq Plunges Nearly 2% as Nvidia and AMD Lead AI Sell-Off",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04T17:40:51Z",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-midday-dec-4-nasdaq-plunges-nearly-2-as-nvidia-and-amd-lead-ai-sell-off/?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "SMH",
+        "NVDA",
+        "AVGO",
+        "AMD",
+        "TXN",
+        "PLTR"
+      ],
+      "summary": "The Nasdaq tumbled amid a sharp semiconductor sell-off, fueling renewed concerns over AI profitability and a surprisingly weak jobs report."
+    },
+    {
+      "title": "Rivian's R2 Is a Hit. Is That Enough to Buy the Stock Before Profits Arrive?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04T17:39:33Z",
+      "link": "https://www.fool.com/investing/2026/12/04/rivian-s-r2-is-a-hit-is-that-enough-to-buy-the-stock-before-profits-arrive/?.tsrc=rss",
+      "sentiment_score": 0.333,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SOL-EUR"
+      ],
+      "summary": "The SUV outsold every other Rivian vehicle in its first full quarter, yet the EV company still posted a gross loss."
+    },
+    {
+      "title": "Tesla Has “1.7 Million Paid FSD Customers,” Musk Says. That’s a Problem for Mobileye",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04T17:35:39Z",
+      "link": "https://www.tikr.com/blog/tesla-has-1-7-million-paid-fsd-customers-musk-says-thats-a-problem-for-mobileye?ref=yahoofinance&tlnk=yf-261204-pvpv66xg&.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "TSLA",
+        "PLTR"
+      ],
+      "summary": "Key TakeawaysTesla says it has 1. 7 million paid FSD customers, and three of four North American buyers sign up for it when they buy the car."
+    },
+    {
+      "title": "The Best 3 Utility Stocks to Buy and Hold for the Next 20 Years",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04T17:35:02Z",
+      "link": "https://www.fool.com/investing/2026/12/04/the-best-3-utility-stocks-to-buy-and-hold-for-the-next-20-years/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": "Electricity demand is surging, and these three utility stocks are in an excellent position to benefit over the next couple of decades."
     },
     {
       "title": "Musk Says Tesla’s AI5 Chip “Hopefully Reaches Volume Production in Q2 Next Year.” Optimus Gets It First",
@@ -115,8 +198,12 @@
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
+        "XLK",
+        "SMH",
         "TSLA",
         "AVGO",
+        "TXN",
+        "PLTR",
         "LLY",
         "TSM"
       ],
@@ -130,9 +217,12 @@
       "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
       "matched_tickers": [
+        "XLK",
         "MSFT",
         "GOOGL",
-        "AMZN"
+        "AMZN",
+        "ORCL",
+        "PLTR"
       ],
       "summary": "Alphabet's cloud unit is outgrowing Microsoft and Amazon, yet the stock trades at a fraction of their earnings multiples. A fall sell-off opened a strange gap, and one risk in the spending numbers could keep it from c..."
     },
@@ -145,13 +235,30 @@
       "sentiment_label": "Negativo",
       "matched_tickers": [
         "SPY",
+        "XLE",
         "AAPL",
         "MSFT",
         "NVDA",
         "XOM",
+        "CVX",
         "TTE.PA"
       ],
       "summary": "Most people expect a value fund to be full of banks and oil producers. This one leans on the market's biggest tech names yet still undercuts the S&P 500 on price, and the tradeoffs are easy to miss."
+    },
+    {
+      "title": "Update: US Equity Indexes Drop as OpenAI Revenue Slowdown Rumors Hit Technology",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04T17:32:12Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/us-equity-indexes-drop-openai-173212165.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "DIA",
+        "XLK",
+        "MSFT",
+        "PLTR"
+      ],
+      "summary": "(Updates with index/price moves, macroeconomic data, and company news from the first paragraph.)"
     },
     {
       "title": "U.S. Stocks Fall as OpenAI Slowdown Sparks Tech Slide",
@@ -161,7 +268,10 @@
       "sentiment_score": -0.333,
       "sentiment_label": "Negativo",
       "matched_tickers": [
-        "MSFT"
+        "DIA",
+        "XLK",
+        "MSFT",
+        "PLTR"
       ],
       "summary": "U.S. stocks fell after signs of slowing growth at OpenAI put tech stocks under pressure."
     },
@@ -173,8 +283,7 @@
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "NVDA",
-        "RACE.MI"
+        "NVDA"
       ],
       "summary": "Micron's memory boom and Nvidia's Washington troubles have flipped the chip trade."
     },
@@ -187,98 +296,16 @@
       "sentiment_label": "Negativo",
       "matched_tickers": [
         "QQQ",
+        "XLK",
+        "SMH",
         "MSFT",
-        "TSLA",
         "AVGO",
-        "AMD"
+        "AMD",
+        "INTC",
+        "TXN",
+        "PLTR"
       ],
       "summary": "Advanced Micro Devices Inc (NASDAQ:AMD, XETRA:AMD), the United States semiconductor company, fell 8% to $452.73 in midday trading on December 4 as concerns over artificial intelligence spending triggered a broader sec..."
-    },
-    {
-      "title": "King Charles worked with Silicon Valley on 10 AI guardrails days after the UK's PM warned of a 'dangerous tipping point'",
-      "source": "Yahoo Finance",
-      "published": "2026-12-04T17:25:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/king-charles-worked-silicon-valley-172500272.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "MSFT",
-        "NVDA",
-        "GOOGL",
-        "TSLA"
-      ],
-      "summary": "The 78-year-old monarch developed the principles with Nvidia, OpenAI, Google DeepMind and Anthropic."
-    },
-    {
-      "title": "Musk Says Tesla’s FSD Is “7 Times Safer” Than Human Drivers. That’s a Long-Term Risk for Progressive and Allstate",
-      "source": "Yahoo Finance",
-      "published": "2026-12-04T17:24:27Z",
-      "link": "https://www.tikr.com/blog/musk-says-teslas-fsd-is-7-times-safer-than-human-drivers-thats-a-long-term-risk-for-progressive-and-allstate?ref=yahoofinance&tlnk=yf-261204-8xvxpj6x&.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "TSLA"
-      ],
-      "summary": "Key TakeawaysElon Musk told Tesla shareholders on Thursday that supervised Full Self-Driving is “7 times safer” than a person driving alone, and he expects that to pass 10x. Fewer crashes mean fewer claims and, eventu..."
-    },
-    {
-      "title": "NVDA Stock Drops On Another 10-Q Delay: ‘No Explanation Will Make It Look Good,’ Says Futurum Chief Analyst",
-      "source": "Yahoo Finance",
-      "published": "2026-12-04T17:11:58Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-drops-on-another-10-q-delay-no-explanation-will-make-it-look-good-says-futurum-chief-analyst/cN5I2dlR9sX?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Barron’s reported, citing Semafor reporter Rohan Goswami, that the company won’t file its 10-Q quarterly report by Friday to meet its regulatory deadline."
-    },
-    {
-      "title": "Prediction: Meta Platforms Will Hit $10 Trillion by 2036",
-      "source": "Yahoo Finance",
-      "published": "2026-12-04T17:10:53Z",
-      "link": "https://www.fool.com/investing/2026/12/04/prediction-meta-platforms-will-hit-usd10-trillion-by-2036/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "META",
-        "TSLA"
-      ],
-      "summary": "To justify that market cap would require it to generate roughly $1.5 trillion in annual revenue, about 6 times today's level."
-    },
-    {
-      "title": "Tesla's Optimus V3 robot is 8 months late, and Musk still isn't saying when we'll see it",
-      "source": "Yahoo Finance",
-      "published": "2026-12-04T17:09:18Z",
-      "link": "https://finance.yahoo.com/markets/stocks/article/teslas-optimus-v3-robot-is-8-months-late-and-musk-still-isnt-saying-when-well-see-it-170918981.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TSLA"
-      ],
-      "summary": "One of Tesla's (TSLA) biggest upcoming products still doesn't have a reveal date."
-    },
-    {
-      "title": "Prediction: 2 Chip Stocks Poised for a Massive Rally in 2027",
-      "source": "Yahoo Finance",
-      "published": "2026-12-04T17:09:02Z",
-      "link": "https://www.fool.com/investing/2026/12/04/prediction-2-chip-stocks-poised-for-a-massive-rally-in-2027/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "LLY"
-      ],
-      "summary": "These chip majors have underperformed this year, but they could witness a major turnaround in their fortunes in 2027."
-    },
-    {
-      "title": "This hedge-fund manager says these two stocks could be the real AI play",
-      "source": "MarketWatch",
-      "published": "2026-12-04T17:08:00Z",
-      "link": "https://www.marketwatch.com/story/this-hedge-fund-manager-says-these-two-stocks-could-be-the-real-ai-play-54a57746?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "AI will decimate jobs. But these two stocks could capitalize on a field that will grow thanks to the AI trade."
     },
     {
       "title": "S&P 500 changes are coming. These companies are top picks to join the index.",
@@ -309,7 +336,10 @@
       "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
       "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”"
     },
     {
@@ -321,7 +351,9 @@
       "sentiment_label": "Negativo",
       "matched_tickers": [
         "SPY",
-        "TLT"
+        "XLK",
+        "TLT",
+        "PLTR"
       ],
       "summary": "The recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”"
     },
@@ -333,7 +365,6 @@
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "TSLA",
         "LLY"
       ],
       "summary": "“We live on a pension and Social Security, which is more than enough.”"
@@ -346,7 +377,9 @@
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "BRK-B"
+        "ORCL",
+        "BRK-B",
+        "MCD"
       ],
       "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance."
     },
@@ -359,6 +392,74 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "“I’ve read that this strategy is not always as successful as it sounds.”"
+    },
+    {
+      "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+      "source": "MarketWatch",
+      "published": "2026-12-04T15:15:00Z",
+      "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”"
+    },
+    {
+      "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances",
+      "source": "MarketWatch",
+      "published": "2026-12-04T15:03:00Z",
+      "link": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "QQQ",
+        "DIA",
+        "XLK",
+        "MSFT",
+        "NVDA",
+        "ORCL",
+        "PLTR"
+      ],
+      "summary": "A report from the Wall Street Journal says that the ChatGPT creator has fallen behind internal projections on a closely watched financial metric."
+    },
+    {
+      "title": "Euríbor hoy, 4 de diciembre: repite en el 3,359%",
+      "source": "Expansión Mercados",
+      "published": "2026-12-04T13:47:49Z",
+      "link": "https://www.expansion.com/mercados/euribor/2026/12/04/euribor-hoy-4-diciembre-repite-3-359.html",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "AMZN"
+      ],
+      "summary": "El Euríbor a 12 meses cierra la primera semana de diciembre sin cambios, en el 3,359%. La media provisional del mes sube al 3,347%, 33 milésimas por encima de la de noviembre y más de un punto por encima de la de dici..."
+    },
+    {
+      "title": "El precio del Bitcoin hoy, 4 de diciembre: el Bitcoin desciende de los 51.000 dólares",
+      "source": "Expansión Mercados",
+      "published": "2026-12-04T13:35:08Z",
+      "link": "https://www.expansion.com/mercados/bitcoin/2026/12/04/precio-bitcoin-hoy-4-diciembre-bitcoin-desciende-51-000-dolares.html",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "BTC-EUR"
+      ],
+      "summary": "Desciende el precio del bitcoin hoy 4 de diciembre y se queda en 50.504,75 dólares Leer"
+    },
+    {
+      "title": "El índice del miedo en bitcoin toca fondo",
+      "source": "Expansión Mercados",
+      "published": "2026-12-04T12:40:09Z",
+      "link": "https://www.expansion.com/mercados/criptomonedas/2026/12/04/indice-miedo-bitcoin-toca-fondo.html",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "BTC-EUR"
+      ],
+      "summary": "El derrumbe en las cotizaciones del mercado cripto se ha producido en paralelo a otro desplome, el que ha llevado a nuevos mínimos históricos el indicador de referencia del sentimiento inversor en bitcoin. Leer"
     }
   ]
 }
