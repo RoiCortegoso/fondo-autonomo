@@ -543,6 +543,44 @@ def recently_sold(
     return False
 
 
+EU_SUFFIXES = (".MC", ".DE", ".PA", ".AS", ".MI", ".L", ".SW")
+
+
+def is_asset_market_open(ticker: str, category: str, now_dt: datetime) -> bool:
+    """Return True if the asset's exchange is open at now_dt (UTC).
+
+    Crypto trades 24/7. European and US stocks/ETFs trade Monday-Friday during
+    their respective market windows so weekend/overnight runs never execute
+    stale stock prices while still protecting crypto and updating news 24/7.
+    """
+    t = ticker.upper()
+    if category.lower() == "cripto" or t.endswith("-EUR") or t.endswith("-USD"):
+        return True
+
+    # Weekend: traditional exchanges closed
+    if now_dt.weekday() >= 5:
+        return False
+
+    minutes_utc = now_dt.hour * 60 + now_dt.minute
+    if any(t.endswith(sfx) for sfx in EU_SUFFIXES):
+        # European exchanges: 07:00 - 17:00 UTC (covers CET/CEST)
+        return 7 * 60 <= minutes_utc <= 17 * 60
+
+    # US exchanges: 13:00 - 21:15 UTC (covers EST/EDT)
+    return 13 * 60 <= minutes_utc <= 21 * 60 + 15
+
+
+def active_markets_label(now_dt: datetime) -> str:
+    active = ["Cripto 24/7"]
+    if now_dt.weekday() < 5:
+        minutes_utc = now_dt.hour * 60 + now_dt.minute
+        if 7 * 60 <= minutes_utc <= 17 * 60:
+            active.append("Europa")
+        if 13 * 60 <= minutes_utc <= 21 * 60 + 15:
+            active.append("EEUU")
+    return ", ".join(active)
+
+
 def execute_trading_cycle(
     portfolio: dict[str, Any],
     history: dict[str, Any],
@@ -589,6 +627,10 @@ def execute_trading_cycle(
         ticker = pos["ticker"]
         m = market_data.get(ticker)
         if not m or len(executed_trades) >= max_trades_per_run:
+            remaining_positions.append(pos)
+            continue
+
+        if not is_asset_market_open(ticker, pos.get("category", ""), now_dt):
             remaining_positions.append(pos)
             continue
 
@@ -683,7 +725,9 @@ def execute_trading_cycle(
             [
                 (ticker, sc)
                 for ticker, sc in scores.items()
-                if sc >= buy_threshold and ticker in market_data
+                if sc >= buy_threshold
+                and ticker in market_data
+                and is_asset_market_open(ticker, market_data[ticker].get("category", ""), now_dt)
             ],
             key=lambda x: x[1],
             reverse=True,
@@ -884,6 +928,8 @@ def run_bot(dry_run: bool = False) -> None:
         now_iso=now_iso,
     )
 
+    now_dt = parse_iso_utc(now_iso) or datetime.now(timezone.utc)
+    markets_txt = active_markets_label(now_dt)
     portfolio["last_updated"] = now_iso
     portfolio["last_run_status"] = "OK"
     if executed_trades:
@@ -894,12 +940,14 @@ def run_bot(dry_run: bool = False) -> None:
         portfolio["last_run_summary"] = (
             f"Ejecutadas {len(executed_trades)} operación(es): "
             + ", ".join(summary_parts)
-            + f". Sentimiento global: {sentiment_label(overall_sentiment)} ({overall_sentiment:+.2f})."
+            + f". Mercados activos: {markets_txt}. "
+            + f"Sentimiento global: {sentiment_label(overall_sentiment)} ({overall_sentiment:+.2f})."
         )
     else:
         portfolio["last_run_summary"] = (
             f"Mercado analizado ({len(market_data)} activos, {len(news_payload['items'])} noticias). "
-            f"Sin operaciones necesarias bajo las reglas de riesgo actuales. "
+            f"Mercados activos: {markets_txt}. "
+            f"Sin operaciones bajo las reglas de riesgo actuales. "
             f"Sentimiento global: {sentiment_label(overall_sentiment)} ({overall_sentiment:+.2f})."
         )
 

@@ -192,6 +192,20 @@ class TestAutonomousTrader(unittest.TestCase):
         self.assertLess(neg_es, -0.3)
         self.assertEqual(neutral, 0.0)
 
+    def test_market_hours_24_7_crypto_vs_stocks(self):
+        # Sunday 15:00 UTC -> only crypto open
+        sunday = trader.parse_iso_utc("2026-12-06T15:00:00Z")
+        self.assertTrue(trader.is_asset_market_open("BTC-EUR", "Cripto", sunday))
+        self.assertFalse(trader.is_asset_market_open("SPY", "ETF Global", sunday))
+        self.assertFalse(trader.is_asset_market_open("ITX.MC", "IBEX 35", sunday))
+        self.assertEqual(trader.active_markets_label(sunday), "Cripto 24/7")
+
+        # Friday 15:00 UTC -> Crypto + EU + US open
+        friday_overlap = trader.parse_iso_utc("2026-12-04T15:00:00Z")
+        self.assertTrue(trader.is_asset_market_open("BTC-EUR", "Cripto", friday_overlap))
+        self.assertTrue(trader.is_asset_market_open("SPY", "ETF Global", friday_overlap))
+        self.assertTrue(trader.is_asset_market_open("ITX.MC", "IBEX 35", friday_overlap))
+
 
 if __name__ == "__main__":
     unittest.main()

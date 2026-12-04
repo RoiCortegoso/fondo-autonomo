@@ -2,8 +2,8 @@ name: Autonomous Trading Bot
 
 on:
   schedule:
-    # Cada 30 minutos de lunes a viernes en horario de mercados europeos y EEUU (07:00 - 21:30 UTC)
-    - cron: "*/30 7-21 * * 1-5"
+    # Cada 10 minutos, 24/7 (cripto 24/7 + bolsas europeas y EEUU en su horario oficial)
+    - cron: "*/10 * * * *"
   workflow_dispatch:
 
 permissions:
