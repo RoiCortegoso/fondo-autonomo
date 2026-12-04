@@ -2,8 +2,8 @@ name: Autonomous Trading Bot
 
 on:
   schedule:
-    # Cada 10 minutos, 24/7 (cripto 24/7 + bolsas europeas y EEUU en su horario oficial)
-    - cron: "*/10 * * * *"
+    # Cada 10 minutos en minutos fuera de pico (:04, :14, :24, :34, :44, :54) para evitar colas/descartes de GitHub Actions
+    - cron: "4,14,24,34,44,54 * * * *"
   workflow_dispatch:
 
 permissions:

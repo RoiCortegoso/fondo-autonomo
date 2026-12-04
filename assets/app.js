@@ -639,5 +639,11 @@
   document.addEventListener("DOMContentLoaded", () => {
     bindEvents();
     loadAllData();
+    // Auto-recarga silenciosa cada 60 segundos mientras la pestaña está activa
+    setInterval(() => {
+      if (!document.hidden) {
+        loadAllData();
+      }
+    }, 60_000);
   });
 })();
