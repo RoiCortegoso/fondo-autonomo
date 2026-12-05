@@ -1,13 +1,38 @@
 {
-  "last_updated": "2026-12-05T16:01:14Z",
+  "last_updated": "2026-12-05T16:11:17Z",
   "overall_sentiment": 0.138,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Musk dice que los precios de alquiler de grandes bloques de chips de IA están subiendo mientras los pequeños bajan",
+      "source": "Investing.com ES",
+      "published": "2026-12-05T16:11:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/musk-dice-que-los-precios-de-alquiler-de-grandes-bloques-de-chips-de-ia-estan-subiendo-mientras-los-pequenos-bajan-3954624",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SMH",
+        "QCOM",
+        "INTC",
+        "TSM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El director ejecutivo de AMC Robotics compra acciones por 10.980 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-05T16:11:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-amc-robotics-compra-acciones-por-10980-dolares-93CH-3954623",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "David Zakariadze y la estrategia de expansión internacional de grandes marcas",
       "source": "Investing.com ES",
-      "published": "2026-12-05T16:01:14Z",
+      "published": "2026-12-05T16:11:17Z",
       "link": "https://es.investing.com/news/stock-market-news/david-zakariadze-y-la-estrategia-de-expansion-internacional-de-grandes-marcas-3954622",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -17,7 +42,7 @@
     {
       "title": "El CTO de Ceribell, Raymond Woo, vende acciones por 332.339 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-05T16:01:14Z",
+      "published": "2026-12-05T16:11:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-cto-de-ceribell-raymond-woo-vende-acciones-por-332339-dolares-93CH-3954620",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +52,7 @@
     {
       "title": "El COO de Sinclair, Robert Weisbord, vende 659.744 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-05T16:01:14Z",
+      "published": "2026-12-05T16:11:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-coo-de-sinclair-robert-weisbord-vende-659744-dolares-en-acciones-93CH-3954619",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -40,7 +65,7 @@
     {
       "title": "Director ejecutivo de Ceribell vende más de 522.000 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-05T16:01:14Z",
+      "published": "2026-12-05T16:11:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-ceribell-vende-mas-de-522000-dolares-en-acciones-93CH-3954618",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -50,7 +75,7 @@
     {
       "title": "El CFO de Ceribell, Scott Blumberg, vende 258.716 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-05T16:01:14Z",
+      "published": "2026-12-05T16:11:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-ceribell-scott-blumberg-vende-258716-dolares-en-acciones-93CH-3954617",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -60,7 +85,7 @@
     {
       "title": "La señal alcista de Morgan Stanley: las bolsas europeas podrían rebotar",
       "source": "Investing.com ES",
-      "published": "2026-12-05T16:01:14Z",
+      "published": "2026-12-05T16:11:17Z",
       "link": "https://es.investing.com/news/stock-market-news/la-senal-alcista-de-morgan-stanley-las-bolsas-europeas-podrian-rebotar-3954615",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -70,7 +95,7 @@
     {
       "title": "Director de Teledyne Michael T. Smith vende 2,02 millones de dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-05T16:01:14Z",
+      "published": "2026-12-05T16:11:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-teledyne-michael-t-smith-vende-202-millones-de-dolares-en-acciones-93CH-3954614",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -80,7 +105,7 @@
     {
       "title": "Directora de First Community, Shell Knox Berry, compra acciones por 20.351 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-05T16:01:14Z",
+      "published": "2026-12-05T16:11:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/directora-de-first-community-shell-knox-berry-compra-acciones-por-20351-dolares-93CH-3954613",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -88,27 +113,18 @@
       "summary": ""
     },
     {
-      "title": "El director ejecutivo de NB Bancorp compra 103.600 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-05T16:01:14Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-nb-bancorp-compra-103600-dolares-en-acciones-93CH-3954610",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La NHTSA cierra la petición de recall de Tesla por aceleración involuntaria",
-      "source": "Investing.com ES",
-      "published": "2026-12-05T16:01:14Z",
-      "link": "https://es.investing.com/news/stock-market-news/la-nhtsa-cierra-la-peticion-de-recall-de-tesla-por-aceleracion-involuntaria-3954608",
+      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+      "source": "MarketWatch",
+      "published": "2026-12-05T16:01:00Z",
+      "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "TSLA",
-        "NVO"
+        "XLK",
+        "PLTR",
+        "LLY"
       ],
-      "summary": ""
+      "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”"
     },
     {
       "title": "Rivian Set a Delivery Record, and It’s Only Going to Get Better",
@@ -402,18 +418,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "IRMAA sneaks up on a lot of people when notices come around the holidays."
-    },
-    {
-      "title": "What Warren Buffett can teach families about estate planning",
-      "source": "MarketWatch",
-      "published": "2026-12-05T13:08:00Z",
-      "link": "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "BRK-B"
-      ],
-      "summary": "As people mourn the iconic investor, they should also heed his estate-planning wisdom."
     },
     {
       "title": "La amenaza cuántica pone en jaque al Bitcoin, rey de las criptomonedas",
