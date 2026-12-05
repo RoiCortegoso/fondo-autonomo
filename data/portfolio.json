@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 0,
   "eur_usd_rate": 1.0813,
-  "last_updated": "2026-12-05T08:41:13Z",
+  "last_updated": "2026-12-05T08:51:14Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.00).",
   "positions": [
@@ -32,7 +32,7 @@
       "unrealized_pnl_pct": 0.0,
       "weight_pct": 18.17,
       "opened_at": "2026-12-04T17:26:44Z",
-      "last_signal_score": 0.402
+      "last_signal_score": 0.375
     },
     {
       "ticker": "ITX.MC",
@@ -49,7 +49,7 @@
       "unrealized_pnl_pct": 0.0,
       "weight_pct": 18.15,
       "opened_at": "2026-12-04T17:26:44Z",
-      "last_signal_score": 0.284
+      "last_signal_score": 0.283
     },
     {
       "ticker": "TSLA",
@@ -129,15 +129,15 @@
       "above_sma20": true
     },
     {
-      "ticker": "IBE.MC",
-      "name": "Iberdrola",
-      "category": "IBEX 35",
-      "price_eur": 23.82,
-      "change_1d_pct": 0.93,
-      "rsi_14": 70.31,
-      "momentum_5d": 3.43,
+      "ticker": "MC.PA",
+      "name": "LVMH Moët Hennessy",
+      "category": "Europa",
+      "price_eur": 396.65,
+      "change_1d_pct": -0.54,
+      "rsi_14": 53.38,
+      "momentum_5d": 0.32,
       "sentiment": 0.0,
-      "score": 0.402,
+      "score": 0.411,
       "above_sma20": true
     },
     {
@@ -150,6 +150,30 @@
       "momentum_5d": 0.01,
       "sentiment": 0.0,
       "score": 0.4,
+      "above_sma20": true
+    },
+    {
+      "ticker": "FER.MC",
+      "name": "Ferrovial SE",
+      "category": "IBEX 35",
+      "price_eur": 56.7,
+      "change_1d_pct": -1.97,
+      "rsi_14": 64.6,
+      "momentum_5d": 3.32,
+      "sentiment": 0.0,
+      "score": 0.398,
+      "above_sma20": true
+    },
+    {
+      "ticker": "IBE.MC",
+      "name": "Iberdrola",
+      "category": "IBEX 35",
+      "price_eur": 23.82,
+      "change_1d_pct": 0.46,
+      "rsi_14": 70.4,
+      "momentum_5d": 2.63,
+      "sentiment": 0.0,
+      "score": 0.375,
       "above_sma20": true
     },
     {
@@ -189,18 +213,6 @@
       "above_sma20": true
     },
     {
-      "ticker": "AMS.MC",
-      "name": "Amadeus IT Group",
-      "category": "IBEX 35",
-      "price_eur": 63.22,
-      "change_1d_pct": 0.51,
-      "rsi_14": 66.49,
-      "momentum_5d": 2.13,
-      "sentiment": 0.0,
-      "score": 0.358,
-      "above_sma20": true
-    },
-    {
       "ticker": "PANW",
       "name": "Palo Alto Networks",
       "category": "Tech EEUU",
@@ -210,18 +222,6 @@
       "momentum_5d": 27.04,
       "sentiment": 0.0,
       "score": 0.35,
-      "above_sma20": true
-    },
-    {
-      "ticker": "AIR.PA",
-      "name": "Airbus SE",
-      "category": "Europa",
-      "price_eur": 200.85,
-      "change_1d_pct": -0.86,
-      "rsi_14": 54.06,
-      "momentum_5d": 3.62,
-      "sentiment": 0.0,
-      "score": 0.346,
       "above_sma20": true
     },
     {
@@ -237,15 +237,15 @@
       "above_sma20": true
     },
     {
-      "ticker": "TTE.PA",
-      "name": "TotalEnergies SE",
+      "ticker": "BMW.DE",
+      "name": "BMW AG",
       "category": "Europa",
-      "price_eur": 80.55,
-      "change_1d_pct": -2.07,
-      "rsi_14": 52.6,
-      "momentum_5d": 2.79,
+      "price_eur": 57.4,
+      "change_1d_pct": 1.56,
+      "rsi_14": 52.06,
+      "momentum_5d": -2.15,
       "sentiment": 0.0,
-      "score": 0.318,
+      "score": 0.328,
       "above_sma20": true
     },
     {
@@ -285,39 +285,63 @@
       "above_sma20": true
     },
     {
+      "ticker": "AIR.PA",
+      "name": "Airbus SE",
+      "category": "Europa",
+      "price_eur": 200.85,
+      "change_1d_pct": -0.99,
+      "rsi_14": 53.86,
+      "momentum_5d": 2.62,
+      "sentiment": 0.0,
+      "score": 0.312,
+      "above_sma20": true
+    },
+    {
+      "ticker": "AMS.MC",
+      "name": "Amadeus IT Group",
+      "category": "IBEX 35",
+      "price_eur": 63.22,
+      "change_1d_pct": 0.38,
+      "rsi_14": 66.56,
+      "momentum_5d": 0.73,
+      "sentiment": 0.0,
+      "score": 0.312,
+      "above_sma20": true
+    },
+    {
+      "ticker": "TTE.PA",
+      "name": "TotalEnergies SE",
+      "category": "Europa",
+      "price_eur": 80.55,
+      "change_1d_pct": -0.46,
+      "rsi_14": 52.49,
+      "momentum_5d": 2.53,
+      "sentiment": 0.0,
+      "score": 0.309,
+      "above_sma20": true
+    },
+    {
+      "ticker": "OR.PA",
+      "name": "L'Oréal S.A.",
+      "category": "Europa",
+      "price_eur": 463.9,
+      "change_1d_pct": 1.47,
+      "rsi_14": 73.02,
+      "momentum_5d": 4.53,
+      "sentiment": 0.0,
+      "score": 0.301,
+      "above_sma20": true
+    },
+    {
       "ticker": "ENEL.MI",
       "name": "Enel S.p.A.",
       "category": "Europa",
       "price_eur": 9.95,
-      "change_1d_pct": 0.64,
-      "rsi_14": 67.19,
-      "momentum_5d": 3.63,
+      "change_1d_pct": 0.74,
+      "rsi_14": 67.05,
+      "momentum_5d": 3.06,
       "sentiment": 0.375,
-      "score": 0.308,
-      "above_sma20": true
-    },
-    {
-      "ticker": "FER.MC",
-      "name": "Ferrovial SE",
-      "category": "IBEX 35",
-      "price_eur": 56.7,
-      "change_1d_pct": -1.39,
-      "rsi_14": 65.96,
-      "momentum_5d": 5.59,
-      "sentiment": 0.0,
-      "score": 0.299,
-      "above_sma20": true
-    },
-    {
-      "ticker": "ALV.DE",
-      "name": "Allianz SE",
-      "category": "Europa",
-      "price_eur": 467.5,
-      "change_1d_pct": -0.53,
-      "rsi_14": 59.44,
-      "momentum_5d": 1.76,
-      "sentiment": 0.0,
-      "score": 0.284,
+      "score": 0.289,
       "above_sma20": true
     },
     {
@@ -325,11 +349,11 @@
       "name": "Inditex",
       "category": "IBEX 35",
       "price_eur": 59.66,
-      "change_1d_pct": 1.57,
+      "change_1d_pct": 0.0,
       "rsi_14": 59.37,
-      "momentum_5d": 1.77,
+      "momentum_5d": 1.74,
       "sentiment": 0.0,
-      "score": 0.284,
+      "score": 0.283,
       "above_sma20": true
     },
     {
@@ -342,6 +366,18 @@
       "momentum_5d": -0.72,
       "sentiment": 0.0,
       "score": 0.263,
+      "above_sma20": true
+    },
+    {
+      "ticker": "ALV.DE",
+      "name": "Allianz SE",
+      "category": "Europa",
+      "price_eur": 467.5,
+      "change_1d_pct": 0.71,
+      "rsi_14": 58.66,
+      "momentum_5d": 0.88,
+      "sentiment": 0.0,
+      "score": 0.254,
       "above_sma20": true
     },
     {
@@ -369,18 +405,6 @@
       "above_sma20": true
     },
     {
-      "ticker": "RACE.MI",
-      "name": "Ferrari N.V.",
-      "category": "Europa",
-      "price_eur": 375.4,
-      "change_1d_pct": 1.51,
-      "rsi_14": 56.76,
-      "momentum_5d": 0.64,
-      "sentiment": 0.0,
-      "score": 0.246,
-      "above_sma20": true
-    },
-    {
       "ticker": "NVO",
       "name": "Novo Nordisk",
       "category": "Europa",
@@ -405,15 +429,15 @@
       "above_sma20": true
     },
     {
-      "ticker": "MC.PA",
-      "name": "LVMH Moët Hennessy",
+      "ticker": "SAN.PA",
+      "name": "Sanofi S.A.",
       "category": "Europa",
-      "price_eur": 396.65,
-      "change_1d_pct": 0.3,
-      "rsi_14": 53.74,
-      "momentum_5d": 0.3,
+      "price_eur": 99.63,
+      "change_1d_pct": -0.81,
+      "rsi_14": 75.92,
+      "momentum_5d": 2.03,
       "sentiment": 0.0,
-      "score": 0.235,
+      "score": 0.218,
       "above_sma20": true
     },
     {
@@ -429,15 +453,15 @@
       "above_sma20": true
     },
     {
-      "ticker": "BMW.DE",
-      "name": "BMW AG",
+      "ticker": "RACE.MI",
+      "name": "Ferrari N.V.",
       "category": "Europa",
-      "price_eur": 57.4,
-      "change_1d_pct": -0.69,
-      "rsi_14": 52.1,
-      "momentum_5d": -0.55,
+      "price_eur": 375.4,
+      "change_1d_pct": 2.07,
+      "rsi_14": 56.73,
+      "momentum_5d": -0.33,
       "sentiment": 0.0,
-      "score": 0.207,
+      "score": 0.214,
       "above_sma20": true
     },
     {
@@ -469,23 +493,11 @@
       "name": "Siemens AG",
       "category": "Europa",
       "price_eur": 267.8,
-      "change_1d_pct": 2.63,
-      "rsi_14": 53.22,
-      "momentum_5d": 6.99,
+      "change_1d_pct": -0.54,
+      "rsi_14": 53.01,
+      "momentum_5d": 6.02,
       "sentiment": 0.0,
       "score": 0.18,
-      "above_sma20": true
-    },
-    {
-      "ticker": "SAN.PA",
-      "name": "Sanofi S.A.",
-      "category": "Europa",
-      "price_eur": 99.63,
-      "change_1d_pct": -1.16,
-      "rsi_14": 76.15,
-      "momentum_5d": 0.81,
-      "sentiment": 0.0,
-      "score": 0.177,
       "above_sma20": true
     },
     {
@@ -510,18 +522,6 @@
       "momentum_5d": 0.39,
       "sentiment": 0.0,
       "score": 0.126,
-      "above_sma20": true
-    },
-    {
-      "ticker": "OR.PA",
-      "name": "L'Oréal S.A.",
-      "category": "Europa",
-      "price_eur": 463.9,
-      "change_1d_pct": 1.64,
-      "rsi_14": 72.77,
-      "momentum_5d": 4.21,
-      "sentiment": 0.0,
-      "score": 0.115,
       "above_sma20": true
     },
     {
@@ -561,18 +561,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "RMS.PA",
-      "name": "Hermès International",
-      "category": "Europa",
-      "price_eur": 1301.0,
-      "change_1d_pct": 0.42,
-      "rsi_14": 50.97,
-      "momentum_5d": 2.24,
-      "sentiment": 0.0,
-      "score": 0.055,
-      "above_sma20": true
-    },
-    {
       "ticker": "XLE",
       "name": "Energy Select Sector ETF",
       "category": "ETF Sectorial",
@@ -594,6 +582,18 @@
       "momentum_5d": 1.9,
       "sentiment": 0.0,
       "score": 0.043,
+      "above_sma20": true
+    },
+    {
+      "ticker": "RMS.PA",
+      "name": "Hermès International",
+      "category": "Europa",
+      "price_eur": 1301.0,
+      "change_1d_pct": 0.35,
+      "rsi_14": 51.05,
+      "momentum_5d": 1.36,
+      "sentiment": 0.0,
+      "score": 0.025,
       "above_sma20": true
     },
     {
@@ -633,18 +633,6 @@
       "above_sma20": true
     },
     {
-      "ticker": "TEF.MC",
-      "name": "Telefónica",
-      "category": "IBEX 35",
-      "price_eur": 3.4,
-      "change_1d_pct": -1.1,
-      "rsi_14": 49.93,
-      "momentum_5d": 0.59,
-      "sentiment": 0.0,
-      "score": -0.035,
-      "above_sma20": false
-    },
-    {
       "ticker": "WMT",
       "name": "Walmart Inc.",
       "category": "EEUU Blue Chip",
@@ -654,18 +642,6 @@
       "momentum_5d": -4.68,
       "sentiment": 0.0,
       "score": -0.036,
-      "above_sma20": false
-    },
-    {
-      "ticker": "ASML.AS",
-      "name": "ASML Holding",
-      "category": "Europa",
-      "price_eur": 1235.0,
-      "change_1d_pct": 2.27,
-      "rsi_14": 44.82,
-      "momentum_5d": 5.72,
-      "sentiment": 0.0,
-      "score": -0.047,
       "above_sma20": false
     },
     {
@@ -705,15 +681,27 @@
       "above_sma20": false
     },
     {
+      "ticker": "TEF.MC",
+      "name": "Telefónica",
+      "category": "IBEX 35",
+      "price_eur": 3.4,
+      "change_1d_pct": 1.28,
+      "rsi_14": 50.17,
+      "momentum_5d": -1.22,
+      "sentiment": 0.0,
+      "score": -0.096,
+      "above_sma20": false
+    },
+    {
       "ticker": "ADS.DE",
       "name": "Adidas AG",
       "category": "Europa",
       "price_eur": 171.6,
-      "change_1d_pct": -0.17,
-      "rsi_14": 53.72,
-      "momentum_5d": -1.24,
+      "change_1d_pct": 0.26,
+      "rsi_14": 53.67,
+      "momentum_5d": -1.29,
       "sentiment": 0.0,
-      "score": -0.096,
+      "score": -0.098,
       "above_sma20": false
     },
     {
@@ -745,11 +733,11 @@
       "name": "Schneider Electric",
       "category": "Europa",
       "price_eur": 231.3,
-      "change_1d_pct": -0.71,
-      "rsi_14": 46.5,
-      "momentum_5d": 5.59,
+      "change_1d_pct": -2.77,
+      "rsi_14": 46.65,
+      "momentum_5d": 5.04,
       "sentiment": 0.0,
-      "score": -0.114,
+      "score": -0.132,
       "above_sma20": false
     },
     {
@@ -801,18 +789,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "SAN.MC",
-      "name": "Banco Santander",
-      "category": "IBEX 35",
-      "price_eur": 10.64,
-      "change_1d_pct": -3.29,
-      "rsi_14": 45.97,
-      "momentum_5d": 1.95,
-      "sentiment": 0.375,
-      "score": -0.16,
-      "above_sma20": false
-    },
-    {
       "ticker": "AAPL",
       "name": "Apple Inc.",
       "category": "Tech EEUU",
@@ -837,6 +813,18 @@
       "above_sma20": false
     },
     {
+      "ticker": "ASML.AS",
+      "name": "ASML Holding",
+      "category": "Europa",
+      "price_eur": 1235.0,
+      "change_1d_pct": -2.28,
+      "rsi_14": 45.14,
+      "momentum_5d": 3.09,
+      "sentiment": 0.0,
+      "score": -0.197,
+      "above_sma20": false
+    },
+    {
       "ticker": "GS",
       "name": "Goldman Sachs",
       "category": "EEUU Blue Chip",
@@ -858,18 +846,6 @@
       "momentum_5d": -4.43,
       "sentiment": 0.0,
       "score": -0.21,
-      "above_sma20": false
-    },
-    {
-      "ticker": "BBVA.MC",
-      "name": "BBVA",
-      "category": "IBEX 35",
-      "price_eur": 21.79,
-      "change_1d_pct": -2.85,
-      "rsi_14": 42.51,
-      "momentum_5d": -0.32,
-      "sentiment": 0.188,
-      "score": -0.211,
       "above_sma20": false
     },
     {
@@ -921,18 +897,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "CABK.MC",
-      "name": "CaixaBank",
-      "category": "IBEX 35",
-      "price_eur": 11.26,
-      "change_1d_pct": -2.93,
-      "rsi_14": 42.26,
-      "momentum_5d": -0.27,
-      "sentiment": 0.0,
-      "score": -0.246,
-      "above_sma20": false
-    },
-    {
       "ticker": "TSM",
       "name": "TSMC (Taiwan Semi)",
       "category": "Asia / Global",
@@ -981,6 +945,18 @@
       "above_sma20": false
     },
     {
+      "ticker": "BBVA.MC",
+      "name": "BBVA",
+      "category": "IBEX 35",
+      "price_eur": 21.79,
+      "change_1d_pct": -1.76,
+      "rsi_14": 42.26,
+      "momentum_5d": -2.07,
+      "sentiment": 0.188,
+      "score": -0.269,
+      "above_sma20": false
+    },
+    {
       "ticker": "XLK",
       "name": "Technology Select Sector ETF",
       "category": "ETF Sectorial",
@@ -990,18 +966,6 @@
       "momentum_5d": -0.79,
       "sentiment": -0.034,
       "score": -0.271,
-      "above_sma20": false
-    },
-    {
-      "ticker": "SAP.DE",
-      "name": "SAP SE",
-      "category": "Europa",
-      "price_eur": 191.06,
-      "change_1d_pct": 1.05,
-      "rsi_14": 42.19,
-      "momentum_5d": -1.59,
-      "sentiment": 0.0,
-      "score": -0.29,
       "above_sma20": false
     },
     {
@@ -1026,6 +990,42 @@
       "momentum_5d": -1.85,
       "sentiment": 0.0,
       "score": -0.299,
+      "above_sma20": false
+    },
+    {
+      "ticker": "SAN.MC",
+      "name": "Banco Santander",
+      "category": "IBEX 35",
+      "price_eur": 10.64,
+      "change_1d_pct": -1.86,
+      "rsi_14": 45.73,
+      "momentum_5d": -2.37,
+      "sentiment": 0.375,
+      "score": -0.304,
+      "above_sma20": false
+    },
+    {
+      "ticker": "CABK.MC",
+      "name": "CaixaBank",
+      "category": "IBEX 35",
+      "price_eur": 11.26,
+      "change_1d_pct": -1.27,
+      "rsi_14": 42.09,
+      "momentum_5d": -2.26,
+      "sentiment": 0.0,
+      "score": -0.313,
+      "above_sma20": false
+    },
+    {
+      "ticker": "SAP.DE",
+      "name": "SAP SE",
+      "category": "Europa",
+      "price_eur": 191.06,
+      "change_1d_pct": 2.71,
+      "rsi_14": 43.68,
+      "momentum_5d": -2.34,
+      "sentiment": 0.0,
+      "score": -0.316,
       "above_sma20": false
     },
     {
@@ -1077,18 +1077,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "MBG.DE",
-      "name": "Mercedes-Benz Group",
-      "category": "Europa",
-      "price_eur": 37.48,
-      "change_1d_pct": -1.87,
-      "rsi_14": 35.52,
-      "momentum_5d": -3.13,
-      "sentiment": 0.0,
-      "score": -0.342,
-      "above_sma20": false
-    },
-    {
       "ticker": "SHOP",
       "name": "Shopify Inc.",
       "category": "Global Tech",
@@ -1125,13 +1113,25 @@
       "above_sma20": false
     },
     {
+      "ticker": "MBG.DE",
+      "name": "Mercedes-Benz Group",
+      "category": "Europa",
+      "price_eur": 37.48,
+      "change_1d_pct": 0.66,
+      "rsi_14": 36.62,
+      "momentum_5d": -3.77,
+      "sentiment": 0.0,
+      "score": -0.363,
+      "above_sma20": false
+    },
+    {
       "ticker": "SOL-EUR",
       "name": "Solana (EUR)",
       "category": "Cripto",
-      "price_eur": 53.42,
-      "change_1d_pct": 0.48,
-      "rsi_14": 23.44,
-      "momentum_5d": -19.78,
+      "price_eur": 53.36,
+      "change_1d_pct": 0.36,
+      "rsi_14": 23.27,
+      "momentum_5d": -19.87,
       "sentiment": -0.25,
       "score": -0.388,
       "above_sma20": false
@@ -1153,9 +1153,9 @@
       "name": "Cardano (EUR)",
       "category": "Cripto",
       "price_eur": 0.11,
-      "change_1d_pct": 1.71,
-      "rsi_14": 26.27,
-      "momentum_5d": -16.05,
+      "change_1d_pct": 1.75,
+      "rsi_14": 26.33,
+      "momentum_5d": -16.02,
       "sentiment": -0.375,
       "score": -0.413,
       "above_sma20": false
@@ -1225,9 +1225,9 @@
       "name": "Volkswagen AG",
       "category": "Europa",
       "price_eur": 64.0,
-      "change_1d_pct": -3.21,
-      "rsi_14": 40.09,
-      "momentum_5d": -6.21,
+      "change_1d_pct": -0.93,
+      "rsi_14": 39.99,
+      "momentum_5d": -6.71,
       "sentiment": 0.0,
       "score": -0.438,
       "above_sma20": false
@@ -1248,10 +1248,10 @@
       "ticker": "BTC-EUR",
       "name": "Bitcoin (EUR)",
       "category": "Cripto",
-      "price_eur": 41820.2,
-      "change_1d_pct": -0.14,
-      "rsi_14": 14.15,
-      "momentum_5d": -23.55,
+      "price_eur": 41741.5,
+      "change_1d_pct": -0.33,
+      "rsi_14": 14.1,
+      "momentum_5d": -23.7,
       "sentiment": -0.562,
       "score": -0.45,
       "above_sma20": false
@@ -1260,10 +1260,10 @@
       "ticker": "ETH-EUR",
       "name": "Ethereum (EUR)",
       "category": "Cripto",
-      "price_eur": 1305.63,
-      "change_1d_pct": 0.12,
-      "rsi_14": 19.96,
-      "momentum_5d": -14.56,
+      "price_eur": 1304.15,
+      "change_1d_pct": 0.01,
+      "rsi_14": 19.73,
+      "momentum_5d": -14.66,
       "sentiment": -0.562,
       "score": -0.45,
       "above_sma20": false
@@ -1273,9 +1273,9 @@
       "name": "XRP (EUR)",
       "category": "Cripto",
       "price_eur": 0.7,
-      "change_1d_pct": 3.22,
-      "rsi_14": 24.52,
-      "momentum_5d": -19.17,
+      "change_1d_pct": 3.07,
+      "rsi_14": 24.31,
+      "momentum_5d": -19.29,
       "sentiment": -0.75,
       "score": -0.488,
       "above_sma20": false
@@ -1284,10 +1284,10 @@
       "ticker": "LINK-EUR",
       "name": "Chainlink (EUR)",
       "category": "Cripto",
-      "price_eur": 7.06,
-      "change_1d_pct": 1.54,
-      "rsi_14": 29.68,
-      "momentum_5d": -16.63,
+      "price_eur": 7.05,
+      "change_1d_pct": 1.33,
+      "rsi_14": 29.39,
+      "momentum_5d": -16.8,
       "sentiment": -0.75,
       "score": -0.488,
       "above_sma20": false
