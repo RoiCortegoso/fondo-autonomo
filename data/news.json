@@ -1,13 +1,60 @@
 {
-  "last_updated": "2026-12-05T02:01:15Z",
-  "overall_sentiment": -0.057,
+  "last_updated": "2026-12-05T02:11:13Z",
+  "overall_sentiment": -0.052,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Quantum BioPharma recauda 1.730.000 dólares en una emisión de bonos convertibles",
+      "source": "Investing.com ES",
+      "published": "2026-12-05T02:11:13Z",
+      "link": "https://es.investing.com/news/company-news/quantum-biopharma-recauda-1730000-dolares-en-una-emision-de-bonos-convertibles-93CH-3954472",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV",
+        "TLT",
+        "JNJ",
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El director de contabilidad de Pagaya Technologies vende 47.145 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-05T02:11:13Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-contabilidad-de-pagaya-technologies-vende-47145-dolares-en-acciones-93CH-3954471",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Directiva de Miami International Holdings vende acciones por 1,81 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-05T02:11:13Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directiva-de-miami-international-holdings-vende-acciones-por-181-millones-de-dolares-93CH-3954470",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Google y Mozilla abandonan un estándar de cifrado ampliamente usado tras advertencia de la NSA",
+      "source": "Investing.com ES",
+      "published": "2026-12-05T02:11:13Z",
+      "link": "https://es.investing.com/news/company-news/google-y-mozilla-abandonan-un-estandar-de-cifrado-tras-aviso-de-la-nsa-3954468",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GOOGL"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Director ejecutivo de CrowdStrike George Kurtz vende acciones por 4,95 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-05T02:01:15Z",
+      "published": "2026-12-05T02:11:13Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-crowdstrike-george-kurtz-vende-acciones-por-495-millones-de-dolares-93CH-3954467",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +64,7 @@
     {
       "title": "El director ejecutivo de Texas Roadhouse vende 990.000 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-05T02:01:15Z",
+      "published": "2026-12-05T02:11:13Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-texas-roadhouse-vende-990000-dolares-en-acciones-93CH-3954466",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +74,7 @@
     {
       "title": "El director ejecutivo de CrowdStrike vende acciones por 83.397 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-05T02:01:15Z",
+      "published": "2026-12-05T02:11:13Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-crowdstrike-vende-acciones-por-83397-dolares-93CH-3954465",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +84,7 @@
     {
       "title": "Directora de Tenet Healthcare Nadja West vende 85.122 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-05T02:01:15Z",
+      "published": "2026-12-05T02:11:13Z",
       "link": "https://es.investing.com/news/insider-trading-news/directora-de-tenet-healthcare-nadja-west-vende-85122-dolares-en-acciones-93CH-3954464",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -50,7 +97,7 @@
     {
       "title": "El consejero general de Ares Management vende acciones por 5,5 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-05T02:01:15Z",
+      "published": "2026-12-05T02:11:13Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-consejero-general-de-ares-management-vende-acciones-por-55-millones-de-dolares-93CH-3954463",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -60,7 +107,7 @@
     {
       "title": "Director de Spire Global Stephen Messer vende 99.000 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-05T02:01:15Z",
+      "published": "2026-12-05T02:11:13Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-spire-global-stephen-messer-vende-99000-dolares-en-acciones-93CH-3954462",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -68,50 +115,59 @@
       "summary": ""
     },
     {
-      "title": "Accionista de Opus Genetics vende 2,3 millones de dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-05T02:01:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/accionista-de-opus-genetics-vende-23-millones-de-dolares-en-acciones-93CH-3954461",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "Cerebras Systems (CBRS) Just Fell 18%. Is Confidence Cracking?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-05T02:06:04Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cerebras-systems-cbrs-just-fell-020604318.html?.tsrc=rss",
+      "sentiment_score": -0.333,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "Cerebras Systems Inc. (NASDAQ:CBRS) is one of the 10 Stocks Investors Are Fleeing. Shares in Cerebras Systems fell 17.71 percent on Friday to finish at $105.36 apiece, as investors cashed in on 44 percent gains accumu..."
     },
     {
-      "title": "ARK de Cathie Wood vende Amazon y Shopify y compra Beam Therapeutics",
-      "source": "Investing.com ES",
-      "published": "2026-12-05T02:01:15Z",
-      "link": "https://es.investing.com/news/company-news/ark-de-cathie-wood-vende-amazon-y-shopify-y-compra-beam-therapeutics-93CH-3954460",
+      "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+      "source": "MarketWatch",
+      "published": "2026-12-05T02:02:00Z",
+      "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "AMZN",
-        "CAT",
-        "SHOP"
+        "QQQ"
       ],
-      "summary": ""
+      "summary": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours."
     },
     {
-      "title": "Gossan Resources planea una colocación privada de acciones por 1,1 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-05T02:01:15Z",
-      "link": "https://es.investing.com/news/company-news/gossan-resources-planea-una-colocacion-privada-de-acciones-por-11-millones-de-dolares-93CH-3954459",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q Filing",
+      "source": "Yahoo Finance",
+      "published": "2026-12-05T02:00:22Z",
+      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "ADA-EUR"
+        "SPY",
+        "QQQ",
+        "DIA",
+        "XLK",
+        "MSFT",
+        "NVDA",
+        "PLTR",
+        "LLY"
       ],
-      "summary": ""
+      "summary": "The major indexes essentially erased weekly stock market gains as Nvidia and OpenAI slammed AI stocks on Friday."
     },
     {
-      "title": "Director de Butterfly Network vende acciones por 2,72 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-05T02:01:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-butterfly-network-vende-acciones-por-272-millones-de-dolares-93CH-3954457",
+      "title": "The $25,000 Social Security Income Limit That Could Cost You",
+      "source": "Yahoo Finance",
+      "published": "2026-12-05T01:49:02Z",
+      "link": "https://www.fool.com/retirement/2026/12/04/the-25000-social-security-income-limit-that-could-cost-you/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
-      "summary": ""
+      "summary": "Social Security retirees who go over this limit could end up losing part of their benefits."
     },
     {
       "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
@@ -260,61 +316,6 @@
         "PLTR"
       ],
       "summary": "House lawmakers say the Nvidia CEO showed \"willful blindness\" to his role in national security."
-    },
-    {
-      "title": "2 Key Takeaways From Nvidia CEO Jensen Huang's Latest All-Hands Meeting",
-      "source": "Yahoo Finance",
-      "published": "2026-12-05T00:20:02Z",
-      "link": "https://www.fool.com/investing/2026/12/04/2-key-takeaways-from-nvidia-ceo-jensen-huang-s-latest-all-hands-meeting/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Nvidia CEO Jensen Huang just made some clear predictions about the future."
-    },
-    {
-      "title": "ASML Holding (ENXTAM:ASML) Machine Delay Slows A Major Customer’s AI Chip Ramp",
-      "source": "Yahoo Finance",
-      "published": "2026-12-05T00:19:35Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/asml-holding-enxtam-asml-machine-001935739.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "TSLA",
-        "AVGO",
-        "TXN",
-        "PLTR",
-        "CAT",
-        "ASML.AS"
-      ],
-      "summary": "ASML Holding (ENXTAM:ASML) is facing scrutiny after a key fabrication machine delivery to Terafab was postponed in late 2026. Terafab, the Tesla and SpaceX semiconductor venture, is reporting unready testing lines tha..."
-    },
-    {
-      "title": "The FDA Is About to Rule on Psilocybin Therapy — Here’s What Investors Need to Know",
-      "source": "Yahoo Finance",
-      "published": "2026-12-05T00:19:31Z",
-      "link": "https://www.fool.com/investing/2026/12/04/the-fda-is-about-to-rule-on-psilocybin-therapy-heres-what-investors-need-to-know/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLV"
-      ],
-      "summary": "Motley Fool talks with the CEO of a publicly traded biotech company pioneering psilocybin therapy for treatment-resistant depression and PTSD."
-    },
-    {
-      "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
-      "source": "MarketWatch",
-      "published": "2026-12-04T23:55:00Z",
-      "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ"
-      ],
-      "summary": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours."
     },
     {
       "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
