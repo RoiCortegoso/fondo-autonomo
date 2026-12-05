@@ -1,13 +1,36 @@
 {
-  "last_updated": "2026-12-05T14:31:15Z",
-  "overall_sentiment": 0.057,
+  "last_updated": "2026-12-05T14:41:17Z",
+  "overall_sentiment": 0.086,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "El CTO de Ceribell, Raymond Woo, vende acciones por 332.339 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-05T14:41:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-cto-de-ceribell-raymond-woo-vende-acciones-por-332339-dolares-93CH-3954620",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El COO de Sinclair, Robert Weisbord, vende 659.744 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-05T14:41:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-coo-de-sinclair-robert-weisbord-vende-659744-dolares-en-acciones-93CH-3954619",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Director ejecutivo de Ceribell vende más de 522.000 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-05T14:31:15Z",
+      "published": "2026-12-05T14:41:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-ceribell-vende-mas-de-522000-dolares-en-acciones-93CH-3954618",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +40,7 @@
     {
       "title": "El CFO de Ceribell, Scott Blumberg, vende 258.716 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-05T14:31:15Z",
+      "published": "2026-12-05T14:41:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-ceribell-scott-blumberg-vende-258716-dolares-en-acciones-93CH-3954617",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +50,7 @@
     {
       "title": "La señal alcista de Morgan Stanley: las bolsas europeas podrían rebotar",
       "source": "Investing.com ES",
-      "published": "2026-12-05T14:31:15Z",
+      "published": "2026-12-05T14:41:17Z",
       "link": "https://es.investing.com/news/stock-market-news/la-senal-alcista-de-morgan-stanley-las-bolsas-europeas-podrian-rebotar-3954615",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -37,7 +60,7 @@
     {
       "title": "Director de Teledyne Michael T. Smith vende 2,02 millones de dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-05T14:31:15Z",
+      "published": "2026-12-05T14:41:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-teledyne-michael-t-smith-vende-202-millones-de-dolares-en-acciones-93CH-3954614",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,7 +70,7 @@
     {
       "title": "Directora de First Community, Shell Knox Berry, compra acciones por 20.351 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-05T14:31:15Z",
+      "published": "2026-12-05T14:41:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/directora-de-first-community-shell-knox-berry-compra-acciones-por-20351-dolares-93CH-3954613",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -57,7 +80,7 @@
     {
       "title": "El director ejecutivo de NB Bancorp compra 103.600 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-05T14:31:15Z",
+      "published": "2026-12-05T14:41:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-nb-bancorp-compra-103600-dolares-en-acciones-93CH-3954610",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -67,7 +90,7 @@
     {
       "title": "La NHTSA cierra la petición de recall de Tesla por aceleración involuntaria",
       "source": "Investing.com ES",
-      "published": "2026-12-05T14:31:15Z",
+      "published": "2026-12-05T14:41:17Z",
       "link": "https://es.investing.com/news/stock-market-news/la-nhtsa-cierra-la-peticion-de-recall-de-tesla-por-aceleracion-involuntaria-3954608",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -80,7 +103,7 @@
     {
       "title": "China y Francia se comprometen a reforzar sus lazos económicos",
       "source": "Investing.com ES",
-      "published": "2026-12-05T14:31:15Z",
+      "published": "2026-12-05T14:41:17Z",
       "link": "https://es.investing.com/news/economy-news/china-y-francia-se-comprometen-a-reforzar-sus-lazos-economicos-3954606",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -88,24 +111,75 @@
       "summary": ""
     },
     {
-      "title": "Director de Galaxy Gaming Bryan W. Waters compra 24.527 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-05T14:31:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-galaxy-gaming-bryan-w-waters-compra-24527-dolares-en-acciones-93CH-3954605",
+      "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-05T14:21:02Z",
+      "link": "https://www.fool.com/investing/2026/12/05/amazon-just-launched-a-frontier-ai-model-that-runs-entirely-on-its-own-chips-here-s-what-that-means-for-nvidia-investors/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "NVDA",
+        "AMZN",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
+      ],
+      "summary": "Amazon's new open-weight Ergo model runs on its own Trainium chips on Bedrock, not Nvidia's, and it undercuts Claude on price."
     },
     {
-      "title": "Director de Henry Schein William Daniel compra acciones por 833.130 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-05T14:31:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-henry-schein-william-daniel-compra-acciones-por-833130-dolares-93CH-3954603",
+      "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
+      "source": "Yahoo Finance",
+      "published": "2026-12-05T14:11:08Z",
+      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "QQQ",
+        "DIA",
+        "XLK",
+        "MSFT",
+        "NVDA",
+        "PLTR",
+        "LLY"
+      ],
+      "summary": "The major indexes essentially erased weekly stock market gains as Nvidia and OpenAI slammed AI stocks on Friday."
+    },
+    {
+      "title": "Applied Optoelectronics Just Dropped 34% in a Month. Is It Time to Sell, or Load Up?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-05T14:05:36Z",
+      "link": "https://www.tikr.com/blog/applied-optoelectronics-just-dropped-34-in-a-month-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261205-p625ffj8&.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "PLTR",
+        "SAP.DE",
+        "SOL-EUR"
+      ],
+      "summary": "Key TakeawaysApplied Optoelectronics stock fell 34% in the past month as AI stocks sold off and the company set up a stock sale of up to $550 million. Third-quarter revenue hit a record $269."
+    },
+    {
+      "title": "Forget Nvidia: Cerebras Has More to Lose From OpenAI’s Revenue Stall",
+      "source": "Yahoo Finance",
+      "published": "2026-12-05T14:05:28Z",
+      "link": "https://www.tikr.com/blog/forget-nvidia-cerebras-has-more-to-lose-from-openais-revenue-stall?ref=yahoofinance&tlnk=yf-261205-884m96v7&.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLK",
+        "MSFT",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Key TakeawaysCerebras fell 18% on Dec. 4 after The Wall Street Journal reported that OpenAI’s revenue has stalled nearly 20% below its fourth-quarter target."
     },
     {
       "title": "The Nvidia Bump Is Mostly Gone for Cerebras Stock",
@@ -260,26 +334,6 @@
       "summary": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist."
     },
     {
-      "title": "Cathie Wood of Ark Invest Is Selling Nvidia and Loading Up on Crypto Stocks. Here's What to Buy Right Now.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-05T13:20:02Z",
-      "link": "https://www.fool.com/investing/2026/12/05/cathie-wood-of-ark-invest-is-selling-nvidia-and-loading-up-on-crypto-stocks-heres-what-to-buy-right-now/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "DIA",
-        "NVDA",
-        "CAT",
-        "BTC-EUR",
-        "ETH-EUR",
-        "SOL-EUR",
-        "XRP-EUR",
-        "ADA-EUR",
-        "LINK-EUR"
-      ],
-      "summary": "Find out why Ark Invest doubled down on Circle, Coinbase, and Block."
-    },
-    {
       "title": "Social Security’s full retirement age is now 67 for everyone — and it may need to change again",
       "source": "MarketWatch",
       "published": "2026-12-05T13:16:00Z",
@@ -304,18 +358,6 @@
         "HD"
       ],
       "summary": "Unexpected home expenses, and their impact on both homebuyers and their parents, is one area policymakers should look at closer"
-    },
-    {
-      "title": "Get your cash out of US banks now and change passwords quickly, warns Yang: ‘Rolling outages’ are coming",
-      "source": "Yahoo Finance",
-      "published": "2026-12-05T13:15:00Z",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/cash-us-banks-now-change-131500058.html?.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLF"
-      ],
-      "summary": "Yang holds U.S. leadership accountable, saying that “they missed the boat on this one.”"
     },
     {
       "title": "How to invest your retirement account like Warren Buffett",
@@ -357,34 +399,6 @@
         "TM"
       ],
       "summary": "University programs in places like Italy and Japan give adults a chance to be students again."
-    },
-    {
-      "title": "Tesla Has “1.7 Million Customers” Paying for FSD as China Gives a Partial Nod. Jim Chanos Isn’t Impressed",
-      "source": "Yahoo Finance",
-      "published": "2026-12-05T13:11:14Z",
-      "link": "https://www.tikr.com/blog/tesla-has-1-7-million-customers-paying-for-fsd-as-china-gives-a-partial-nod-jim-chanos-isnt-impressed?ref=yahoofinance&tlnk=yf-261205-mx83j2mg&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysTesla says 1. 7 million customers have paid for or subscribe to FSD, and China has reportedly given partial approval to its more advanced driver-assistance features."
-    },
-    {
-      "title": "Nvidia Should 'Take Lumps and Get On With It': Former IBM CEO",
-      "source": "Yahoo Finance",
-      "published": "2026-12-05T13:08:46Z",
-      "link": "https://finance.yahoo.com/video/nvidia-lumps-former-ibm-ceo-130846314.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Former IBM CEO Sam Palmisano and Lise Buyer of Class V Group discuss what went wrong with Nvidia's corporate governance, why the board should have had a succession plan, and what the fallout means for AI companies lik..."
     },
     {
       "title": "Don’t cross this Medicare income threshold: If you earn $1 too much, it can cost you $1,000",
