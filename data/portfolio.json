@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 0,
   "eur_usd_rate": 1.0813,
-  "last_updated": "2026-12-05T17:51:15Z",
+  "last_updated": "2026-12-05T18:01:14Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.07).",
   "positions": [
@@ -66,7 +66,7 @@
       "unrealized_pnl_pct": -1.19,
       "weight_pct": 24.85,
       "opened_at": "2026-12-04T17:38:46Z",
-      "last_signal_score": 0.448
+      "last_signal_score": 0.298
     },
     {
       "ticker": "V",
@@ -104,18 +104,6 @@
     }
   ],
   "market_snapshot": [
-    {
-      "ticker": "TSLA",
-      "name": "Tesla Inc.",
-      "category": "Tech EEUU",
-      "price_eur": 374.85,
-      "change_1d_pct": -4.58,
-      "rsi_14": 54.63,
-      "momentum_5d": 1.33,
-      "sentiment": 0.018,
-      "score": 0.448,
-      "above_sma20": true
-    },
     {
       "ticker": "V",
       "name": "Visa Inc.",
@@ -354,6 +342,18 @@
       "momentum_5d": 0.73,
       "sentiment": 0.018,
       "score": 0.315,
+      "above_sma20": true
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla Inc.",
+      "category": "Tech EEUU",
+      "price_eur": 374.85,
+      "change_1d_pct": -4.58,
+      "rsi_14": 54.63,
+      "momentum_5d": 1.33,
+      "sentiment": -0.732,
+      "score": 0.298,
       "above_sma20": true
     },
     {
@@ -837,18 +837,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "UBER",
-      "name": "Uber Technologies",
-      "category": "Tech EEUU",
-      "price_eur": 59.47,
-      "change_1d_pct": -1.58,
-      "rsi_14": 39.3,
-      "momentum_5d": -3.48,
-      "sentiment": 0.768,
-      "score": -0.2,
-      "above_sma20": false
-    },
-    {
       "ticker": "USO",
       "name": "United States Oil Fund",
       "category": "Materias Primas",
@@ -1081,9 +1069,9 @@
       "name": "XRP (EUR)",
       "category": "Cripto",
       "price_eur": 0.69,
-      "change_1d_pct": 1.87,
-      "rsi_14": 22.6,
-      "momentum_5d": -20.23,
+      "change_1d_pct": 1.64,
+      "rsi_14": 22.27,
+      "momentum_5d": -20.4,
       "sentiment": 0.071,
       "score": -0.323,
       "above_sma20": false
@@ -1092,10 +1080,10 @@
       "ticker": "LINK-EUR",
       "name": "Chainlink (EUR)",
       "category": "Cripto",
-      "price_eur": 6.87,
-      "change_1d_pct": -1.25,
-      "rsi_14": 26.8,
-      "momentum_5d": -18.91,
+      "price_eur": 6.82,
+      "change_1d_pct": -1.89,
+      "rsi_14": 26.46,
+      "momentum_5d": -19.45,
       "sentiment": 0.071,
       "score": -0.323,
       "above_sma20": false
@@ -1116,10 +1104,10 @@
       "ticker": "SOL-EUR",
       "name": "Solana (EUR)",
       "category": "Cripto",
-      "price_eur": 52.8,
-      "change_1d_pct": -0.69,
-      "rsi_14": 22.43,
-      "momentum_5d": -20.71,
+      "price_eur": 52.76,
+      "change_1d_pct": -0.77,
+      "rsi_14": 22.4,
+      "momentum_5d": -20.77,
       "sentiment": 0.018,
       "score": -0.334,
       "above_sma20": false
@@ -1129,11 +1117,23 @@
       "name": "Cardano (EUR)",
       "category": "Cripto",
       "price_eur": 0.11,
-      "change_1d_pct": 2.21,
-      "rsi_14": 26.98,
-      "momentum_5d": -15.64,
+      "change_1d_pct": 2.36,
+      "rsi_14": 27.2,
+      "momentum_5d": -15.51,
       "sentiment": 0.018,
       "score": -0.334,
+      "above_sma20": false
+    },
+    {
+      "ticker": "UBER",
+      "name": "Uber Technologies",
+      "category": "Tech EEUU",
+      "price_eur": 59.47,
+      "change_1d_pct": -1.58,
+      "rsi_14": 39.3,
+      "momentum_5d": -3.48,
+      "sentiment": 0.071,
+      "score": -0.339,
       "above_sma20": false
     },
     {
@@ -1212,10 +1212,10 @@
       "ticker": "BTC-EUR",
       "name": "Bitcoin (EUR)",
       "category": "Cripto",
-      "price_eur": 41282.3,
-      "change_1d_pct": -1.43,
-      "rsi_14": 13.79,
-      "momentum_5d": -24.54,
+      "price_eur": 41084.2,
+      "change_1d_pct": -1.9,
+      "rsi_14": 13.67,
+      "momentum_5d": -24.9,
       "sentiment": -0.357,
       "score": -0.409,
       "above_sma20": false
@@ -1224,10 +1224,10 @@
       "ticker": "ETH-EUR",
       "name": "Ethereum (EUR)",
       "category": "Cripto",
-      "price_eur": 1263.71,
-      "change_1d_pct": -3.09,
-      "rsi_14": 18.31,
-      "momentum_5d": -17.3,
+      "price_eur": 1254.69,
+      "change_1d_pct": -3.79,
+      "rsi_14": 18.02,
+      "momentum_5d": -17.89,
       "sentiment": -0.357,
       "score": -0.409,
       "above_sma20": false
