@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 0,
   "eur_usd_rate": 1.0813,
-  "last_updated": "2026-12-06T14:01:17Z",
+  "last_updated": "2026-12-06T14:11:16Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.11).",
   "positions": [
@@ -201,6 +201,18 @@
       "above_sma20": true
     },
     {
+      "ticker": "LLY",
+      "name": "Eli Lilly & Co.",
+      "category": "EEUU Blue Chip",
+      "price_eur": 1317.29,
+      "change_1d_pct": 2.4,
+      "rsi_14": 59.84,
+      "momentum_5d": 2.3,
+      "sentiment": 0.361,
+      "score": 0.374,
+      "above_sma20": true
+    },
+    {
       "ticker": "PANW",
       "name": "Palo Alto Networks",
       "category": "Tech EEUU",
@@ -249,18 +261,6 @@
       "above_sma20": true
     },
     {
-      "ticker": "LLY",
-      "name": "Eli Lilly & Co.",
-      "category": "EEUU Blue Chip",
-      "price_eur": 1317.29,
-      "change_1d_pct": 2.4,
-      "rsi_14": 59.84,
-      "momentum_5d": 2.3,
-      "sentiment": 0.184,
-      "score": 0.338,
-      "above_sma20": true
-    },
-    {
       "ticker": "GE",
       "name": "GE Aerospace",
       "category": "EEUU Blue Chip",
@@ -306,18 +306,6 @@
       "momentum_5d": 2.53,
       "sentiment": 0.11,
       "score": 0.331,
-      "above_sma20": true
-    },
-    {
-      "ticker": "TM",
-      "name": "Toyota Motor Corp.",
-      "category": "Asia / Global",
-      "price_eur": 200.22,
-      "change_1d_pct": 2.07,
-      "rsi_14": 61.29,
-      "momentum_5d": 0.69,
-      "sentiment": 0.403,
-      "score": 0.329,
       "above_sma20": true
     },
     {
@@ -376,6 +364,18 @@
       "change_1d_pct": 1.61,
       "rsi_14": 55.84,
       "momentum_5d": 0.68,
+      "sentiment": 0.11,
+      "score": 0.27,
+      "above_sma20": true
+    },
+    {
+      "ticker": "TM",
+      "name": "Toyota Motor Corp.",
+      "category": "Asia / Global",
+      "price_eur": 200.22,
+      "change_1d_pct": 2.07,
+      "rsi_14": 61.29,
+      "momentum_5d": 0.69,
       "sentiment": 0.11,
       "score": 0.27,
       "above_sma20": true
@@ -472,8 +472,8 @@
       "change_1d_pct": -3.97,
       "rsi_14": 51.38,
       "momentum_5d": 1.38,
-      "sentiment": 0.096,
-      "score": 0.22,
+      "sentiment": 0.062,
+      "score": 0.213,
       "above_sma20": true
     },
     {
@@ -501,18 +501,6 @@
       "above_sma20": true
     },
     {
-      "ticker": "CAT",
-      "name": "Caterpillar Inc.",
-      "category": "EEUU Blue Chip",
-      "price_eur": 537.32,
-      "change_1d_pct": -2.53,
-      "rsi_14": 44.96,
-      "momentum_5d": 3.43,
-      "sentiment": 0.11,
-      "score": 0.179,
-      "above_sma20": true
-    },
-    {
       "ticker": "BRK-B",
       "name": "Berkshire Hathaway",
       "category": "EEUU Blue Chip",
@@ -520,20 +508,8 @@
       "change_1d_pct": 1.5,
       "rsi_14": 63.0,
       "momentum_5d": 0.39,
-      "sentiment": 0.11,
-      "score": 0.147,
-      "above_sma20": true
-    },
-    {
-      "ticker": "EWJ",
-      "name": "MSCI Japan ETF",
-      "category": "ETF Global",
-      "price_eur": 83.94,
-      "change_1d_pct": -1.21,
-      "rsi_14": 50.44,
-      "momentum_5d": 1.9,
-      "sentiment": 0.403,
-      "score": 0.124,
+      "sentiment": 0.028,
+      "score": 0.131,
       "above_sma20": true
     },
     {
@@ -561,6 +537,18 @@
       "above_sma20": false
     },
     {
+      "ticker": "CAT",
+      "name": "Caterpillar Inc.",
+      "category": "EEUU Blue Chip",
+      "price_eur": 537.32,
+      "change_1d_pct": -2.53,
+      "rsi_14": 44.96,
+      "momentum_5d": 3.43,
+      "sentiment": -0.347,
+      "score": 0.087,
+      "above_sma20": true
+    },
+    {
       "ticker": "XLE",
       "name": "Energy Select Sector ETF",
       "category": "ETF Sectorial",
@@ -582,6 +570,18 @@
       "momentum_5d": 2.12,
       "sentiment": 0.11,
       "score": 0.073,
+      "above_sma20": true
+    },
+    {
+      "ticker": "EWJ",
+      "name": "MSCI Japan ETF",
+      "category": "ETF Global",
+      "price_eur": 83.94,
+      "change_1d_pct": -1.21,
+      "rsi_14": 50.44,
+      "momentum_5d": 1.9,
+      "sentiment": 0.11,
+      "score": 0.065,
       "above_sma20": true
     },
     {
@@ -633,18 +633,6 @@
       "above_sma20": true
     },
     {
-      "ticker": "SONY",
-      "name": "Sony Group Corp.",
-      "category": "Asia / Global",
-      "price_eur": 24.26,
-      "change_1d_pct": -0.72,
-      "rsi_14": 45.0,
-      "momentum_5d": -6.22,
-      "sentiment": 0.403,
-      "score": 0.001,
-      "above_sma20": false
-    },
-    {
       "ticker": "WMT",
       "name": "Walmart Inc.",
       "category": "EEUU Blue Chip",
@@ -654,6 +642,18 @@
       "momentum_5d": -4.68,
       "sentiment": 0.11,
       "score": -0.014,
+      "above_sma20": false
+    },
+    {
+      "ticker": "SONY",
+      "name": "Sony Group Corp.",
+      "category": "Asia / Global",
+      "price_eur": 24.26,
+      "change_1d_pct": -0.72,
+      "rsi_14": 45.0,
+      "momentum_5d": -6.22,
+      "sentiment": 0.11,
+      "score": -0.058,
       "above_sma20": false
     },
     {
@@ -828,10 +828,22 @@
       "ticker": "BTC-EUR",
       "name": "Bitcoin (EUR)",
       "category": "Cripto",
-      "price_eur": 42527.5,
-      "change_1d_pct": 7.04,
-      "rsi_14": 22.96,
-      "momentum_5d": -22.55,
+      "price_eur": 42644.9,
+      "change_1d_pct": 7.34,
+      "rsi_14": 23.33,
+      "momentum_5d": -22.34,
+      "sentiment": 0.777,
+      "score": -0.182,
+      "above_sma20": false
+    },
+    {
+      "ticker": "ETH-EUR",
+      "name": "Ethereum (EUR)",
+      "category": "Cripto",
+      "price_eur": 1316.87,
+      "change_1d_pct": 7.38,
+      "rsi_14": 28.72,
+      "momentum_5d": -13.95,
       "sentiment": 0.777,
       "score": -0.182,
       "above_sma20": false
@@ -873,18 +885,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "TSM",
-      "name": "TSMC (Taiwan Semi)",
-      "category": "Asia / Global",
-      "price_eur": 325.61,
-      "change_1d_pct": -6.37,
-      "rsi_14": 42.79,
-      "momentum_5d": -0.36,
-      "sentiment": 0.215,
-      "score": -0.206,
-      "above_sma20": false
-    },
-    {
       "ticker": "SPY",
       "name": "SPDR S&P 500 ETF",
       "category": "ETF Global",
@@ -892,8 +892,8 @@
       "change_1d_pct": -2.15,
       "rsi_14": 42.9,
       "momentum_5d": -0.69,
-      "sentiment": 0.236,
-      "score": -0.213,
+      "sentiment": 0.277,
+      "score": -0.205,
       "above_sma20": false
     },
     {
@@ -921,15 +921,15 @@
       "above_sma20": false
     },
     {
-      "ticker": "XLK",
-      "name": "Technology Select Sector ETF",
-      "category": "ETF Sectorial",
-      "price_eur": 146.93,
-      "change_1d_pct": -4.91,
-      "rsi_14": 41.75,
-      "momentum_5d": -0.79,
-      "sentiment": 0.096,
-      "score": -0.245,
+      "ticker": "TSM",
+      "name": "TSMC (Taiwan Semi)",
+      "category": "Asia / Global",
+      "price_eur": 325.61,
+      "change_1d_pct": -6.37,
+      "rsi_14": 42.79,
+      "momentum_5d": -0.36,
+      "sentiment": 0.028,
+      "score": -0.244,
       "above_sma20": false
     },
     {
@@ -942,6 +942,42 @@
       "momentum_5d": -0.52,
       "sentiment": 0.028,
       "score": -0.249,
+      "above_sma20": false
+    },
+    {
+      "ticker": "XLK",
+      "name": "Technology Select Sector ETF",
+      "category": "ETF Sectorial",
+      "price_eur": 146.93,
+      "change_1d_pct": -4.91,
+      "rsi_14": 41.75,
+      "momentum_5d": -0.79,
+      "sentiment": 0.062,
+      "score": -0.251,
+      "above_sma20": false
+    },
+    {
+      "ticker": "EEM",
+      "name": "MSCI Emerging Markets",
+      "category": "ETF Global",
+      "price_eur": 54.42,
+      "change_1d_pct": -2.82,
+      "rsi_14": 46.58,
+      "momentum_5d": 1.27,
+      "sentiment": 0.028,
+      "score": -0.252,
+      "above_sma20": false
+    },
+    {
+      "ticker": "DIA",
+      "name": "SPDR Dow Jones Industrial",
+      "category": "ETF Global",
+      "price_eur": 468.6,
+      "change_1d_pct": -0.98,
+      "rsi_14": 47.16,
+      "momentum_5d": -0.18,
+      "sentiment": 0.215,
+      "score": -0.263,
       "above_sma20": false
     },
     {
@@ -981,18 +1017,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "EEM",
-      "name": "MSCI Emerging Markets",
-      "category": "ETF Global",
-      "price_eur": 54.42,
-      "change_1d_pct": -2.82,
-      "rsi_14": 46.58,
-      "momentum_5d": 1.27,
-      "sentiment": -0.16,
-      "score": -0.29,
-      "above_sma20": false
-    },
-    {
       "ticker": "CABK.MC",
       "name": "CaixaBank",
       "category": "IBEX 35",
@@ -1014,18 +1038,6 @@
       "momentum_5d": -1.8,
       "sentiment": 0.028,
       "score": -0.292,
-      "above_sma20": false
-    },
-    {
-      "ticker": "ETH-EUR",
-      "name": "Ethereum (EUR)",
-      "category": "Cripto",
-      "price_eur": 1312.31,
-      "change_1d_pct": 7.01,
-      "rsi_14": 28.21,
-      "momentum_5d": -14.25,
-      "sentiment": 0.215,
-      "score": -0.295,
       "above_sma20": false
     },
     {
@@ -1093,9 +1105,9 @@
       "name": "XRP (EUR)",
       "category": "Cripto",
       "price_eur": 0.71,
-      "change_1d_pct": 4.62,
-      "rsi_14": 27.31,
-      "momentum_5d": -18.38,
+      "change_1d_pct": 4.97,
+      "rsi_14": 27.79,
+      "momentum_5d": -18.1,
       "sentiment": 0.11,
       "score": -0.316,
       "above_sma20": false
@@ -1104,10 +1116,10 @@
       "ticker": "LINK-EUR",
       "name": "Chainlink (EUR)",
       "category": "Cripto",
-      "price_eur": 6.93,
-      "change_1d_pct": 3.31,
-      "rsi_14": 30.18,
-      "momentum_5d": -15.49,
+      "price_eur": 6.96,
+      "change_1d_pct": 3.76,
+      "rsi_14": 30.76,
+      "momentum_5d": -15.12,
       "sentiment": 0.11,
       "score": -0.316,
       "above_sma20": false
@@ -1134,30 +1146,6 @@
       "momentum_5d": -3.48,
       "sentiment": 0.11,
       "score": -0.331,
-      "above_sma20": false
-    },
-    {
-      "ticker": "ADA-EUR",
-      "name": "Cardano (EUR)",
-      "category": "Cripto",
-      "price_eur": 0.12,
-      "change_1d_pct": 3.83,
-      "rsi_14": 30.8,
-      "momentum_5d": -14.34,
-      "sentiment": 0.028,
-      "score": -0.332,
-      "above_sma20": false
-    },
-    {
-      "ticker": "DIA",
-      "name": "SPDR Dow Jones Industrial",
-      "category": "ETF Global",
-      "price_eur": 468.6,
-      "change_1d_pct": -0.98,
-      "rsi_14": 47.16,
-      "momentum_5d": -0.18,
-      "sentiment": -0.16,
-      "score": -0.338,
       "above_sma20": false
     },
     {
@@ -1206,6 +1194,18 @@
       "momentum_5d": -4.29,
       "sentiment": 0.11,
       "score": -0.358,
+      "above_sma20": false
+    },
+    {
+      "ticker": "ADA-EUR",
+      "name": "Cardano (EUR)",
+      "category": "Cripto",
+      "price_eur": 0.12,
+      "change_1d_pct": 4.15,
+      "rsi_14": 31.24,
+      "momentum_5d": -14.08,
+      "sentiment": -0.16,
+      "score": -0.37,
       "above_sma20": false
     },
     {
@@ -1284,10 +1284,10 @@
       "ticker": "SOL-EUR",
       "name": "Solana (EUR)",
       "category": "Cripto",
-      "price_eur": 56.2,
-      "change_1d_pct": 7.62,
-      "rsi_14": 32.23,
-      "momentum_5d": -15.73,
+      "price_eur": 56.43,
+      "change_1d_pct": 8.06,
+      "rsi_14": 32.74,
+      "momentum_5d": -15.39,
       "sentiment": 0.11,
       "score": -0.415,
       "above_sma20": false
