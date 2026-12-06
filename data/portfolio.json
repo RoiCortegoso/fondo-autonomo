@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 0,
   "eur_usd_rate": 1.0813,
-  "last_updated": "2026-12-06T01:41:12Z",
+  "last_updated": "2026-12-06T01:51:13Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (-0.02).",
   "positions": [
@@ -66,7 +66,7 @@
       "unrealized_pnl_pct": -1.19,
       "weight_pct": 24.85,
       "opened_at": "2026-12-04T17:38:46Z",
-      "last_signal_score": 0.439
+      "last_signal_score": 0.44
     },
     {
       "ticker": "V",
@@ -112,8 +112,8 @@
       "change_1d_pct": -4.58,
       "rsi_14": 54.63,
       "momentum_5d": 1.33,
-      "sentiment": -0.026,
-      "score": 0.439,
+      "sentiment": -0.023,
+      "score": 0.44,
       "above_sma20": true
     },
     {
@@ -424,8 +424,8 @@
       "change_1d_pct": -3.97,
       "rsi_14": 51.38,
       "momentum_5d": 1.38,
-      "sentiment": 0.082,
-      "score": 0.217,
+      "sentiment": 0.089,
+      "score": 0.219,
       "above_sma20": true
     },
     {
@@ -724,8 +724,8 @@
       "change_1d_pct": -10.06,
       "rsi_14": 44.43,
       "momentum_5d": 3.9,
-      "sentiment": -0.005,
-      "score": -0.108,
+      "sentiment": -0.019,
+      "score": -0.111,
       "above_sma20": false
     },
     {
@@ -928,8 +928,8 @@
       "change_1d_pct": -4.91,
       "rsi_14": 41.75,
       "momentum_5d": -0.79,
-      "sentiment": 0.082,
-      "score": -0.247,
+      "sentiment": 0.089,
+      "score": -0.246,
       "above_sma20": false
     },
     {
@@ -1045,9 +1045,9 @@
       "name": "Cardano (EUR)",
       "category": "Cripto",
       "price_eur": 0.11,
-      "change_1d_pct": 1.75,
-      "rsi_14": 26.3,
-      "momentum_5d": -16.02,
+      "change_1d_pct": 1.34,
+      "rsi_14": 25.72,
+      "momentum_5d": -16.36,
       "sentiment": -0.005,
       "score": -0.339,
       "above_sma20": false
@@ -1081,9 +1081,9 @@
       "name": "XRP (EUR)",
       "category": "Cripto",
       "price_eur": 0.69,
-      "change_1d_pct": 1.62,
-      "rsi_14": 22.24,
-      "momentum_5d": -20.42,
+      "change_1d_pct": 1.24,
+      "rsi_14": 21.68,
+      "momentum_5d": -20.72,
       "sentiment": -0.019,
       "score": -0.341,
       "above_sma20": false
@@ -1092,10 +1092,10 @@
       "ticker": "LINK-EUR",
       "name": "Chainlink (EUR)",
       "category": "Cripto",
-      "price_eur": 6.82,
-      "change_1d_pct": -1.91,
-      "rsi_14": 26.45,
-      "momentum_5d": -19.46,
+      "price_eur": 6.8,
+      "change_1d_pct": -2.19,
+      "rsi_14": 26.31,
+      "momentum_5d": -19.69,
       "sentiment": -0.019,
       "score": -0.341,
       "above_sma20": false
@@ -1152,10 +1152,10 @@
       "ticker": "ETH-EUR",
       "name": "Ethereum (EUR)",
       "category": "Cripto",
-      "price_eur": 1248.87,
-      "change_1d_pct": -4.23,
-      "rsi_14": 17.84,
-      "momentum_5d": -18.28,
+      "price_eur": 1246.0,
+      "change_1d_pct": -4.45,
+      "rsi_14": 17.75,
+      "momentum_5d": -18.46,
       "sentiment": -0.192,
       "score": -0.376,
       "above_sma20": false
@@ -1164,10 +1164,10 @@
       "ticker": "SOL-EUR",
       "name": "Solana (EUR)",
       "category": "Cripto",
-      "price_eur": 53.97,
-      "change_1d_pct": 1.51,
-      "rsi_14": 24.94,
-      "momentum_5d": -18.95,
+      "price_eur": 53.85,
+      "change_1d_pct": 1.28,
+      "rsi_14": 24.61,
+      "momentum_5d": -19.13,
       "sentiment": -0.192,
       "score": -0.376,
       "above_sma20": false
@@ -1204,8 +1204,8 @@
       "change_1d_pct": -11.25,
       "rsi_14": 32.86,
       "momentum_5d": -11.06,
-      "sentiment": 0.12,
-      "score": -0.413,
+      "sentiment": 0.145,
+      "score": -0.408,
       "above_sma20": false
     },
     {
@@ -1224,10 +1224,10 @@
       "ticker": "BTC-EUR",
       "name": "Bitcoin (EUR)",
       "category": "Cripto",
-      "price_eur": 40256.8,
-      "change_1d_pct": -3.88,
-      "rsi_14": 13.17,
-      "momentum_5d": -26.41,
+      "price_eur": 40109.3,
+      "change_1d_pct": -4.23,
+      "rsi_14": 13.08,
+      "momentum_5d": -26.68,
       "sentiment": -0.38,
       "score": -0.414,
       "above_sma20": false
