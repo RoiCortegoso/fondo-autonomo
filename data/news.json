@@ -1,13 +1,26 @@
 {
-  "last_updated": "2026-12-06T17:21:17Z",
-  "overall_sentiment": -0.033,
+  "last_updated": "2026-12-06T17:31:11Z",
+  "overall_sentiment": -0.019,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Standard Chartered suspende la banca digital en Asia por mejoras de seguridad",
+      "source": "Investing.com ES",
+      "published": "2026-12-06T17:31:11Z",
+      "link": "https://es.investing.com/news/stock-market-news/standard-chartered-suspende-la-banca-digital-en-asia-por-mejoras-de-seguridad-3954789",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SAN.MC",
+        "BBVA.MC"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Gregory M. Shepard vende 51.449 dólares en acciones de Atlas Energy Solutions",
       "source": "Investing.com ES",
-      "published": "2026-12-06T17:21:17Z",
+      "published": "2026-12-06T17:31:11Z",
       "link": "https://es.investing.com/news/insider-trading-news/gregory-m-shepard-vende-51449-dolares-en-acciones-de-atlas-energy-solutions-93CH-3954787",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -19,7 +32,7 @@
     {
       "title": "Director de Green Plains compra acciones por 105.840 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-06T17:21:17Z",
+      "published": "2026-12-06T17:31:11Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-green-plains-compra-acciones-por-105840-dolares-93CH-3954786",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -32,7 +45,7 @@
     {
       "title": "Ejecutivo de Provident Financial Services vende acciones por 104.761 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-06T17:21:17Z",
+      "published": "2026-12-06T17:31:11Z",
       "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-provident-financial-services-vende-acciones-por-104761-dolares-93CH-3954785",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -42,7 +55,7 @@
     {
       "title": "Director de Community West Bancshares compra acciones por 155.675 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-06T17:21:17Z",
+      "published": "2026-12-06T17:31:11Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-community-west-bancshares-compra-acciones-por-155675-dolares-93CH-3954784",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -52,7 +65,7 @@
     {
       "title": "Ejecutivo de Synaptics Vikram Gupta vende 298.186 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-06T17:21:17Z",
+      "published": "2026-12-06T17:31:11Z",
       "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-synaptics-vikram-gupta-vende-298186-dolares-en-acciones-93CH-3954783",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -62,7 +75,7 @@
     {
       "title": "El XRP gana un 10% en un día de números verdes",
       "source": "Investing.com ES",
-      "published": "2026-12-06T17:21:17Z",
+      "published": "2026-12-06T17:31:11Z",
       "link": "https://es.investing.com/news/cryptocurrency-news/el-xrp-gana-un-10-en-un-dia-de-numeros-verdes-3954781",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -72,21 +85,22 @@
       "summary": ""
     },
     {
-      "title": "Trump exige un recorte \"gigante\" de tipos a la Fed y culpa al banco central",
+      "title": "Trump exige un recorte \"gigante\" de tipos a la Fed y culpa al banco central del mercado inmobiliario \"muerto\"",
       "source": "Investing.com ES",
-      "published": "2026-12-06T17:21:17Z",
+      "published": "2026-12-06T17:31:11Z",
       "link": "https://es.investing.com/news/most-popular-news/trump-exige-un-recorte-gigante-de-tipos-de-interes-a-la-fed-3954780",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [
-        "SPY"
+        "SPY",
+        "VNQ"
       ],
       "summary": ""
     },
     {
       "title": "Ucrania y el FMI alcanzan un acuerdo para desbloquear 1.600 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-06T17:21:17Z",
+      "published": "2026-12-06T17:31:11Z",
       "link": "https://es.investing.com/news/economy-news/ucrania-y-el-fmi-alcanzan-un-acuerdo-para-desbloquear-1600-millones-de-dolares-3954779",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -96,18 +110,8 @@
     {
       "title": "Director de Gladstone Commercial vende acciones por 100.364 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-06T17:21:17Z",
+      "published": "2026-12-06T17:31:11Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-gladstone-commercial-vende-acciones-por-100364-dolares-93CH-3954776",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directora de contabilidad de Dropbox vende 47.007 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-06T17:21:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directora-de-contabilidad-de-dropbox-vende-47007-dolares-en-acciones-93CH-3954775",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
@@ -167,6 +171,18 @@
         "PLTR"
       ],
       "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”"
+    },
+    {
+      "title": "Nvidia Says It’s Shipping “Over 1,000 Vera Rubin Racks” a Month. At Bernstein’s Price, That’s $90 Billion a Year",
+      "source": "Yahoo Finance",
+      "published": "2026-12-06T16:37:34Z",
+      "link": "https://www.tikr.com/blog/nvidia-says-its-shipping-over-1000-vera-rubin-racks-a-month-at-bernsteins-price-thats-90-billion-a-year?ref=yahoofinance&tlnk=yf-261206-mq55hv6q&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "Key TakeawaysNvidia says it’s shipping over 1,000 Vera Rubin racks a month, about $90 billion a year at Bernstein’s estimate of $7. 5 million a rack."
     },
     {
       "title": "Microsoft Trades at 18x and Apple at 33x. Bloomberg Intelligence Says “the Delta Is Just Too Wide”",
@@ -325,23 +341,6 @@
         "PLTR"
       ],
       "summary": "Apple (NasdaqGS:AAPL) is dealing with repair part shortages and early display cracking on the new iPhone Duo foldable, about six weeks after launch. Authorised service providers report constrained supplies of replacem..."
-    },
-    {
-      "title": "Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil",
-      "source": "Yahoo Finance",
-      "published": "2026-12-06T15:00:00Z",
-      "link": "https://finance.yahoo.com/markets/options/articles/hedge-funds-build-longer-term-150000801.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLE",
-        "XLK",
-        "PLTR",
-        "XOM",
-        "CVX",
-        "TTE.PA"
-      ],
-      "summary": "While stock-market volatility has eased after the November upset, some investors are gearing up for a bumpier ride in 2027 and beyond."
     },
     {
       "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
