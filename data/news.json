@@ -1,13 +1,25 @@
 {
-  "last_updated": "2026-12-06T09:21:16Z",
-  "overall_sentiment": -0.031,
+  "last_updated": "2026-12-06T09:31:25Z",
+  "overall_sentiment": -0.017,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "El Banco de Japón informa al Gobierno de sus planes de subir los tipos al 1,5%",
+      "source": "Investing.com ES",
+      "published": "2026-12-06T09:31:25Z",
+      "link": "https://es.investing.com/news/stock-market-news/el-banco-de-japon-informa-al-gobierno-de-sus-planes-de-subir-los-tipos-al-15-3954753",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "EWJ"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Corea del Norte celebra el fortalecimiento de lazos con China tras la visita de Kim a Pekín",
       "source": "Investing.com ES",
-      "published": "2026-12-06T09:21:16Z",
+      "published": "2026-12-06T09:31:25Z",
       "link": "https://es.investing.com/news/economy-news/corea-del-norte-celebra-el-fortalecimiento-de-lazos-con-china-tras-la-visita-de-kim-a-pekin-3954750",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +29,7 @@
     {
       "title": "Director de Ceribell Josef Parvizi vende 736.981 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-06T09:21:16Z",
+      "published": "2026-12-06T09:31:25Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-ceribell-josef-parvizi-vende-736981-dolares-en-acciones-93CH-3954749",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +39,7 @@
     {
       "title": "Ejecutivo de Talen Energy vende acciones por 5,6 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-06T09:21:16Z",
+      "published": "2026-12-06T09:31:25Z",
       "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-talen-energy-vende-acciones-por-56-millones-de-dolares-93CH-3954748",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +49,7 @@
     {
       "title": "El director ejecutivo de Iron Mountain vende acciones por 4,08 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-06T09:21:16Z",
+      "published": "2026-12-06T09:31:25Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-iron-mountain-vende-acciones-por-408-millones-de-dolares-93CH-3954746",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -50,7 +62,7 @@
     {
       "title": "Ejecutivo de Talen Energy vende acciones por 5,66 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-06T09:21:16Z",
+      "published": "2026-12-06T09:31:25Z",
       "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-talen-energy-vende-acciones-por-566-millones-de-dolares-93CH-3954744",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -60,7 +72,7 @@
     {
       "title": "El director ejecutivo de Extreme Networks vende 546.753 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-06T09:21:16Z",
+      "published": "2026-12-06T09:31:25Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-extreme-networks-vende-546753-dolares-en-acciones-93CH-3954743",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -70,7 +82,7 @@
     {
       "title": "¿Por qué Bitcoin podría tener más dificultades que Ethereum con las mejoras de seguridad cuántica?",
       "source": "Investing.com ES",
-      "published": "2026-12-06T09:21:16Z",
+      "published": "2026-12-06T09:31:25Z",
       "link": "https://es.investing.com/news/cryptocurrency-news/por-que-bitcoin-podria-tener-mas-dificultades-que-ethereum-con-las-actualizaciones-de-seguridad-cuantica-3954745",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -83,7 +95,7 @@
     {
       "title": "El CFO de Motorola Solutions vende acciones por 9,42 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-06T09:21:16Z",
+      "published": "2026-12-06T09:31:25Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-motorola-solutions-vende-acciones-por-942-millones-de-dolares-93CH-3954742",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -96,7 +108,7 @@
     {
       "title": "El CFO de Limoneira vende 10.853 dólares en acciones de la empresa",
       "source": "Investing.com ES",
-      "published": "2026-12-06T09:21:16Z",
+      "published": "2026-12-06T09:31:25Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-limoneira-vende-10853-dolares-en-acciones-de-la-empresa-93CH-3954741",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -104,16 +116,21 @@
       "summary": ""
     },
     {
-      "title": "Meta elimina más de 1,5 millones de cuentas de adolescentes en Australia",
-      "source": "Investing.com ES",
-      "published": "2026-12-06T09:21:16Z",
-      "link": "https://es.investing.com/news/company-news/meta-elimina-mas-de-15-millones-de-cuentas-de-adolescentes-en-australia-3954739",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "MU, SNDK Valuations Sink As Analysts Bet On Memory Bust — Beth Kindig Explains Why Wall Street Could Be Wrong",
+      "source": "Yahoo Finance",
+      "published": "2026-12-06T09:17:16Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-valuations-sink-analysts-bet-memory-bust-beth-kindig-wall-street-wrong/cN5fdraR9sU?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
-        "META"
+        "SPY",
+        "DIA",
+        "XLK",
+        "INTC",
+        "PLTR",
+        "ETH-EUR"
       ],
-      "summary": ""
+      "summary": "Kindig believes investors could be underestimating the next phase of the artificial intelligence-driven memory boom."
     },
     {
       "title": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life",
@@ -128,23 +145,6 @@
         "PLTR"
       ],
       "summary": "The AI build-out needs more than one kind of chip. Here is where custom silicon fits in."
-    },
-    {
-      "title": "Peter Schiff Warns Bitcoin Could Be Headed For Zero As AI Threatens To Crack Its Encryption: ‘Beginning Of The End’",
-      "source": "Yahoo Finance",
-      "published": "2026-12-06T08:44:36Z",
-      "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/peter-schiff-warns-bitcoin-headed-for-zero-ai-threatens-encryption/cN5fPvwR9sx?.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "GLD",
-        "PLTR",
-        "PANW",
-        "LLY",
-        "BTC-EUR"
-      ],
-      "summary": "Schiff said the latest developments in AI cybersecurity research could accelerate Bitcoin's decline, while potentially restoring gold's appeal as the ultimate safe-haven asset."
     },
     {
       "title": "Altria Raised Its Dividend 57 Straight Years. Here's How Many Shares You Need for $1,000 in Yearly Passive Income.",
