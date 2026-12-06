@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 0,
   "eur_usd_rate": 1.0813,
-  "last_updated": "2026-12-06T18:01:14Z",
+  "last_updated": "2026-12-06T18:11:12Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (-0.08).",
   "positions": [
@@ -352,8 +352,8 @@
       "change_1d_pct": 0.66,
       "rsi_14": 64.67,
       "momentum_5d": -0.72,
-      "sentiment": -0.019,
-      "score": 0.26,
+      "sentiment": -0.076,
+      "score": 0.248,
       "above_sma20": true
     },
     {
@@ -453,18 +453,6 @@
       "above_sma20": true
     },
     {
-      "ticker": "VNQ",
-      "name": "Vanguard Real Estate ETF",
-      "category": "ETF Sectorial",
-      "price_eur": 89.31,
-      "change_1d_pct": 0.89,
-      "rsi_14": 58.3,
-      "momentum_5d": 0.34,
-      "sentiment": -0.206,
-      "score": 0.195,
-      "above_sma20": true
-    },
-    {
       "ticker": "PLTR",
       "name": "Palantir Technologies",
       "category": "Tech EEUU",
@@ -472,8 +460,8 @@
       "change_1d_pct": -3.97,
       "rsi_14": 51.38,
       "momentum_5d": 1.38,
-      "sentiment": -0.153,
-      "score": 0.17,
+      "sentiment": -0.163,
+      "score": 0.168,
       "above_sma20": true
     },
     {
@@ -498,6 +486,18 @@
       "momentum_5d": 6.02,
       "sentiment": -0.076,
       "score": 0.165,
+      "above_sma20": true
+    },
+    {
+      "ticker": "VNQ",
+      "name": "Vanguard Real Estate ETF",
+      "category": "ETF Sectorial",
+      "price_eur": 89.31,
+      "change_1d_pct": 0.89,
+      "rsi_14": 58.3,
+      "momentum_5d": 0.34,
+      "sentiment": -0.394,
+      "score": 0.158,
       "above_sma20": true
     },
     {
@@ -901,9 +901,9 @@
       "name": "XRP (EUR)",
       "category": "Cripto",
       "price_eur": 0.72,
-      "change_1d_pct": 5.27,
-      "rsi_14": 28.19,
-      "momentum_5d": -17.87,
+      "change_1d_pct": 5.39,
+      "rsi_14": 28.35,
+      "momentum_5d": -17.78,
       "sentiment": 0.356,
       "score": -0.266,
       "above_sma20": false
@@ -952,8 +952,8 @@
       "change_1d_pct": -4.91,
       "rsi_14": 41.75,
       "momentum_5d": -0.79,
-      "sentiment": -0.153,
-      "score": -0.294,
+      "sentiment": -0.163,
+      "score": -0.296,
       "above_sma20": false
     },
     {
@@ -1044,10 +1044,10 @@
       "ticker": "ETH-EUR",
       "name": "Ethereum (EUR)",
       "category": "Cripto",
-      "price_eur": 1334.34,
-      "change_1d_pct": 8.81,
-      "rsi_14": 30.58,
-      "momentum_5d": -12.81,
+      "price_eur": 1337.9,
+      "change_1d_pct": 9.1,
+      "rsi_14": 30.95,
+      "momentum_5d": -12.58,
       "sentiment": -0.019,
       "score": -0.341,
       "above_sma20": false
@@ -1092,10 +1092,10 @@
       "ticker": "BTC-EUR",
       "name": "Bitcoin (EUR)",
       "category": "Cripto",
-      "price_eur": 43036.2,
-      "change_1d_pct": 8.32,
-      "rsi_14": 24.55,
-      "momentum_5d": -21.63,
+      "price_eur": 42995.2,
+      "change_1d_pct": 8.22,
+      "rsi_14": 24.42,
+      "momentum_5d": -21.7,
       "sentiment": -0.076,
       "score": -0.353,
       "above_sma20": false
@@ -1106,7 +1106,7 @@
       "category": "Cripto",
       "price_eur": 7.0,
       "change_1d_pct": 4.4,
-      "rsi_14": 31.56,
+      "rsi_14": 31.55,
       "momentum_5d": -14.6,
       "sentiment": -0.076,
       "score": -0.353,
@@ -1236,10 +1236,10 @@
       "ticker": "SOL-EUR",
       "name": "Solana (EUR)",
       "category": "Cripto",
-      "price_eur": 57.37,
-      "change_1d_pct": 9.86,
-      "rsi_14": 34.75,
-      "momentum_5d": -13.98,
+      "price_eur": 57.26,
+      "change_1d_pct": 9.65,
+      "rsi_14": 34.52,
+      "momentum_5d": -14.14,
       "sentiment": -0.019,
       "score": -0.441,
       "above_sma20": false
@@ -1297,9 +1297,9 @@
       "name": "Cardano (EUR)",
       "category": "Cripto",
       "price_eur": 0.12,
-      "change_1d_pct": 6.0,
-      "rsi_14": 33.66,
-      "momentum_5d": -12.56,
+      "change_1d_pct": 6.23,
+      "rsi_14": 33.95,
+      "momentum_5d": -12.37,
       "sentiment": -0.206,
       "score": -0.479,
       "above_sma20": false
