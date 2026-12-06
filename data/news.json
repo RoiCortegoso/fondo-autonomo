@@ -1,13 +1,51 @@
 {
-  "last_updated": "2026-12-06T05:51:13Z",
+  "last_updated": "2026-12-06T06:01:20Z",
   "overall_sentiment": -0.06,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Director de Palo Alto Networks vende acciones por más de 38 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-06T06:01:20Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-palo-alto-networks-vende-acciones-por-mas-de-38-millones-de-dolares-93CH-3954732",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "PANW"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El vicepresidente ejecutivo de Royalty Pharma vende acciones por 1,76 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-06T06:01:20Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-vicepresidente-ejecutivo-de-royalty-pharma-vende-acciones-por-176-millones-de-dolares-93CH-3954731",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV",
+        "JNJ",
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Bitcoin ronda los 44.000 dólares en medio de mejoras de seguridad y pérdidas crecientes",
+      "source": "Investing.com ES",
+      "published": "2026-12-06T06:01:20Z",
+      "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-ronda-los-44000-dolares-en-medio-de-mejoras-de-seguridad-y-perdidas-crecientes-3954729",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "BTC-EUR"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Putin no considerará un acuerdo de paz en Ucrania antes de primavera",
       "source": "Investing.com ES",
-      "published": "2026-12-06T05:51:13Z",
+      "published": "2026-12-06T06:01:20Z",
       "link": "https://es.investing.com/news/economy-news/putin-no-considerara-un-acuerdo-de-paz-en-ucrania-antes-de-primavera-3954727",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +55,7 @@
     {
       "title": "Director ejecutivo de Estée Lauder vende 702.960 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-06T05:51:13Z",
+      "published": "2026-12-06T06:01:20Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-estee-lauder-vende-702960-dolares-en-acciones-93CH-3954726",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +65,7 @@
     {
       "title": "Director de Amneal Pharmaceuticals vende acciones por 2,08 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-06T05:51:13Z",
+      "published": "2026-12-06T06:01:20Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-amneal-pharmaceuticals-vende-acciones-por-208-millones-de-dolares-93CH-3954725",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -41,7 +79,7 @@
     {
       "title": "Hegseth insta a Japón a aumentar el gasto en defensa",
       "source": "Investing.com ES",
-      "published": "2026-12-06T05:51:13Z",
+      "published": "2026-12-06T06:01:20Z",
       "link": "https://es.investing.com/news/economy-news/hegseth-insta-a-japon-a-aumentar-el-gasto-en-defensa-3954723",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -54,7 +92,7 @@
     {
       "title": "El bloqueo de EE.UU. podría eliminar los ingresos petroleros de Irán a finales de año",
       "source": "Investing.com ES",
-      "published": "2026-12-06T05:51:13Z",
+      "published": "2026-12-06T06:01:20Z",
       "link": "https://es.investing.com/news/economy-news/el-bloqueo-de-eeuu-podria-eliminar-los-ingresos-petroleros-de-iran-a-finales-de-ano-3954721",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -64,7 +102,7 @@
     {
       "title": "¿La caída tecnológica crea oportunidades de compra? UBS señala riesgos clave",
       "source": "Investing.com ES",
-      "published": "2026-12-06T05:51:13Z",
+      "published": "2026-12-06T06:01:20Z",
       "link": "https://es.investing.com/news/stock-market-news/la-caida-tecnologica-crea-oportunidades-de-compra-ubs-senala-riesgos-3954719",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -74,40 +112,8 @@
     {
       "title": "El director ejecutivo de Ciena, Gary Smith, vende 859.935 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-06T05:51:13Z",
+      "published": "2026-12-06T06:01:20Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-ciena-gary-smith-vende-859935-dolares-en-acciones-93CH-3954718",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Los principales gestores de fondos de China diversifican más allá de la IA tras la caída tecnológica",
-      "source": "Investing.com ES",
-      "published": "2026-12-06T05:51:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/los-principales-gestores-de-fondos-de-china-diversifican-mas-alla-de-la-ia-tras-la-caida-tecnologica-3954713",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Pentágono necesita 45.000 millones para reponer municiones mientras Hegseth impulsa presupuesto de 1,5 billones",
-      "source": "Investing.com ES",
-      "published": "2026-12-06T05:51:13Z",
-      "link": "https://es.investing.com/news/economy-news/pentagono-necesita-45000-millones-para-reponer-municiones-mientras-hegseth-impulsa-presupuesto-de-15-billones-3954711",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ETH-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "El CFO de Exodus Movement vende 19.345 dólares en acciones ordinarias",
-      "source": "Investing.com ES",
-      "published": "2026-12-06T05:51:13Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-exodus-movement-vende-19345-dolares-en-acciones-ordinarias-93CH-3954710",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
