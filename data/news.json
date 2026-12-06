@@ -1,13 +1,35 @@
 {
-  "last_updated": "2026-12-06T10:21:14Z",
-  "overall_sentiment": 0.014,
+  "last_updated": "2026-12-06T10:31:24Z",
+  "overall_sentiment": 0.029,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Drones ucranianos atacan fábrica rusa mientras se intensifican los ataques",
+      "source": "Investing.com ES",
+      "published": "2026-12-06T10:31:24Z",
+      "link": "https://es.investing.com/news/economy-news/drones-ucranianos-atacan-fabrica-rusa-mientras-se-intensifican-los-ataques-3954758",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Stephen Case compra 56.000 dólares en acciones de Maui Land & Pineapple",
+      "source": "Investing.com ES",
+      "published": "2026-12-06T10:31:24Z",
+      "link": "https://es.investing.com/news/insider-trading-news/stephen-case-compra-56000-dolares-en-acciones-de-maui-land--pineapple-93CH-3954757",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "AAPL"
+      ],
+      "summary": ""
+    },
+    {
       "title": "China detecta problemas de cumplimiento en datos de IA en más del 60% de empresas",
       "source": "Investing.com ES",
-      "published": "2026-12-06T10:21:14Z",
+      "published": "2026-12-06T10:31:24Z",
       "link": "https://es.investing.com/news/economy-news/china-detecta-problemas-de-cumplimiento-en-datos-de-ia-en-mas-del-60-de-empresas-3954755",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +39,7 @@
     {
       "title": "El Banco de Japón informa al Gobierno de sus planes de subir los tipos al 1,5%",
       "source": "Investing.com ES",
-      "published": "2026-12-06T10:21:14Z",
+      "published": "2026-12-06T10:31:24Z",
       "link": "https://es.investing.com/news/stock-market-news/el-banco-de-japon-informa-al-gobierno-de-sus-planes-de-subir-los-tipos-al-15-3954753",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -29,7 +51,7 @@
     {
       "title": "Corea del Norte celebra el fortalecimiento de lazos con China tras la visita de Kim a Pekín",
       "source": "Investing.com ES",
-      "published": "2026-12-06T10:21:14Z",
+      "published": "2026-12-06T10:31:24Z",
       "link": "https://es.investing.com/news/economy-news/corea-del-norte-celebra-el-fortalecimiento-de-lazos-con-china-tras-la-visita-de-kim-a-pekin-3954750",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,7 +61,7 @@
     {
       "title": "Director de Ceribell Josef Parvizi vende 736.981 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-06T10:21:14Z",
+      "published": "2026-12-06T10:31:24Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-ceribell-josef-parvizi-vende-736981-dolares-en-acciones-93CH-3954749",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -49,7 +71,7 @@
     {
       "title": "Ejecutivo de Talen Energy vende acciones por 5,6 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-06T10:21:14Z",
+      "published": "2026-12-06T10:31:24Z",
       "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-talen-energy-vende-acciones-por-56-millones-de-dolares-93CH-3954748",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -59,7 +81,7 @@
     {
       "title": "El director ejecutivo de Iron Mountain vende acciones por 4,08 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-06T10:21:14Z",
+      "published": "2026-12-06T10:31:24Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-iron-mountain-vende-acciones-por-408-millones-de-dolares-93CH-3954746",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -72,7 +94,7 @@
     {
       "title": "Ejecutivo de Talen Energy vende acciones por 5,66 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-06T10:21:14Z",
+      "published": "2026-12-06T10:31:24Z",
       "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-talen-energy-vende-acciones-por-566-millones-de-dolares-93CH-3954744",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -82,7 +104,7 @@
     {
       "title": "El director ejecutivo de Extreme Networks vende 546.753 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-06T10:21:14Z",
+      "published": "2026-12-06T10:31:24Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-extreme-networks-vende-546753-dolares-en-acciones-93CH-3954743",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -90,30 +112,18 @@
       "summary": ""
     },
     {
-      "title": "¿Por qué Bitcoin podría tener más dificultades que Ethereum con las mejoras de seguridad cuántica?",
-      "source": "Investing.com ES",
-      "published": "2026-12-06T10:21:14Z",
-      "link": "https://es.investing.com/news/cryptocurrency-news/por-que-bitcoin-podria-tener-mas-dificultades-que-ethereum-con-las-actualizaciones-de-seguridad-cuantica-3954745",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "1 Stock to Buy and Hold Forever Now That the AI Trade Is Cracking",
+      "source": "Yahoo Finance",
+      "published": "2026-12-06T10:04:02Z",
+      "link": "https://www.fool.com/investing/2026/12/06/1-stock-to-buy-and-hold-forever-now-that-the-ai-trade-is-cracking/?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "BTC-EUR",
-        "ETH-EUR"
+        "QQQ",
+        "XLK",
+        "PLTR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "El CFO de Motorola Solutions vende acciones por 9,42 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-06T10:21:14Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-motorola-solutions-vende-acciones-por-942-millones-de-dolares-93CH-3954742",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "GLD",
-        "SOL-EUR"
-      ],
-      "summary": ""
+      "summary": "AI stocks are cracking, but this Dividend King is as steady as ever."
     },
     {
       "title": "Why Anthropic Is a Must-Own Stock",
@@ -181,19 +191,6 @@
         "PLTR"
       ],
       "summary": "The AI build-out needs more than one kind of chip. Here is where custom silicon fits in."
-    },
-    {
-      "title": "Altria Raised Its Dividend 57 Straight Years. Here's How Many Shares You Need for $1,000 in Yearly Passive Income.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-06T08:35:02Z",
-      "link": "https://www.fool.com/investing/2026/12/06/altria-raised-its-dividend-57-straight-years-here-s-how-many-shares-you-need-for-usd1-000-in-yearly-passive-income/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Investors would need to spend around $18,000 if they're starting from scratch."
     },
     {
       "title": "Why Is Nobody Talking About the Hidden Risk in a SpaceX and Tesla Merger?",
