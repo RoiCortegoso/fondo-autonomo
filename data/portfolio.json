@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 0,
   "eur_usd_rate": 1.0824,
-  "last_updated": "2026-12-06T20:31:10Z",
+  "last_updated": "2026-12-06T20:41:09Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.01).",
   "positions": [
@@ -66,7 +66,7 @@
       "unrealized_pnl_pct": -1.29,
       "weight_pct": 24.84,
       "opened_at": "2026-12-04T17:38:46Z",
-      "last_signal_score": 0.483
+      "last_signal_score": 0.47
     },
     {
       "ticker": "V",
@@ -112,8 +112,8 @@
       "change_1d_pct": -4.58,
       "rsi_14": 54.63,
       "momentum_5d": 1.33,
-      "sentiment": 0.191,
-      "score": 0.483,
+      "sentiment": 0.129,
+      "score": 0.47,
       "above_sma20": true
     },
     {
@@ -688,8 +688,8 @@
       "change_1d_pct": -9.53,
       "rsi_14": 41.36,
       "momentum_5d": -0.61,
-      "sentiment": 0.014,
-      "score": -0.08,
+      "sentiment": 0.004,
+      "score": -0.082,
       "above_sma20": false
     },
     {
@@ -856,20 +856,8 @@
       "change_1d_pct": -9.27,
       "rsi_14": 44.59,
       "momentum_5d": -0.04,
-      "sentiment": 0.004,
-      "score": -0.238,
-      "above_sma20": false
-    },
-    {
-      "ticker": "TSM",
-      "name": "TSMC (Taiwan Semi)",
-      "category": "Asia / Global",
-      "price_eur": 325.28,
-      "change_1d_pct": -6.37,
-      "rsi_14": 42.79,
-      "momentum_5d": -0.36,
       "sentiment": 0.014,
-      "score": -0.247,
+      "score": -0.236,
       "above_sma20": false
     },
     {
@@ -881,6 +869,18 @@
       "rsi_14": 46.01,
       "momentum_5d": 1.45,
       "sentiment": 0.014,
+      "score": -0.249,
+      "above_sma20": false
+    },
+    {
+      "ticker": "TSM",
+      "name": "TSMC (Taiwan Semi)",
+      "category": "Asia / Global",
+      "price_eur": 325.28,
+      "change_1d_pct": -6.37,
+      "rsi_14": 42.79,
+      "momentum_5d": -0.36,
+      "sentiment": 0.004,
       "score": -0.249,
       "above_sma20": false
     },
@@ -921,6 +921,18 @@
       "above_sma20": false
     },
     {
+      "ticker": "DIA",
+      "name": "SPDR Dow Jones Industrial",
+      "category": "ETF Global",
+      "price_eur": 468.13,
+      "change_1d_pct": -0.98,
+      "rsi_14": 47.16,
+      "momentum_5d": -0.18,
+      "sentiment": 0.191,
+      "score": -0.268,
+      "above_sma20": false
+    },
+    {
       "ticker": "BBVA.MC",
       "name": "BBVA",
       "category": "IBEX 35",
@@ -945,15 +957,15 @@
       "above_sma20": false
     },
     {
-      "ticker": "DIA",
-      "name": "SPDR Dow Jones Industrial",
-      "category": "ETF Global",
-      "price_eur": 468.13,
-      "change_1d_pct": -0.98,
-      "rsi_14": 47.16,
-      "momentum_5d": -0.18,
-      "sentiment": 0.129,
-      "score": -0.28,
+      "ticker": "JPM",
+      "name": "JPMorgan Chase",
+      "category": "EEUU Blue Chip",
+      "price_eur": 292.87,
+      "change_1d_pct": -1.22,
+      "rsi_14": 38.98,
+      "momentum_5d": -1.85,
+      "sentiment": 0.014,
+      "score": -0.296,
       "above_sma20": false
     },
     {
@@ -964,20 +976,8 @@
       "change_1d_pct": -7.89,
       "rsi_14": 41.32,
       "momentum_5d": -1.8,
-      "sentiment": 0.014,
-      "score": -0.295,
-      "above_sma20": false
-    },
-    {
-      "ticker": "JPM",
-      "name": "JPMorgan Chase",
-      "category": "EEUU Blue Chip",
-      "price_eur": 292.87,
-      "change_1d_pct": -1.22,
-      "rsi_14": 38.98,
-      "momentum_5d": -1.85,
-      "sentiment": 0.014,
-      "score": -0.296,
+      "sentiment": 0.004,
+      "score": -0.297,
       "above_sma20": false
     },
     {
@@ -1068,10 +1068,10 @@
       "ticker": "BTC-EUR",
       "name": "Bitcoin (EUR)",
       "category": "Cripto",
-      "price_eur": 43220.0,
-      "change_1d_pct": 8.79,
-      "rsi_14": 25.1,
-      "momentum_5d": -21.29,
+      "price_eur": 43304.0,
+      "change_1d_pct": 9.0,
+      "rsi_14": 25.36,
+      "momentum_5d": -21.14,
       "sentiment": 0.014,
       "score": -0.335,
       "above_sma20": false
@@ -1081,9 +1081,9 @@
       "name": "XRP (EUR)",
       "category": "Cripto",
       "price_eur": 0.72,
-      "change_1d_pct": 5.87,
-      "rsi_14": 28.99,
-      "momentum_5d": -17.41,
+      "change_1d_pct": 6.03,
+      "rsi_14": 29.21,
+      "momentum_5d": -17.28,
       "sentiment": 0.014,
       "score": -0.335,
       "above_sma20": false
@@ -1176,10 +1176,10 @@
       "ticker": "ETH-EUR",
       "name": "Ethereum (EUR)",
       "category": "Cripto",
-      "price_eur": 1347.61,
-      "change_1d_pct": 9.89,
-      "rsi_14": 31.94,
-      "momentum_5d": -11.94,
+      "price_eur": 1344.1,
+      "change_1d_pct": 9.6,
+      "rsi_14": 31.58,
+      "momentum_5d": -12.17,
       "sentiment": -0.371,
       "score": -0.412,
       "above_sma20": false
@@ -1197,13 +1197,13 @@
       "above_sma20": false
     },
     {
-      "ticker": "QCOM",
-      "name": "Qualcomm Inc.",
+      "ticker": "ADBE",
+      "name": "Adobe Inc.",
       "category": "Tech EEUU",
-      "price_eur": 148.19,
-      "change_1d_pct": -5.11,
-      "rsi_14": 44.55,
-      "momentum_5d": -10.03,
+      "price_eur": 201.02,
+      "change_1d_pct": -0.11,
+      "rsi_14": 35.53,
+      "momentum_5d": -7.33,
       "sentiment": 0.014,
       "score": -0.435,
       "above_sma20": false
@@ -1245,13 +1245,13 @@
       "above_sma20": false
     },
     {
-      "ticker": "ADBE",
-      "name": "Adobe Inc.",
+      "ticker": "QCOM",
+      "name": "Qualcomm Inc.",
       "category": "Tech EEUU",
-      "price_eur": 201.02,
-      "change_1d_pct": -0.11,
-      "rsi_14": 35.53,
-      "momentum_5d": -7.33,
+      "price_eur": 148.19,
+      "change_1d_pct": -5.11,
+      "rsi_14": 44.55,
+      "momentum_5d": -10.03,
       "sentiment": 0.004,
       "score": -0.437,
       "above_sma20": false
@@ -1264,8 +1264,8 @@
       "change_1d_pct": -11.25,
       "rsi_14": 32.86,
       "momentum_5d": -11.06,
-      "sentiment": -0.121,
-      "score": -0.462,
+      "sentiment": -0.09,
+      "score": -0.456,
       "above_sma20": false
     },
     {
@@ -1273,9 +1273,9 @@
       "name": "Cardano (EUR)",
       "category": "Cripto",
       "price_eur": 0.12,
-      "change_1d_pct": 6.05,
-      "rsi_14": 33.73,
-      "momentum_5d": -12.51,
+      "change_1d_pct": 5.91,
+      "rsi_14": 33.55,
+      "momentum_5d": -12.63,
       "sentiment": -0.121,
       "score": -0.462,
       "above_sma20": false
@@ -1284,10 +1284,10 @@
       "ticker": "SOL-EUR",
       "name": "Solana (EUR)",
       "category": "Cripto",
-      "price_eur": 57.47,
-      "change_1d_pct": 10.05,
-      "rsi_14": 34.96,
-      "momentum_5d": -13.83,
+      "price_eur": 57.61,
+      "change_1d_pct": 10.32,
+      "rsi_14": 35.24,
+      "momentum_5d": -13.62,
       "sentiment": -0.184,
       "score": -0.474,
       "above_sma20": false
@@ -1296,10 +1296,10 @@
       "ticker": "LINK-EUR",
       "name": "Chainlink (EUR)",
       "category": "Cripto",
-      "price_eur": 7.03,
-      "change_1d_pct": 4.78,
-      "rsi_14": 32.03,
-      "momentum_5d": -14.29,
+      "price_eur": 7.04,
+      "change_1d_pct": 4.96,
+      "rsi_14": 32.25,
+      "momentum_5d": -14.14,
       "sentiment": -0.371,
       "score": -0.512,
       "above_sma20": false
