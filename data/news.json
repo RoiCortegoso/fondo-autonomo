@@ -1,110 +1,115 @@
 {
-  "last_updated": "2026-12-07T08:11:11Z",
+  "last_updated": "2026-12-07T08:21:13Z",
   "overall_sentiment": -0.052,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Bytes Tecnología nombra a Andrew Kelly nuevo director financiero",
+      "title": "Sunoco inicia cobertura con compra en UBS por crecimiento en adquisiciones, objetivo de 89 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-07T08:11:11Z",
-      "link": "https://es.investing.com/news/stock-market-news/bytes-tecnologia-nombra-a-andrew-kelly-nuevo-director-financiero-93CH-3954974",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-07T08:21:13Z",
+      "link": "https://es.investing.com/news/analyst-ratings/sunoco-inicia-cobertura-con-compra-en-ubs-por-crecimiento-en-adquisiciones-objetivo-de-89-dolares-93CH-3955023",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las bolsas europeas caen por Nvidia y semana clave de bancos centrales",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T08:21:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-bolsas-europeas-caen-por-nvidia-y-semana-clave-de-bancos-centrales-3955021",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
-        "LLY"
+        "NVDA"
       ],
       "summary": ""
     },
     {
-      "title": "CVS Group nombra a Paul Kenward como nuevo director ejecutivo",
+      "title": "Bernstein SocGen rebaja Micron por perspectivas más débiles en DRAM",
       "source": "Investing.com ES",
-      "published": "2026-12-07T08:11:11Z",
-      "link": "https://es.investing.com/news/stock-market-news/cvs-group-nombra-a-paul-kenward-como-nuevo-director-ejecutivo-93CH-3954971",
+      "published": "2026-12-07T08:21:13Z",
+      "link": "https://es.investing.com/news/analyst-ratings/bernstein-socgen-rebaja-micron-por-perspectivas-mas-debiles-en-dram-93CH-3955013",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Las acciones de Vontobel caen tras informe sobre investigación de Finma",
+      "title": "Truist Securities rebaja la calificación de Motorola Solutions por valoración",
       "source": "Investing.com ES",
-      "published": "2026-12-07T08:11:11Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-vontobel-caen-tras-informe-sobre-investigacion-de-finma-3954973",
+      "published": "2026-12-07T08:21:13Z",
+      "link": "https://es.investing.com/news/analyst-ratings/truist-securities-rebaja-la-calificacion-de-motorola-solutions-por-valoracion-93CH-3954994",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GLD",
+        "SOL-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Acción de HEICO iniciada con Mejor Rendimiento por BMO Capital y precio objetivo de 420 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T08:21:13Z",
+      "link": "https://es.investing.com/news/analyst-ratings/accion-de-heico-iniciada-con-mejor-rendimiento-por-bmo-capital-y-precio-objetivo-de-420-dolares-93CH-3954992",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Novo Nordisk lanzará la píldora Wegovy en Dinamarca el 21 de diciembre",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T08:21:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/novo-nordisk-lanzara-la-pildora-wegovy-en-dinamarca-el-21-de-diciembre-93CH-3954987",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVO"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Los pedidos de fábricas alemanas caen un 3,1% en octubre, lastrados por el sector del automóvil",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T08:21:13Z",
+      "link": "https://es.investing.com/news/economic-indicators/los-pedidos-de-fabricas-alemanas-caen-un-31-en-octubre-lastrados-por-el-sector-del-automovil-93CH-3954985",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Las acciones de Modexus suben un 53% tras un acuerdo con Samsung de 15.000 millones",
+      "title": "TKMS prevé un margen de beneficio superior al 7% con un año de antelación",
       "source": "Investing.com ES",
-      "published": "2026-12-07T08:11:11Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-modexus-suben-un-53-tras-un-acuerdo-con-samsung-de-15000-millones-3954969",
+      "published": "2026-12-07T08:21:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/tkms-preve-un-margen-de-beneficio-superior-al-7-con-un-ano-de-antelacion-3954991",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "El vicepresidente de L.B. Foster, Gregory Lippard, vende acciones por 569.451 dólares",
+      "title": "Shell fija el dividendo del tercer trimestre en 0,3906 dólares por acción",
       "source": "Investing.com ES",
-      "published": "2026-12-07T08:11:11Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-vicepresidente-de-lb-foster-gregory-lippard-vende-acciones-por-569451-dolares-93CH-3954968",
+      "published": "2026-12-07T08:21:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/shell-fija-el-dividendo-del-tercer-trimestre-en-03906-dolares-por-accion-93CH-3954980",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "BofA prevé una demanda global de memoria fuerte hasta 2030",
+      "title": "Los precios de la vivienda en el Reino Unido suben un 0,2% en noviembre",
       "source": "Investing.com ES",
-      "published": "2026-12-07T08:11:11Z",
-      "link": "https://es.investing.com/news/stock-market-news/bofa-preve-una-demanda-global-de-memoria-fuerte-hasta-2030-3954966",
+      "published": "2026-12-07T08:21:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/los-precios-de-la-vivienda-en-el-reino-unido-suben-un-02-en-noviembre-93CH-3954978",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "BAC"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Modexus se disparan ante posible compra por Samsung",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T08:11:11Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-modexus-se-disparan-ante-posible-compra-por-samsung-3954964",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El Politburó de China promete políticas fiscales y monetarias más activas para 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T08:11:11Z",
-      "link": "https://es.investing.com/news/stock-market-news/el-politburo-de-china-promete-politicas-fiscales-y-monetarias-mas-activas-para-2027-3954956",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Ensayo de fase 3 de BioVersys recibe luz verde del comité de seguridad",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T08:11:11Z",
-      "link": "https://es.investing.com/news/stock-market-news/ensayo-de-fase-3-de-bioversys-recibe-luz-verde-del-comite-de-seguridad-93CH-3954954",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "EvoNext lanza el bookbuilding para la fusión inversa con Ascend a CHF 2",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T08:11:11Z",
-      "link": "https://es.investing.com/news/stock-market-news/evonext-lanza-el-bookbuilding-para-la-fusion-inversa-con-ascend-a-chf-2-93CH-3954951",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
