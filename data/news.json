@@ -1,13 +1,88 @@
 {
-  "last_updated": "2026-12-07T17:41:25Z",
-  "overall_sentiment": -0.143,
+  "last_updated": "2026-12-07T17:51:14Z",
+  "overall_sentiment": -0.086,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "DayOne planea un campus de centros de datos de 5.000 millones de euros en Portugal",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T17:51:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/dayone-planea-un-campus-de-centros-de-datos-de-5000-millones-de-euros-en-portugal-93CH-3956070",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Digital Realty Trust en el Wells Fargo TMT Summit: crecimiento camino de sus objetivos",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T17:51:14Z",
+      "link": "https://es.investing.com/news/transcripts/digital-realty-trust-en-el-wells-fargo-tmt-summit-crecimiento-camino-de-sus-objetivos-93CH-3956069",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Directivo de Nexstar Dan Lanzano vende 59.422 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T17:51:14Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-nexstar-dan-lanzano-vende-59422-dolares-en-acciones-93CH-3956067",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Applied Digital planea una oferta de notas por 1.490 millones de dólares para un centro de datos en Luisiana",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T17:51:14Z",
+      "link": "https://es.investing.com/news/company-news/applied-digital-planea-una-oferta-de-notas-por-1490-millones-de-dolares-para-un-centro-de-datos-en-luisiana-93CH-3956065",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Nvidia contrata a Russell Reynolds para buscar su primer director de cumplimiento",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T17:51:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/nvidia-contrata-a-russell-reynolds-para-buscar-su-primer-director-de-cumplimiento-3956068",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA",
+        "AMZN"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "BWS Financial inicia cobertura de Barnes & Noble Education con recomendación de compra y objetivo de 24 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T17:51:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/bws-financial-inicia-cobertura-de-barnes--noble-education-con-recomendacion-de-compra-y-objetivo-de-24-dolares-93CH-3956063",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "CAT"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Restaurante halal en Madrid: la cocina persa que descubren los visitantes junto a Plaza de España",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T17:51:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/restaurante-halal-en-madrid-la-cocina-persa-que-descubren-los-visitantes-junto-a-plaza-de-espana-3956060",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Estee Lauder firma un acuerdo de uso compartido de aeronave con el presidente de su consejo, William Lauder",
       "source": "Investing.com ES",
-      "published": "2026-12-07T17:41:25Z",
+      "published": "2026-12-07T17:51:14Z",
       "link": "https://es.investing.com/news/sec-filings/estee-lauder-firma-un-acuerdo-de-uso-compartido-de-aeronave-con-el-presidente-de-su-consejo-william-lauder-93CH-3956059",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +92,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Trivago?",
       "source": "Investing.com ES",
-      "published": "2026-12-07T17:41:25Z",
+      "published": "2026-12-07T17:51:14Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-trivago-93CH-3956057",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -27,7 +102,7 @@
     {
       "title": "Supermicro en conferencia de Raymond James: la demanda de IA aún está en sus inicios",
       "source": "Investing.com ES",
-      "published": "2026-12-07T17:41:25Z",
+      "published": "2026-12-07T17:51:14Z",
       "link": "https://es.investing.com/news/transcripts/supermicro-en-conferencia-de-raymond-james-la-demanda-de-ia-aun-esta-en-sus-inicios-93CH-3956051",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -35,81 +110,29 @@
       "summary": ""
     },
     {
-      "title": "Vail Resorts amplía su acuerdo con Telluride Ski Resort para el Epic Pass",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T17:41:25Z",
-      "link": "https://es.investing.com/news/company-news/vail-resorts-amplia-su-acuerdo-con-telluride-ski-resort-para-el-epic-pass-93CH-3956046",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "PW&W nombra dos nuevos directores de junta efectivos en enero de 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T17:41:25Z",
-      "link": "https://es.investing.com/news/company-news/pww-nombra-dos-nuevos-directores-de-junta-efectivos-en-enero-de-2027-93CH-3956045",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Earnest nombra a Brent Dann director de Contabilidad",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T17:41:25Z",
-      "link": "https://es.investing.com/news/company-news/earnest-nombra-a-brent-dann-director-de-contabilidad-93CH-3956043",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "USO"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Trivago suben tras la integración con el agente de IA Muse de Meta",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T17:41:25Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-trivago-suben-tras-la-integracion-con-el-agente-de-ia-muse-de-meta-3956049",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "META"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "El consejo de supervisión de Audi aprueba por unanimidad la planta de Georgia",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T17:41:25Z",
-      "link": "https://es.investing.com/news/stock-market-news/el-consejo-de-supervision-de-audi-aprueba-por-unanimidad-la-planta-de-georgia-3956039",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción del Morgan Stanley Direct Lending Fund cae a mínimos de 52 semanas en 12,71 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T17:41:25Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-del-morgan-stanley-direct-lending-fund-cae-a-minimos-de-52-semanas-en-1271-dolares-93CH-3956038",
+      "title": "Here's what Elon Musk thinks of bitcoin's long-term future after sell-off",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T17:48:26Z",
+      "link": "https://finance.yahoo.com/video/heres-what-elon-musk-thinks-of-bitcoins-long-term-future-after-sell-off-174826408.html?.tsrc=rss",
       "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "XLK",
+        "TSLA",
+        "PLTR",
+        "BTC-EUR"
+      ],
+      "summary": "Scott Melker discusses how Elon Musk is framing bitcoin's (BTC-USD) recent crash and touting that the long-term future is good. \"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily do..."
     },
     {
-      "title": "La acción de SLM alcanza su mínimos de 52 semanas en 15,55 dólares",
-      "source": "Investing.com ES",
+      "title": "Update: Technology, Consumer Discretionary Push US Equity Indexes Lower in Midday Trading",
+      "source": "Yahoo Finance",
       "published": "2026-12-07T17:41:25Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-slm-alcanza-su-minimos-de-52-semanas-en-1555-dolares-93CH-3956037",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/technology-consumer-discretionary-push-us-174125409.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [],
-      "summary": ""
+      "summary": "(Updates with index/price moves and company news from the first paragraph.) US equity indexes fel"
     },
     {
       "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
@@ -248,64 +271,36 @@
       "summary": "The AI chip giant is racing a Wednesday deadline after confessing its \"Speak Up\" tip line failed — and blaming its own top brass for a rotten culture at the top."
     },
     {
-      "title": "Stocks Slide as Pressure on Nvidia Keeps Mounting",
+      "title": "Every Bitcoin bottom signal is flashing at once: Here’s the data",
       "source": "Yahoo Finance",
-      "published": "2026-12-07T17:07:30Z",
-      "link": "https://finance.yahoo.com/video/stocks-slide-pressure-nvidia-keeps-170730460.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "DIA",
-        "XLE",
-        "XLK",
-        "NVDA",
-        "INTC",
-        "PLTR",
-        "XOM",
-        "CVX",
-        "TTE.PA"
-      ],
-      "summary": "US stocks started the week on a downbeat note as fears of further turmoil around Nvidia Corp. heaped fresh pressure on the artificial intelligence trade. Paisley Nardini, Head: Investment Strategy at Tema ETFs, gives..."
-    },
-    {
-      "title": "Elon Musk’s Tesla and SpaceX End Merger Talks as the Two Companies Fail to Agree on Key Terms",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T17:06:03Z",
-      "link": "https://firstformoney.com/elon-musks-tesla-and-spacex-end-merger-talks-as-the-two-companies-fail-to-agree-on-key-terms/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "PLTR",
-        "BAC"
-      ],
-      "summary": "Elon Musk‘s Tesla and SpaceX have ended merger talks in what would have been one of the biggest business fusions of all time. Musk, who became the world’s first-ever trillionaire back in June 2026, had to step away fr..."
-    },
-    {
-      "title": "Tesla and SpaceX Called Off Merger Talks. The Two Stocks Make Up 22% of Cathie Wood’s ARKK",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T17:03:56Z",
-      "link": "https://247wallst.com/investing/etf/2026/12/07/tesla-and-spacex-called-off-merger-talks-the-two-stocks-make-up-22-of-cathie-woods-arkk/?.tsrc=rss",
+      "published": "2026-12-07T17:14:30Z",
+      "link": "https://finance.yahoo.com/video/every-bitcoin-bottom-signal-is-flashing-at-once-heres-the-data-172124021.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "TSLA",
-        "CAT"
+        "BTC-EUR",
+        "ETH-EUR",
+        "SOL-EUR",
+        "XRP-EUR",
+        "ADA-EUR",
+        "LINK-EUR"
       ],
-      "summary": "One Monday headline hit two Musk companies very differently, and your ETF may be carrying more of the damage than you think. Check how the same stock can sit in three of your accounts at once."
+      "summary": "Scott Melker unpacks the biggest question in crypto: Is Bitcoin (BTC-USD) bottoming? Elon Musk weighs in on Bitcoin's (BTC-USD) safety; the Ethereum (ETH-USD) Foundation advises users to withdraw from Tornado Cash (TO..."
     },
     {
-      "title": "Jim Cramer Says Nvidia Isn’t the Next Fannie Mae. The Financial Crisis of 2008 Offers Investors a Warning Anyway.",
+      "title": "Is IREN (IREN) Trading At A Discount To Its Sales?",
       "source": "Yahoo Finance",
-      "published": "2026-12-07T17:03:46Z",
-      "link": "https://247wallst.com/investing/2026/12/07/jim-cramer-says-nvidia-isnt-the-next-fannie-mae-the-financial-crisis-of-2008-offers-investors-a-warning-anyway/?.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
+      "published": "2026-12-07T17:13:22Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/iren-iren-trading-discount-sales-171322412.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [
-        "NVDA"
+        "XLK",
+        "PLTR",
+        "ETH-EUR"
       ],
-      "summary": "Nvidia's balance sheet looks nothing like Fannie Mae's before its collapse, and Jim Cramer says so loudly. But a growing web of promises to customers hides a risk that could turn someone else's problems into sharehold..."
+      "summary": "IREN has seen its share price swing sharply in recent years, and with AI data center ambitions in the spotlight, the key issue for you now is whether the current US$14.48 price is supported by its sales base. After a..."
     },
     {
       "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
