@@ -1,13 +1,58 @@
 {
-  "last_updated": "2026-12-07T20:01:19Z",
-  "overall_sentiment": -0.057,
+  "last_updated": "2026-12-07T20:11:25Z",
+  "overall_sentiment": -0.071,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "SiriusXM en el Wells Fargo TMT Summit: crecimiento, flujo de caja y cambios",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T20:11:25Z",
+      "link": "https://es.investing.com/news/transcripts/siriusxm-en-el-wells-fargo-tmt-summit-crecimiento-flujo-de-caja-y-cambios-93CH-3956181",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "MC.PA",
+        "RMS.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Los bonos de Whirlpool caen a mínimos históricos junto a sus acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T20:11:25Z",
+      "link": "https://es.investing.com/news/stock-market-news/los-bonos-de-whirlpool-caen-a-minimos-historicos-junto-a-sus-acciones-93CH-3956180",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "TLT"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Arista Networks en el Summit de Wells Fargo: IA y campus impulsan perspectivas",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T20:11:25Z",
+      "link": "https://es.investing.com/news/transcripts/arista-networks-en-el-summit-de-wells-fargo-ia-y-campus-impulsan-perspectivas-93CH-3956179",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "RingCentral en el Wells Fargo TMT Summit: la IA impulsa el negocio principal",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T20:11:25Z",
+      "link": "https://es.investing.com/news/transcripts/ringcentral-en-el-wells-fargo-tmt-summit-la-ia-impulsa-el-negocio-principal-93CH-3956177",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "BCE en la Conferencia Global de Medios y Comunicaciones de UBS: la IA impulsa el crecimiento",
       "source": "Investing.com ES",
-      "published": "2026-12-07T20:01:19Z",
+      "published": "2026-12-07T20:11:25Z",
       "link": "https://es.investing.com/news/transcripts/bce-en-la-conferencia-global-de-medios-y-comunicaciones-de-ubs-la-ia-impulsa-el-crecimiento-93CH-3956176",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -20,7 +65,7 @@
     {
       "title": "Versant en la conferencia de medios de UBS: apuestas de crecimiento y retornos de capital",
       "source": "Investing.com ES",
-      "published": "2026-12-07T20:01:19Z",
+      "published": "2026-12-07T20:11:25Z",
       "link": "https://es.investing.com/news/transcripts/versant-en-la-conferencia-de-medios-de-ubs-apuestas-de-crecimiento-y-retornos-de-capital-93CH-3956175",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -30,7 +75,7 @@
     {
       "title": "TPG negocia la compra de ParetoHealth por 6.500 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-07T20:01:19Z",
+      "published": "2026-12-07T20:11:25Z",
       "link": "https://es.investing.com/news/stock-market-news/tpg-negocia-la-compra-de-paretohealth-por-6500-millones-de-dolares-93CH-3956174",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -40,7 +85,7 @@
     {
       "title": "La acción de Buckle alcanza un mínimos de 52 semanas en 39,42 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-07T20:01:19Z",
+      "published": "2026-12-07T20:11:25Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-buckle-alcanza-un-minimos-de-52-semanas-en-3942-dolares-93CH-3956173",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -50,7 +95,7 @@
     {
       "title": "Sonos en la conferencia TMT y de consumo de Raymond James: crecimiento impulsado por el software",
       "source": "Investing.com ES",
-      "published": "2026-12-07T20:01:19Z",
+      "published": "2026-12-07T20:11:25Z",
       "link": "https://es.investing.com/news/transcripts/sonos-en-la-conferencia-tmt-y-de-consumo-de-raymond-james-crecimiento-impulsado-por-el-software-93CH-3956172",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -60,7 +105,7 @@
     {
       "title": "La acción de Piper Sandler toca mínimos de 52 semanas en 59,88 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-07T20:01:19Z",
+      "published": "2026-12-07T20:11:25Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-piper-sandler-toca-minimos-de-52-semanas-en-5988-dolares-93CH-3956170",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -68,48 +113,97 @@
       "summary": ""
     },
     {
-      "title": "Vance afirma que el director ejecutivo de Nvidia, Huang, no está bajo investigación",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T20:01:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/vance-afirma-que-el-director-ejecutivo-de-nvidia-huang-no-esta-bajo-investigacion-3956168",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Next Technology Holding recauda 63,25 millones de dólares en oferta directa registrada",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T20:01:19Z",
-      "link": "https://es.investing.com/news/company-news/next-technology-holding-recauda-6325-millones-de-dolares-en-oferta-directa-registrada-93CH-3956167",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Lionsgate en el Summit TMT de Wells Fargo: la biblioteca impulsa el valor",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T20:01:19Z",
-      "link": "https://es.investing.com/news/transcripts/lionsgate-en-el-summit-tmt-de-wells-fargo-la-biblioteca-impulsa-el-valor-93CH-3956166",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de MTX toca mínimos de 52 semanas en 57,71 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T20:01:19Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-mtx-toca-minimos-de-52-semanas-en-5771-dolares-93CH-3956165",
-      "sentiment_score": -0.5,
+      "title": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
+      "source": "MarketWatch",
+      "published": "2026-12-07T20:08:00Z",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
+      "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Analysts will be looking out for additional risk factors and financial disclosures on Wednesday, which is the extended deadline for Nvidia’s quarterly filing."
+    },
+    {
+      "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
+      "source": "MarketWatch",
+      "published": "2026-12-07T20:06:00Z",
+      "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SLV",
+        "TSLA"
+      ],
+      "summary": "“Tesla’s shareholders and board likely believe the stock is worth a significant premium to where it currently trades, and they were not willing to accept terms that undervalued it,” one analyst says."
+    },
+    {
+      "title": "Trump Media Reportedly Had to Cover a $25 Million Bitcoin Margin Call. The Stock Is Sinking 12% and Has Lost 74% This Year",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T20:03:28Z",
+      "link": "https://247wallst.com/investing/2026/12/07/trump-media-reportedly-had-to-cover-a-25-million-bitcoin-margin-call-the-stock-is-sinking-12-and-has-lost-74-this-year/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "DIA",
+        "TLT",
+        "BTC-EUR",
+        "ETH-EUR",
+        "SOL-EUR",
+        "XRP-EUR",
+        "ADA-EUR",
+        "LINK-EUR"
+      ],
+      "summary": "A reported margin call has put the crypto treasury strategy of Trump Media & Technology Group (NASDAQ:DJT) under scrutiny. Trump Media stock is at $3.46, down 12% in afternoon trading. Since the start of the year, DJT..."
+    },
+    {
+      "title": "‘Nearly Every Enabling Condition Has Since Weakened,’ Says Bloomberg Intelligence’s Mandeep Singh of AI Cloud Spending. IREN Is Down 8% and Has Lost 65% This Year",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T20:03:03Z",
+      "link": "https://247wallst.com/investing/2026/12/07/nearly-every-enabling-condition-has-since-weakened-says-bloomberg-intelligences-mandeep-singh-of-ai-cloud-spending-iren-is-down-8-and-has-lost-65-this-year/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "DIA",
+        "XLK",
+        "ORCL",
+        "INTC",
+        "PLTR"
+      ],
+      "summary": "A steep cut to a closely followed forecast for AI cloud spending is landing on the companies racing to build that capacity. IREN (NASDAQ:IREN) stock has fallen to $13.30 in afternoon trading, down 8%. The slide adds t..."
+    },
+    {
+      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+      "source": "MarketWatch",
+      "published": "2026-12-07T20:00:00Z",
+      "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "EEM",
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled."
+    },
+    {
+      "title": "Anthropic CEO Dario Amodei Warned Against an AI Pause Without China. The Stock Is Down 8% After a 27% Run Over the Past Week",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T19:55:38Z",
+      "link": "https://247wallst.com/investing/2026/12/07/anthropic-ceo-dario-amodei-warned-against-an-ai-pause-without-china-the-stock-is-down-8-after-a-27-run-over-the-past-week/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIA",
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "Anthropic's CEO says the U.S. shouldn't hit the brakes on AI alone, and the newly public stock is already wobbling. What does a global pause debate mean for a company that earns money every time customers use Claude?"
     },
     {
       "title": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
@@ -126,6 +220,19 @@
         "PLTR"
       ],
       "summary": "An analyst says Wall Street may be reacting to signs of early traction for Muse Charm, a $299 device that aims to bring AI into the real world."
+    },
+    {
+      "title": "RoboStrategy investment principal says Solana opens his robotics fund to global investors",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T19:46:36Z",
+      "link": "https://www.thestreet.com/crypto/innovation/robostrategy-investment-principal-says-solana-opens-his-robotics-fund-to-global-investors?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "SOL-EUR"
+      ],
+      "summary": "Jack Pearson, investment principal at RoboStrategy, says the best robotics companies are private and that his Nasdaq-listed fund, now tokenized on Solana, gives public investors a way in."
     },
     {
       "title": "Nvidia Shares Keep Plunging on Huang Scandals. The Company is Now Looking For Its First Chief Compliance Officer.",
@@ -172,6 +279,19 @@
       "summary": "Key TakeawaysElon Musk said SpaceX wants to rent outside GPUs for Grok inference, a day after SemiAnalysis reported that November rents for Nvidia’s newest chips eased 10%. One of AI’s biggest GPU landlords is short o..."
     },
     {
+      "title": "Waltz a 'Really Good Hire' As Press Secretary, Says Mulvaney",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T19:30:56Z",
+      "link": "https://finance.yahoo.com/video/waltz-really-good-hire-press-193056175.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA",
+        "LLY"
+      ],
+      "summary": "Mick Mulvaney, a former acting White House chief of staff and congressman, talked about the government funding deadline and the Nvidia controversy. Mulvaney also came out in favor of President Trump's decision tap UN..."
+    },
+    {
       "title": "Nvidia's Secret China Deal Promised to Keep Key Technology Out of America: CBS",
       "source": "Yahoo Finance",
       "published": "2026-12-07T19:30:09Z",
@@ -198,6 +318,20 @@
       "summary": "Wall Street just sounded the alarm on computer memory stocks."
     },
     {
+      "title": "Why Nvidia Stock Is Down 21% Since Trump Helped Bring Jensen Huang Back",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T19:28:27Z",
+      "link": "https://beincrypto.com/nvidia-stock-down-trump-huang-back/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIA",
+        "NVDA",
+        "BAC"
+      ],
+      "summary": "Nvidia stock has lost 21% since Trump helped return Jensen Huang as CEO. Here's what drove the slide until now."
+    },
+    {
       "title": "Ouster (OUST) Stock Just Fell With AI Stocks. Here’s What 1,000 Shares Would Be Worth at Five Wall Street Price Targets, and What Needs to Happen to Get There",
       "source": "Yahoo Finance",
       "published": "2026-12-07T19:28:17Z",
@@ -214,19 +348,6 @@
       "summary": "Ouster (OUST) stock fell about 5% on Monday to about $30 with no company news. Five Wall Street price targets run from $45 to $75, which would turn 1,000 shares into $45,000 to $75,000."
     },
     {
-      "title": "Bitcoin Just Had Its Worst Week Since 2022. History Says This Is What Happens Next.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T19:27:02Z",
-      "link": "https://www.fool.com/investing/2026/12/07/bitcoin-just-had-its-worst-week-since-2022-history-says-this-is-what-happens-next/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "BAC",
-        "BTC-EUR"
-      ],
-      "summary": "Bitcoin’s past crashes have all ended in recoveries, but the road back has rarely been quick or smooth."
-    },
-    {
       "title": "Two reasons CoreWeave and other neocloud stocks are falling on Monday",
       "source": "MarketWatch",
       "published": "2026-12-07T19:25:00Z",
@@ -241,46 +362,6 @@
       "summary": "CoreWeave is moving to raise money through a stock offering, and a new report casts a more skeptical light on neocloud revenue prospects."
     },
     {
-      "title": "Wall Street Analysts Are Very Bullish on 2027. Will They Be Right?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T19:24:38Z",
-      "link": "https://www.fool.com/investing/2026/12/07/wall-street-analysts-are-very-bullish-on-2027-will-they-be-right/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "DIA"
-      ],
-      "summary": "Analysts see the S&P 500 index rising about 16%, on average, next year."
-    },
-    {
-      "title": "Musk Promises a “Cybertruck V2” Made With Optimus. Pickups Are 15% of the U.S. Market",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T19:24:04Z",
-      "link": "https://www.tikr.com/blog/musk-promises-a-cybertruck-v2-made-with-optimus-pickups-are-15-of-the-u-s-market?ref=yahoofinance&tlnk=yf-261207-p36gcwm2&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysElon Musk said on X on Dec. 4 that a Cybertruck V2 built with AI and Tesla’s Optimus robots will come “one day,” but he gave no date."
-    },
-    {
-      "title": "This Tesla Spread Trade Pays Off If EV Stock Keeps Sliding After Collapsed SpaceX Merger Talks",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T19:23:45Z",
-      "link": "https://finance.yahoo.com/m/5c4375ce-511b-3aed-93a1-ebc0c3955c90/this-tesla-spread-trade-pays.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "DIA",
-        "TSLA"
-      ],
-      "summary": "Investors who want to bet on more Tesla downside while limiting risk can consider a bear put spread."
-    },
-    {
       "title": "Watch out: That letter warning you’re about to lose Medicare coverage may not be a scam",
       "source": "MarketWatch",
       "published": "2026-12-07T19:23:00Z",
@@ -289,31 +370,6 @@
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": "Some 300,000 cancellation threats just went out — nearly all to U.S. citizens and green-card holders"
-    },
-    {
-      "title": "Nvidia 10-Q Delay Likely Signals New Issues, UBS Says as Wedbush Finds Comfort in AG Remarks",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T19:22:31Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-delay-likely-192231485.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Nvidia's (NVDA) decision to delay its quarterly filing suggests potential new issues, UBS Securities"
-    },
-    {
-      "title": "Suze Orman's $62 Nvidia math reveals a costly December tax trap",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T19:20:54Z",
-      "link": "https://www.thestreet.com/investing/stocks/suze-orman-nvidia-stock-tax-trap?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA",
-        "BAC"
-      ],
-      "summary": "Cashing out of Nvidia now could backfire badly."
     },
     {
       "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
@@ -327,19 +383,6 @@
         "PLTR"
       ],
       "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”"
-    },
-    {
-      "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
-      "source": "MarketWatch",
-      "published": "2026-12-07T18:21:00Z",
-      "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SLV",
-        "TSLA"
-      ],
-      "summary": "“Tesla’s shareholders and board likely believe the stock is worth a significant premium to where it currently trades, and they were not willing to accept terms that undervalued it,” one analyst says."
     },
     {
       "title": "El lujo recurre a las recetas tradicionales para enderezar el rumbo",
@@ -389,32 +432,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "“Between my pension and Social Security, we have an income of about $7,600 a month.”"
-    },
-    {
-      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-      "source": "MarketWatch",
-      "published": "2026-12-07T16:15:00Z",
-      "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "LLY"
-      ],
-      "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”"
-    },
-    {
-      "title": "Will the U.S. government shut down this week? Here are the odds.",
-      "source": "MarketWatch",
-      "published": "2026-12-07T16:14:00Z",
-      "link": "https://www.marketwatch.com/story/will-the-u-s-government-shut-down-this-week-here-are-the-odds-6321c331?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "DIA"
-      ],
-      "summary": "Flight disruptions, economic data delays and more could result if funding lapses"
     },
     {
       "title": "De Cos promete “actuar de forma decisiva” para defender la estabilidad al frente del BCE",
