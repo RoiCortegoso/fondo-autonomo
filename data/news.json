@@ -1,116 +1,181 @@
 {
-  "last_updated": "2026-12-07T21:21:14Z",
+  "last_updated": "2026-12-07T21:31:11Z",
   "overall_sentiment": -0.129,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Las acciones de Dillards caen a su un mínimo anual en 502,81 dólares",
+      "title": "Los accionistas de Wheeler REIT aprueban directores y divisiones inversas",
       "source": "Investing.com ES",
-      "published": "2026-12-07T21:21:14Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-dillards-caen-a-su-un-minimo-anual-en-50281-dolares-93CH-3956205",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
+      "published": "2026-12-07T21:31:11Z",
+      "link": "https://es.investing.com/news/sec-filings/los-accionistas-de-wheeler-reit-aprueban-directores-y-divisiones-inversas-93CH-3956245",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "IonQ cierra un acuerdo cuántico en Utah con Notch Compute por más de 100 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T21:31:11Z",
+      "link": "https://es.investing.com/news/company-news/ionq-cierra-un-acuerdo-cuantico-en-utah-con-notch-compute-por-mas-de-100-millones-de-dolares-93CH-3956240",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Easterly Government Properties cae a mínimos de 52 semanas en 20,94 dólares",
+      "title": "EPRT declara dividendo trimestral de 0,33 dólares por acción para el Q4 de 2026",
       "source": "Investing.com ES",
-      "published": "2026-12-07T21:21:14Z",
-      "link": "https://es.investing.com/news/company-news/easterly-government-properties-cae-a-minimos-de-52-semanas-en-2094-dolares-93CH-3956203",
+      "published": "2026-12-07T21:31:11Z",
+      "link": "https://es.investing.com/news/company-news/eprt-declara-dividendo-trimestral-de-033-dolares-por-accion-para-el-q4-de-2026-93CH-3956239",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Benchmark Electronics declara dividendo del cuarto trimestre de 0,17 dólares por acción",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T21:31:11Z",
+      "link": "https://es.investing.com/news/company-news/benchmark-electronics-declara-dividendo-del-cuarto-trimestre-de-017-dolares-por-accion-93CH-3956238",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Acciones de Praxis Precision iniciadas con Mejor Rendimiento por William Blair",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T21:31:11Z",
+      "link": "https://es.investing.com/news/analyst-ratings/acciones-de-praxis-precision-iniciadas-con-mejor-rendimiento-por-william-blair-93CH-3956230",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Jefferies mejora la calificación de Hawaiian Electric por su valoración",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T21:31:11Z",
+      "link": "https://es.investing.com/news/analyst-ratings/jefferies-mejora-la-calificacion-de-hawaiian-electric-por-su-valoracion-93CH-3956229",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Global Industrial recibe calificación Neutral y precio objetivo de 45 dólares por parte de DA Davidson",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T21:31:11Z",
+      "link": "https://es.investing.com/news/analyst-ratings/global-industrial-recibe-calificacion-neutral-y-precio-objetivo-de-45-dolares-por-parte-de-da-davidson-93CH-3956228",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SIE.DE"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones ordinarias de Opera comienzan a cotizar en Nasdaq",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T21:31:11Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-ordinarias-de-opera-comienzan-a-cotizar-en-nasdaq-93CH-3956227",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Beta Bionics inscribe al primer paciente en estudio pivotal del iLet",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T21:31:11Z",
+      "link": "https://es.investing.com/news/company-news/beta-bionics-inscribe-al-primer-paciente-en-estudio-pivotal-del-ilet-93CH-3956226",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "AMZN"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "PacBio nombra nuevo director de negocio y vicepresidente de ventas globales",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T21:31:11Z",
+      "link": "https://es.investing.com/news/company-news/pacbio-nombra-nuevo-director-de-negocio-y-vicepresidente-de-ventas-globales-93CH-3956225",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
+      "source": "MarketWatch",
+      "published": "2026-12-07T21:30:00Z",
+      "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "Micron’s stock is falling Monday as the AI trade comes under pressure and investors assess some cautious analyst commentary."
+    },
+    {
+      "title": "Lilly’s newest weight-loss shot helped patients lose more weight than Zepbound",
+      "source": "MarketWatch",
+      "published": "2026-12-07T21:27:00Z",
+      "link": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "LLY"
+      ],
+      "summary": "The company plans to submit drug, which is called retatrutide, to U.S. regulators early next year."
+    },
+    {
+      "title": "How major US stock indexes fared Monday 12/7/2026",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T21:26:55Z",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212655395.html?.tsrc=rss",
       "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Cartrack en la conferencia de Raymond James: crecimiento, IA y estrategia",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T21:21:14Z",
-      "link": "https://es.investing.com/news/transcripts/cartrack-en-la-conferencia-de-raymond-james-crecimiento-ia-y-estrategia-93CH-3956202",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Harmonic en la conferencia TMT de Raymond James: giro hacia la banda ancha",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T21:21:14Z",
-      "link": "https://es.investing.com/news/transcripts/harmonic-en-la-conferencia-tmt-de-raymond-james-giro-hacia-la-banda-ancha-93CH-3956201",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Nexstar en la conferencia de medios de UBS: planes de crecimiento y obstáculos legales",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T21:21:14Z",
-      "link": "https://es.investing.com/news/transcripts/nexstar-en-la-conferencia-de-medios-de-ubs-planes-de-crecimiento-y-obstaculos-legales-93CH-3956200",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Wabtec vende acciones por 215.200 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T21:21:14Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-wabtec-vende-acciones-por-215200-dolares-93CH-3956199",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Galaxy Digital en conferencia de Goldman Sachs: IA y criptomonedas convergen",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T21:21:14Z",
-      "link": "https://es.investing.com/news/transcripts/galaxy-digital-en-conferencia-de-goldman-sachs-ia-y-criptomonedas-convergen-93CH-3956198",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
       "matched_tickers": [
-        "GLD",
-        "GS",
-        "BTC-EUR",
-        "ETH-EUR",
-        "SOL-EUR"
+        "SPY",
+        "QQQ",
+        "DIA",
+        "XLK",
+        "NVDA",
+        "TSLA",
+        "PLTR",
+        "BAC"
       ],
-      "summary": ""
+      "summary": "Stocks fell on Wall Street as Nvidia, Tesla and big technology stocks weighed down the market. The S&P 500 index fell 1% Monday, the first time it’s had back-to-back losses that steep since AI stocks began steadying t..."
     },
     {
-      "title": "Cogent Communications en conferencia UBS: crecimiento frente a deuda",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T21:21:14Z",
-      "link": "https://es.investing.com/news/transcripts/cogent-communications-en-conferencia-ubs-crecimiento-frente-a-deuda-93CH-3956197",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "CAT"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Cirrus Logic toca mínimos de 52 semanas en 105,07 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T21:21:14Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-cirrus-logic-toca-minimos-de-52-semanas-en-10507-dolares-93CH-3956196",
+      "title": "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
+      "source": "MarketWatch",
+      "published": "2026-12-07T21:24:00Z",
+      "link": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Carronade presiona a Cannae Holdings para cambios de gobernanza",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T21:21:14Z",
-      "link": "https://es.investing.com/news/company-news/carronade-presiona-a-cannae-holdings-para-cambios-de-gobernanza-93CH-3956194",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "XLK",
+        "ORCL",
+        "PLTR"
+      ],
+      "summary": "CoreWeave is moving to raise money through a stock offering, and a new report casts a more skeptical light on neocloud revenue prospects."
     },
     {
       "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
@@ -124,6 +189,20 @@
         "TSLA"
       ],
       "summary": "“Tesla’s shareholders and board likely believe the stock is worth a significant premium to where it currently trades, and they were not willing to accept terms that undervalued it,” one analyst says."
+    },
+    {
+      "title": "Bloom Energy, Quanta, Vertiv: How They Fit Together In The AI Stack",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T21:18:46Z",
+      "link": "https://finance.yahoo.com/m/d6d45821-12f8-3df4-99be-4bd62dcda3db/bloom-energy%2C-quanta%2C-vertiv%3A.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "ETH-EUR"
+      ],
+      "summary": "AI power plays Bloom, Quanta and Vertiv made key technical moves while scoring big weekly gains."
     },
     {
       "title": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
@@ -199,18 +278,6 @@
         "ETH-EUR"
       ],
       "summary": "Edwin Dorsey, 28, won big wagering that Nvidia would rehire Jensen Huang. Now the prediction market user is placing another bet on whether the CEO will survive the scandal."
-    },
-    {
-      "title": "The Best Stock to Invest $1,000 in Right Now",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T21:04:02Z",
-      "link": "https://www.fool.com/investing/2026/12/07/the-best-stock-to-invest-1000-in-right-now/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "KO"
-      ],
-      "summary": "Coca-Cola is still an easy stock to buy, hold, and forget in this messy market."
     },
     {
       "title": "Stocks Drop Again on Monday, Dragged by Tesla's Failure to Merge With SpaceX and Nvidia's Continued Woes",
@@ -323,18 +390,6 @@
       "summary": "Stock Market Today: The Dow slid Monday after Elon Musk's Tesla and SpaceX ended merger talks. Anthropic CEO Dario Amodei gave a warning."
     },
     {
-      "title": "Musk Sees “Billions of Robots.” Tesla’s Optimus Lines Are Built for 11 Million a Year",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T20:40:27Z",
-      "link": "https://www.tikr.com/blog/musk-sees-billions-of-robots-teslas-optimus-lines-are-built-for-11-million-a-year?ref=yahoofinance&tlnk=yf-261207-c8f4mfhq&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TSLA"
-      ],
-      "summary": "Key TakeawaysTesla says its Fremont Optimus line is rated for 1 million robots a year, and Elon Musk now expects billions of robots within 10 to 15 years. Even at the 11 million a year that Fremont and a planned Texas..."
-    },
-    {
       "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
       "source": "MarketWatch",
       "published": "2026-12-07T20:30:00Z",
@@ -372,43 +427,6 @@
         "PLTR"
       ],
       "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled."
-    },
-    {
-      "title": "Two reasons CoreWeave and other neocloud stocks are falling on Monday",
-      "source": "MarketWatch",
-      "published": "2026-12-07T19:25:00Z",
-      "link": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "ORCL",
-        "PLTR"
-      ],
-      "summary": "CoreWeave is moving to raise money through a stock offering, and a new report casts a more skeptical light on neocloud revenue prospects."
-    },
-    {
-      "title": "Watch out: That letter warning you’re about to lose Medicare coverage may not be a scam",
-      "source": "MarketWatch",
-      "published": "2026-12-07T19:23:00Z",
-      "link": "https://www.marketwatch.com/story/watch-out-that-letter-warning-youre-about-to-lose-medicare-coverage-may-not-be-a-scam-ddfad3f0?mod=mw_rss_topstories",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": "Some 300,000 cancellation threats just went out — nearly all to U.S. citizens and green-card holders"
-    },
-    {
-      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-      "source": "MarketWatch",
-      "published": "2026-12-07T18:30:00Z",
-      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”"
     },
     {
       "title": "El lujo recurre a las recetas tradicionales para enderezar el rumbo",
