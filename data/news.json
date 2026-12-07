@@ -1,110 +1,163 @@
 {
-  "last_updated": "2026-12-07T12:01:17Z",
-  "overall_sentiment": -0.032,
+  "last_updated": "2026-12-07T12:11:22Z",
+  "overall_sentiment": -0.004,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Cantor Fitzgerald recorta el precio objetivo de Oracle a 207 dólares",
+      "title": "Director de XBiotech Thomas Kuendig compra 87.598 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-07T12:01:17Z",
-      "link": "https://es.investing.com/news/analyst-ratings/cantor-fitzgerald-recorta-el-precio-objetivo-de-oracle-a-207-dolares-93CH-3955360",
+      "published": "2026-12-07T12:11:22Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-xbiotech-thomas-kuendig-compra-87598-dolares-en-acciones-93CH-3955430",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "ORCL"
+        "XLV"
       ],
       "summary": ""
     },
     {
-      "title": "Needham eleva el precio objetivo de Navan a 35 dólares antes de resultados",
+      "title": "Tesla pone fin a las conversaciones con SpaceX sobre una posible fusión",
       "source": "Investing.com ES",
-      "published": "2026-12-07T12:01:17Z",
-      "link": "https://es.investing.com/news/analyst-ratings/needham-eleva-el-precio-objetivo-de-navan-a-35-dolares-antes-de-resultados-93CH-3955359",
+      "published": "2026-12-07T12:11:22Z",
+      "link": "https://es.investing.com/news/sec-filings/tesla-pone-fin-a-las-conversaciones-con-spacex-sobre-una-posible-fusion-93CH-3955429",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
+      "matched_tickers": [
+        "TSLA"
+      ],
       "summary": ""
     },
     {
-      "title": "Citi mejora su recomendación sobre Befesa por créditos fiscales en EE.UU.",
+      "title": "GEO Group gana contrato de 10 años con ICE valorado en 110 millones de dólares anuales",
       "source": "Investing.com ES",
-      "published": "2026-12-07T12:01:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/citi-sube-recomendacion-de-befesa-por-creditos-fiscales-en-eeuu-3955361",
+      "published": "2026-12-07T12:11:22Z",
+      "link": "https://es.investing.com/news/company-news/geo-group-gana-contrato-de-10-anos-con-ice-valorado-en-110-millones-de-dolares-anuales-93CH-3955428",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Wells Fargo rebaja Capri Holdings a infraponderar por dudas sobre su recuperación",
+      "title": "H.C. Wainwright reitera compra de UroGen Pharma tras datos del ensayo",
       "source": "Investing.com ES",
-      "published": "2026-12-07T12:01:17Z",
-      "link": "https://es.investing.com/news/analyst-ratings/wells-fargo-rebaja-capri-holdings-a-infraponderar-por-dudas-sobre-su-recuperacion-93CH-3955349",
+      "published": "2026-12-07T12:11:22Z",
+      "link": "https://es.investing.com/news/analyst-ratings/hc-wainwright-reitera-compra-de-urogen-pharma-tras-datos-del-ensayo-93CH-3955424",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "XLV",
+        "VNQ",
+        "PLTR",
+        "JNJ",
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Verastem mantiene precio objetivo de 20 dólares por H.C. Wainwright tras datos de VS-7375",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T12:11:22Z",
+      "link": "https://es.investing.com/news/analyst-ratings/verastem-mantiene-precio-objetivo-de-20-dolares-por-hc-wainwright-tras-datos-de-vs7375-93CH-3955423",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "News Corp actualiza su programa de recompra de acciones por valor de 1.000 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T12:11:22Z",
+      "link": "https://es.investing.com/news/sec-filings/news-corp-actualiza-su-programa-de-recompra-de-acciones-por-valor-de-1000-millones-de-dolares-93CH-3955422",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Wells Fargo rebaja la calificación de Carter’s por preocupaciones de crecimiento y costes",
+      "title": "H.C. Wainwright respalda a Verrica Pharmaceuticals tras completar el ensayo COVE-3",
       "source": "Investing.com ES",
-      "published": "2026-12-07T12:01:17Z",
-      "link": "https://es.investing.com/news/analyst-ratings/wells-fargo-rebaja-la-calificacion-de-carters-por-preocupaciones-de-crecimiento-y-costes-93CH-3955348",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
+      "published": "2026-12-07T12:11:22Z",
+      "link": "https://es.investing.com/news/analyst-ratings/hc-wainwright-respalda-a-verrica-pharmaceuticals-tras-completar-el-ensayo-cove3-93CH-3955421",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "XLV",
+        "PLTR",
+        "JNJ",
+        "SAN.PA"
+      ],
       "summary": ""
     },
     {
-      "title": "Wells Fargo rebaja la calificación de ThredUp por la desaceleración en EE.UU.",
+      "title": "H.C. Wainwright reitera su valoración de Biodesix tras datos de herramienta pulmonar",
       "source": "Investing.com ES",
-      "published": "2026-12-07T12:01:17Z",
-      "link": "https://es.investing.com/news/analyst-ratings/wells-fargo-rebaja-la-calificacion-de-thredup-por-la-desaceleracion-en-eeuu-93CH-3955347",
+      "published": "2026-12-07T12:11:22Z",
+      "link": "https://es.investing.com/news/analyst-ratings/hc-wainwright-reitera-su-valoracion-de-biodesix-tras-datos-de-herramienta-pulmonar-93CH-3955419",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "VNQ",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "H.C. Wainwright respalda a Fate Therapeutics tras los datos de FT819 en lupus",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T12:11:22Z",
+      "link": "https://es.investing.com/news/analyst-ratings/hc-wainwright-respalda-a-fate-therapeutics-tras-los-datos-de-ft819-en-lupus-93CH-3955418",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Arxis aprueba programa de recompra de acciones por 500 millones de dólares hasta 2029",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T12:11:22Z",
+      "link": "https://es.investing.com/news/company-news/arxis-aprueba-programa-de-recompra-de-acciones-por-500-millones-de-dolares-hasta-2029-93CH-3955417",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "El CFO de Sight Sciences, James Rodberg, vende 29.535 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T12:01:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-sight-sciences-james-rodberg-vende-29535-dolares-en-acciones-93CH-3955342",
+      "title": "The dollar is breaking out ahead of the Fed and key inflation data. Should the stock market worry?",
+      "source": "MarketWatch",
+      "published": "2026-12-07T12:06:00Z",
+      "link": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "SPY",
+        "LLY"
+      ],
+      "summary": "The dollar is at its highest level since March 2025. Here’s why the rally might not be over yet."
     },
     {
-      "title": "¿Por qué cae hoy la acción de Capri Holdings?",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T12:01:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-capri-holdings-93CH-3955341",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Bath & Body Works?",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T12:01:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-bath--body-works-93CH-3955340",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Glencore caen tras superar las previsiones en marketing",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T12:01:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-glencore-caen-tras-superar-las-previsiones-en-marketing-93CH-3955339",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "Plus-size clothing sales are falling as GLP-1 use grows: ‘This is a real turning point.’",
+      "source": "MarketWatch",
+      "published": "2026-12-07T12:00:00Z",
+      "link": "https://www.marketwatch.com/story/plus-size-clothing-sales-are-falling-as-glp-1-use-grows-this-is-a-real-turning-point-841dbc74?mod=mw_rss_topstories",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "COST",
+        "HD"
+      ],
+      "summary": "“It’s very difficult for plus-size retailers to capture that demand when people are changing sizes so rapidly,” one analyst says."
     },
     {
       "title": "Central Bank, AI Outlooks Cap European Bourses Midday",
@@ -429,37 +482,6 @@
         "EXS1.DE"
       ],
       "summary": "El ejecutivo ve en la geopolítica y la deuda como las principales amenazas y destaca la fortaleza económica de España frente a Alemania y Francia. Leer"
-    },
-    {
-      "title": "José Ramon Iturriaga (Abante): “Estamos en el inicio de un ciclo económico próspero”",
-      "source": "Expansión Mercados",
-      "published": "2026-12-06T23:10:10Z",
-      "link": "https://www.expansion.com/podcasts/en-accion/2026/12/07/jose-ramon-iturriaga-abante-inicio-ciclo-economico-prospero.html",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SOL-EUR"
-      ],
-      "summary": "El vuelco electoral del 29 de noviembre, con la victoria del Partido Popular y la posibilidad de que forme Gobierno con Vox para alcanzar la mayoría absoluta, ha abierto un nuevo escenario económico y bursátil en Espa..."
-    },
-    {
-      "title": "Dos valores del Ibex entran en la lista europea de favoritos de Citi para 2027",
-      "source": "Expansión Mercados",
-      "published": "2026-12-06T23:07:34Z",
-      "link": "https://www.expansion.com/mercados/2026/12/07/dos-valores-ibex-entran-lista-europea-favoritos-citi-2027.html",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ITX.MC",
-        "IBE.MC",
-        "BBVA.MC",
-        "CABK.MC",
-        "AMS.MC",
-        "TEF.MC",
-        "FER.MC",
-        "SOL-EUR"
-      ],
-      "summary": "En pleno mes de diciembre, los analistas no solo anuncian sus previsiones sobre los mercados para 2027. Las firmas también desvelan sus listas de valores favoritos para el próximo ejercicio. La de Citi incluye dos int..."
     }
   ]
 }
