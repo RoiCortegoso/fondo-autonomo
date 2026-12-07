@@ -1,13 +1,76 @@
 {
-  "last_updated": "2026-12-07T19:41:12Z",
-  "overall_sentiment": -0.043,
+  "last_updated": "2026-12-07T19:51:33Z",
+  "overall_sentiment": -0.071,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "BCE en la Conferencia Global de Medios y Comunicaciones de UBS: la IA impulsa el crecimiento",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T19:51:33Z",
+      "link": "https://es.investing.com/news/transcripts/bce-en-la-conferencia-global-de-medios-y-comunicaciones-de-ubs-la-ia-impulsa-el-crecimiento-93CH-3956176",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SAN.MC",
+        "BBVA.MC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Versant en la conferencia de medios de UBS: apuestas de crecimiento y retornos de capital",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T19:51:33Z",
+      "link": "https://es.investing.com/news/transcripts/versant-en-la-conferencia-de-medios-de-ubs-apuestas-de-crecimiento-y-retornos-de-capital-93CH-3956175",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "TPG negocia la compra de ParetoHealth por 6.500 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T19:51:33Z",
+      "link": "https://es.investing.com/news/stock-market-news/tpg-negocia-la-compra-de-paretohealth-por-6500-millones-de-dolares-93CH-3956174",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Buckle alcanza un mínimos de 52 semanas en 39,42 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T19:51:33Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-buckle-alcanza-un-minimos-de-52-semanas-en-3942-dolares-93CH-3956173",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Sonos en la conferencia TMT y de consumo de Raymond James: crecimiento impulsado por el software",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T19:51:33Z",
+      "link": "https://es.investing.com/news/transcripts/sonos-en-la-conferencia-tmt-y-de-consumo-de-raymond-james-crecimiento-impulsado-por-el-software-93CH-3956172",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Piper Sandler toca mínimos de 52 semanas en 59,88 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T19:51:33Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-piper-sandler-toca-minimos-de-52-semanas-en-5988-dolares-93CH-3956170",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Vance afirma que el director ejecutivo de Nvidia, Huang, no está bajo investigación",
       "source": "Investing.com ES",
-      "published": "2026-12-07T19:41:12Z",
+      "published": "2026-12-07T19:51:33Z",
       "link": "https://es.investing.com/news/stock-market-news/vance-afirma-que-el-director-ejecutivo-de-nvidia-huang-no-esta-bajo-investigacion-3956168",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -19,7 +82,7 @@
     {
       "title": "Next Technology Holding recauda 63,25 millones de dólares en oferta directa registrada",
       "source": "Investing.com ES",
-      "published": "2026-12-07T19:41:12Z",
+      "published": "2026-12-07T19:51:33Z",
       "link": "https://es.investing.com/news/company-news/next-technology-holding-recauda-6325-millones-de-dolares-en-oferta-directa-registrada-93CH-3956167",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -31,7 +94,7 @@
     {
       "title": "Lionsgate en el Summit TMT de Wells Fargo: la biblioteca impulsa el valor",
       "source": "Investing.com ES",
-      "published": "2026-12-07T19:41:12Z",
+      "published": "2026-12-07T19:51:33Z",
       "link": "https://es.investing.com/news/transcripts/lionsgate-en-el-summit-tmt-de-wells-fargo-la-biblioteca-impulsa-el-valor-93CH-3956166",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -41,7 +104,7 @@
     {
       "title": "La acción de MTX toca mínimos de 52 semanas en 57,71 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-07T19:41:12Z",
+      "published": "2026-12-07T19:51:33Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-mtx-toca-minimos-de-52-semanas-en-5771-dolares-93CH-3956165",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -49,75 +112,71 @@
       "summary": ""
     },
     {
-      "title": "DocuSign en la Cumbre TMT de Wells Fargo: IAM impulsa el crecimiento",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T19:41:12Z",
-      "link": "https://es.investing.com/news/transcripts/docusign-en-la-cumbre-tmt-de-wells-fargo-iam-impulsa-el-crecimiento-93CH-3956164",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Boise Cascade toca mínimos de 52 semanas en 62,85 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T19:41:12Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-boise-cascade-toca-minimos-de-52-semanas-en-6285-dolares-93CH-3956162",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Lucid Group tocan mínimos de 52 semanas en 2,37 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T19:41:12Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-lucid-group-tocan-minimos-de-52-semanas-en-237-dolares-93CH-3956161",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Jefferies reitera compra de Arrowhead Pharma por su plataforma contra la obesidad",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T19:41:12Z",
-      "link": "https://es.investing.com/news/analyst-ratings/jefferies-reitera-compra-de-arrowhead-pharma-por-su-plataforma-contra-la-obesidad-93CH-3956160",
+      "title": "Nvidia Shares Keep Plunging on Huang Scandals. The Company is Now Looking For Its First Chief Compliance Officer.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T19:44:51Z",
+      "link": "https://www.ibtimes.com/nvidia-seeks-chief-compliance-officer-amid-controversies-3810614?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "XLV",
-        "VNQ",
-        "SLV",
-        "JNJ",
-        "SAN.PA"
+        "NVDA"
       ],
-      "summary": ""
+      "summary": "Nvidia has tasked executive recruitment and leadership advisory firm Russell Reynolds Associates with finding the right person for the role."
     },
     {
-      "title": "Jefferies reitera su recomendación de compra en Stoke Therapeutics antes de datos de Fase III",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T19:41:12Z",
-      "link": "https://es.investing.com/news/analyst-ratings/jefferies-reitera-su-recomendacion-de-compra-en-stoke-therapeutics-antes-de-datos-de-fase-iii-93CH-3956158",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "VNQ"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Oasis insta a los accionistas de Vail Resorts a apoyar a sus candidatos",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T19:41:12Z",
-      "link": "https://es.investing.com/news/company-news/oasis-insta-a-los-accionistas-de-vail-resorts-a-apoyar-a-sus-candidatos-93CH-3956154",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "Why Arm Stock Was Falling Today",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T19:44:15Z",
+      "link": "https://www.fool.com/investing/2026/12/07/why-arm-stock-was-falling-today/?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
         "XLK",
         "PLTR"
       ],
-      "summary": ""
+      "summary": "Arm got caught up in the broader AI sell-off today."
+    },
+    {
+      "title": "Nvidia's Secret China Deal Promised to Keep Key Technology Out of America: CBS",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T19:30:09Z",
+      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63932685/nvidia-secret-china-mellanox-deal?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "NVDA"
+      ],
+      "summary": "Nvidia (NASDAQ:NVDA) struck a confidential deal with Beijing in 2020 to secure its $6.9 billion acquisition of Israeli networking company Mellanox, promising not to bring critical technology to the United States, Nvid..."
+    },
+    {
+      "title": "Why Micron Stock Just Dropped",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T19:29:22Z",
+      "link": "https://www.fool.com/investing/2026/12/07/why-micron-stock-just-dropped/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "DIA"
+      ],
+      "summary": "Wall Street just sounded the alarm on computer memory stocks."
+    },
+    {
+      "title": "Ouster (OUST) Stock Just Fell With AI Stocks. Here’s What 1,000 Shares Would Be Worth at Five Wall Street Price Targets, and What Needs to Happen to Get There",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T19:28:17Z",
+      "link": "https://247wallst.com/investing/2026/12/07/ouster-oust-stock-just-fell-with-ai-stocks-heres-what-1000-shares-would-be-worth-at-five-wall-street-price-targets-and-what-needs-to-happen-to-get-there/?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "QQQ",
+        "DIA",
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "Ouster (OUST) stock fell about 5% on Monday to about $30 with no company news. Five Wall Street price targets run from $45 to $75, which would turn 1,000 shares into $45,000 to $75,000."
     },
     {
       "title": "Two reasons CoreWeave and other neocloud stocks are falling on Monday",
@@ -132,6 +191,46 @@
         "PLTR"
       ],
       "summary": "CoreWeave is moving to raise money through a stock offering, and a new report casts a more skeptical light on neocloud revenue prospects."
+    },
+    {
+      "title": "Wall Street Analysts Are Very Bullish on 2027. Will They Be Right?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T19:24:38Z",
+      "link": "https://www.fool.com/investing/2026/12/07/wall-street-analysts-are-very-bullish-on-2027-will-they-be-right/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "DIA"
+      ],
+      "summary": "Analysts see the S&P 500 index rising about 16%, on average, next year."
+    },
+    {
+      "title": "Musk Promises a “Cybertruck V2” Made With Optimus. Pickups Are 15% of the U.S. Market",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T19:24:04Z",
+      "link": "https://www.tikr.com/blog/musk-promises-a-cybertruck-v2-made-with-optimus-pickups-are-15-of-the-u-s-market?ref=yahoofinance&tlnk=yf-261207-p36gcwm2&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "TSLA",
+        "PLTR"
+      ],
+      "summary": "Key TakeawaysElon Musk said on X on Dec. 4 that a Cybertruck V2 built with AI and Tesla’s Optimus robots will come “one day,” but he gave no date."
+    },
+    {
+      "title": "This Tesla Spread Trade Pays Off If EV Stock Keeps Sliding After Collapsed SpaceX Merger Talks",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T19:23:45Z",
+      "link": "https://finance.yahoo.com/m/5c4375ce-511b-3aed-93a1-ebc0c3955c90/this-tesla-spread-trade-pays.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "DIA",
+        "TSLA"
+      ],
+      "summary": "Investors who want to bet on more Tesla downside while limiting risk can consider a bear put spread."
     },
     {
       "title": "Watch out: That letter warning you’re about to lose Medicare coverage may not be a scam",
@@ -195,121 +294,6 @@
         "ETH-EUR"
       ],
       "summary": "\"They didn't merge today. The real question is whether they merge tomorrow, and at what price,\" Matthew Schaller said."
-    },
-    {
-      "title": "No Deal: Tesla Stock Downgraded Now That It’s Losing the SpaceX Safety Net",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T19:15:00Z",
-      "link": "https://finance.yahoo.com/m/4b9d7868-b052-387c-b3a4-5f9ffebce258/no-deal%3A-tesla-stock.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "DIA",
-        "TSLA"
-      ],
-      "summary": "Tesla stock is now on a high wire without a net."
-    },
-    {
-      "title": "Tesla Stocks Fall 11.48% as SpaceX Merger Talks Collapse Over Valuation",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T19:14:34Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-fall-11-48-191434637.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "PLTR",
-        "SOL-EUR"
-      ],
-      "summary": "Tesla dissolved its special committee after the companies failed to agree on terms for a combination valued near $3.4 trillion."
-    },
-    {
-      "title": "Nvidia stock sinks as a troubling new development rattles Wall Street",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T19:13:16Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-sinks-troubling-development-191316917.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLK",
-        "SMH",
-        "NVDA",
-        "AVGO",
-        "TXN",
-        "PLTR"
-      ],
-      "summary": "Delayed financial disclosure adds to investor uncertainty surrounding the semiconductor giant."
-    },
-    {
-      "title": "Stock Market Today: Dow Falls, Nasdaq Dives As Value Runs Ahead Of Growth; Best Buy Tests Entry (Live Coverage)",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T19:12:55Z",
-      "link": "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "QQQ",
-        "DIA",
-        "TSLA"
-      ],
-      "summary": "Stock Market Today: The Dow slid Monday after Elon Musk's Tesla and SpaceX ended merger talks. Value stocks ran farther ahead of growth plays."
-    },
-    {
-      "title": "Apple Stocks Rise 1.25% as Evercore ISI Brands It a Super Staple",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T19:10:49Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-rise-1-25-191049825.html?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "AAPL",
-        "PG"
-      ],
-      "summary": "Evercore ISI keeps Outperform and a $380 target, arguing Apple's steady growth and cash returns rival consumer staples."
-    },
-    {
-      "title": "Musk misfire? Tesla-SpaceX merger called off as CEO's dream of unified holding company hits reality",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T19:10:42Z",
-      "link": "https://finance.yahoo.com/markets/stocks/article/musk-misfire-tesla-spacex-merger-called-off-as-ceos-dream-of-unified-holding-company-hits-reality-191042227.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "PLTR"
-      ],
-      "summary": "SpaceX and Tesla confirmed the details of a merger that has been long expected, one CEO Elon Musk had been pushing for since SpaceX went public in mid June."
-    },
-    {
-      "title": "Attorney General Delivers Major Relief for Nvidia: No Evidence of Criminal Wrongdoing",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T19:10:14Z",
-      "link": "https://finance.yahoo.com/technology/articles/attorney-general-delivers-major-relief-191014948.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "NVDA"
-      ],
-      "summary": "Nvidia's Export Troubles Return as Attorney General Reveals Multiple Federal Probes"
-    },
-    {
-      "title": "Why Advanced Micro Devices Stock Was Falling Today",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T19:09:04Z",
-      "link": "https://www.fool.com/investing/2026/12/07/why-advanced-micro-devices-stock-was-falling-today/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Nvidia's late 10-Q filing led to a wipeout in the AI sector."
     },
     {
       "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
