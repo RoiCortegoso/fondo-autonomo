@@ -1,13 +1,25 @@
 {
-  "last_updated": "2026-12-07T02:41:20Z",
-  "overall_sentiment": -0.095,
+  "last_updated": "2026-12-07T02:51:18Z",
+  "overall_sentiment": -0.11,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Ejecutivo de Coca-Cola Henrique Braun vende 9.130 millones de dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T02:51:18Z",
+      "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-cocacola-henrique-braun-vende-9130-millones-de-dolares-en-acciones-93CH-3954843",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "KO"
+      ],
+      "summary": ""
+    },
+    {
       "title": "¿Por qué sube hoy la acción de Honda Motor?",
       "source": "Investing.com ES",
-      "published": "2026-12-07T02:41:20Z",
+      "published": "2026-12-07T02:51:18Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-honda-motor-93CH-3954842",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -17,7 +29,7 @@
     {
       "title": "Las acciones de LG Energy Solution caen a mínimos de 2 semanas tras ciberataque",
       "source": "Investing.com ES",
-      "published": "2026-12-07T02:41:20Z",
+      "published": "2026-12-07T02:51:18Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-lg-energy-solution-caen-a-minimos-de-2-semanas-tras-ciberataque-3954841",
       "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
@@ -29,7 +41,7 @@
     {
       "title": "¿Por qué se desploma hoy la acción de Ingenia Communities?",
       "source": "Investing.com ES",
-      "published": "2026-12-07T02:41:20Z",
+      "published": "2026-12-07T02:51:18Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-ingenia-communities-93CH-3954839",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,7 +51,7 @@
     {
       "title": "El presidente de un banco subsidiario de Ames National compra 6.630 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-07T02:41:20Z",
+      "published": "2026-12-07T02:51:18Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-presidente-de-un-banco-subsidiario-de-ames-national-compra-6630-dolares-en-acciones-93CH-3954837",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -49,7 +61,7 @@
     {
       "title": "+64% y un nuevo máximo: la acción elegida por IA que ignoró el shock del empleo del viernes",
       "source": "Investing.com ES",
-      "published": "2026-12-07T02:41:20Z",
+      "published": "2026-12-07T02:51:18Z",
       "link": "https://es.investing.com/news/stock-market-news/64-y-un-nuevo-maximo-la-accion-elegida-por-ia-que-ignoro-el-shock-del-empleo-del-viernes-3954838",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -59,7 +71,7 @@
     {
       "title": "Ingenia de Australia dice que Warburg Pincus retira su oferta de adquisición",
       "source": "Investing.com ES",
-      "published": "2026-12-07T02:41:20Z",
+      "published": "2026-12-07T02:51:18Z",
       "link": "https://es.investing.com/news/stock-market-news/ingenia-de-australia-dice-que-warburg-pincus-retira-su-oferta-de-adquisicion-3954836",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -69,7 +81,7 @@
     {
       "title": "JPMorgan apuesta por cinco valores europeos de servicios empresariales para 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-07T02:41:20Z",
+      "published": "2026-12-07T02:51:18Z",
       "link": "https://es.investing.com/news/stock-market-news/jpmorgan-apuesta-por-cinco-valores-europeos-de-servicios-empresariales-para-2027-3954834",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -81,7 +93,7 @@
     {
       "title": "Qantas obtiene aprobación judicial para acuerdo de 105 millones de dólares australianos por créditos de vuelo COVID",
       "source": "Investing.com ES",
-      "published": "2026-12-07T02:41:20Z",
+      "published": "2026-12-07T02:51:18Z",
       "link": "https://es.investing.com/news/stock-market-news/qantas-obtiene-aprobacion-judicial-para-acuerdo-de-105-millones-de-dolares-australianos-por-creditos-de-vuelo-covid-3954831",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -93,7 +105,7 @@
     {
       "title": "El COO de Princeton Bancorp vende 250.000 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-07T02:41:20Z",
+      "published": "2026-12-07T02:51:18Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-coo-de-princeton-bancorp-vende-250000-dolares-en-acciones-93CH-3954830",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -101,17 +113,19 @@
       "summary": ""
     },
     {
-      "title": "El oro sube por cuarto día consecutivo mientras los traders reevalúan las perspectivas de tipos de la Fed",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T02:41:20Z",
-      "link": "https://es.investing.com/news/commodities-news/el-oro-sube-por-cuarto-dia-consecutivo-mientras-los-traders-reevaluan-las-perspectivas-de-tipos-de-la-fed-3954828",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
+      "title": "Dow Jones Futures Fall As 23-Hour Stock Market Trading Begins; Nvidia In Focus",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T02:37:32Z",
+      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-as.html?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
-        "SPY",
-        "GLD"
+        "DIA",
+        "XLK",
+        "NVDA",
+        "PLTR"
       ],
-      "summary": ""
+      "summary": "Futures fell with 23-hour stock market trading about to start. Nvidia remains in focus after missing a 10-Q filing deadline."
     },
     {
       "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
@@ -124,19 +138,21 @@
       "summary": "Micron’s relatively high exposure to conventional dynamic random-access memory has worked in its favor. But soon it could become a disadvantage, according to an analyst."
     },
     {
-      "title": "Dow Jones Futures Fall As 23-Hour Stock Market Trading Begins; Nvidia In Focus",
+      "title": "Cathie Wood Believes Bitcoin Could Resume Its Rally, But This Tesla Critic Warns Againts Buying The Dip",
       "source": "Yahoo Finance",
-      "published": "2026-12-07T02:19:23Z",
-      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-as.html?.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
+      "published": "2026-12-07T02:36:00Z",
+      "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/cathie-wood-bitcoin-btc-rebound-gary-black-no-intrinsic-value/cN5WT4oR9tQ?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [
-        "DIA",
         "XLK",
-        "NVDA",
-        "PLTR"
+        "TSLA",
+        "PLTR",
+        "LLY",
+        "CAT",
+        "BTC-EUR"
       ],
-      "summary": "Futures fell with 23-hour stock market trading about to start. Nvidia remains in focus after missing a 10-Q filing deadline."
+      "summary": "Ark Investment Management CEO Cathie Wood in an episode of ‘In The Know’ over the weekend that despite testing lower levels, Bitcoin didn't break to a new low."
     },
     {
       "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
@@ -351,19 +367,6 @@
         "SOL-EUR"
       ],
       "summary": "En pleno mes de diciembre, los analistas no solo anuncian sus previsiones sobre los mercados para 2027. Las firmas también desvelan sus listas de valores favoritos para el próximo ejercicio. La de Citi incluye dos int..."
-    },
-    {
-      "title": "Cramer Says Jensen Huang Needs a Trump Pardon to Keep Running Nvidia",
-      "source": "Yahoo Finance",
-      "published": "2026-12-06T23:00:00Z",
-      "link": "https://beincrypto.com/cramer-jensen-huang-trump-pardon/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA",
-        "AMD"
-      ],
-      "summary": "Jim Cramer says Huang needs a Trump pardon after Senate testimony, and he is steering investors toward AMD over Nvidia."
     },
     {
       "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
