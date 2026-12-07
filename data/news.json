@@ -1,13 +1,41 @@
 {
-  "last_updated": "2026-12-07T00:41:14Z",
-  "overall_sentiment": -0.043,
+  "last_updated": "2026-12-07T00:51:13Z",
+  "overall_sentiment": -0.029,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Los precios del petróleo se estabilizan tras dos días de caídas por tensiones en el Golfo",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T00:51:13Z",
+      "link": "https://es.investing.com/news/commodities-news/los-precios-del-petroleo-se-estabilizan-tras-dos-dias-de-caidas-por-tensiones-en-el-golfo-3954826",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLE",
+        "USO",
+        "XOM",
+        "CVX",
+        "TTE.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Bitcoin sube a 46.564 dólares tras el pánico por la criptografía",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T00:51:13Z",
+      "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-sube-a-46564-dolares-tras-el-panico-por-la-criptografia-3954824",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "BTC-EUR"
+      ],
+      "summary": ""
+    },
+    {
       "title": "El Departamento de Justicia investiga a Alice Huang por presuntos vínculos con agentes extranjeros",
       "source": "Investing.com ES",
-      "published": "2026-12-07T00:41:14Z",
+      "published": "2026-12-07T00:51:13Z",
       "link": "https://es.investing.com/news/stock-market-news/el-departamento-de-justicia-investiga-a-alice-huang-por-presuntos-vinculos-con-agentes-extranjeros-3954821",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +45,7 @@
     {
       "title": "CEL-SCI fija el precio de su oferta de acciones a 1,00 dólar por acción",
       "source": "Investing.com ES",
-      "published": "2026-12-07T00:41:14Z",
+      "published": "2026-12-07T00:51:13Z",
       "link": "https://es.investing.com/news/company-news/celsci-fija-el-precio-de-su-oferta-de-acciones-a-100-dolar-por-accion-93CH-3954818",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +55,7 @@
     {
       "title": "Los futuros de EE.UU. suben tras el alivio de Nvidia; la atención se centra en la subida de tipos de la Fed",
       "source": "Investing.com ES",
-      "published": "2026-12-07T00:41:14Z",
+      "published": "2026-12-07T00:51:13Z",
       "link": "https://es.investing.com/news/stock-market-news/los-futuros-de-eeuu-suben-tras-el-alivio-de-nvidia-la-atencion-se-centra-en-la-subida-de-tipos-de-la-fed-3954819",
       "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
@@ -40,7 +68,7 @@
     {
       "title": "El CFO de Fatpipe compra 11.377 dólares en acciones de la empresa",
       "source": "Investing.com ES",
-      "published": "2026-12-07T00:41:14Z",
+      "published": "2026-12-07T00:51:13Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-fatpipe-compra-11377-dolares-en-acciones-de-la-empresa-93CH-3954817",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -50,7 +78,7 @@
     {
       "title": "Ejecutivo de L.B. Foster vende más de 569.000 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-07T00:41:14Z",
+      "published": "2026-12-07T00:51:13Z",
       "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-lb-foster-vende-mas-de-569000-dolares-en-acciones-93CH-3954816",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -60,7 +88,7 @@
     {
       "title": "Directivo de L.B. Foster vende acciones por 466.517 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-07T00:41:14Z",
+      "published": "2026-12-07T00:51:13Z",
       "link": "https://es.investing.com/news/insider-trading-news/directivo-de-lb-foster-vende-acciones-por-466517-dolares-93CH-3954815",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -70,7 +98,7 @@
     {
       "title": "Director de First Keystone compra acciones por 17.271 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-07T00:41:14Z",
+      "published": "2026-12-07T00:51:13Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-first-keystone-compra-acciones-por-17271-dolares-93CH-3954814",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -80,7 +108,7 @@
     {
       "title": "El director ejecutivo de Peapack-Gladstone vende 17 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-07T00:41:14Z",
+      "published": "2026-12-07T00:51:13Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-peapackgladstone-vende-17-dolares-en-acciones-93CH-3954813",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -88,37 +116,32 @@
       "summary": ""
     },
     {
-      "title": "La presidenta de Essential Utilities, Colleen Arnold, vende acciones por 150.800 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T00:41:14Z",
-      "link": "https://es.investing.com/news/insider-trading-news/la-presidenta-de-essential-utilities-colleen-arnold-vende-acciones-por-150800-dolares-93CH-3954812",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director ejecutivo de Yum Brands, Christopher Turner, vende 39.712 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T00:41:14Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-yum-brands-christopher-turner-vende-39712-dolares-en-acciones-93CH-3954811",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Dow Jones Futures Rise With Nvidia In Focus. 23-Hour Trading Begins Tonight.",
+      "title": "Dow Jones Futures Waver With Nvidia In Focus. 23-Hour Trading Begins Tonight.",
       "source": "Yahoo Finance",
-      "published": "2026-12-07T00:18:34Z",
-      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-rise-with.html?.tsrc=rss",
+      "published": "2026-12-07T00:37:20Z",
+      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-waver-with.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "DIA",
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Futures wavered with 23-hour stock market trading about to start. Nvidia remains in focus."
+    },
+    {
+      "title": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T00:30:06Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
         "NVDA"
       ],
-      "summary": "Futures opened with Nvidia accounting adding to stock market concerns. 23-hour trading starting Sunday night."
+      "summary": "Investing.com-- U.S. stock index futures rose slightly on Sunday evening after the U.S. justice department flagged no evidence of criminal activity by Nvidia or CEO Jensen Huang in an ongoing probe over illegal chip s..."
     },
     {
       "title": "Zscaler (ZS) Unveils AI Guard To Inspect Live Audio Threats In Enterprise AI",
@@ -332,16 +355,6 @@
         "PLTR"
       ],
       "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled."
-    },
-    {
-      "title": "Prediction: Here's Where I Expect the Stock Market to Finish 2027",
-      "source": "Yahoo Finance",
-      "published": "2026-12-06T22:27:02Z",
-      "link": "https://www.fool.com/investing/2026/12/06/prediction-here-s-where-i-expect-the-stock-market-to-finish-2027/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "My forecast starts by assuming analysts are too upbeat about 2027."
     },
     {
       "title": "Why AI Wiz Turned Hedge Fund Manager Leopold Aschenbrenner is Bearish on Nvidia and Bullish on These AI Stocks",
