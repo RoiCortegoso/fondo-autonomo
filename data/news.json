@@ -1,118 +1,187 @@
 {
-  "last_updated": "2026-12-07T18:21:16Z",
-  "overall_sentiment": -0.014,
+  "last_updated": "2026-12-07T18:31:13Z",
+  "overall_sentiment": -0.043,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "NASB Financial declara dividendos en efectivo de 1,50 dólares por acción",
+      "title": "Las acciones de Mattel suben tras informes de conversaciones de adquisición",
       "source": "Investing.com ES",
-      "published": "2026-12-07T18:21:16Z",
-      "link": "https://es.investing.com/news/company-news/nasb-financial-declara-dividendos-en-efectivo-de-150-dolares-por-accion-93CH-3956096",
+      "published": "2026-12-07T18:31:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-mattel-suben-tras-informes-de-conversaciones-de-adquisicion-3956120",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¡Adelántate a la Fed! Aquí un portafolio para ganar con tasas de interés más altas",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T18:31:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/adelantate-a-la-fed-aqui-un-portafolio-para-ganar-con-tasas-de-interes-mas-altas-3956119",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Banamex recorta meta del S&P 500 para 2026 por tasas altas, ¿qué espera para 2027?",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T18:31:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/banamex-recorta-meta-del-sp-500-para-2026-por-tasas-altas-que-espera-para-2027-3956118",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "META"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Director de Mid Penn Bancorp compra acciones por 32.699 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T18:31:13Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-mid-penn-bancorp-compra-acciones-por-32699-dolares-93CH-3956116",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "La acción de Affiliated Managers Group alcanza un mínimos de 52 semanas en 17,39 USD",
+      "title": "El CFO de First Commonwealth vende acciones por unos 44.000 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-07T18:21:16Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-affiliated-managers-group-alcanza-un-minimos-de-52-semanas-en-1739-usd-93CH-3956095",
+      "published": "2026-12-07T18:31:13Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-first-commonwealth-vende-acciones-por-unos-44000-dolares-93CH-3956115",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Crown Castle en el Summit TMT de Wells Fargo: apuestas de crecimiento",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T18:31:13Z",
+      "link": "https://es.investing.com/news/transcripts/crown-castle-en-el-summit-tmt-de-wells-fargo-apuestas-de-crecimiento-93CH-3956114",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Universal Display en la cumbre TMT de Wells Fargo: crecimiento más allá del azul",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T18:31:13Z",
+      "link": "https://es.investing.com/news/transcripts/universal-display-en-la-cumbre-tmt-de-wells-fargo-crecimiento-mas-alla-del-azul-93CH-3956113",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Coinbase en Goldman Sachs: el plan para convertirse en un exchange universal",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T18:31:13Z",
+      "link": "https://es.investing.com/news/transcripts/coinbase-en-goldman-sachs-el-plan-para-convertirse-en-un-exchange-universal-93CH-3956105",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GLD",
+        "GS"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "CME Group ejecuta el primer contrato de futuros de tungsteno",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T18:31:13Z",
+      "link": "https://es.investing.com/news/company-news/cme-group-ejecuta-el-primer-contrato-de-futuros-de-tungsteno-93CH-3956104",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "AMZN"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Power Solutions International anuncia la renuncia prevista de Fuzhang Yu al consejo",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T18:31:13Z",
+      "link": "https://es.investing.com/news/sec-filings/power-solutions-international-anuncia-la-renuncia-prevista-de-fuzhang-yu-al-consejo-93CH-3956103",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SOL-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Sector Update: Tech Stocks Fall Monday Afternoon",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T18:22:30Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-monday-182230563.html?.tsrc=rss",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Moody’s rebaja la calificación de Flutter Entertainment a Ba2 por perspectivas de beneficios más débiles en 2026",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T18:21:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/moodys-rebaja-la-calificacion-de-flutter-entertainment-a-ba2-por-perspectivas-de-beneficios-mas-debiles-en-2026-3956094",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "XLK",
-        "PLTR"
+        "XLK"
       ],
-      "summary": ""
+      "summary": "Tech stocks were lower Monday afternoon, with the State Street Technology Select Sector SPDR ETF (XL"
     },
     {
-      "title": "Nestlé investiga un posible incidente de ciberseguridad ante una demanda de rescate",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T18:21:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/nestle-investiga-un-posible-incidente-de-ciberseguridad-ante-una-demanda-de-rescate-3956092",
+      "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
+      "source": "MarketWatch",
+      "published": "2026-12-07T18:21:00Z",
+      "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
+        "SLV",
+        "TSLA"
+      ],
+      "summary": "“Tesla’s shareholders and board likely believe the stock is worth a significant premium to where it currently trades, and they were not willing to accept terms that undervalued it,” one analyst says."
+    },
+    {
+      "title": "This Small-Cap Chipmaker Posted Record Revenue. Washington Wants $11.2 Million.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T18:18:42Z",
+      "link": "https://www.fool.com/investing/2026/12/07/this-small-cap-chipmaker-posted-record-revenue-washington-wants-usd11-2-million/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SMH",
+        "QCOM",
+        "INTC",
+        "TSM"
+      ],
+      "summary": "Regulators say Everspin's memory chips turned up in Russian fighter jets. The size of the fine may matter less than what the case means for the company's overseas sales."
+    },
+    {
+      "title": "Exchange-Traded Funds Lower as US Equities Decline After Midday",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T18:17:14Z",
+      "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-lower-us-181714291.html?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "IWM",
         "CAT"
       ],
-      "summary": ""
+      "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I"
     },
     {
-      "title": "El Fondo México presenta informe mensual ante la SEC",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T18:21:16Z",
-      "link": "https://es.investing.com/news/sec-filings/el-fondo-mexico-presenta-informe-mensual-ante-la-sec-93CH-3956087",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Raymond James reitera su calificación sobre Allegiant Travel antes del Día del Inversor",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T18:21:16Z",
-      "link": "https://es.investing.com/news/analyst-ratings/raymond-james-reitera-su-calificacion-sobre-allegiant-travel-antes-del-dia-del-inversor-93CH-3956086",
+      "title": "Jim Cramer Agrees SpaceX Can Get Back to $210, But Still Warns the Calls ‘Could Be a Sucker Bet.’",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T18:16:21Z",
+      "link": "https://247wallst.com/investing/2026/12/07/jim-cramer-agrees-spacex-can-get-back-to-210-but-still-warns-the-calls-could-be-a-sucker-bet/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "VNQ",
-        "AMS.MC"
+        "QQQ",
+        "EEM",
+        "BAC"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Moody’s sube la calificación de Take-Two a Baa1 por el lanzamiento récord de GTA VI",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T18:21:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/moodys-sube-la-calificacion-de-taketwo-a-baa1-por-el-lanzamiento-record-de-gta-vi-3956089",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "BMO mantiene el precio objetivo de Ovintiv en 75 dólares tras la adquisición de CSV",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T18:21:16Z",
-      "link": "https://es.investing.com/news/analyst-ratings/bmo-mantiene-el-precio-objetivo-de-ovintiv-en-75-dolares-tras-la-adquisicion-de-csv-93CH-3956085",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "NewLake Capital Partners en Zooming with LD Micro: rentabilidad y regulación",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T18:21:16Z",
-      "link": "https://es.investing.com/news/transcripts/newlake-capital-partners-en-zooming-with-ld-micro-rentabilidad-y-regulacion-93CH-3956084",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Eli Lilly sube su dividendo trimestral y anuncia recompra de acciones por 30.000 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T18:21:16Z",
-      "link": "https://es.investing.com/news/sec-filings/eli-lilly-sube-su-dividendo-trimestral-y-anuncia-recompra-de-acciones-por-30000-millones-de-dolares-93CH-3956083",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "LLY"
-      ],
-      "summary": ""
+      "summary": "Jim Cramer agrees with technical analyst Bob Lang's upside target for SpaceX (NASDAQ:SPCX). His disagreement is about how long the rebound will take. On the Dec. 2, 2026 episode of Mad Money, Cramer endorsed Bob Lang'..."
     },
     {
       "title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
@@ -131,6 +200,28 @@
         "LINK-EUR"
       ],
       "summary": "Elon Musk's dream of combining Tesla and SpaceX has fallen apart, leaving more than 30,000 Bitcoin split between two companies as the crypto market struggles to recover from its crash."
+    },
+    {
+      "title": "Billionaire Michael Saylor Just Pushed Back on Concerns That Quantum Computing or Artificial Intelligence Could Break Bitcoin's Cryptography",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T18:15:45Z",
+      "link": "https://www.fool.com/investing/2026/12/07/billionaire-michael-saylor-just-pushed-back-on-concerns-that-quantum-computing-or-artificial-intelligence-could-break-bitcoin-s-cryptography/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "TLT",
+        "INTC",
+        "PLTR",
+        "BAC",
+        "BTC-EUR",
+        "ETH-EUR",
+        "SOL-EUR",
+        "XRP-EUR",
+        "ADA-EUR",
+        "LINK-EUR"
+      ],
+      "summary": "Saylor is the executive chair of the Bitcoin treasury firm, Strategy, and a key figure in crypto."
     },
     {
       "title": "Is the SpaceX, Tesla merger dead forever?",
@@ -215,18 +306,6 @@
       "summary": "The broad market barely moved while the software giant dropped, and that fact has mattered before."
     },
     {
-      "title": "Nvidia taps Russell Reynolds to find first-ever compliance chief - Bloomberg",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T17:58:11Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-taps-russell-reynolds-first-175811013.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Investing.com -- Nvidia has tapped executive recruitment firm Russell Reynolds Associates to help find its first-ever chief compliance officer, as the chipmaker moves to strengthen oversight amid a widening governance..."
-    },
-    {
       "title": "El lujo recurre a las recetas tradicionales para enderezar el rumbo",
       "source": "Expansión Mercados",
       "published": "2026-12-07T17:57:54Z",
@@ -238,61 +317,6 @@
         "RMS.PA"
       ],
       "summary": "Grupos como LVMH, Kering y Burberry adoptan estrategias propias de las empresas de consumo convencionales, como los recortes de costes y las ventas de activos. Leer"
-    },
-    {
-      "title": "Jensen Huang's odds of exiting Nvidia again are nearly a coin flip as a key Nvidia filing deadline looms",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T17:56:47Z",
-      "link": "https://finance.yahoo.com/markets/article/jensen-huangs-odds-of-exiting-nvidia-again-are-nearly-a-coin-flip-as-a-key-nvidia-filing-deadline-looms-175647763.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR",
-        "BAC",
-        "LLY"
-      ],
-      "summary": "Nvidia's stock has erased its comeback rally as bettors price a real chance Huang leaves again."
-    },
-    {
-      "title": "Tesla, GM Supplier LG Energy Hits Reset After Cyberattack Halts Production",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T17:53:59Z",
-      "link": "https://finance.yahoo.com/m/36efad94-1d80-3ebd-adfc-199398c7ca53/tesla%2C-gm-supplier-lg-energy.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TSLA",
-        "LLY"
-      ],
-      "summary": "LG Energy suspended production globally to \"prevent further spread of damage\" after a cyberattack slammed its facilities Sunday."
-    },
-    {
-      "title": "Tesla, SpaceX Call Off Negotiations For Elon Musk's Megamerger",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T17:52:30Z",
-      "link": "https://finance.yahoo.com/m/0bb3bc3d-2203-3f1f-bdad-6b63484bcd0f/tesla%2C-spacex-call-off.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TSLA"
-      ],
-      "summary": "Tesla stock tanked more than 11% on the news, while SpaceX inched up about 1%, according to MarketSurge."
-    },
-    {
-      "title": "Broadcom Stocks Fall 3.75% Two Days Before a $21.7 Billion AI Test",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T17:49:30Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stocks-fall-3-75-174930163.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "AVGO",
-        "PLTR"
-      ],
-      "summary": "The chip slide pulls Broadcom lower ahead of Wednesday's results, where management's targets point to $21.7 billion of AI revenue."
     },
     {
       "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
@@ -406,16 +430,6 @@
         "PLTR"
       ],
       "summary": "Analysts will be looking out for additional risk factors and financial disclosures on Wednesday, which is the extended deadline for Nvidia’s quarterly filing."
-    },
-    {
-      "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. Were we cheated?",
-      "source": "MarketWatch",
-      "published": "2026-12-07T15:35:00Z",
-      "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "“My husband received $5,000, but I believe the rest of his family received more.”"
     },
     {
       "title": "De Cos promete “actuar de forma decisiva” para defender la estabilidad al frente del BCE",
