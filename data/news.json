@@ -1,13 +1,73 @@
 {
-  "last_updated": "2026-12-07T08:31:15Z",
-  "overall_sentiment": -0.052,
+  "last_updated": "2026-12-07T08:41:15Z",
+  "overall_sentiment": -0.095,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "FTSE 100: Las acciones retroceden desde máximos por caída tecnológica",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T08:41:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/ftse-100-las-acciones-retroceden-desde-maximos-por-caida-tecnologica-3955056",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Nestlé y Bunge excluyen a First Resources por deforestación",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T08:41:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/nestle-y-bunge-excluyen-a-first-resources-por-deforestacion-93CH-3955054",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "EWJ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El Banco de Japón subirá tipos en diciembre, pero con cautela",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T08:41:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/el-banco-de-japon-subira-tipos-en-diciembre-pero-con-cautela-93CH-3955053",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "EWJ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Acción de A10 Networks iniciada con compra por B.Riley por potencial de crecimiento en tráfico de IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T08:41:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/accion-de-a10-networks-iniciada-con-compra-por-briley-por-potencial-de-crecimiento-en-trafico-de-ia-93CH-3955052",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El BCE probablemente volverá a subir los tipos de interés, según Moulin",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T08:41:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/el-bce-probablemente-volvera-a-subir-los-tipos-de-interes-segun-moulin-93CH-3955051",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "TLT",
+        "SAN.MC",
+        "BBVA.MC"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Sunoco inicia cobertura con compra en UBS por crecimiento en adquisiciones, objetivo de 89 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-07T08:31:15Z",
+      "published": "2026-12-07T08:41:15Z",
       "link": "https://es.investing.com/news/analyst-ratings/sunoco-inicia-cobertura-con-compra-en-ubs-por-crecimiento-en-adquisiciones-objetivo-de-89-dolares-93CH-3955023",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -17,7 +77,7 @@
     {
       "title": "Las bolsas europeas caen por Nvidia y semana clave de bancos centrales",
       "source": "Investing.com ES",
-      "published": "2026-12-07T08:31:15Z",
+      "published": "2026-12-07T08:41:15Z",
       "link": "https://es.investing.com/news/stock-market-news/las-bolsas-europeas-caen-por-nvidia-y-semana-clave-de-bancos-centrales-3955021",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -29,7 +89,7 @@
     {
       "title": "Bernstein SocGen rebaja Micron por perspectivas más débiles en DRAM",
       "source": "Investing.com ES",
-      "published": "2026-12-07T08:31:15Z",
+      "published": "2026-12-07T08:41:15Z",
       "link": "https://es.investing.com/news/analyst-ratings/bernstein-socgen-rebaja-micron-por-perspectivas-mas-debiles-en-dram-93CH-3955013",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,7 +99,7 @@
     {
       "title": "Truist Securities rebaja la calificación de Motorola Solutions por valoración",
       "source": "Investing.com ES",
-      "published": "2026-12-07T08:31:15Z",
+      "published": "2026-12-07T08:41:15Z",
       "link": "https://es.investing.com/news/analyst-ratings/truist-securities-rebaja-la-calificacion-de-motorola-solutions-por-valoracion-93CH-3954994",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -52,7 +112,7 @@
     {
       "title": "Acción de HEICO iniciada con Mejor Rendimiento por BMO Capital y precio objetivo de 420 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-07T08:31:15Z",
+      "published": "2026-12-07T08:41:15Z",
       "link": "https://es.investing.com/news/analyst-ratings/accion-de-heico-iniciada-con-mejor-rendimiento-por-bmo-capital-y-precio-objetivo-de-420-dolares-93CH-3954992",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -62,56 +122,18 @@
       "summary": ""
     },
     {
-      "title": "Novo Nordisk lanzará la píldora Wegovy en Dinamarca el 21 de diciembre",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T08:31:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/novo-nordisk-lanzara-la-pildora-wegovy-en-dinamarca-el-21-de-diciembre-93CH-3954987",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVO"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Los pedidos de fábricas alemanas caen un 3,1% en octubre, lastrados por el sector del automóvil",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T08:31:15Z",
-      "link": "https://es.investing.com/news/economic-indicators/los-pedidos-de-fabricas-alemanas-caen-un-31-en-octubre-lastrados-por-el-sector-del-automovil-93CH-3954985",
+      "title": "European shares slip as Nvidia jitters, central bank rate-hike week weigh",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T08:35:00Z",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slip-nvidia-jitters-083500716.html?.tsrc=rss",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "TKMS prevé un margen de beneficio superior al 7% con un año de antelación",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T08:31:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/tkms-preve-un-margen-de-beneficio-superior-al-7-con-un-ano-de-antelacion-3954991",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Shell fija el dividendo del tercer trimestre en 0,3906 dólares por acción",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T08:31:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/shell-fija-el-dividendo-del-tercer-trimestre-en-03906-dolares-por-accion-93CH-3954980",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Los precios de la vivienda en el Reino Unido suben un 0,2% en noviembre",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T08:31:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/los-precios-de-la-vivienda-en-el-reino-unido-suben-un-02-en-noviembre-93CH-3954978",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "NVDA",
+        "INTC",
+        "BAC"
+      ],
+      "summary": "Investing.com - European shares kicked off the week on the back foot on Monday, as deepening anxiety over Nvidia’s accounting controls and circular artificial intelligence financing soured risk appetite ahead of a hig..."
     },
     {
       "title": "Stocks drop as traders struggle to recover from latest tech-led losses",
@@ -126,6 +148,23 @@
         "BTC-EUR"
       ],
       "summary": "Asian stocks mostly fell Monday as investors struggled to recover last week's hefty losses that were sparked by renewed AI worries, while bitcoin bounced after an eye-watering drop in recent days fuelled by security f..."
+    },
+    {
+      "title": "Tech Turmoil to Roll Into This Week: Market Analysis",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T08:19:26Z",
+      "link": "https://finance.yahoo.com/video/tech-turmoil-roll-week-market-081926906.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIA",
+        "XLE",
+        "XOM",
+        "CVX",
+        "TTE.PA",
+        "ADA-EUR"
+      ],
+      "summary": "Anna Edwards, Guy Johnson, Tom Mackenzie and Adam Linton break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\""
     },
     {
       "title": "Advantest Introduces ACS Edge 4.0 to Power the AI-Driven Test Cell Built on NVIDIA Grace Blackwell",
@@ -260,46 +299,6 @@
         "BAC"
       ],
       "summary": "Investing.com -- Artificial intelligence stocks faced a major reckoning in October and November, as a widening scandal at Nvidia, fears of more U.S. regulatory scrutiny, and concerns over rising interest rates battere..."
-    },
-    {
-      "title": "3 AI Infrastructure Stocks Retail Investors May Watch as Nvidia China Pressure Grows",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T05:17:50Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-retail-051750684.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "COST",
-        "HD",
-        "CAT",
-        "AMS.MC",
-        "TSM",
-        "ETH-EUR"
-      ],
-      "summary": "Regulators are circling Nvidia’s China business, FBI agents are asking hard questions, and Washington is rethinking how far high end AI chips should travel. This kind of scrutiny can reshuffle where AI and data center..."
-    },
-    {
-      "title": "NVDA Vs. AMD: Why This Analyst Sees Nvidia Maintaining Its AI Chip Dominance Over AMD",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T05:15:49Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nvda-vs-amd-nvidia-its-ai-chip-dominance-jensen-huang-demand/cN5WE0KR9t1?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "AMD",
-        "PLTR",
-        "LINK-EUR"
-      ],
-      "summary": "Analyst Paul Meeks highlighted Nvidia's link in the broader technology ecosystem and strong demand."
     },
     {
       "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
