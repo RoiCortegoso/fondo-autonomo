@@ -1,13 +1,38 @@
 {
-  "last_updated": "2026-12-07T06:21:11Z",
-  "overall_sentiment": -0.038,
+  "last_updated": "2026-12-07T06:31:16Z",
+  "overall_sentiment": -0.024,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Morgan Stanley reitera su valoración de Meta por crecimiento publicitario y Muse",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T06:31:16Z",
+      "link": "https://es.investing.com/news/analyst-ratings/morgan-stanley-reitera-su-valoracion-de-meta-por-crecimiento-publicitario-y-muse-93CH-3954904",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "VNQ",
+        "META"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Morgan Stanley reitera su valoración sobre Venture Global tras visita a obra",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T06:31:16Z",
+      "link": "https://es.investing.com/news/analyst-ratings/morgan-stanley-reitera-su-valoracion-sobre-venture-global-tras-visita-a-obra-93CH-3954892",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Las acciones de Taiwán caen mientras Nvidia revisa envíos y se debilitan las perspectivas de IA",
       "source": "Investing.com ES",
-      "published": "2026-12-07T06:21:11Z",
+      "published": "2026-12-07T06:31:16Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-taiwan-caen-mientras-nvidia-revisa-envios-y-se-debilitan-las-perspectivas-de-ia-3954890",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -22,7 +47,7 @@
     {
       "title": "¿Por qué se desploma hoy el índice Taiwán Weighted?",
       "source": "Investing.com ES",
-      "published": "2026-12-07T06:21:11Z",
+      "published": "2026-12-07T06:31:16Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-el-indice-taiwan-weighted-93CH-3954888",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -35,7 +60,7 @@
     {
       "title": "El BCE probablemente volverá a subir los tipos de interés, según Moulin",
       "source": "Investing.com ES",
-      "published": "2026-12-07T06:21:11Z",
+      "published": "2026-12-07T06:31:16Z",
       "link": "https://es.investing.com/news/stock-market-news/el-bce-probablemente-volvera-a-subir-los-tipos-de-interes-segun-moulin-93CH-3954887",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -49,7 +74,7 @@
     {
       "title": "Ventas minoristas de Singapur suben 1,5% en octubre, lideradas por gasolineras",
       "source": "Investing.com ES",
-      "published": "2026-12-07T06:21:11Z",
+      "published": "2026-12-07T06:31:16Z",
       "link": "https://es.investing.com/news/economic-indicators/ventas-minoristas-de-singapur-suben-15-en-octubre-lideradas-por-gasolineras-93CH-3954886",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -62,7 +87,7 @@
     {
       "title": "Reynolds: las pruebas obligatorias de IA podrían limitar el acceso a modelos avanzados",
       "source": "Investing.com ES",
-      "published": "2026-12-07T06:21:11Z",
+      "published": "2026-12-07T06:31:16Z",
       "link": "https://es.investing.com/news/economy-news/reynolds-las-pruebas-obligatorias-de-ia-podrian-limitar-el-acceso-a-modelos-avanzados-93CH-3954885",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -72,7 +97,7 @@
     {
       "title": "Las acciones de Moore Threads se disparan tras entrega récord de 20.000 chips",
       "source": "Investing.com ES",
-      "published": "2026-12-07T06:21:11Z",
+      "published": "2026-12-07T06:31:16Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-moore-threads-se-disparan-tras-entrega-record-de-20000-chips-3954881",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -87,7 +112,7 @@
     {
       "title": "Skydance firma un acuerdo de 5 años con Mediawan de Francia para contenido televisivo global",
       "source": "Investing.com ES",
-      "published": "2026-12-07T06:21:11Z",
+      "published": "2026-12-07T06:31:16Z",
       "link": "https://es.investing.com/news/stock-market-news/skydance-firma-un-acuerdo-de-5-anos-con-mediawan-de-francia-para-contenido-televisivo-global-93CH-3954880",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -97,33 +122,13 @@
     {
       "title": "El Litecoin gana un 10% en un día de rally en el mercado",
       "source": "Investing.com ES",
-      "published": "2026-12-07T06:21:11Z",
+      "published": "2026-12-07T06:31:16Z",
       "link": "https://es.investing.com/news/cryptocurrency-news/el-litecoin-gana-un-10-en-un-dia-de-rally-en-el-mercado-3954878",
       "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
       "matched_tickers": [
         "LLY"
       ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de AEM Holdings?",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T06:21:11Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-aem-holdings-93CH-3954877",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Fletcher Building?",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T06:21:11Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-fletcher-building-93CH-3954876",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
       "summary": ""
     },
     {
@@ -284,16 +289,19 @@
       "summary": "SEOUL, South Korea (AP) — South Korean battery maker LG Energy Solution said Monday it suspended production at all its factories worldwide after detecting a cyberattack on its computer systems.The company, which suppl..."
     },
     {
-      "title": "Investors hope Broadcom earnings can right markets",
+      "title": "Dow Jones Futures Fall As 23-Hour Stock Trading Begins; Nvidia In Focus",
       "source": "Yahoo Finance",
-      "published": "2026-12-07T04:07:00Z",
-      "link": "https://www.thestreet.com/investing/broadcom-faces-a-big-ask-from-investors?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-07T04:09:17Z",
+      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-as.html?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
-        "AVGO"
+        "DIA",
+        "XLK",
+        "NVDA",
+        "PLTR"
       ],
-      "summary": "Investors have been freaked by recent market tumult and want some reassurance."
+      "summary": "Futures fell with 23-hour stock market trading about to start. Nvidia remains in focus after missing a 10-Q filing deadline."
     },
     {
       "title": "Dow, S&P 500 Futures, Nasdaq Futures Slip As Fed Rate Decision, 23-Hour Trading Launch, Nvidia Fallout Set Week’s Agenda: MSTR, GLXY, IONQ, USO In Focus",
