@@ -1,13 +1,33 @@
 {
-  "last_updated": "2026-12-07T16:01:12Z",
-  "overall_sentiment": -0.129,
-  "overall_sentiment_label": "Neutral",
+  "last_updated": "2026-12-07T16:11:12Z",
+  "overall_sentiment": -0.171,
+  "overall_sentiment_label": "Negativo",
   "sources_checked": 4,
   "items": [
     {
+      "title": "La acción de Mobileye Global cae a su mínimos de 52 semanas en 4,36 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T16:11:12Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-mobileye-global-cae-a-su-minimos-de-52-semanas-en-436-dolares-93CH-3956010",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Barrick Mining?",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T16:11:12Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-barrick-mining-93CH-3956009",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "ZipRecruiter en la conferencia TMT y de consumo de Raymond James: la IA impulsa el crecimiento",
       "source": "Investing.com ES",
-      "published": "2026-12-07T16:01:12Z",
+      "published": "2026-12-07T16:11:12Z",
       "link": "https://es.investing.com/news/transcripts/ziprecruiter-en-la-conferencia-tmt-y-de-consumo-de-raymond-james-la-ia-impulsa-el-crecimiento-93CH-3956008",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -17,7 +37,7 @@
     {
       "title": "Texas Capital reitera su calificación de Ovintiv tras el acuerdo con CSV Midstream",
       "source": "Investing.com ES",
-      "published": "2026-12-07T16:01:12Z",
+      "published": "2026-12-07T16:11:12Z",
       "link": "https://es.investing.com/news/analyst-ratings/texas-capital-reitera-su-calificacion-de-ovintiv-tras-el-acuerdo-con-csv-midstream-93CH-3956005",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -29,7 +49,7 @@
     {
       "title": "Los futuros del gas natural en EE.UU. caen por previsiones de tiempo suave",
       "source": "Investing.com ES",
-      "published": "2026-12-07T16:01:12Z",
+      "published": "2026-12-07T16:11:12Z",
       "link": "https://es.investing.com/news/commodities-news/los-futuros-del-gas-natural-en-eeuu-caen-por-previsiones-de-tiempo-suave-93CH-3956004",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -39,7 +59,7 @@
     {
       "title": "Comcast en la Conferencia Global de Medios y Comunicaciones de UBS: reinicio para 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-07T16:01:12Z",
+      "published": "2026-12-07T16:11:12Z",
       "link": "https://es.investing.com/news/transcripts/comcast-en-la-conferencia-global-de-medios-y-comunicaciones-de-ubs-reinicio-para-2027-93CH-3956003",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -49,7 +69,7 @@
     {
       "title": "Las opciones de Oracle apuntan a un movimiento del 13% antes de resultados",
       "source": "Investing.com ES",
-      "published": "2026-12-07T16:01:12Z",
+      "published": "2026-12-07T16:11:12Z",
       "link": "https://es.investing.com/news/stock-market-news/las-opciones-de-oracle-apuntan-a-un-movimiento-del-13-antes-de-resultados-93CH-3955999",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -61,7 +81,7 @@
     {
       "title": "Verizon cierra acuerdos por 8.000 millones de dólares con Fidium y Array",
       "source": "Investing.com ES",
-      "published": "2026-12-07T16:01:12Z",
+      "published": "2026-12-07T16:11:12Z",
       "link": "https://es.investing.com/news/stock-market-news/verizon-cierra-acuerdos-por-8000-millones-de-dolares-con-fidium-y-array-3956000",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -71,7 +91,7 @@
     {
       "title": "La acción de FB Financial alcanza un mínimos de 52 semanas en 49,11 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-07T16:01:12Z",
+      "published": "2026-12-07T16:11:12Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-fb-financial-alcanza-un-minimos-de-52-semanas-en-4911-dolares-93CH-3955998",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -81,7 +101,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Netflix?",
       "source": "Investing.com ES",
-      "published": "2026-12-07T16:01:12Z",
+      "published": "2026-12-07T16:11:12Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-netflix-93CH-3955995",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -91,26 +111,19 @@
       "summary": ""
     },
     {
-      "title": "Acciones de Eupraxia se desploman 58% pese a cumplir objetivos de fase 2b",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T16:01:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/acciones-de-eupraxia-se-desploman-58-pese-a-cumplir-objetivos-de-fase-2b-3955997",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "BofA recomienda vender AUD/NZD antes de las reuniones de los bancos centrales",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T16:01:12Z",
-      "link": "https://es.investing.com/news/forex-news/bofa-recomienda-vender-audnzd-antes-de-las-reuniones-de-los-bancos-centrales-93CH-3955994",
+      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+      "source": "MarketWatch",
+      "published": "2026-12-07T16:00:00Z",
+      "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "BAC"
+        "EEM",
+        "XLK",
+        "NVDA",
+        "PLTR"
       ],
-      "summary": ""
+      "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled."
     },
     {
       "title": "The Magnificent Seven Are No Longer Leading Wall Street’s Recovery. Here’s Where the Money Is Going.",
@@ -408,21 +421,6 @@
         "PLTR"
       ],
       "summary": "Jeff Bezos’s space company just completed its first round of external financing."
-    },
-    {
-      "title": "Plus-size clothing sales are falling as GLP-1 use grows: ‘This is a real turning point.’",
-      "source": "MarketWatch",
-      "published": "2026-12-07T14:30:00Z",
-      "link": "https://www.marketwatch.com/story/plus-size-clothing-sales-are-falling-as-glp-1-use-grows-this-is-a-real-turning-point-841dbc74?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "COST",
-        "HD"
-      ],
-      "summary": "“It’s very difficult for plus-size retailers to capture that demand when people are changing sizes so rapidly,” one analyst says."
     },
     {
       "title": "El titán defensivo del Ibex que más gusta para capear el temporal el próximo año",
