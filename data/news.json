@@ -1,13 +1,77 @@
 {
-  "last_updated": "2026-12-07T20:41:13Z",
-  "overall_sentiment": 0.014,
+  "last_updated": "2026-12-07T20:51:13Z",
+  "overall_sentiment": -0.029,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "La acción de Cirrus Logic toca mínimos de 52 semanas en 105,07 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T20:51:13Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-cirrus-logic-toca-minimos-de-52-semanas-en-10507-dolares-93CH-3956196",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Carronade presiona a Cannae Holdings para cambios de gobernanza",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T20:51:13Z",
+      "link": "https://es.investing.com/news/company-news/carronade-presiona-a-cannae-holdings-para-cambios-de-gobernanza-93CH-3956194",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "HyOrc presenta sus objetivos comerciales para 2027 y su plan de cotizar en Nasdaq",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T20:51:13Z",
+      "link": "https://es.investing.com/news/company-news/hyorc-presenta-sus-objetivos-comerciales-para-2027-y-su-plan-de-cotizar-en-nasdaq-93CH-3956193",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Peabody Energy Corp cae a su mínimos de 52 semanas en 15,13 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T20:51:13Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-peabody-energy-corp-cae-a-su-minimos-de-52-semanas-en-1513-dolares-93CH-3956192",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Netflix en la Conferencia Global de Medios y Comunicaciones de UBS: el crecimiento se amplía",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T20:51:13Z",
+      "link": "https://es.investing.com/news/transcripts/netflix-en-la-conferencia-global-de-medios-y-comunicaciones-de-ubs-el-crecimiento-se-amplia-93CH-3956190",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "NFLX"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Charles River Laboratories?",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T20:51:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-charles-river-laboratories-93CH-3956189",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "FOFO firma un acuerdo de datos de IA por 5 millones de dólares con U Power para robots de baterías de vehículos eléctricos",
       "source": "Investing.com ES",
-      "published": "2026-12-07T20:41:13Z",
+      "published": "2026-12-07T20:51:13Z",
       "link": "https://es.investing.com/news/company-news/fofo-firma-un-acuerdo-de-datos-de-ia-por-5-millones-de-dolares-con-u-power-para-robots-de-baterias-de-vehiculos-electricos-93CH-3956188",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +81,7 @@
     {
       "title": "El director ejecutivo de Consumers Bancorp compra acciones por 9.384 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-07T20:41:13Z",
+      "published": "2026-12-07T20:51:13Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-consumers-bancorp-compra-acciones-por-9384-dolares-93CH-3956187",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +91,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Comcast?",
       "source": "Investing.com ES",
-      "published": "2026-12-07T20:41:13Z",
+      "published": "2026-12-07T20:51:13Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-comcast-93CH-3956186",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -37,7 +101,7 @@
     {
       "title": "El CFO de Team Inc., Clinton Roeder, compra acciones por 840.000 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-07T20:41:13Z",
+      "published": "2026-12-07T20:51:13Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-team-inc-clinton-roeder-compra-acciones-por-840000-dolares-93CH-3956184",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -45,72 +109,16 @@
       "summary": ""
     },
     {
-      "title": "Viant en la conferencia de Raymond James: crecimiento en CTV y mejora de márgenes",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T20:41:13Z",
-      "link": "https://es.investing.com/news/transcripts/viant-en-la-conferencia-de-raymond-james-crecimiento-en-ctv-y-mejora-de-margenes-93CH-3956183",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "SiriusXM en el Wells Fargo TMT Summit: crecimiento, flujo de caja y cambios",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T20:41:13Z",
-      "link": "https://es.investing.com/news/transcripts/siriusxm-en-el-wells-fargo-tmt-summit-crecimiento-flujo-de-caja-y-cambios-93CH-3956181",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "MC.PA",
-        "RMS.PA"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Los bonos de Whirlpool caen a mínimos históricos junto a sus acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T20:41:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/los-bonos-de-whirlpool-caen-a-minimos-historicos-junto-a-sus-acciones-93CH-3956180",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "TLT"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Arista Networks en el Summit de Wells Fargo: IA y campus impulsan perspectivas",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T20:41:13Z",
-      "link": "https://es.investing.com/news/transcripts/arista-networks-en-el-summit-de-wells-fargo-ia-y-campus-impulsan-perspectivas-93CH-3956179",
+      "title": "Update: US Equity Indexes Retreat as Negativity Surrounding Nvidia Hits Technology",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T20:32:51Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-retreat-negativity-203251529.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "RingCentral en el Wells Fargo TMT Summit: la IA impulsa el negocio principal",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T20:41:13Z",
-      "link": "https://es.investing.com/news/transcripts/ringcentral-en-el-wells-fargo-tmt-summit-la-ia-impulsa-el-negocio-principal-93CH-3956177",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "BCE en la Conferencia Global de Medios y Comunicaciones de UBS: la IA impulsa el crecimiento",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T20:41:13Z",
-      "link": "https://es.investing.com/news/transcripts/bce-en-la-conferencia-global-de-medios-y-comunicaciones-de-ubs-la-ia-impulsa-el-crecimiento-93CH-3956176",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "SAN.MC",
-        "BBVA.MC"
+        "NVDA"
       ],
-      "summary": ""
+      "summary": "(Updates with index/price moves, macroeconomic data, and company news from the first paragraph.)"
     },
     {
       "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
@@ -125,6 +133,21 @@
         "BAC"
       ],
       "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”"
+    },
+    {
+      "title": "NVIDIA (NVDA) Expands Its AI Systems Business as Margins Face a Test",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T20:25:21Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-expands-ai-systems-202521986.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "NVIDIA Corporation (NASDAQ:NVDA) is eighth on our list of 10 Most Popular Undervalued Stocks Among Hedge Funds. Stocks rebounded sharply in late November, but the move did not settle the argument over what lower price..."
     },
     {
       "title": "JPMorgan: 'The AI supercycle remains intact' despite the sell-off in AI stocks",
@@ -152,6 +175,19 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "35% of retirees reported saving much less than was needed for retirement, new research shows"
+    },
+    {
+      "title": "SCHD Yields 2.95%, but Its Payout Grew Just 2% Over the Past Year",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T20:20:02Z",
+      "link": "https://www.fool.com/investing/2026/12/07/schd-yields-2-95-but-its-payout-grew-just-2-over-the-past-year/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "How much income this popular dividend ETF pays a decade from now depends far more on its raises than on today's yield."
     },
     {
       "title": "5 Most Popular Semiconductor Stocks Among Hedge Funds Heading Into 2027",
@@ -273,6 +309,20 @@
       "summary": "A sweeping forecast cut just hit the AI cloud boom, and IREN still has billions in construction costs to fund. Can the company find the capital it needs while lenders rethink the entire neocloud sector?"
     },
     {
+      "title": "Nvidia's Huang to Go Back to Washington as Crisis Worsens",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T20:02:07Z",
+      "link": "https://finance.yahoo.com/video/nvidias-huang-back-washington-crisis-200207263.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "NVDA",
+        "INTC",
+        "BAC"
+      ],
+      "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang is due back in Washington on Thursday to appear before the House Intelligence Committee in a classified session. This as the company is being pressed to complete a del..."
+    },
+    {
       "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
       "source": "MarketWatch",
       "published": "2026-12-07T20:00:00Z",
@@ -316,58 +366,6 @@
         "PLTR"
       ],
       "summary": "An analyst says Wall Street may be reacting to signs of early traction for Muse Charm, a $299 device that aims to bring AI into the real world."
-    },
-    {
-      "title": "What Triggered The Move In Vertiv Stock?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T19:52:29Z",
-      "link": "https://www.trefis.com/stock/vrt/articles/631850/what-triggered-the-move-in-vertiv-stock/2026-12-07?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "DIA"
-      ],
-      "summary": "Vertiv stock fell 6.8% on Friday, December 4. The broad market had a milder day, with the S&P 500 down 1.5%. The company itself put out no earnings report or SEC filing around the move. Instead, Friday was a bad day f..."
-    },
-    {
-      "title": "Nvidia Shares Keep Plunging on Huang Scandals. The Company is Now Looking For Its First Chief Compliance Officer.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T19:44:51Z",
-      "link": "https://www.ibtimes.com/nvidia-seeks-chief-compliance-officer-amid-controversies-3810614?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Nvidia has tasked executive recruitment and leadership advisory firm Russell Reynolds Associates with finding the right person for the role."
-    },
-    {
-      "title": "Why Arm Stock Was Falling Today",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T19:44:15Z",
-      "link": "https://www.fool.com/investing/2026/12/07/why-arm-stock-was-falling-today/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Arm got caught up in the broader AI sell-off today."
-    },
-    {
-      "title": "'Can't Afford' AI Gaps in National Security, Says Miriam Vogel",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T19:41:39Z",
-      "link": "https://finance.yahoo.com/video/cant-afford-ai-gaps-national-194139787.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Miriam Vogel, CEO of EqualAI, said that she is seeing a 'gap' in national security in the AI industry, where key tenants of national security are entrusted to one individual in a company such as Nvidia's Jensen Huang...."
     },
     {
       "title": "Two reasons CoreWeave and other neocloud stocks are falling on Monday",
