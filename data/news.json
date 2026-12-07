@@ -1,13 +1,75 @@
 {
-  "last_updated": "2026-12-07T16:21:19Z",
-  "overall_sentiment": -0.043,
+  "last_updated": "2026-12-07T16:31:16Z",
+  "overall_sentiment": -0.071,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "TKO en la conferencia de medios de UBS: crecimiento, derechos y boxeo",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T16:31:16Z",
+      "link": "https://es.investing.com/news/transcripts/tko-en-la-conferencia-de-medios-de-ubs-crecimiento-derechos-y-boxeo-93CH-3956021",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Centrus Energy toca mínimos de 52 semanas en 75,7 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T16:31:16Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-centrus-energy-toca-minimos-de-52-semanas-en-757-dolares-93CH-3956020",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de Koppers?",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T16:31:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-koppers-93CH-3956018",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué se dispara hoy la acción de Array Digital Infrastructure?",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T16:31:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-array-digital-infrastructure-93CH-3956017",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "CAT"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Freenome alcanza su mínimos de 52 semanas en 9,26 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T16:31:16Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-freenome-alcanza-su-minimos-de-52-semanas-en-926-dolares-93CH-3956016",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Koppers suben tras aprobar recompra de acciones por 100 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T16:31:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-koppers-suben-tras-aprobar-recompra-de-acciones-por-100-millones-de-dolares-3956015",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "La acción de Mobileye Global cae a su mínimos de 52 semanas en 4,36 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-07T16:21:19Z",
+      "published": "2026-12-07T16:31:16Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-mobileye-global-cae-a-su-minimos-de-52-semanas-en-436-dolares-93CH-3956010",
       "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
@@ -17,7 +79,7 @@
     {
       "title": "¿Por qué cae hoy la acción de Barrick Mining?",
       "source": "Investing.com ES",
-      "published": "2026-12-07T16:21:19Z",
+      "published": "2026-12-07T16:31:16Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-barrick-mining-93CH-3956009",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -27,7 +89,7 @@
     {
       "title": "ZipRecruiter en la conferencia TMT y de consumo de Raymond James: la IA impulsa el crecimiento",
       "source": "Investing.com ES",
-      "published": "2026-12-07T16:21:19Z",
+      "published": "2026-12-07T16:31:16Z",
       "link": "https://es.investing.com/news/transcripts/ziprecruiter-en-la-conferencia-tmt-y-de-consumo-de-raymond-james-la-ia-impulsa-el-crecimiento-93CH-3956008",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -37,7 +99,7 @@
     {
       "title": "Texas Capital reitera su calificación de Ovintiv tras el acuerdo con CSV Midstream",
       "source": "Investing.com ES",
-      "published": "2026-12-07T16:21:19Z",
+      "published": "2026-12-07T16:31:16Z",
       "link": "https://es.investing.com/news/analyst-ratings/texas-capital-reitera-su-calificacion-de-ovintiv-tras-el-acuerdo-con-csv-midstream-93CH-3956005",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,68 +109,16 @@
       "summary": ""
     },
     {
-      "title": "Los futuros del gas natural en EE.UU. caen por previsiones de tiempo suave",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T16:21:19Z",
-      "link": "https://es.investing.com/news/commodities-news/los-futuros-del-gas-natural-en-eeuu-caen-por-previsiones-de-tiempo-suave-93CH-3956004",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Comcast en la Conferencia Global de Medios y Comunicaciones de UBS: reinicio para 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T16:21:19Z",
-      "link": "https://es.investing.com/news/transcripts/comcast-en-la-conferencia-global-de-medios-y-comunicaciones-de-ubs-reinicio-para-2027-93CH-3956003",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las opciones de Oracle apuntan a un movimiento del 13% antes de resultados",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T16:21:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-opciones-de-oracle-apuntan-a-un-movimiento-del-13-antes-de-resultados-93CH-3955999",
+      "title": "Ex-Intel CEO learned after resignation that leaders need 'time to reflect'",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T16:20:29Z",
+      "link": "https://finance.yahoo.com/video/ex-intel-ceo-learned-after-resignation-that-leaders-need-time-to-reflect-162029522.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "ORCL"
+        "INTC"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Verizon cierra acuerdos por 8.000 millones de dólares con Fidium y Array",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T16:21:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/verizon-cierra-acuerdos-por-8000-millones-de-dolares-con-fidium-y-array-3956000",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de FB Financial alcanza un mínimos de 52 semanas en 49,11 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T16:21:19Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-fb-financial-alcanza-un-minimos-de-52-semanas-en-4911-dolares-93CH-3955998",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Netflix?",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T16:21:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-netflix-93CH-3955995",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "NFLX"
-      ],
-      "summary": ""
+      "summary": "Brian Krzanich, the former CEO of Intel (INTC), joins Yahoo Finance Executive Editor Brian Sozzi to discuss how he grew as a leader after resigning from the top post over a relationship with a subordinate and the situ..."
     },
     {
       "title": "Accelerating Demand Across Enterprise AI Infrastructure Buildout Strengthens Microsoft Corp. (MSFT)",
@@ -126,6 +136,20 @@
         "CAT"
       ],
       "summary": "Gamco Investors, a leading American asset management firm, released its third-quarter 2026 investor letter. The letter can be downloaded here. Despite macroeconomic volatility and the 10-year Treasury yield reaching 5..."
+    },
+    {
+      "title": "Elon Musk has a bold 10-year prediction for Tesla investors",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T16:17:00Z",
+      "link": "https://www.thestreet.com/investing/elon-musk-has-a-bold-10-year-prediction-for-tesla-investors?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "TSLA",
+        "PLTR"
+      ],
+      "summary": "The future, as Elon Musk describes it, raises a question that goes beyond Tesla"
     },
     {
       "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
@@ -187,6 +211,18 @@
       "summary": "Jeff Bezos' space company Blue Origin has raised more than $10bn in its first external funding round, valuing the privately held business at more than $140bn as it seeks to accelerate rocket launches and expand its sa..."
     },
     {
+      "title": "Why Did Constellation Energy Stock Fall?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T16:07:00Z",
+      "link": "https://www.trefis.com/stock/ceg/articles/631858/why-did-constellation-energy-stock-fall/2026-12-07?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY"
+      ],
+      "summary": "Constellation Energy stock fell 5.9% on Friday, December 4. The S&P 500 lost 1.5% the same day. The company put out no earnings report or SEC filing around the move. The selling was led by stocks tied to artificial in..."
+    },
+    {
       "title": "Former Intel CEO Brian Krzanich has a message for Nvidia's Jensen Huang after his own scandal",
       "source": "Yahoo Finance",
       "published": "2026-12-07T16:04:50Z",
@@ -246,16 +282,17 @@
       "source": "Yahoo Finance",
       "published": "2026-12-07T15:58:23Z",
       "link": "https://247wallst.com/investing/2026/12/07/coreweave-cfo-nitin-agrawal-says-weve-spent-years-developing-and-proving-this-model-the-stock-is-down-3-after-a-3-billion-share-offering-and-nebius-is-falling-5/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [
-        "QQQ",
+        "SPY",
         "DIA",
         "XLK",
+        "ORCL",
         "PLTR",
-        "LINK-EUR"
+        "LLY"
       ],
-      "summary": "The finance chief of CoreWeave (NASDAQ:CRWV) spent the weekend defending how the company pays for its growth. Now the market is weighing that defense against a new stock sale. In a LinkedIn post about last week's loan..."
+      "summary": "CoreWeave's CFO praised a blockbuster loan over the weekend, then the company filed to sell fresh stock with warrants attached. Investors now face a question about who really pays for the AI cloud buildout, with a Fed..."
     },
     {
       "title": "Custom AI Accelerator Market Forecast to Grow from $15.7 Billion (2025) to $233 Billion by 2030 as Marvell and Qualcomm Grant Hyperscalers Stock Warrants for Second-Source Seats",
@@ -297,21 +334,6 @@
       "summary": "Here’s why the two billionaires don’t see eye to eye on crypto."
     },
     {
-      "title": "The Magnificent Seven Are No Longer Leading Wall Street’s Recovery. Here’s Where the Money Is Going.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T15:51:43Z",
-      "link": "https://247wallst.com/investing/etf/2026/12/07/the-magnificent-seven-are-no-longer-leading-wall-streets-recovery-heres-where-the-money-is-going/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "One ticker promised the seven stocks behind the AI boom, and it has gone nowhere this year while a humbler fund quietly pocketed the gains. Before you sell, check the tax math, because it may not cut the way you expect."
-    },
-    {
       "title": "Buy any dip following the Fed meeting: The market has already done the central bank’s job, analyst says",
       "source": "MarketWatch",
       "published": "2026-12-07T15:51:00Z",
@@ -322,34 +344,6 @@
         "SPY"
       ],
       "summary": "Financial conditions have already tightened ahead of the Federal Reserve’s next interest-rate decision, according to Morgan Stanley."
-    },
-    {
-      "title": "CoreWeave, Nebius, and Iren stocks sink as analyst cuts neocloud spending forecast",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T15:50:17Z",
-      "link": "https://finance.yahoo.com/markets/article/coreweave-nebius-and-iren-stocks-sink-as-analyst-cuts-neocloud-spending-forecast-155017936.html?.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "ORCL",
-        "PLTR"
-      ],
-      "summary": "Neocloud stocks fell on Monday as the AI trade remained under pressure."
-    },
-    {
-      "title": "Why Nvidia Stock Dropped on Monday",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T15:47:51Z",
-      "link": "https://www.fool.com/investing/2026/12/07/why-nvidia-stock-dropped-on-monday/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "NVDA"
-      ],
-      "summary": "Wall Street is panicking about Nvidia. Is it time to buy?"
     },
     {
       "title": "Moderate drinkers live longer than people who rarely drink, a new study shows. But it might have more to do with wealth than wine.",
