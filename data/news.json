@@ -1,13 +1,101 @@
 {
-  "last_updated": "2026-12-07T09:41:15Z",
-  "overall_sentiment": 0.019,
+  "last_updated": "2026-12-07T09:51:14Z",
+  "overall_sentiment": -0.038,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Meta ocultará listas de amigos de adolescentes del Reino Unido en Facebook e Instagram",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T09:51:14Z",
+      "link": "https://es.investing.com/news/company-news/meta-ocultara-listas-de-amigos-de-adolescentes-del-reino-unido-en-facebook-e-instagram-93CH-3955178",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "META"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de OMV?",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T09:51:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-omv-93CH-3955176",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Citi rebaja el precio objetivo de Maersk por cambio en valoración",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T09:51:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/citi-rebaja-el-precio-objetivo-de-maersk-por-cambio-en-valoracion-93CH-3955175",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Honda nombrará a Shikama como director ejecutivo en diciembre",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T09:51:14Z",
+      "link": "https://es.investing.com/news/company-news/honda-nombrara-a-shikama-como-director-ejecutivo-en-diciembre-93CH-3955174",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Barclays rebaja ANI Pharmaceuticals por Cortrophin y la compra de Emcitate",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T09:51:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/barclays-rebaja-ani-pharmaceuticals-por-cortrophin-y-la-compra-de-emcitate-93CH-3955173",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV",
+        "JNJ",
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Barclays rebaja IDEXX Laboratories a neutral por valoración y sube el precio objetivo a 800 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T09:51:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/barclays-rebaja-idexx-laboratories-a-neutral-por-valoracion-y-sube-el-precio-objetivo-a-800-dolares-93CH-3955172",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Barclays rebaja Alvotech a infraponderar por riesgos legales",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T09:51:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/barclays-rebaja-alvotech-a-infraponderar-por-riesgos-legales-93CH-3955170",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "JPMorgan mejora la calificación de OMV por refino y gas",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T09:51:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/jpmorgan-mejora-la-calificacion-de-omv-por-refino-y-gas-93CH-3955167",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "JPM"
+      ],
+      "summary": ""
+    },
+    {
       "title": "OMV sube tras el respaldo de J.P. Morgan por su exposición al diésel",
       "source": "Investing.com ES",
-      "published": "2026-12-07T09:41:15Z",
+      "published": "2026-12-07T09:51:14Z",
       "link": "https://es.investing.com/news/stock-market-news/omv-sube-tras-el-respaldo-de-jp-morgan-por-su-exposicion-al-diesel-3955164",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -17,7 +105,7 @@
     {
       "title": "¿Por qué se desploma hoy la acción de Vestas Wind?",
       "source": "Investing.com ES",
-      "published": "2026-12-07T09:41:15Z",
+      "published": "2026-12-07T09:51:14Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-vestas-wind-93CH-3955139",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -25,91 +113,42 @@
       "summary": ""
     },
     {
-      "title": "Nvidia bajo escrutinio, decisión de la Fed y riesgos de la IA",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T09:41:15Z",
-      "link": "https://es.investing.com/news/economy-news/nvidia-bajo-escrutinio-decision-de-la-fed-y-riesgos-de-la-ia-3955120",
+      "title": "El bitcoin sale de mínimos al rebotar hasta un 10%",
+      "source": "Expansión Mercados",
+      "published": "2026-12-07T09:41:10Z",
+      "link": "https://www.expansion.com/mercados/criptomonedas/2026/12/07/bitcoin-sale-minimos-rebotar-10.html",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "BTC-EUR",
+        "ADA-EUR"
+      ],
+      "summary": "El mercado cripto corta en seco el vendaval bajista que hundió un 30% al bitcoin en poco más de dos jornadas, y que provocó, durante el fin de semana, nuevos mínimos en cerca de tres años. Leer"
+    },
+    {
+      "title": "JPMorgan’s Quality ETF Has Beaten QUAL Over 5 Years, and Few Investors Know It Exists",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T09:36:44Z",
+      "link": "https://247wallst.com/investing/etf/2026/12/07/jpmorgans-quality-etf-has-beaten-qual-over-5-years-and-few-investors-know-it-exists/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "SPY",
+        "JPM",
+        "CAT"
+      ],
+      "summary": "A smaller quality fund quietly outran the $46 billion giant most investors default to, and it charges less too. Before you switch, weigh the catch hiding in its trading and the risks behind that tempting track record."
+    },
+    {
+      "title": "Prediction: Dec. 17 Will Be a Crucial Moment for Nvidia Stock",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T09:30:02Z",
+      "link": "https://www.fool.com/investing/2026/12/07/prediction-dec-17-will-be-a-crucial-moment-for-nvidia-stock/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
         "NVDA"
       ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Lonza?",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T09:41:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-lonza-93CH-3955118",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Vestas caen un 14% tras romperse una pala en un parque eólico marino en Holanda",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T09:41:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-vestas-caen-un-14-tras-romperse-una-pala-en-un-parque-eolico-marino-en-holanda-3955121",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Phillip Securities recorta el precio objetivo de Snowflake a 417 dólares por perspectivas de margen",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T09:41:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/phillip-securities-recorta-el-precio-objetivo-de-snowflake-a-417-dolares-por-perspectivas-de-margen-93CH-3955117",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Ally Financial recibe calificación de Mejor Rendimiento de mercado y objetivo de 47 dólares de Citizens",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T09:41:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/ally-financial-recibe-calificacion-de-mejor-rendimiento-de-mercado-y-objetivo-de-47-dolares-de-citizens-93CH-3955115",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "LLY"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Raymond James sube Evommune a Compra Fuerte por su potencial pipeline",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T09:41:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/raymond-james-sube-evommune-a-compra-fuerte-por-su-potencial-pipeline-93CH-3955112",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Phillip Securities sube Salesforce a Comprar por crecimiento en IA",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T09:41:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/phillip-securities-sube-salesforce-a-comprar-por-crecimiento-en-ia-93CH-3955111",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "CRM"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Farmland Partners recibe mejora de calificación de Raymond James tras revisión estratégica",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T09:41:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/farmland-partners-recibe-mejora-de-calificacion-de-raymond-james-tras-revision-estrategica-93CH-3955110",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "Nvidia’s stock has stagnated in recent days."
     },
     {
       "title": "Stock market today: Dow, S&P 500, Nasdaq futures dip ahead of busy week, bitcoin stabilizes",
@@ -126,6 +165,18 @@
         "BTC-EUR"
       ],
       "summary": "Stock futures slipped as the major stock exchanges moved to 23-hour stock trading and investors geared up for a busy week, featuring chip earnings, a Fed decision, and more Nvidia (NVDA) intrigue."
+    },
+    {
+      "title": "Buckle Up! Here's How Many Federal Reserve Rate Hikes Are Forecast for 2027.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T09:26:02Z",
+      "link": "https://www.fool.com/investing/2026/12/07/buckle-up-heres-how-many-federal-reserve-rate-hikes-are-forecast-for-2027/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY"
+      ],
+      "summary": "Kevin Warsh and the Federal Open Market Committee (FOMC) may get aggressive in the new year."
     },
     {
       "title": "Retail Therapy: Consumer ETFs Slip But JMIA, SG, CELH Buck The Trend — M, STLA, DKS Stocks Drag",
@@ -179,19 +230,6 @@
         "CAT"
       ],
       "summary": "A premium on current shares sounds great, but an all-stock deal comes with a catch every Tesla investor needs to know."
-    },
-    {
-      "title": "Palantir vs. IBM: Here's the AI Software Stock I Think Is Better Set Up for 2027",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T09:03:02Z",
-      "link": "https://www.fool.com/investing/2026/12/07/palantir-vs-ibm-here-s-the-ai-software-stock-i-think-is-better-set-up-for-2027/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "The faster-growing business costs over three times as much relative to its expected 2027 earnings."
     },
     {
       "title": "European shares slip as Nvidia jitters, central bank rate-hike week weigh",
@@ -255,34 +293,6 @@
         "ADBE"
       ],
       "summary": "Nvidia continues to be at the center of tech news, with its CEO under scanner for risks related to China and a delayed quarterly filing."
-    },
-    {
-      "title": "Zacks Industry Outlook Highlights Dell and Apple",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T07:20:00Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-dell-072000974.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "AAPL"
-      ],
-      "summary": "Dell and Apple have been highlighted in this Industry Outlook article."
-    },
-    {
-      "title": "NVDA Slips After South Korean Cloud Hack Linked To GPU Flaw — CEO Jensen Huang Faces Another Congressional Hearing",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T07:05:15Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nvda-slips-after-south-korean-cloud-hack-linked-to-gpu-flaw-ceo-jensen-huang-faces-another-congressional-hearing/cN5WJWgR9to?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "ORCL",
-        "PLTR",
-        "LINK-EUR"
-      ],
-      "summary": "South Korea’s national cloud operator, NHN Cloud said that it faced an intrusion through a “vulnerability in certain NVIDIA GPU drivers.”"
     },
     {
       "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
@@ -441,16 +451,6 @@
         "PLTR"
       ],
       "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”"
-    },
-    {
-      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-      "source": "MarketWatch",
-      "published": "2026-12-06T18:00:00Z",
-      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "“She had unmonitored access to their entire estate but denied taking anything.”"
     }
   ]
 }
