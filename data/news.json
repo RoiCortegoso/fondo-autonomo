@@ -1,13 +1,68 @@
 {
-  "last_updated": "2026-12-07T10:21:13Z",
+  "last_updated": "2026-12-07T10:31:15Z",
   "overall_sentiment": -0.09,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Bernstein recorta objetivos de precio de Samsung, SK Hynix y CXMT",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T10:31:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/bernstein-recorta-objetivos-de-precio-de-samsung-sk-hynix-y-cxmt-93CH-3955221",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué se dispara hoy la acción de Modexus Solutions?",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T10:31:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-modexus-solutions-93CH-3955220",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SOL-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Goldman dice que el giro de la Fed, no la IA, es la vía más barata hacia las ganancias en acciones para 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T10:31:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/goldman-dice-que-el-giro-de-la-fed-no-la-ia-es-la-via-mas-barata-hacia-las-ganancias-en-acciones-para-2027-3955218",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "GLD"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de RENK?",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T10:31:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-renk-93CH-3955216",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El director de tecnología de Paysign vende 106.424 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T10:31:15Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-tecnologia-de-paysign-vende-106424-dolares-en-acciones-93CH-3955214",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Goldman Sachs rebaja Deutsche Telekom por riesgo de competencia de Starlink",
       "source": "Investing.com ES",
-      "published": "2026-12-07T10:21:13Z",
+      "published": "2026-12-07T10:31:15Z",
       "link": "https://es.investing.com/news/analyst-ratings/goldman-sachs-rebaja-deutsche-telekom-por-riesgo-de-competencia-de-starlink-93CH-3955213",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -21,7 +76,7 @@
     {
       "title": "Canaccord sube la valoración de Edwards Lifesciences tras el día del inversor",
       "source": "Investing.com ES",
-      "published": "2026-12-07T10:21:13Z",
+      "published": "2026-12-07T10:31:15Z",
       "link": "https://es.investing.com/news/analyst-ratings/canaccord-sube-la-valoracion-de-edwards-lifesciences-tras-el-dia-del-inversor-93CH-3955208",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -31,7 +86,7 @@
     {
       "title": "J.P. Morgan se vuelve cauteloso con Renk ante cambios en tecnología militar",
       "source": "Investing.com ES",
-      "published": "2026-12-07T10:21:13Z",
+      "published": "2026-12-07T10:31:15Z",
       "link": "https://es.investing.com/news/stock-market-news/jp-morgan-se-vuelve-cauteloso-con-renk-ante-cambios-en-tecnologia-militar-3955195",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -41,7 +96,7 @@
     {
       "title": "Los rendimientos alemanes se mantienen estables antes de las decisiones de los bancos centrales",
       "source": "Investing.com ES",
-      "published": "2026-12-07T10:21:13Z",
+      "published": "2026-12-07T10:31:15Z",
       "link": "https://es.investing.com/news/forex-news/los-rendimientos-alemanes-se-mantienen-estables-antes-de-una-semana-clave-de-bancos-centrales-3955184",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -51,7 +106,7 @@
     {
       "title": "Mizuho rebaja la calificación de GoodRx por un entorno competitivo más denso",
       "source": "Investing.com ES",
-      "published": "2026-12-07T10:21:13Z",
+      "published": "2026-12-07T10:31:15Z",
       "link": "https://es.investing.com/news/analyst-ratings/mizuho-rebaja-la-calificacion-de-goodrx-por-un-entorno-competitivo-mas-denso-93CH-3955182",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -59,56 +114,17 @@
       "summary": ""
     },
     {
-      "title": "Sotera Health inicia cobertura con compra en UBS por alza en utilización",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T10:21:13Z",
-      "link": "https://es.investing.com/news/analyst-ratings/sotera-health-inicia-cobertura-con-compra-en-ubs-por-alza-en-utilizacion-93CH-3955183",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Meta ocultará listas de amigos de adolescentes del Reino Unido en Facebook e Instagram",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T10:21:13Z",
-      "link": "https://es.investing.com/news/company-news/meta-ocultara-listas-de-amigos-de-adolescentes-del-reino-unido-en-facebook-e-instagram-93CH-3955178",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "META"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de OMV?",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T10:21:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-omv-93CH-3955176",
+      "title": "Micron's CEO Just Delivered Great News to Investors. Should You Buy The Stock Before Dec. 9?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T10:15:02Z",
+      "link": "https://www.fool.com/investing/2026/12/07/micron-ceo-deliver-great-news-investors-should-you-buy-stock-before-dec-9/?.tsrc=rss",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Citi rebaja el precio objetivo de Maersk por cambio en valoración",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T10:21:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/citi-rebaja-el-precio-objetivo-de-maersk-por-cambio-en-valoracion-93CH-3955175",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Honda nombrará a Shikama como director ejecutivo en diciembre",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T10:21:13Z",
-      "link": "https://es.investing.com/news/company-news/honda-nombrara-a-shikama-como-director-ejecutivo-en-diciembre-93CH-3955174",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "DIA",
+        "BAC"
+      ],
+      "summary": "Micron's leaders sounded confident at a Dec. 1 investor conference, but the date that tells you the most about the stock may come a week after its buyback window opens."
     },
     {
       "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. Were we cheated?",
@@ -323,24 +339,6 @@
         "ADA-EUR"
       ],
       "summary": "Anna Edwards, Guy Johnson, Tom Mackenzie and Adam Linton break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\""
-    },
-    {
-      "title": "Advantest Introduces ACS Edge 4.0 to Power the AI-Driven Test Cell Built on NVIDIA Grace Blackwell",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T08:10:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/advantest-introduces-acs-edge-4-081000704.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "AVGO",
-        "INTC",
-        "TXN",
-        "PLTR"
-      ],
-      "summary": "Next-generation edge AI platform brings autonomous intelligence directly to semiconductor test operationsTOKYO, Dec. 07, 2026 (GLOBE NEWSWIRE) -- Leading semiconductor test equipment supplier Advantest Corporation (TS..."
     },
     {
       "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
