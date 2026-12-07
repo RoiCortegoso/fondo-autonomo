@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-07T18:11:14Z",
-  "overall_sentiment": 0.01,
+  "last_updated": "2026-12-07T18:21:16Z",
+  "overall_sentiment": -0.014,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
       "title": "NASB Financial declara dividendos en efectivo de 1,50 dólares por acción",
       "source": "Investing.com ES",
-      "published": "2026-12-07T18:11:14Z",
+      "published": "2026-12-07T18:21:16Z",
       "link": "https://es.investing.com/news/company-news/nasb-financial-declara-dividendos-en-efectivo-de-150-dolares-por-accion-93CH-3956096",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +17,7 @@
     {
       "title": "La acción de Affiliated Managers Group alcanza un mínimos de 52 semanas en 17,39 USD",
       "source": "Investing.com ES",
-      "published": "2026-12-07T18:11:14Z",
+      "published": "2026-12-07T18:21:16Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-affiliated-managers-group-alcanza-un-minimos-de-52-semanas-en-1739-usd-93CH-3956095",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -27,7 +27,7 @@
     {
       "title": "Moody’s rebaja la calificación de Flutter Entertainment a Ba2 por perspectivas de beneficios más débiles en 2026",
       "source": "Investing.com ES",
-      "published": "2026-12-07T18:11:14Z",
+      "published": "2026-12-07T18:21:16Z",
       "link": "https://es.investing.com/news/stock-market-news/moodys-rebaja-la-calificacion-de-flutter-entertainment-a-ba2-por-perspectivas-de-beneficios-mas-debiles-en-2026-3956094",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -40,7 +40,7 @@
     {
       "title": "Nestlé investiga un posible incidente de ciberseguridad ante una demanda de rescate",
       "source": "Investing.com ES",
-      "published": "2026-12-07T18:11:14Z",
+      "published": "2026-12-07T18:21:16Z",
       "link": "https://es.investing.com/news/stock-market-news/nestle-investiga-un-posible-incidente-de-ciberseguridad-ante-una-demanda-de-rescate-3956092",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -52,7 +52,7 @@
     {
       "title": "El Fondo México presenta informe mensual ante la SEC",
       "source": "Investing.com ES",
-      "published": "2026-12-07T18:11:14Z",
+      "published": "2026-12-07T18:21:16Z",
       "link": "https://es.investing.com/news/sec-filings/el-fondo-mexico-presenta-informe-mensual-ante-la-sec-93CH-3956087",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -62,7 +62,7 @@
     {
       "title": "Raymond James reitera su calificación sobre Allegiant Travel antes del Día del Inversor",
       "source": "Investing.com ES",
-      "published": "2026-12-07T18:11:14Z",
+      "published": "2026-12-07T18:21:16Z",
       "link": "https://es.investing.com/news/analyst-ratings/raymond-james-reitera-su-calificacion-sobre-allegiant-travel-antes-del-dia-del-inversor-93CH-3956086",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -75,7 +75,7 @@
     {
       "title": "Moody’s sube la calificación de Take-Two a Baa1 por el lanzamiento récord de GTA VI",
       "source": "Investing.com ES",
-      "published": "2026-12-07T18:11:14Z",
+      "published": "2026-12-07T18:21:16Z",
       "link": "https://es.investing.com/news/stock-market-news/moodys-sube-la-calificacion-de-taketwo-a-baa1-por-el-lanzamiento-record-de-gta-vi-3956089",
       "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
@@ -85,7 +85,7 @@
     {
       "title": "BMO mantiene el precio objetivo de Ovintiv en 75 dólares tras la adquisición de CSV",
       "source": "Investing.com ES",
-      "published": "2026-12-07T18:11:14Z",
+      "published": "2026-12-07T18:21:16Z",
       "link": "https://es.investing.com/news/analyst-ratings/bmo-mantiene-el-precio-objetivo-de-ovintiv-en-75-dolares-tras-la-adquisicion-de-csv-93CH-3956085",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -95,7 +95,7 @@
     {
       "title": "NewLake Capital Partners en Zooming with LD Micro: rentabilidad y regulación",
       "source": "Investing.com ES",
-      "published": "2026-12-07T18:11:14Z",
+      "published": "2026-12-07T18:21:16Z",
       "link": "https://es.investing.com/news/transcripts/newlake-capital-partners-en-zooming-with-ld-micro-rentabilidad-y-regulacion-93CH-3956084",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -105,7 +105,7 @@
     {
       "title": "Eli Lilly sube su dividendo trimestral y anuncia recompra de acciones por 30.000 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-07T18:11:14Z",
+      "published": "2026-12-07T18:21:16Z",
       "link": "https://es.investing.com/news/sec-filings/eli-lilly-sube-su-dividendo-trimestral-y-anuncia-recompra-de-acciones-por-30000-millones-de-dolares-93CH-3956083",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -113,6 +113,57 @@
         "LLY"
       ],
       "summary": ""
+    },
+    {
+      "title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T18:16:03Z",
+      "link": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "TSLA",
+        "BTC-EUR",
+        "ETH-EUR",
+        "SOL-EUR",
+        "XRP-EUR",
+        "ADA-EUR",
+        "LINK-EUR"
+      ],
+      "summary": "Elon Musk's dream of combining Tesla and SpaceX has fallen apart, leaving more than 30,000 Bitcoin split between two companies as the crypto market struggles to recover from its crash."
+    },
+    {
+      "title": "Is the SpaceX, Tesla merger dead forever?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T18:12:01Z",
+      "link": "https://finance.yahoo.com/video/is-the-spacex-tesla-merger-dead-forever-181201722.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "TSLA",
+        "PLTR",
+        "ETH-EUR"
+      ],
+      "summary": "Tesla (TSLA) and SpaceX (SPCX) end merger talks according to securities filings released Monday morning. The Market Hang panel discusses whether the deal is off the table for good or if the door remains open to a futu..."
+    },
+    {
+      "title": "Stock Market Today: Dow Falls, Nasdaq Dives; Trump Makes This Call; Retail Stock Tests Entry (Live Coverage)",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T18:10:40Z",
+      "link": "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "QQQ",
+        "DIA",
+        "XLK",
+        "TSLA",
+        "PLTR",
+        "COST",
+        "HD"
+      ],
+      "summary": "Stock Market Today: The Dow slid Monday after Elon Musk's Tesla and SpaceX ended merger talks. President Trump spoke out on interest rates."
     },
     {
       "title": "Microsoft Stocks Rise 2% as Stifel Sizes OpenAI Drag on Azure",
@@ -127,6 +178,16 @@
         "PLTR"
       ],
       "summary": "Stifel estimates slower OpenAI growth could cost Azure about $500 million, yet still expects the 49%--50% growth target to hold."
+    },
+    {
+      "title": "Could AbbVie Become a Giant in the Weight-Loss Drug Market?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T18:05:02Z",
+      "link": "https://www.fool.com/investing/2026/12/07/could-abbvie-become-a-giant-in-the-weight-loss-drug-market/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": "AbbVie is approaching the market for weight-loss drugs from a different angle."
     },
     {
       "title": "Nvidia Stocks Fall 7.13% as Late Filing Reveals Control Weaknesses",
@@ -232,59 +293,6 @@
         "PLTR"
       ],
       "summary": "The chip slide pulls Broadcom lower ahead of Wednesday's results, where management's targets point to $21.7 billion of AI revenue."
-    },
-    {
-      "title": "Is CoreWeave Stock a Buy at Under $50?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T17:49:01Z",
-      "link": "https://www.fool.com/investing/2026/12/07/is-coreweave-stock-a-buy-at-under-50/?.tsrc=rss",
-      "sentiment_score": 0.333,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": "The tech stock has been in a free fall this year, despite generating impressive growth."
-    },
-    {
-      "title": "Here's what Elon Musk thinks of bitcoin's long-term future after sell-off",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T17:48:26Z",
-      "link": "https://finance.yahoo.com/video/heres-what-elon-musk-thinks-of-bitcoins-long-term-future-after-sell-off-174826408.html?.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "PLTR",
-        "BTC-EUR"
-      ],
-      "summary": "Scott Melker discusses how Elon Musk is framing bitcoin's (BTC-USD) recent crash and touting that the long-term future is good. \"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily do..."
-    },
-    {
-      "title": "TSMC Stocks Fall 5.22% as Nvidia's Taiwan Shipment Review Hits Taipei",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T17:48:09Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-5-22-174809760.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": "TSMC closed 5.3% lower in Taipei as the Taiex sank 5.07%, after Nvidia flagged a review of controlled shipments on the island."
-    },
-    {
-      "title": "Buy Tesla Under $420: Tesla Just Made a Quiet Austin Move That Proves Cybercab’s Hockey Stick Is Real",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T17:45:55Z",
-      "link": "https://247wallst.com/investing/2026/12/07/buy-tesla-under-420-tesla-just-made-a-quiet-austin-move-that-proves-cybercabs-hockey-stick-is-real/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "TSLA",
-        "ETH-EUR"
-      ],
-      "summary": "Austin's driverless fleet is multiplying faster than anyone expected, yet the stock barely reacted. With a sky-high earnings multiple and regulators holding the clock, one question decides whether this ramp justifies..."
     },
     {
       "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
