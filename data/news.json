@@ -1,13 +1,28 @@
 {
-  "last_updated": "2026-12-07T05:01:16Z",
-  "overall_sentiment": -0.033,
+  "last_updated": "2026-12-07T05:11:15Z",
+  "overall_sentiment": -0.062,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "WHI, respaldada por Bain y GIC, cancela su OPV en Japón tras ciberataque",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T05:11:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/whi-respaldada-por-bain-y-gic-cancela-su-opv-en-japon-tras-ciberataque-3954868",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "EWJ",
+        "XLK",
+        "PLTR",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
       "title": "¿Por qué sube hoy la acción de Jiangsu Hengrui Pharmaceuticals?",
       "source": "Investing.com ES",
-      "published": "2026-12-07T05:01:16Z",
+      "published": "2026-12-07T05:11:15Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-jiangsu-hengrui-pharmaceuticals-93CH-3954866",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -21,7 +36,7 @@
     {
       "title": "Las acciones asiáticas de ciberseguridad amplían ganancias por temor a la IA",
       "source": "Investing.com ES",
-      "published": "2026-12-07T05:01:16Z",
+      "published": "2026-12-07T05:11:15Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-asiaticas-de-ciberseguridad-amplian-ganancias-por-temor-a-la-ia-3954865",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -31,7 +46,7 @@
     {
       "title": "¿Por qué cae hoy la acción de LG Energy Solution?",
       "source": "Investing.com ES",
-      "published": "2026-12-07T05:01:16Z",
+      "published": "2026-12-07T05:11:15Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-lg-energy-solution-93CH-3954863",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -43,7 +58,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Dr. Reddy’s Laboratories?",
       "source": "Investing.com ES",
-      "published": "2026-12-07T05:01:16Z",
+      "published": "2026-12-07T05:11:15Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-dr-reddys-laboratories-93CH-3954862",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -53,7 +68,7 @@
     {
       "title": "Director ejecutivo de Seneca Bancorp compra 25.700 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-07T05:01:16Z",
+      "published": "2026-12-07T05:11:15Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-seneca-bancorp-compra-25700-dolares-en-acciones-93CH-3954861",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -63,7 +78,7 @@
     {
       "title": "El director ejecutivo de Anthropic pide una pausa global en la IA que incluya China",
       "source": "Investing.com ES",
-      "published": "2026-12-07T05:01:16Z",
+      "published": "2026-12-07T05:11:15Z",
       "link": "https://es.investing.com/news/stock-market-news/el-director-ejecutivo-de-anthropic-pide-una-pausa-global-en-la-ia-que-incluya-china-3954859",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -73,7 +88,7 @@
     {
       "title": "Acciones de OmniVision caen por investigación sobre acuerdo de 1.260 millones",
       "source": "Investing.com ES",
-      "published": "2026-12-07T05:01:16Z",
+      "published": "2026-12-07T05:11:15Z",
       "link": "https://es.investing.com/news/stock-market-news/acciones-de-omnivision-caen-por-investigacion-sobre-acuerdo-de-1260-millones-3954857",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -83,7 +98,7 @@
     {
       "title": "Las divisas asiáticas, mixtas mientras el dólar se mantiene cerca de máximos anuales",
       "source": "Investing.com ES",
-      "published": "2026-12-07T05:01:16Z",
+      "published": "2026-12-07T05:11:15Z",
       "link": "https://es.investing.com/news/forex-news/las-divisas-asiaticas-mixtas-mientras-el-dolar-se-mantiene-cerca-de-maximos-anuales-3954856",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -95,7 +110,7 @@
     {
       "title": "Director de ChronoScale Holdings, Wes Cummins, compra 994.200 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-07T05:01:16Z",
+      "published": "2026-12-07T05:11:15Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-chronoscale-holdings-wes-cummins-compra-994200-dolares-en-acciones-93CH-3954854",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -103,14 +118,30 @@
       "summary": ""
     },
     {
-      "title": "Director ejecutivo de Retractable Technologies compra 1.011 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T05:01:16Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-retractable-technologies-compra-1011-dolares-en-acciones-93CH-3954853",
+      "title": "Broadcom Reports Dec. 9. History Says What the Stock Usually Does the Month After Its December Report.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T04:56:02Z",
+      "link": "https://www.fool.com/investing/2026/12/06/broadcom-reports-dec-9-history-says-what-the-stock-usually-does-the-month-after-its-december-report/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "AVGO",
+        "LLY"
+      ],
+      "summary": "The chip designer's best and worst months after its year-end report both were in the past two years."
+    },
+    {
+      "title": "Trump demands giant Fed rate cuts as Warsh faces another hike",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T04:50:45Z",
+      "link": "https://www.thestreet.com/fed/trump-fed-rate-cuts-kevin-warsh-interest-rate-hike?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "DIA"
+      ],
+      "summary": "The president renewed his attack on the Federal Reserve days before Wall Street expects another rate increase."
     },
     {
       "title": "Microsoft Just Had Its Worst Week Since 2020. A 68-Year-Old’s 2,200 Shares Fell Below $1 Million on Friday, and the Last Four Falls This Deep All Got Worse Before They Ended",
@@ -271,37 +302,6 @@
         "BTC-EUR"
       ],
       "summary": "Ark Investment Management CEO Cathie Wood in an episode of ‘In The Know’ over the weekend that despite testing lower levels, Bitcoin didn't break to a new low."
-    },
-    {
-      "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T02:01:58Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/ant-spcx-nvda-gme-dash-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cN5WRaER9t9?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR",
-        "PANW",
-        "COST",
-        "HD",
-        "CAT"
-      ],
-      "summary": "The week's developments shed light on AI’s gaming influence in financial markets and space infrastructure to cybersecurity, creating fresh catalysts for investor attention."
-    },
-    {
-      "title": "Elon Musk Calls SpaceX’s GPU Rental Offers ‘Eye-Wateringly High’ — Here’s What CRWV And NBIS Are Charging",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T01:53:57Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/elon-musk-spacex-gpu-rental-offers-eye-wateringly-high-what-crwv-nbis-charging/cN5WbRqR9tB?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "NVDA",
-        "TSLA"
-      ],
-      "summary": "CoreWeave lists Nvidia’s B300 at $18.80 per GPU-hour on demand, nearly double Nebius’s $9.50 rate."
     },
     {
       "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
