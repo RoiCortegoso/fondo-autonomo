@@ -1,13 +1,33 @@
 {
-  "last_updated": "2026-12-07T09:21:14Z",
-  "overall_sentiment": 0.005,
+  "last_updated": "2026-12-07T09:31:19Z",
+  "overall_sentiment": 0.019,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "OMV sube tras el respaldo de J.P. Morgan por su exposición al diésel",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T09:31:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/omv-sube-tras-el-respaldo-de-jp-morgan-por-su-exposicion-al-diesel-3955164",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué se desploma hoy la acción de Vestas Wind?",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T09:31:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-vestas-wind-93CH-3955139",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Nvidia bajo escrutinio, decisión de la Fed y riesgos de la IA",
       "source": "Investing.com ES",
-      "published": "2026-12-07T09:21:14Z",
+      "published": "2026-12-07T09:31:19Z",
       "link": "https://es.investing.com/news/economy-news/nvidia-bajo-escrutinio-decision-de-la-fed-y-riesgos-de-la-ia-3955120",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -20,7 +40,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Lonza?",
       "source": "Investing.com ES",
-      "published": "2026-12-07T09:21:14Z",
+      "published": "2026-12-07T09:31:19Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-lonza-93CH-3955118",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -30,7 +50,7 @@
     {
       "title": "Las acciones de Vestas caen un 14% tras romperse una pala en un parque eólico marino en Holanda",
       "source": "Investing.com ES",
-      "published": "2026-12-07T09:21:14Z",
+      "published": "2026-12-07T09:31:19Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-vestas-caen-un-14-tras-romperse-una-pala-en-un-parque-eolico-marino-en-holanda-3955121",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -40,7 +60,7 @@
     {
       "title": "Phillip Securities recorta el precio objetivo de Snowflake a 417 dólares por perspectivas de margen",
       "source": "Investing.com ES",
-      "published": "2026-12-07T09:21:14Z",
+      "published": "2026-12-07T09:31:19Z",
       "link": "https://es.investing.com/news/analyst-ratings/phillip-securities-recorta-el-precio-objetivo-de-snowflake-a-417-dolares-por-perspectivas-de-margen-93CH-3955117",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -50,7 +70,7 @@
     {
       "title": "Ally Financial recibe calificación de Mejor Rendimiento de mercado y objetivo de 47 dólares de Citizens",
       "source": "Investing.com ES",
-      "published": "2026-12-07T09:21:14Z",
+      "published": "2026-12-07T09:31:19Z",
       "link": "https://es.investing.com/news/analyst-ratings/ally-financial-recibe-calificacion-de-mejor-rendimiento-de-mercado-y-objetivo-de-47-dolares-de-citizens-93CH-3955115",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -62,7 +82,7 @@
     {
       "title": "Raymond James sube Evommune a Compra Fuerte por su potencial pipeline",
       "source": "Investing.com ES",
-      "published": "2026-12-07T09:21:14Z",
+      "published": "2026-12-07T09:31:19Z",
       "link": "https://es.investing.com/news/analyst-ratings/raymond-james-sube-evommune-a-compra-fuerte-por-su-potencial-pipeline-93CH-3955112",
       "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
@@ -72,7 +92,7 @@
     {
       "title": "Phillip Securities sube Salesforce a Comprar por crecimiento en IA",
       "source": "Investing.com ES",
-      "published": "2026-12-07T09:21:14Z",
+      "published": "2026-12-07T09:31:19Z",
       "link": "https://es.investing.com/news/analyst-ratings/phillip-securities-sube-salesforce-a-comprar-por-crecimiento-en-ia-93CH-3955111",
       "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
@@ -84,7 +104,7 @@
     {
       "title": "Farmland Partners recibe mejora de calificación de Raymond James tras revisión estratégica",
       "source": "Investing.com ES",
-      "published": "2026-12-07T09:21:14Z",
+      "published": "2026-12-07T09:31:19Z",
       "link": "https://es.investing.com/news/analyst-ratings/farmland-partners-recibe-mejora-de-calificacion-de-raymond-james-tras-revision-estrategica-93CH-3955110",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -92,24 +112,86 @@
       "summary": ""
     },
     {
-      "title": "¿Por qué cae hoy la acción de Standard Chartered?",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T09:21:14Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-standard-chartered-93CH-3955107",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "Stock market today: Dow, S&P 500, Nasdaq futures dip ahead of busy week, bitcoin stabilizes",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T09:28:20Z",
+      "link": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "QQQ",
+        "DIA",
+        "NVDA",
+        "BTC-EUR"
+      ],
+      "summary": "Stock futures slipped as the major stock exchanges moved to 23-hour stock trading and investors geared up for a busy week, featuring chip earnings, a Fed decision, and more Nvidia (NVDA) intrigue."
     },
     {
-      "title": "¿Por qué sube hoy la acción de Premier Foods?",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T09:21:14Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-premier-foods-93CH-3955105",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "Retail Therapy: Consumer ETFs Slip But JMIA, SG, CELH Buck The Trend — M, STLA, DKS Stocks Drag",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T09:18:05Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/retail-therapy-consumer-et-fs-slip-but-jmia-sg-celh-buck-the-trend-m-stla-dks-stocks-drag/cN5WfUrR9ty?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "BAC",
+        "COST",
+        "HD"
+      ],
+      "summary": "Deal news and buybacks lifted some consumer names, while outlook worries, cash flow doubts and a post-earnings pullback hit others."
+    },
+    {
+      "title": "Axi reflects on Warren Buffett’s legacy and the lessons he leaves for the FX industry",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T09:15:00Z",
+      "link": "https://finance.yahoo.com/markets/currencies/articles/axi-reflects-warren-buffett-legacy-091500470.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "BRK-B"
+      ],
+      "summary": "SYDNEY, Dec. 07, 2026 (GLOBE NEWSWIRE) -- The global financial community is mourning the loss of Warren Buffett, the legendary investor and philanthropist who passed away on the 1st of December 2026, aged 96. Widely k..."
+    },
+    {
+      "title": "Market Chatter: DOJ Probes Alice Huang for Possible Crimes Tied to Acting as Foreign Government Agent",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T09:13:42Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-doj-probes-alice-091342297.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "Nvidia (NVDA) could face additional scrutiny after the US Department of Justice opened an investigat"
+    },
+    {
+      "title": "Here's What Tesla Shares Could Be Worth After a SpaceX Merger",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T09:10:02Z",
+      "link": "https://www.fool.com/investing/2026/12/07/here-s-what-tesla-shares-could-be-worth-after-a-spacex-merger/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "TSLA",
+        "CAT"
+      ],
+      "summary": "A premium on current shares sounds great, but an all-stock deal comes with a catch every Tesla investor needs to know."
+    },
+    {
+      "title": "Palantir vs. IBM: Here's the AI Software Stock I Think Is Better Set Up for 2027",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T09:03:02Z",
+      "link": "https://www.fool.com/investing/2026/12/07/palantir-vs-ibm-here-s-the-ai-software-stock-i-think-is-better-set-up-for-2027/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "The faster-growing business costs over three times as much relative to its expected 2027 earnings."
     },
     {
       "title": "European shares slip as Nvidia jitters, central bank rate-hike week weigh",
@@ -124,42 +206,6 @@
         "BAC"
       ],
       "summary": "Investing.com - European shares kicked off the week on the back foot on Monday, as deepening anxiety over Nvidia’s accounting controls and circular artificial intelligence financing soured risk appetite ahead of a hig..."
-    },
-    {
-      "title": "Upbit Fuels Quick Gains in Two Altcoins With Its Latest Listings",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T08:33:31Z",
-      "link": "https://beincrypto.com/upbit-listing-starknet-sapien-price-impact/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "SAP.DE"
-      ],
-      "summary": "Upbit listed Starknet and Sapien. STRK hit its highest level since mid-October, while SAPIEN jumped nearly 40%."
-    },
-    {
-      "title": "SOFI Stock Dips Overnight On Rate Hike Fears, Crypto Jitters: Retail Sees $10 Soon",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T08:29:28Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/sofi-stock-dips-overnight-on-rate-hike-fears-crypto-jitters-retail-sees-10-soon/cN5WaVZR9tH?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "XLK",
-        "PLTR",
-        "COST",
-        "HD",
-        "BTC-EUR",
-        "ETH-EUR",
-        "SOL-EUR",
-        "XRP-EUR",
-        "ADA-EUR",
-        "LINK-EUR"
-      ],
-      "summary": "Markets expect the Federal Reserve to raise benchmark rates by at least 25 basis points this week."
     },
     {
       "title": "Tech Turmoil to Roll Into This Week: Market Analysis",
@@ -237,62 +283,6 @@
         "LINK-EUR"
       ],
       "summary": "South Korea’s national cloud operator, NHN Cloud said that it faced an intrusion through a “vulnerability in certain NVIDIA GPU drivers.”"
-    },
-    {
-      "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T06:25:16Z",
-      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63903538/stock-market-will-sp-500-open-up-or-down-today-89?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "DIA"
-      ],
-      "summary": "U.S. stock futures are pointing lower early Monday as Wall Street enters a pivotal week featuring a Federal Reserve policy decision and November CPI inflation data, while major exchanges roll out 23-hour weekday tradi..."
-    },
-    {
-      "title": "Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T06:23:38Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-slide-nvidia-reviews-062338674.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Investing.com -- Taiwan stocks tumbled on Monday, extending pressure on the technology-heavy market after Nvidia said it was reviewing certain product shipments in Taiwan for compliance with U.S. regulations, while a..."
-    },
-    {
-      "title": "Nvidia’s China Chip Troubles Deepen as Taiwan Teams Up With US to Probe Suspected Illegal AI Server Shipments: ‘Highly Concerned’",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T05:55:05Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-china-chip-troubles-deepen-055505851.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Taiwan is working with U.S. authorities to investigate suspected illegal shipments of advanced AI servers to China through third countries. The development adds to mounting scrutiny of Nvidia Corp. (NASDAQ:NVDA) and i..."
-    },
-    {
-      "title": "MSFT Suffers Worst Week In Over 6 Years: CEO Satya Nadella Pushes For Affordable AI",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T05:43:33Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/msft-suffers-worst-week-in-over-6-years-ceo-satya-nadella-pushes-for-affordable-ai/cN5W44gR9tm?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "PLTR"
-      ],
-      "summary": "The Microsoft chief said AI companies should deploy and review AI systems based on real-world outcomes and route day-to-day tasks to lower-capacity models."
     },
     {
       "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
