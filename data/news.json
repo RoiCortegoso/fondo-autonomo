@@ -1,13 +1,77 @@
 {
-  "last_updated": "2026-12-07T10:01:10Z",
-  "overall_sentiment": -0.076,
+  "last_updated": "2026-12-07T10:11:16Z",
+  "overall_sentiment": -0.105,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Goldman Sachs rebaja Deutsche Telekom por riesgo de competencia de Starlink",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T10:11:16Z",
+      "link": "https://es.investing.com/news/analyst-ratings/goldman-sachs-rebaja-deutsche-telekom-por-riesgo-de-competencia-de-starlink-93CH-3955213",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "GLD",
+        "GS",
+        "LINK-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Canaccord sube la valoración de Edwards Lifesciences tras el día del inversor",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T10:11:16Z",
+      "link": "https://es.investing.com/news/analyst-ratings/canaccord-sube-la-valoracion-de-edwards-lifesciences-tras-el-dia-del-inversor-93CH-3955208",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "J.P. Morgan se vuelve cauteloso con Renk ante cambios en tecnología militar",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T10:11:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/jp-morgan-se-vuelve-cauteloso-con-renk-ante-cambios-en-tecnologia-militar-3955195",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Los rendimientos alemanes se mantienen estables antes de las decisiones de los bancos centrales",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T10:11:16Z",
+      "link": "https://es.investing.com/news/forex-news/los-rendimientos-alemanes-se-mantienen-estables-antes-de-una-semana-clave-de-bancos-centrales-3955184",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Mizuho rebaja la calificación de GoodRx por un entorno competitivo más denso",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T10:11:16Z",
+      "link": "https://es.investing.com/news/analyst-ratings/mizuho-rebaja-la-calificacion-de-goodrx-por-un-entorno-competitivo-mas-denso-93CH-3955182",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Sotera Health inicia cobertura con compra en UBS por alza en utilización",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T10:11:16Z",
+      "link": "https://es.investing.com/news/analyst-ratings/sotera-health-inicia-cobertura-con-compra-en-ubs-por-alza-en-utilizacion-93CH-3955183",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Meta ocultará listas de amigos de adolescentes del Reino Unido en Facebook e Instagram",
       "source": "Investing.com ES",
-      "published": "2026-12-07T10:01:10Z",
+      "published": "2026-12-07T10:11:16Z",
       "link": "https://es.investing.com/news/company-news/meta-ocultara-listas-de-amigos-de-adolescentes-del-reino-unido-en-facebook-e-instagram-93CH-3955178",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -19,7 +83,7 @@
     {
       "title": "¿Por qué sube hoy la acción de OMV?",
       "source": "Investing.com ES",
-      "published": "2026-12-07T10:01:10Z",
+      "published": "2026-12-07T10:11:16Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-omv-93CH-3955176",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -29,7 +93,7 @@
     {
       "title": "Citi rebaja el precio objetivo de Maersk por cambio en valoración",
       "source": "Investing.com ES",
-      "published": "2026-12-07T10:01:10Z",
+      "published": "2026-12-07T10:11:16Z",
       "link": "https://es.investing.com/news/stock-market-news/citi-rebaja-el-precio-objetivo-de-maersk-por-cambio-en-valoracion-93CH-3955175",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,7 +103,7 @@
     {
       "title": "Honda nombrará a Shikama como director ejecutivo en diciembre",
       "source": "Investing.com ES",
-      "published": "2026-12-07T10:01:10Z",
+      "published": "2026-12-07T10:11:16Z",
       "link": "https://es.investing.com/news/company-news/honda-nombrara-a-shikama-como-director-ejecutivo-en-diciembre-93CH-3955174",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,70 +111,26 @@
       "summary": ""
     },
     {
-      "title": "Barclays rebaja ANI Pharmaceuticals por Cortrophin y la compra de Emcitate",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T10:01:10Z",
-      "link": "https://es.investing.com/news/analyst-ratings/barclays-rebaja-ani-pharmaceuticals-por-cortrophin-y-la-compra-de-emcitate-93CH-3955173",
+      "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
+      "source": "MarketWatch",
+      "published": "2026-12-07T10:06:00Z",
+      "link": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
+      "sentiment_score": -0.333,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": "Micron’s relatively high exposure to conventional dynamic random-access memory has worked in its favor. But soon it could become a disadvantage, according to an analyst."
+    },
+    {
+      "title": "Halle Berry sells her longtime Hollywood Hills mansion for $10.5 million — in just 7 weeks",
+      "source": "MarketWatch",
+      "published": "2026-12-07T10:02:00Z",
+      "link": "https://www.marketwatch.com/story/halle-berry-sells-her-longtime-hollywood-hills-mansion-for-10-5-million-in-just-7-weeks-f96fae15?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "XLV",
-        "JNJ",
-        "SAN.PA"
+        "LLY"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Barclays rebaja IDEXX Laboratories a neutral por valoración y sube el precio objetivo a 800 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T10:01:10Z",
-      "link": "https://es.investing.com/news/analyst-ratings/barclays-rebaja-idexx-laboratories-a-neutral-por-valoracion-y-sube-el-precio-objetivo-a-800-dolares-93CH-3955172",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Barclays rebaja Alvotech a infraponderar por riesgos legales",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T10:01:10Z",
-      "link": "https://es.investing.com/news/analyst-ratings/barclays-rebaja-alvotech-a-infraponderar-por-riesgos-legales-93CH-3955170",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "JPMorgan mejora la calificación de OMV por refino y gas",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T10:01:10Z",
-      "link": "https://es.investing.com/news/analyst-ratings/jpmorgan-mejora-la-calificacion-de-omv-por-refino-y-gas-93CH-3955167",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "JPM"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "OMV sube tras el respaldo de J.P. Morgan por su exposición al diésel",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T10:01:10Z",
-      "link": "https://es.investing.com/news/stock-market-news/omv-sube-tras-el-respaldo-de-jp-morgan-por-su-exposicion-al-diesel-3955164",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué se desploma hoy la acción de Vestas Wind?",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T10:01:10Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-vestas-wind-93CH-3955139",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "Halle Berry is bidding farewell to the Hollywood Hills mansion she owned for 21 years after selling it for $10.5 million—just seven weeks after putting it on the market."
     },
     {
       "title": "Kanye West lists posh Calabasas condo for $2.75 million amid foreclosure lawsuit",
@@ -313,16 +333,6 @@
       "summary": "Next-generation edge AI platform brings autonomous intelligence directly to semiconductor test operationsTOKYO, Dec. 07, 2026 (GLOBE NEWSWIRE) -- Leading semiconductor test equipment supplier Advantest Corporation (TS..."
     },
     {
-      "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
-      "source": "MarketWatch",
-      "published": "2026-12-07T02:37:00Z",
-      "link": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
-      "sentiment_score": -0.333,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": "Micron’s relatively high exposure to conventional dynamic random-access memory has worked in its favor. But soon it could become a disadvantage, according to an analyst."
-    },
-    {
       "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
       "source": "MarketWatch",
       "published": "2026-12-06T23:30:00Z",
@@ -441,21 +451,6 @@
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": "A new study that found moderate drinkers have a lower risk of death hasn’t ended the debate over alcohol’s purported health benefits."
-    },
-    {
-      "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
-      "source": "MarketWatch",
-      "published": "2026-12-06T18:39:00Z",
-      "link": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "CAT",
-        "LINK-EUR"
-      ],
-      "summary": "Knowing what foods are highly processed could help Americans make healthier choices, but the proposed policy falls short"
     }
   ]
 }
