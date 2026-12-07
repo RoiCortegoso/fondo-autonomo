@@ -1,13 +1,111 @@
 {
-  "last_updated": "2026-12-07T11:01:15Z",
-  "overall_sentiment": -0.076,
+  "last_updated": "2026-12-07T11:11:10Z",
+  "overall_sentiment": -0.019,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Wells Fargo recorta el precio objetivo de LyondellBasell a 70 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T11:11:10Z",
+      "link": "https://es.investing.com/news/analyst-ratings/wells-fargo-recorta-el-precio-objetivo-de-lyondellbasell-a-70-dolares-93CH-3955263",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Truist inicia cobertura de Summit Midstream con compra por brecha de valoración",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T11:11:10Z",
+      "link": "https://es.investing.com/news/analyst-ratings/truist-inicia-cobertura-de-summit-midstream-con-compra-por-brecha-de-valoracion-93CH-3955261",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de Vår Energi?",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T11:11:10Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-var-energi-93CH-3955262",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Mizuho inicia cobertura de Bright Horizon Energy con Mejor Rendimiento por crecimiento en centros de datos",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T11:11:10Z",
+      "link": "https://es.investing.com/news/analyst-ratings/mizuho-inicia-cobertura-de-bright-horizon-energy-con-mejor-rendimiento-por-crecimiento-en-centros-de-datos-93CH-3955260",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Wells Fargo reitera su valoración sobre Bank of America antes del evento con su director ejecutivo",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T11:11:10Z",
+      "link": "https://es.investing.com/news/analyst-ratings/wells-fargo-reitera-su-valoracion-sobre-bank-of-america-antes-del-evento-con-su-director-ejecutivo-93CH-3955259",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ",
+        "BAC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Rothschild Redburn inicia cobertura de Waste Management con compra y objetivo de 290 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T11:11:10Z",
+      "link": "https://es.investing.com/news/analyst-ratings/rothschild-redburn-inicia-cobertura-de-waste-management-con-compra-y-objetivo-de-290-dolares-93CH-3955244",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Precio objetivo de SAP elevado a 247 euros por BofA por perspectivas de IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T11:11:10Z",
+      "link": "https://es.investing.com/news/analyst-ratings/precio-objetivo-de-sap-elevado-a-247-euros-por-bofa-por-perspectivas-de-ia-93CH-3955243",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "BAC",
+        "SAP.DE"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Eli Lilly inicia cobertura con Mejor Rendimiento por perspectivas en obesidad y Alzheimer",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T11:11:10Z",
+      "link": "https://es.investing.com/news/analyst-ratings/eli-lilly-inicia-cobertura-con-mejor-rendimiento-por-perspectivas-en-obesidad-y-alzheimer-93CH-3955242",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "LLY"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Truist inicia cobertura de Infinity Natural Resources con recomendación de compra",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T11:11:10Z",
+      "link": "https://es.investing.com/news/analyst-ratings/truist-inicia-cobertura-de-infinity-natural-resources-con-recomendacion-de-compra-93CH-3955241",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Las acciones de computación cuántica suben tras el giro de OpenAI y Anthropic en cifrado para 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-07T11:01:15Z",
+      "published": "2026-12-07T11:11:10Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-computacion-cuantica-suben-tras-el-giro-de-openai-y-anthropic-en-cifrado-para-2027-3955230",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -19,101 +117,121 @@
       "summary": ""
     },
     {
-      "title": "La libra sube levemente mientras el dólar cede antes de la Fed",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T11:01:15Z",
-      "link": "https://es.investing.com/news/forex-news/la-libra-sube-levemente-mientras-el-dolar-cede-antes-de-la-fed-3955228",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Genmab?",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T11:01:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-genmab-93CH-3955226",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué caen hoy las acciones de Micron Technology?",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T11:01:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-micron-technology-93CH-3955224",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Los hedge funds vuelven a comprar acciones globales tras cinco semanas",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T11:01:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/los-hedge-funds-vuelven-a-comprar-acciones-globales-tras-cinco-semanas-93CH-3955223",
+      "title": "Federal Reserve, Nvidia Pressure Wall Street Pre-Bell; Asia Off, Europe Flat",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T11:07:56Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/federal-nvidia-pressure-wall-street-110756298.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Bernstein recorta objetivos de precio de Samsung, SK Hynix y CXMT",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T11:01:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/bernstein-recorta-objetivos-de-precio-de-samsung-sk-hynix-y-cxmt-93CH-3955221",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué se dispara hoy la acción de Modexus Solutions?",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T11:01:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-modexus-solutions-93CH-3955220",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SOL-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Goldman dice que el giro de la Fed, no la IA, es la vía más barata hacia las ganancias en acciones para 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T11:01:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/goldman-dice-que-el-giro-de-la-fed-no-la-ia-es-la-via-mas-barata-hacia-las-ganancias-en-acciones-para-2027-3955218",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
       "matched_tickers": [
         "SPY",
-        "GLD"
+        "DIA",
+        "NVDA"
       ],
-      "summary": ""
+      "summary": "Wall Street futures pointed moderately lower pre-bell Monday after chip giant Nvidia (NVDA) delayed"
     },
     {
-      "title": "¿Por qué cae hoy la acción de RENK?",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T11:01:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-renk-93CH-3955216",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director de tecnología de Paysign vende 106.424 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T11:01:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-tecnologia-de-paysign-vende-106424-dolares-en-acciones-93CH-3955214",
+      "title": "Nvidia Has Until Dec. 9 to Show Its Reporting Can Be Trusted.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T10:55:02Z",
+      "link": "https://www.fool.com/investing/2026/12/07/nvidia-has-until-dec-9-to-show-its-reporting-can-be-trusted/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "A late filing and a withdrawn set of control assurances put the focus on how Nvidia checks its own numbers and on what it plans to do about it."
+    },
+    {
+      "title": "Microsoft stock is getting crushed. OpenAI's slowdown may be to blame",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T10:52:51Z",
+      "link": "https://finance.yahoo.com/markets/article/microsoft-stock-is-getting-crushed-openais-slowdown-may-be-to-blame-105251901.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIA",
+        "XLK",
+        "MSFT",
+        "PLTR"
+      ],
+      "summary": "MSFT shares weaken in large because of OpenAI."
+    },
+    {
+      "title": "Amazon vs. Meta: Who Wins the Fight Over AI Shopping Agents?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T10:52:02Z",
+      "link": "https://www.fool.com/investing/2026/12/07/amazon-vs-meta-who-wins-the-fight-over-ai-shopping-agents/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "AMZN",
+        "META",
+        "PLTR"
+      ],
+      "summary": "AI spending makes the headlines, but a quieter fight over who controls online shopping could matter more."
+    },
+    {
+      "title": "Stock Futures Mixed As Investors Brace For Fed Decision — MSFT, NVDA, ORCL, SOFI In Focus",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T10:51:17Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/stock-futures-mixed-as-investors-brace-for-fed-decision-msft-nvda-orcl-sofi-in-focus/cN5WWWKR9MP?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "XLE",
+        "MSFT",
+        "NVDA",
+        "ORCL",
+        "XOM",
+        "CVX",
+        "TTE.PA"
+      ],
+      "summary": "Oil prices rose as concerns over tightening supply and tanker attacks in the Middle East supported crude prices."
+    },
+    {
+      "title": "Update: US Department of State Reportedly Concerned Over UK Government Proposal to Extend BBC Licensing Fee to Streaming Platforms",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T10:47:01Z",
+      "link": "https://finance.yahoo.com/media-advertising/articles/us-department-state-reportedly-concerned-104701324.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NFLX",
+        "DIS"
+      ],
+      "summary": "(Updates with the US State Department's response in the third paragraph.) The US Department of St"
+    },
+    {
+      "title": "Somber AI Mood Clouds Asian Stock Markets",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T10:46:23Z",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/somber-ai-mood-clouds-asian-104623285.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "ORCL",
+        "PLTR"
+      ],
+      "summary": "Asian stock markets churned lower Monday, after US chip colossus Nvidia (NVDA) delayed its quarterly"
+    },
+    {
+      "title": "Stock Market Investors Get Bad News As President Trump's Economy Hits a $2 Trillion Milestone",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T10:45:02Z",
+      "link": "https://www.fool.com/investing/2026/12/07/stock-market-investors-bad-news-president-trump-economy/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "TLT",
+        "LINK-EUR"
+      ],
+      "summary": "Growing federal budget deficits could put upward pressure on Treasury yields, creating another headwind for the struggling stock market."
     },
     {
       "title": "‘Senior Management Failed to Set an Appropriate Tone at the Top’: Jensen Huang’s Nvidia Just Sent Shareholders a Warning in Its Own Words. What It Means for a 62-Year-Old With $580,000 in the Stock Before Wednesday’s Deadline",
@@ -147,6 +265,24 @@
       "summary": "Goldman Sachs thinks $1 trillion dollar buyback years will become the new norm for the S&P 500 and investors will increasingly focus on those corporates with the robust cash flow to conduct them"
     },
     {
+      "title": "Five Things Moving Markets: Nvidia Financial Disclosures, Fed Rate Decision and AI Security Concerns: Dow Jones, S&P, Nasdaq, Wall Street Futures",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T10:34:42Z",
+      "link": "https://investorshub.advfn.com/market-news/article/41297/five-things-moving-markets-nvidia-financial-disclosures-fed-rate-decision-and-ai-security-concerns-dow-jones-sp-nasdaq-wall-street-futures?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "QQQ",
+        "DIA",
+        "XLK",
+        "NVDA",
+        "INTC",
+        "PLTR"
+      ],
+      "summary": "Global investors are preparing for a week of monetary policy decisions, corporate financial disclosures and developments surrounding artificial intelligence regulation, with US equity futures trading lower early on Mo..."
+    },
+    {
       "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
       "source": "MarketWatch",
       "published": "2026-12-07T10:30:00Z",
@@ -160,19 +296,6 @@
         "PLTR"
       ],
       "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled."
-    },
-    {
-      "title": "Micron's CEO Just Delivered Great News to Investors. Should You Buy The Stock Before Dec. 9?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T10:15:02Z",
-      "link": "https://www.fool.com/investing/2026/12/07/micron-ceo-deliver-great-news-investors-should-you-buy-stock-before-dec-9/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "DIA",
-        "BAC"
-      ],
-      "summary": "Micron's leaders sounded confident at a Dec. 1 investor conference, but the date that tells you the most about the stock may come a week after its buyback window opens."
     },
     {
       "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. Were we cheated?",
@@ -254,21 +377,6 @@
       "summary": "Wall Street begin to lose some confidence in the profit potential of NVDA."
     },
     {
-      "title": "Satya Nadella Says the Question Is Now “How Much Intelligence the Task Is Worth.” That’s Microsoft’s Hedge on OpenAI",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T09:50:22Z",
-      "link": "https://www.tikr.com/blog/satya-nadella-says-the-question-is-now-how-much-intelligence-the-task-is-worth-thats-microsofts-hedge-on-openai?ref=yahoofinance&tlnk=yf-261207-95jxx8qh&.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "INTC",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysMicrosoft stock fell 9% last week, its worst week since March 2020, and on Sunday CEO Satya Nadella published an essay on what each task is worth. Microsoft wants to be paid for the work its AI does, as S..."
-    },
-    {
       "title": "El bitcoin sale de mínimos al rebotar hasta un 10%",
       "source": "Expansión Mercados",
       "published": "2026-12-07T09:41:10Z",
@@ -280,101 +388,6 @@
         "ADA-EUR"
       ],
       "summary": "El mercado cripto corta en seco el vendaval bajista que hundió un 30% al bitcoin en poco más de dos jornadas, y que provocó, durante el fin de semana, nuevos mínimos en cerca de tres años. Leer"
-    },
-    {
-      "title": "Prediction: Dec. 17 Will Be a Crucial Moment for Nvidia Stock",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T09:30:02Z",
-      "link": "https://www.fool.com/investing/2026/12/07/prediction-dec-17-will-be-a-crucial-moment-for-nvidia-stock/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Nvidia’s stock has stagnated in recent days."
-    },
-    {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq futures dip ahead of busy week, bitcoin stabilizes",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T09:28:20Z",
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "QQQ",
-        "DIA",
-        "NVDA",
-        "BTC-EUR"
-      ],
-      "summary": "Stock futures slipped as the major stock exchanges moved to 23-hour stock trading and investors geared up for a busy week, featuring chip earnings, a Fed decision, and more Nvidia (NVDA) intrigue."
-    },
-    {
-      "title": "Buckle Up! Here's How Many Federal Reserve Rate Hikes Are Forecast for 2027.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T09:26:02Z",
-      "link": "https://www.fool.com/investing/2026/12/07/buckle-up-heres-how-many-federal-reserve-rate-hikes-are-forecast-for-2027/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY"
-      ],
-      "summary": "Kevin Warsh and the Federal Open Market Committee (FOMC) may get aggressive in the new year."
-    },
-    {
-      "title": "Retail Therapy: Consumer ETFs Slip But JMIA, SG, CELH Buck The Trend — M, STLA, DKS Stocks Drag",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T09:18:05Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/retail-therapy-consumer-et-fs-slip-but-jmia-sg-celh-buck-the-trend-m-stla-dks-stocks-drag/cN5WfUrR9ty?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "BAC",
-        "COST",
-        "HD"
-      ],
-      "summary": "Deal news and buybacks lifted some consumer names, while outlook worries, cash flow doubts and a post-earnings pullback hit others."
-    },
-    {
-      "title": "Market Chatter: DOJ Probes Alice Huang for Possible Crimes Tied to Acting as Foreign Government Agent",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T09:13:42Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-doj-probes-alice-091342297.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Nvidia (NVDA) could face additional scrutiny after the US Department of Justice opened an investigat"
-    },
-    {
-      "title": "Here's What Tesla Shares Could Be Worth After a SpaceX Merger",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T09:10:02Z",
-      "link": "https://www.fool.com/investing/2026/12/07/here-s-what-tesla-shares-could-be-worth-after-a-spacex-merger/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TSLA",
-        "CAT"
-      ],
-      "summary": "A premium on current shares sounds great, but an all-stock deal comes with a catch every Tesla investor needs to know."
-    },
-    {
-      "title": "European shares slip as Nvidia jitters, central bank rate-hike week weigh",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T08:35:00Z",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slip-nvidia-jitters-083500716.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "NVDA",
-        "INTC",
-        "BAC"
-      ],
-      "summary": "Investing.com - European shares kicked off the week on the back foot on Monday, as deepening anxiety over Nvidia’s accounting controls and circular artificial intelligence financing soured risk appetite ahead of a hig..."
     },
     {
       "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
