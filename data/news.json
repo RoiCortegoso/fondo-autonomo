@@ -1,13 +1,48 @@
 {
-  "last_updated": "2026-12-07T01:21:15Z",
-  "overall_sentiment": -0.057,
+  "last_updated": "2026-12-07T01:31:20Z",
+  "overall_sentiment": -0.043,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Qantas obtiene aprobación judicial para acuerdo de 105 millones de dólares australianos por créditos de vuelo COVID",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T01:31:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/qantas-obtiene-aprobacion-judicial-para-acuerdo-de-105-millones-de-dolares-australianos-por-creditos-de-vuelo-covid-3954831",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "BAC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El COO de Princeton Bancorp vende 250.000 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T01:31:20Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-coo-de-princeton-bancorp-vende-250000-dolares-en-acciones-93CH-3954830",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El oro sube por cuarto día consecutivo mientras los traders reevalúan las perspectivas de tipos de la Fed",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T01:31:20Z",
+      "link": "https://es.investing.com/news/commodities-news/el-oro-sube-por-cuarto-dia-consecutivo-mientras-los-traders-reevaluan-las-perspectivas-de-tipos-de-la-fed-3954828",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "GLD"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Los precios del petróleo se estabilizan tras dos días de caídas por tensiones en el Golfo",
       "source": "Investing.com ES",
-      "published": "2026-12-07T01:21:15Z",
+      "published": "2026-12-07T01:31:20Z",
       "link": "https://es.investing.com/news/commodities-news/los-precios-del-petroleo-se-estabilizan-tras-dos-dias-de-caidas-por-tensiones-en-el-golfo-3954826",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -23,7 +58,7 @@
     {
       "title": "Bitcoin sube a 46.564 dólares tras el pánico por la criptografía",
       "source": "Investing.com ES",
-      "published": "2026-12-07T01:21:15Z",
+      "published": "2026-12-07T01:31:20Z",
       "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-sube-a-46564-dolares-tras-el-panico-por-la-criptografia-3954824",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -35,7 +70,7 @@
     {
       "title": "El Departamento de Justicia investiga a Alice Huang por presuntos vínculos con agentes extranjeros",
       "source": "Investing.com ES",
-      "published": "2026-12-07T01:21:15Z",
+      "published": "2026-12-07T01:31:20Z",
       "link": "https://es.investing.com/news/stock-market-news/el-departamento-de-justicia-investiga-a-alice-huang-por-presuntos-vinculos-con-agentes-extranjeros-3954821",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -45,7 +80,7 @@
     {
       "title": "CEL-SCI fija el precio de su oferta de acciones a 1,00 dólar por acción",
       "source": "Investing.com ES",
-      "published": "2026-12-07T01:21:15Z",
+      "published": "2026-12-07T01:31:20Z",
       "link": "https://es.investing.com/news/company-news/celsci-fija-el-precio-de-su-oferta-de-acciones-a-100-dolar-por-accion-93CH-3954818",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -55,7 +90,7 @@
     {
       "title": "Los futuros de EE.UU. suben tras el alivio de Nvidia; la atención se centra en la subida de tipos de la Fed",
       "source": "Investing.com ES",
-      "published": "2026-12-07T01:21:15Z",
+      "published": "2026-12-07T01:31:20Z",
       "link": "https://es.investing.com/news/stock-market-news/los-futuros-de-eeuu-suben-tras-el-alivio-de-nvidia-la-atencion-se-centra-en-la-subida-de-tipos-de-la-fed-3954819",
       "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
@@ -68,7 +103,7 @@
     {
       "title": "El CFO de Fatpipe compra 11.377 dólares en acciones de la empresa",
       "source": "Investing.com ES",
-      "published": "2026-12-07T01:21:15Z",
+      "published": "2026-12-07T01:31:20Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-fatpipe-compra-11377-dolares-en-acciones-de-la-empresa-93CH-3954817",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -78,38 +113,8 @@
     {
       "title": "Ejecutivo de L.B. Foster vende más de 569.000 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-07T01:21:15Z",
+      "published": "2026-12-07T01:31:20Z",
       "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-lb-foster-vende-mas-de-569000-dolares-en-acciones-93CH-3954816",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de L.B. Foster vende acciones por 466.517 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T01:21:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-lb-foster-vende-acciones-por-466517-dolares-93CH-3954815",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de First Keystone compra acciones por 17.271 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T01:21:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-first-keystone-compra-acciones-por-17271-dolares-93CH-3954814",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director ejecutivo de Peapack-Gladstone vende 17 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T01:21:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-peapackgladstone-vende-17-dolares-en-acciones-93CH-3954813",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
@@ -118,7 +123,7 @@
     {
       "title": "Dow Jones Futures Fall With Nvidia In Focus. 23-Hour Trading Begins Tonight.",
       "source": "Yahoo Finance",
-      "published": "2026-12-07T01:05:22Z",
+      "published": "2026-12-07T01:18:22Z",
       "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-with.html?.tsrc=rss",
       "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
