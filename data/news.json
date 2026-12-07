@@ -1,113 +1,175 @@
 {
-  "last_updated": "2026-12-07T15:01:14Z",
-  "overall_sentiment": -0.071,
-  "overall_sentiment_label": "Neutral",
+  "last_updated": "2026-12-07T15:11:28Z",
+  "overall_sentiment": -0.2,
+  "overall_sentiment_label": "Negativo",
   "sources_checked": 4,
   "items": [
     {
-      "title": "¿Por qué sube hoy la acción de Americold Realty?",
+      "title": "¿Por qué caen hoy las acciones de Seagate Technology?",
       "source": "Investing.com ES",
-      "published": "2026-12-07T15:01:14Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-americold-realty-93CH-3955857",
+      "published": "2026-12-07T15:11:28Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-seagate-technology-93CH-3955963",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "TD Cowen eleva el precio objetivo de Amazon a 360 dólares por AWS e IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T15:11:28Z",
+      "link": "https://es.investing.com/news/analyst-ratings/td-cowen-eleva-el-precio-objetivo-de-amazon-a-360-dolares-por-aws-e-ia-93CH-3955960",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "AMZN"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "TD Cowen eleva el precio objetivo de Paychex a 117 dólares antes de los resultados del segundo trimestre",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T15:11:28Z",
+      "link": "https://es.investing.com/news/analyst-ratings/td-cowen-eleva-el-precio-objetivo-de-paychex-a-117-dolares-antes-de-los-resultados-del-segundo-trimestre-93CH-3955959",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "TD Cowen mantiene su calificación de Hold en McDonald’s por las dudas sobre NEXT",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T15:11:28Z",
+      "link": "https://es.investing.com/news/analyst-ratings/td-cowen-mantiene-su-calificacion-de-hold-en-mcdonalds-por-las-dudas-sobre-next-93CH-3955958",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "MCD"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "RBC Capital eleva el precio objetivo de Suncor Energy por sus planes de recompra",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T15:11:28Z",
+      "link": "https://es.investing.com/news/analyst-ratings/rbc-capital-eleva-el-precio-objetivo-de-suncor-energy-por-sus-planes-de-recompra-93CH-3955957",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "RBC eleva el precio objetivo de MDA Space a C$55 por el acuerdo BCT y el lanzamiento de CHORUS",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T15:11:28Z",
+      "link": "https://es.investing.com/news/analyst-ratings/rbc-eleva-el-precio-objetivo-de-mda-space-a-c55-por-el-acuerdo-bct-y-el-lanzamiento-de-chorus-93CH-3955956",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Workiva en la conferencia TMT de Raymond James: el crecimiento se amplía",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T15:11:28Z",
+      "link": "https://es.investing.com/news/transcripts/workiva-en-la-conferencia-tmt-de-raymond-james-el-crecimiento-se-amplia-93CH-3955954",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "¿Por qué sube hoy la acción de Cheniere Energy?",
+      "title": "¿Por qué cae hoy la acción de Marvell Technology?",
       "source": "Investing.com ES",
-      "published": "2026-12-07T15:01:14Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-cheniere-energy-93CH-3955856",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
+      "published": "2026-12-07T15:11:28Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-marvell-technology-93CH-3955953",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Lion Group anuncia la aprobación del plan de acreedores de Skyfame Realty",
+      "title": "¿Por qué caen hoy las acciones de Lumentum?",
       "source": "Investing.com ES",
-      "published": "2026-12-07T15:01:14Z",
-      "link": "https://es.investing.com/news/company-news/lion-group-anuncia-la-aprobacion-del-plan-de-acreedores-de-skyfame-realty-93CH-3955855",
+      "published": "2026-12-07T15:11:28Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-lumentum-93CH-3955950",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Lam Research?",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T15:11:28Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-lam-research-93CH-3955947",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Ives calls Tesla-SpaceX merger termination a 'shocker' but thinks it could 'still happen'",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T15:09:02Z",
+      "link": "https://finance.yahoo.com/technology/article/ives-calls-tesla-spacex-merger-termination-a-shocker-but-thinks-it-could-still-happen-150902769.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "BAC"
+        "TSLA"
       ],
-      "summary": ""
+      "summary": "Dan Ives thought Tesla (TSLA) and SpaceX (SPCX) would strike a deal by year-end. But he also thought it would take a price above $475 per Tesla share to get it done. \"Price was always the issue,\" Ives and his team wro..."
     },
     {
-      "title": "Diana Shipping firma un nuevo flete para el DSI Phoenix a 18.750 dólares/día",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T15:01:14Z",
-      "link": "https://es.investing.com/news/company-news/diana-shipping-firma-un-nuevo-flete-para-el-dsi-phoenix-a-18750-dolaresdia-93CH-3955853",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Freedom Holding vende acciones por 2,16 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T15:01:14Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-freedom-holding-vende-acciones-por-216-millones-de-dolares-93CH-3955852",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Cerebras desplegará infraestructura de IA en Brasil con acuerdo Scala",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T15:01:14Z",
-      "link": "https://es.investing.com/news/company-news/cerebras-desplegara-infraestructura-de-ia-en-brasil-con-acuerdo-scala-93CH-3955851",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Uklon de Kyivstar lanza servicio de transporte en Albania con plan de 15M de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T15:01:14Z",
-      "link": "https://es.investing.com/news/company-news/uklon-de-kyivstar-lanza-servicio-de-transporte-en-albania-con-plan-de-15m-de-dolares-93CH-3955850",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Minnova planea una colocación privada de 3.000.000 de dólares para el proyecto PL Gold Mine",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T15:01:14Z",
-      "link": "https://es.investing.com/news/company-news/minnova-planea-una-colocacion-privada-de-3000000-de-dolares-para-el-proyecto-pl-gold-mine-93CH-3955849",
+      "title": "Tesla, SpaceX Call Off Negotiations For Elon Musk's Megamerger",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T15:07:16Z",
+      "link": "https://finance.yahoo.com/m/0bb3bc3d-2203-3f1f-bdad-6b63484bcd0f/tesla%2C-spacex-call-off.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "GLD",
-        "ADA-EUR"
+        "TSLA"
       ],
-      "summary": ""
+      "summary": "Tesla stock tanked more than 8% on the news, while SpaceX inched up about 1%, according to MarketSurge."
     },
     {
-      "title": "Dell Technologies declara un dividendo trimestral de 0,63 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T15:01:14Z",
-      "link": "https://es.investing.com/news/company-news/dell-technologies-declara-un-dividendo-trimestral-de-063-dolares-93CH-3955848",
+      "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
+      "source": "MarketWatch",
+      "published": "2026-12-07T15:02:00Z",
+      "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "Micron’s stock is falling Monday as the AI trade comes under pressure and investors assess some cautious analyst commentary."
     },
     {
-      "title": "Higgsfield se acerca a una valoración de 15.000 millones de dólares con su ampliación de Serie B",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T15:01:14Z",
-      "link": "https://es.investing.com/news/stock-market-news/higgsfield-se-acerca-a-una-valoracion-de-15000-millones-de-dolares-con-su-ampliacion-de-serie-b-93CH-3955845",
+      "title": "Tesla, SpaceX call off merger discussions, regulatory filing says",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T15:01:59Z",
+      "link": "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "TSLA"
+      ],
+      "summary": "The electric vehicle manufacturer and the space exploration company were unable to agree on valuation, according to a Tesla filing."
+    },
+    {
+      "title": "What bitcoin’s worst two-day loss on record signals for the S&P 500’s next move",
+      "source": "MarketWatch",
+      "published": "2026-12-07T15:01:00Z",
+      "link": "https://www.marketwatch.com/story/what-bitcoins-worst-two-day-loss-on-record-signals-for-the-s-p-500s-next-move-d4a43e14?mod=mw_rss_topstories",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "BAC",
+        "BTC-EUR"
+      ],
+      "summary": "Bitcoin pulled back from a fresh two-year low hit over the weekend and analysts are looking at what’s next, as well as its relation to the S&P 500."
     },
     {
       "title": "Stock Market Today: Dow Steady, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Slides (Live Coverage)",
@@ -125,6 +187,20 @@
       "summary": "The Nasdaq fell Monday as Elon Musk's Tesla and SpaceX ended merger talks. Nvidia dropped."
     },
     {
+      "title": "Cathie Wood Sold Tesla and Bought SpaceX Days Before Their Merger Talks Ended",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T14:55:55Z",
+      "link": "https://www.tikr.com/blog/cathie-wood-sold-tesla-and-bought-spacex-days-before-their-merger-talks-ended?ref=yahoofinance&tlnk=yf-261207-gw23qhwg&.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "TSLA",
+        "CAT",
+        "SOL-EUR"
+      ],
+      "summary": "Key TakeawaysTesla fell 11% this morning, while SpaceX was little changed, after the two companies ended their merger talks. On Dec."
+    },
+    {
       "title": "Nvidia stock sinks on SEC filing delay, DOJ investigation, and more",
       "source": "Yahoo Finance",
       "published": "2026-12-07T14:52:14Z",
@@ -135,6 +211,20 @@
         "NVDA"
       ],
       "summary": "Nvidia (NVDA) stock is under significant pressure due to the company's delayed quarterly SEC filing and the aftermath of CEO Jensen Huang's congressional hearing. \"The 8:30\" hosts Julie Hyman, Pras Subramanian, and Ja..."
+    },
+    {
+      "title": "Sandisk Sinks 12% as Bernstein Warns Memory Prices Will “Peak in 6/12 Months”",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T14:50:30Z",
+      "link": "https://www.tikr.com/blog/sandisk-sinks-12-as-bernstein-warns-memory-prices-will-peak-in-6-12-months?ref=yahoofinance&tlnk=yf-261207-7h25qfcr&.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "AAPL",
+        "PLTR"
+      ],
+      "summary": "Key TakeawaysSandisk fell 12% today after Bernstein said memory prices should peak within six to 12 months. A peak would hurt flash-only Sandisk most, ease Apple’s memory costs and make flash cheaper next to Western D..."
     },
     {
       "title": "Musk's SpaceX and Tesla end merger talks",
@@ -214,33 +304,7 @@
         "AAPL",
         "PLTR"
       ],
-      "summary": "Apple (AAPL) is weighing another way to profit from AI without having to lead the field. The company has held internal talks about creating an App Store for AI agents, Bloomberg's Mark Gurman reported Sunday. Under on..."
-    },
-    {
-      "title": "Tesla And SpaceX Call Off Their Merger Over Price",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T14:44:32Z",
-      "link": "https://app.moby.co/home/news/news-tesla-and-spacex-call-off-their-merger-over-price?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TSLA"
-      ],
-      "summary": "Elon Musk couldn’t close a deal with Elon Musk"
-    },
-    {
-      "title": "Tesla downgraded, Roblox upgraded: Wall Street's top analyst calls",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T14:43:38Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-downgraded-roblox-upgraded-wall-144338503.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "TSLA"
-      ],
-      "summary": "Tesla downgraded, Roblox upgraded: Wall Street's top analyst calls"
+      "summary": "Apple is weighing another way to profit from AI without having to lead the field with an App Store for AI agents."
     },
     {
       "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
@@ -256,18 +320,6 @@
       "summary": "“Tesla’s shareholders and board likely believe the stock is worth a significant premium to where it currently trades, and they were not willing to accept terms that undervalued it,” one analyst says."
     },
     {
-      "title": "Tesla Stock Sheds 9% as SpaceX Merger Dies on Valuation",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T14:38:50Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-sheds-9-spacex-143850137.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TSLA"
-      ],
-      "summary": "Special committees at both companies couldn't agree terms, including valuation"
-    },
-    {
       "title": "Lilly’s newest weight-loss shot helped patients lose more weight than Zepbound",
       "source": "MarketWatch",
       "published": "2026-12-07T14:38:00Z",
@@ -278,35 +330,6 @@
         "LLY"
       ],
       "summary": "The company plans to submit drug, which is called retatrutide, to U.S. regulators early next year."
-    },
-    {
-      "title": "Tesla, SpaceX won't merge after failing to agree to terms",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T14:37:41Z",
-      "link": "https://www.axios.com/2026/12/07/tesla-spacex-musk-merger#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "PLTR"
-      ],
-      "summary": "Tesla and SpaceX will not merge after failing to agree on valuation and other terms for a combination, Tesla said in a regulatory filing Monday."
-    },
-    {
-      "title": "If You Invested $10,000 in Apple When Warren Buffett Did, Here’s What You’d Have Today",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T14:37:00Z",
-      "link": "https://247wallst.com/investing/2026/12/07/if-you-invested-10000-in-apple-when-warren-buffett-did-heres-what-youd-have-today/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "AAPL",
-        "BRK-B"
-      ],
-      "summary": "Wall Street shunned Apple in 2016 while Buffett quietly bought. A decade later, the stock has lapped the S&P 500, yet the author still refuses to buy today. What does the market's favorite winner now demand from inves..."
     },
     {
       "title": "Blue Origin pulls in over $10 billion from Nvidia, OpenAI and others in bid to challenge SpaceX",
@@ -349,19 +372,6 @@
       "summary": "35% of retirees reported saving much less than was needed for retirement, new research shows"
     },
     {
-      "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
-      "source": "MarketWatch",
-      "published": "2026-12-07T13:26:00Z",
-      "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Micron’s stock is falling Monday as the AI trade comes under pressure and investors assess some cautious analyst commentary."
-    },
-    {
       "title": "Goldman Sachs says the next big AI winners won’t be tech stocks. Look at these sectors instead.",
       "source": "MarketWatch",
       "published": "2026-12-07T12:42:00Z",
@@ -391,20 +401,6 @@
         "TSLA"
       ],
       "summary": "Plus, what Wednesday’s Fed decision could tell us about interest rates in 2027, what a 23-hour trading day means for investors, and how to process Tesla and SpaceX’s suddenly shelved M&A talks."
-    },
-    {
-      "title": "What bitcoin’s worst two-day loss on record signals for the S&P 500’s next move",
-      "source": "MarketWatch",
-      "published": "2026-12-07T12:23:00Z",
-      "link": "https://www.marketwatch.com/story/what-bitcoins-worst-two-day-loss-on-record-signals-for-the-s-p-500s-next-move-d4a43e14?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "BAC",
-        "BTC-EUR"
-      ],
-      "summary": "Bitcoin pulled back from a fresh two-year low hit over the weekend and analysts are looking at what’s next, as well as its relation to the S&P 500."
     },
     {
       "title": "The dollar is breaking out ahead of the Fed and key inflation data. Should the stock market worry?",
