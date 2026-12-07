@@ -3231,6 +3231,14 @@
       "positions_value": 974.62,
       "benchmark_value": 1000.0,
       "return_pct": -2.54
+    },
+    {
+      "timestamp": "2026-12-07T13:01:16Z",
+      "total_value": 971.23,
+      "cash": 49.15,
+      "positions_value": 922.08,
+      "benchmark_value": 1000.0,
+      "return_pct": -2.88
     }
   ],
   "trades": [
@@ -3345,6 +3353,38 @@
       "realized_pnl_pct": null,
       "reason": "Señal alcista (+0.38 >= +0.28): precio > SMA20, RSI 60.9, mom. 5d +0.13%, sentimiento noticias -0.14.",
       "score": 0.376
+    },
+    {
+      "id": "TRD-0008",
+      "timestamp": "2026-12-07T13:01:16Z",
+      "type": "VENTA",
+      "ticker": "TSLA",
+      "name": "Tesla Inc.",
+      "quantity": 0.656662,
+      "price": 344.3902,
+      "gross_amount": 226.15,
+      "commission": 1.0,
+      "net_cash_flow": 225.15,
+      "realized_pnl_eur": -23.95,
+      "realized_pnl_pct": -9.61,
+      "reason": "Stop-Loss activado (-9.21% <= -6.0%): cierre de protección de capital. Precio actual 344.39 €.",
+      "score": -0.37
+    },
+    {
+      "id": "TRD-0009",
+      "timestamp": "2026-12-07T13:01:16Z",
+      "type": "COMPRA",
+      "ticker": "MC.PA",
+      "name": "LVMH Moët Hennessy",
+      "quantity": 0.43992,
+      "price": 397.8,
+      "gross_amount": 175.0,
+      "commission": 1.0,
+      "net_cash_flow": -176.0,
+      "realized_pnl_eur": null,
+      "realized_pnl_pct": null,
+      "reason": "Señal alcista (+0.46 >= +0.28): precio > SMA20, RSI 54.4, mom. 5d +1.93%, sentimiento noticias -0.01.",
+      "score": 0.462
     }
   ]
 }
