@@ -1,13 +1,55 @@
 {
-  "last_updated": "2026-12-07T06:41:17Z",
-  "overall_sentiment": -0.024,
+  "last_updated": "2026-12-07T06:51:24Z",
+  "overall_sentiment": -0.067,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Murphy USA recibe calificación Neutral y precio objetivo de 540 dólares por parte de UBS",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T06:51:24Z",
+      "link": "https://es.investing.com/news/analyst-ratings/murphy-usa-recibe-calificacion-neutral-y-precio-objetivo-de-540-dolares-por-parte-de-ubs-93CH-3954929",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Lonza lanza un programa de recompra de acciones por 500 millones de CHF",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T06:51:24Z",
+      "link": "https://es.investing.com/news/stock-market-news/lonza-lanza-un-programa-de-recompra-de-acciones-por-500-millones-de-chf-93CH-3954928",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Brighthouse cancela el acuerdo de 4.100 millones con Aquarian",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T06:51:24Z",
+      "link": "https://es.investing.com/news/stock-market-news/brighthouse-cancela-el-acuerdo-de-4100-millones-con-aquarian-3954909",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "+35%, +28%, +18%: ¿La caída tecnológica es una oportunidad antes de la Fed?",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T06:51:24Z",
+      "link": "https://es.investing.com/news/stock-market-news/35-28-18-la-caida-tecnologica-es-una-oportunidad-de-compra-antes-de-la-fed-3954908",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Morgan Stanley reitera su valoración de Meta por crecimiento publicitario y Muse",
       "source": "Investing.com ES",
-      "published": "2026-12-07T06:41:17Z",
+      "published": "2026-12-07T06:51:24Z",
       "link": "https://es.investing.com/news/analyst-ratings/morgan-stanley-reitera-su-valoracion-de-meta-por-crecimiento-publicitario-y-muse-93CH-3954904",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -20,7 +62,7 @@
     {
       "title": "Morgan Stanley reitera su valoración sobre Venture Global tras visita a obra",
       "source": "Investing.com ES",
-      "published": "2026-12-07T06:41:17Z",
+      "published": "2026-12-07T06:51:24Z",
       "link": "https://es.investing.com/news/analyst-ratings/morgan-stanley-reitera-su-valoracion-sobre-venture-global-tras-visita-a-obra-93CH-3954892",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -32,7 +74,7 @@
     {
       "title": "Las acciones de Taiwán caen mientras Nvidia revisa envíos y se debilitan las perspectivas de IA",
       "source": "Investing.com ES",
-      "published": "2026-12-07T06:41:17Z",
+      "published": "2026-12-07T06:51:24Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-taiwan-caen-mientras-nvidia-revisa-envios-y-se-debilitan-las-perspectivas-de-ia-3954890",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -47,7 +89,7 @@
     {
       "title": "¿Por qué se desploma hoy el índice Taiwán Weighted?",
       "source": "Investing.com ES",
-      "published": "2026-12-07T06:41:17Z",
+      "published": "2026-12-07T06:51:24Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-el-indice-taiwan-weighted-93CH-3954888",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -60,7 +102,7 @@
     {
       "title": "El BCE probablemente volverá a subir los tipos de interés, según Moulin",
       "source": "Investing.com ES",
-      "published": "2026-12-07T06:41:17Z",
+      "published": "2026-12-07T06:51:24Z",
       "link": "https://es.investing.com/news/stock-market-news/el-bce-probablemente-volvera-a-subir-los-tipos-de-interes-segun-moulin-93CH-3954887",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -74,7 +116,7 @@
     {
       "title": "Ventas minoristas de Singapur suben 1,5% en octubre, lideradas por gasolineras",
       "source": "Investing.com ES",
-      "published": "2026-12-07T06:41:17Z",
+      "published": "2026-12-07T06:51:24Z",
       "link": "https://es.investing.com/news/economic-indicators/ventas-minoristas-de-singapur-suben-15-en-octubre-lideradas-por-gasolineras-93CH-3954886",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -85,51 +127,31 @@
       "summary": ""
     },
     {
-      "title": "Reynolds: las pruebas obligatorias de IA podrían limitar el acceso a modelos avanzados",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T06:41:17Z",
-      "link": "https://es.investing.com/news/economy-news/reynolds-las-pruebas-obligatorias-de-ia-podrian-limitar-el-acceso-a-modelos-avanzados-93CH-3954885",
+      "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T06:25:16Z",
+      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63903538/stock-market-will-sp-500-open-up-or-down-today-89?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "DIA"
+      ],
+      "summary": "U.S. stock futures are pointing lower early Monday as Wall Street enters a pivotal week featuring a Federal Reserve policy decision and November CPI inflation data, while major exchanges roll out 23-hour weekday tradi..."
+    },
+    {
+      "title": "Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T06:23:38Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-slide-nvidia-reviews-062338674.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Moore Threads se disparan tras entrega récord de 20.000 chips",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T06:41:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-moore-threads-se-disparan-tras-entrega-record-de-20000-chips-3954881",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "SMH",
-        "QCOM",
-        "INTC",
-        "TSM"
+        "XLK",
+        "NVDA",
+        "PLTR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Skydance firma un acuerdo de 5 años con Mediawan de Francia para contenido televisivo global",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T06:41:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/skydance-firma-un-acuerdo-de-5-anos-con-mediawan-de-francia-para-contenido-televisivo-global-93CH-3954880",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El Litecoin gana un 10% en un día de rally en el mercado",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T06:41:17Z",
-      "link": "https://es.investing.com/news/cryptocurrency-news/el-litecoin-gana-un-10-en-un-dia-de-rally-en-el-mercado-3954878",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "LLY"
-      ],
-      "summary": ""
+      "summary": "Investing.com -- Taiwan stocks tumbled on Monday, extending pressure on the technology-heavy market after Nvidia said it was reviewing certain product shipments in Taiwan for compliance with U.S. regulations, while a..."
     },
     {
       "title": "MSFT Suffers Worst Week In Over 6 Years: CEO Satya Nadella Pushes For Affordable AI",
@@ -262,18 +284,6 @@
       "summary": "Quick Read Elon Musk defended Tesla’s plan to wind down Cybertruck production, arguing the company could build five times as many Cybercabs and generate roughly 10 times the profit by shifting its focus to autonomous..."
     },
     {
-      "title": "Microsoft Just Had Its Worst Week Since 2020. A 68-Year-Old’s 2,200 Shares Fell Below $1 Million on Friday, and the Last Four Falls This Deep All Got Worse Before They Ended",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T04:23:00Z",
-      "link": "https://247wallst.com/investing/2026/12/06/microsoft-just-had-its-worst-week-since-2020-a-68-year-olds-2200-shares-fell-below-1-million-on-friday-and-the-last-four-falls-this-deep-all-got-worse-before-they-ended/?.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "MSFT"
-      ],
-      "summary": "Microsoft fell 8.7% in a week and a 68-year-old's 2,200 shares closed below $1 million. What the last four falls this deep did next."
-    },
-    {
       "title": "South Korean battery maker LG Energy Solution shuts down global production following a cyberattack",
       "source": "Yahoo Finance",
       "published": "2026-12-07T04:14:00Z",
@@ -302,21 +312,6 @@
         "PLTR"
       ],
       "summary": "Futures fell with 23-hour stock market trading about to start. Nvidia remains in focus after missing a 10-Q filing deadline."
-    },
-    {
-      "title": "Dow, S&P 500 Futures, Nasdaq Futures Slip As Fed Rate Decision, 23-Hour Trading Launch, Nvidia Fallout Set Week’s Agenda: MSTR, GLXY, IONQ, USO In Focus",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T03:52:27Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/dow-nasdaq-sp500-futures-slip-fed-nvidia-23-hour-trading/cN5WPeeR9tL?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "QQQ",
-        "DIA",
-        "NVDA"
-      ],
-      "summary": "The biggest event in U.S. markets the following week will be the Federal Reserve’s December policy decision, with markets overwhelmingly pricing in a rate hike."
     },
     {
       "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
