@@ -1,13 +1,35 @@
 {
-  "last_updated": "2026-12-07T02:21:14Z",
-  "overall_sentiment": -0.029,
+  "last_updated": "2026-12-07T02:31:16Z",
+  "overall_sentiment": -0.086,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "¿Por qué sube hoy la acción de Honda Motor?",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T02:31:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-honda-motor-93CH-3954842",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de LG Energy Solution caen a mínimos de 2 semanas tras ciberataque",
+      "source": "Investing.com ES",
+      "published": "2026-12-07T02:31:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-lg-energy-solution-caen-a-minimos-de-2-semanas-tras-ciberataque-3954841",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SOL-EUR"
+      ],
+      "summary": ""
+    },
+    {
       "title": "¿Por qué se desploma hoy la acción de Ingenia Communities?",
       "source": "Investing.com ES",
-      "published": "2026-12-07T02:21:14Z",
+      "published": "2026-12-07T02:31:16Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-ingenia-communities-93CH-3954839",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +39,7 @@
     {
       "title": "El presidente de un banco subsidiario de Ames National compra 6.630 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-07T02:21:14Z",
+      "published": "2026-12-07T02:31:16Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-presidente-de-un-banco-subsidiario-de-ames-national-compra-6630-dolares-en-acciones-93CH-3954837",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +49,7 @@
     {
       "title": "+64% y un nuevo máximo: la acción elegida por IA que ignoró el shock del empleo del viernes",
       "source": "Investing.com ES",
-      "published": "2026-12-07T02:21:14Z",
+      "published": "2026-12-07T02:31:16Z",
       "link": "https://es.investing.com/news/stock-market-news/64-y-un-nuevo-maximo-la-accion-elegida-por-ia-que-ignoro-el-shock-del-empleo-del-viernes-3954838",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +59,7 @@
     {
       "title": "Ingenia de Australia dice que Warburg Pincus retira su oferta de adquisición",
       "source": "Investing.com ES",
-      "published": "2026-12-07T02:21:14Z",
+      "published": "2026-12-07T02:31:16Z",
       "link": "https://es.investing.com/news/stock-market-news/ingenia-de-australia-dice-que-warburg-pincus-retira-su-oferta-de-adquisicion-3954836",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,7 +69,7 @@
     {
       "title": "JPMorgan apuesta por cinco valores europeos de servicios empresariales para 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-07T02:21:14Z",
+      "published": "2026-12-07T02:31:16Z",
       "link": "https://es.investing.com/news/stock-market-news/jpmorgan-apuesta-por-cinco-valores-europeos-de-servicios-empresariales-para-2027-3954834",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -59,7 +81,7 @@
     {
       "title": "Qantas obtiene aprobación judicial para acuerdo de 105 millones de dólares australianos por créditos de vuelo COVID",
       "source": "Investing.com ES",
-      "published": "2026-12-07T02:21:14Z",
+      "published": "2026-12-07T02:31:16Z",
       "link": "https://es.investing.com/news/stock-market-news/qantas-obtiene-aprobacion-judicial-para-acuerdo-de-105-millones-de-dolares-australianos-por-creditos-de-vuelo-covid-3954831",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -71,7 +93,7 @@
     {
       "title": "El COO de Princeton Bancorp vende 250.000 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-07T02:21:14Z",
+      "published": "2026-12-07T02:31:16Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-coo-de-princeton-bancorp-vende-250000-dolares-en-acciones-93CH-3954830",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -81,7 +103,7 @@
     {
       "title": "El oro sube por cuarto día consecutivo mientras los traders reevalúan las perspectivas de tipos de la Fed",
       "source": "Investing.com ES",
-      "published": "2026-12-07T02:21:14Z",
+      "published": "2026-12-07T02:31:16Z",
       "link": "https://es.investing.com/news/commodities-news/el-oro-sube-por-cuarto-dia-consecutivo-mientras-los-traders-reevaluan-las-perspectivas-de-tipos-de-la-fed-3954828",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -92,38 +114,10 @@
       "summary": ""
     },
     {
-      "title": "Los precios del petróleo se estabilizan tras dos días de caídas por tensiones en el Golfo",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T02:21:14Z",
-      "link": "https://es.investing.com/news/commodities-news/los-precios-del-petroleo-se-estabilizan-tras-dos-dias-de-caidas-por-tensiones-en-el-golfo-3954826",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLE",
-        "USO",
-        "XOM",
-        "CVX",
-        "TTE.PA"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Bitcoin sube a 46.564 dólares tras el pánico por la criptografía",
-      "source": "Investing.com ES",
-      "published": "2026-12-07T02:21:14Z",
-      "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-sube-a-46564-dolares-tras-el-panico-por-la-criptografia-3954824",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "BTC-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Dow Jones Futures Fall With Nvidia In Focus. 23-Hour Trading About To Start.",
+      "title": "Dow Jones Futures Fall As 23-Hour Stock Market Trading Begins; Nvidia In Focus",
       "source": "Yahoo Finance",
-      "published": "2026-12-07T01:56:01Z",
-      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-with.html?.tsrc=rss",
+      "published": "2026-12-07T02:19:23Z",
+      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-as.html?.tsrc=rss",
       "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
       "matched_tickers": [
@@ -133,6 +127,24 @@
         "PLTR"
       ],
       "summary": "Futures fell with 23-hour stock market trading about to start. Nvidia remains in focus after missing a 10-Q filing deadline."
+    },
+    {
+      "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T02:01:58Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/ant-spcx-nvda-gme-dash-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cN5WRaER9t9?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR",
+        "PANW",
+        "COST",
+        "HD",
+        "CAT"
+      ],
+      "summary": "The week's developments shed light on AI’s gaming influence in financial markets and space infrastructure to cybersecurity, creating fresh catalysts for investor attention."
     },
     {
       "title": "Elon Musk Calls SpaceX’s GPU Rental Offers ‘Eye-Wateringly High’ — Here’s What CRWV And NBIS Are Charging",
@@ -217,16 +229,6 @@
         "PLTR"
       ],
       "summary": "Zscaler (NasdaqGS: ZS) introduced AI Guard, a real-time audio inspection tool for enterprise AI security. The product uses NVIDIA Nemotron 3.5 ASR to transcribe and inspect audio streams directly on Zscaler's platform..."
-    },
-    {
-      "title": "SpaceX's 180-Day IPO Lockup Ends Dec. 8. Here's the Price at Which I Think the Stock Is a Buy.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-06T23:58:02Z",
-      "link": "https://www.fool.com/investing/2026/12/06/spacex-s-180-day-ipo-lockup-ends-dec-8-here-s-the-price-at-which-i-think-the-stock-is-a-buy/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": "Up to 797.6 million more shares become free to sell after the market closes on Dec. 8. My price depends on the profit the company's revenue guidance points to."
     },
     {
       "title": "‘90% safety company’: Flying car CEO touts $1B in pre-orders and weighs in on Tesla’s Roadster",
