@@ -1,13 +1,73 @@
 {
-  "last_updated": "2026-12-08T20:31:25Z",
-  "overall_sentiment": 0.114,
+  "last_updated": "2026-12-08T20:41:15Z",
+  "overall_sentiment": 0.143,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Apple apunta a lanzar su dispositivo robótico HomeView en 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T20:41:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/apple-apunta-a-lanzar-su-dispositivo-robotico-homeview-en-2027-3957968",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "AAPL"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Chemed en conferencia de BofA: crecimiento equilibrado con cautela",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T20:41:15Z",
+      "link": "https://es.investing.com/news/transcripts/chemed-en-conferencia-de-bofa-crecimiento-equilibrado-con-cautela-93CH-3957966",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "BAC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "BlackRock en conferencia de Goldman Sachs: el crecimiento se amplía más allá de los mercados",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T20:41:15Z",
+      "link": "https://es.investing.com/news/transcripts/blackrock-en-conferencia-de-goldman-sachs-el-crecimiento-se-amplia-mas-alla-de-los-mercados-93CH-3957963",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "GLD",
+        "GS"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Cantor Fitzgerald sube el precio objetivo de SailPoint a 32 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T20:41:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/cantor-fitzgerald-sube-el-precio-objetivo-de-sailpoint-a-32-dolares-93CH-3957962",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Exyn Technologies en la conferencia de inversión: impulso al crecimiento",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T20:41:15Z",
+      "link": "https://es.investing.com/news/transcripts/exyn-technologies-en-la-conferencia-de-inversion-impulso-al-crecimiento-93CH-3957961",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Capital One en la conferencia de Goldman Sachs: el acuerdo con Discover gana ritmo",
       "source": "Investing.com ES",
-      "published": "2026-12-08T20:31:25Z",
+      "published": "2026-12-08T20:41:15Z",
       "link": "https://es.investing.com/news/transcripts/capital-one-en-la-conferencia-de-goldman-sachs-el-acuerdo-con-discover-gana-ritmo-93CH-3957959",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -18,9 +78,19 @@
       "summary": ""
     },
     {
+      "title": "La acción de Ocular Therapeutix toca mínimos de 52 semanas en 5,53 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T20:41:15Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-ocular-therapeutix-toca-minimos-de-52-semanas-en-553-dolares-93CH-3957960",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "TJX declara un dividendo trimestral de 0,48 dólares por acción pagadero en marzo de 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-08T20:31:25Z",
+      "published": "2026-12-08T20:41:15Z",
       "link": "https://es.investing.com/news/company-news/tjx-declara-un-dividendo-trimestral-de-048-dolares-por-accion-pagadero-en-marzo-de-2027-93CH-3957957",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -30,7 +100,7 @@
     {
       "title": "El cobre sube sobre los 12.000 dólares antes de la decisión de la Fed",
       "source": "Investing.com ES",
-      "published": "2026-12-08T20:31:25Z",
+      "published": "2026-12-08T20:41:15Z",
       "link": "https://es.investing.com/news/commodities-news/el-cobre-sube-sobre-los-12000-dolares-antes-de-la-decision-de-la-fed-93CH-3957956",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -42,7 +112,7 @@
     {
       "title": "GATX en el foro de industriales de Bernstein: crecimiento disciplinado",
       "source": "Investing.com ES",
-      "published": "2026-12-08T20:31:25Z",
+      "published": "2026-12-08T20:41:15Z",
       "link": "https://es.investing.com/news/transcripts/gatx-en-el-foro-de-industriales-de-bernstein-crecimiento-disciplinado-93CH-3957954",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -53,66 +123,14 @@
       "summary": ""
     },
     {
-      "title": "PagerDuty en la conferencia TMT y Consumer de Raymond James: el crecimiento se estabiliza",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T20:31:25Z",
-      "link": "https://es.investing.com/news/transcripts/pagerduty-en-la-conferencia-tmt-y-consumer-de-raymond-james-el-crecimiento-se-estabiliza-93CH-3957953",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "nCino en la conferencia TMT y de consumo de Raymond James: los motores de crecimiento se amplían",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T20:31:25Z",
-      "link": "https://es.investing.com/news/transcripts/ncino-en-la-conferencia-tmt-y-de-consumo-de-raymond-james-los-motores-de-crecimiento-se-amplian-93CH-3957952",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Manhattan Associates alcanza su un máximo de 52 semanas en 263,88 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T20:31:25Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-manhattan-associates-alcanza-su-un-maximo-de-52-semanas-en-26388-dolares-93CH-3957951",
+      "title": "How to stop money anxiety from ruining your holidays — without ignoring your finances",
+      "source": "MarketWatch",
+      "published": "2026-12-08T20:40:00Z",
+      "link": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Paymentus en conferencia de Raymond James: crecimiento y planes de BillWallet",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T20:31:25Z",
-      "link": "https://es.investing.com/news/transcripts/paymentus-en-conferencia-de-raymond-james-crecimiento-y-planes-de-billwallet-93CH-3957950",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Intel en la Cumbre TMT de Wells Fargo: la oferta impulsa el crecimiento",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T20:31:25Z",
-      "link": "https://es.investing.com/news/transcripts/intel-en-la-cumbre-tmt-de-wells-fargo-la-oferta-impulsa-el-crecimiento-93CH-3957949",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "INTC"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "La acción de NAC alcanza un mínimos de 52 semanas en 9,37 USD",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T20:31:25Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-nac-alcanza-un-minimos-de-52-semanas-en-937-usd-93CH-3957948",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "Even if your own financial house is in order, volatile swings in the stock market can sour your holiday mood."
     },
     {
       "title": "US Justice Department Charges 3 Individuals Over Alleged Scheme to Illegally Ship Nvidia Tech to China",
@@ -410,16 +428,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "“He was with a man in a black suit, asking her to sign a document.”"
-    },
-    {
-      "title": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.",
-      "source": "MarketWatch",
-      "published": "2026-12-08T17:56:00Z",
-      "link": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": "Hundreds of millions of SpaceX shares are set to be unlocked for trading on Tuesday, but the stock’s decline may limit any selling, according to one analyst."
     },
     {
       "title": "El Ibex se deja un 0,51% y pierde los 19.400 puntos",
