@@ -1,112 +1,134 @@
 {
-  "last_updated": "2026-12-08T09:11:18Z",
-  "overall_sentiment": 0.029,
+  "last_updated": "2026-12-08T09:21:18Z",
+  "overall_sentiment": 0.014,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Guggenheim inicia cobertura de Expedia con calificación Neutral a 265 dólares",
+      "title": "¿Por qué se desploman hoy las acciones de Moonpig?",
       "source": "Investing.com ES",
-      "published": "2026-12-08T09:11:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/guggenheim-inicia-cobertura-de-expedia-con-calificacion-neutral-a-265-dolares-93CH-3956772",
+      "published": "2026-12-08T09:21:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploman-hoy-las-acciones-de-moonpig-93CH-3956815",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Sopra Steria cae tras anunciar la salida inmediata de su director ejecutivo",
+      "title": "BOSS Zhipin planea una oferta de notas convertibles por 480 millones de dólares y recompra de acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-08T09:11:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/sopra-steria-cae-tras-anunciar-la-salida-inmediata-de-su-director-ejecutivo-93CH-3956763",
+      "published": "2026-12-08T09:21:18Z",
+      "link": "https://es.investing.com/news/company-news/boss-zhipin-planea-una-oferta-de-notas-convertibles-por-480-millones-de-dolares-y-recompra-de-acciones-93CH-3956809",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Sopra Steria?",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T09:21:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-sopra-steria-93CH-3956808",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "¿Por qué sube hoy la acción de Modivo?",
+      "title": "Mourad, de InterDigital, reelegido en la junta de ETSI para 2027-2029",
       "source": "Investing.com ES",
-      "published": "2026-12-08T09:11:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-modivo-93CH-3956761",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
+      "published": "2026-12-08T09:21:18Z",
+      "link": "https://es.investing.com/news/company-news/mourad-de-interdigital-reelegido-en-la-junta-de-etsi-para-20272029-93CH-3956807",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Piper Sandler inicia cobertura de Synchrony Financial con calificación Sobreponderada y objetivo de 77 dólares",
+      "title": "Krystal Biotech inicia cobertura con Sobreponderar de JPMorgan por crecimiento de Vyjuvek",
       "source": "Investing.com ES",
-      "published": "2026-12-08T09:11:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/piper-sandler-inicia-cobertura-de-synchrony-financial-con-calificacion-sobreponderada-y-objetivo-de-77-dolares-93CH-3956760",
+      "published": "2026-12-08T09:21:18Z",
+      "link": "https://es.investing.com/news/analyst-ratings/krystal-biotech-inicia-cobertura-con-sobreponderar-de-jpmorgan-por-crecimiento-de-vyjuvek-93CH-3956806",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLV",
+        "JPM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "UBS inicia cobertura de Windward Bio con recomendación de compra",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T09:21:18Z",
+      "link": "https://es.investing.com/news/analyst-ratings/ubs-inicia-cobertura-de-windward-bio-con-recomendacion-de-compra-93CH-3956805",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "UBS inicia cobertura de vVardis con recomendación de compra por su producto regenerador de esmalte dental",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T09:21:18Z",
+      "link": "https://es.investing.com/news/analyst-ratings/ubs-inicia-cobertura-de-vvardis-con-recomendacion-de-compra-por-su-producto-regenerador-de-esmalte-dental-93CH-3956804",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "JPMorgan inicia cobertura de Opus Genetics con Sobreponderación y objetivo de 15 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T09:21:18Z",
+      "link": "https://es.investing.com/news/analyst-ratings/jpmorgan-inicia-cobertura-de-opus-genetics-con-sobreponderacion-y-objetivo-de-15-dolares-93CH-3956803",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
+        "JPM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "JPMorgan inicia cobertura de vVardis con calificación Sobreponderada y objetivo de 19 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T09:21:18Z",
+      "link": "https://es.investing.com/news/analyst-ratings/jpmorgan-inicia-cobertura-de-vvardis-con-calificacion-sobreponderada-y-objetivo-de-19-dolares-93CH-3956802",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "JPM",
         "ADA-EUR"
       ],
       "summary": ""
     },
     {
-      "title": "¿Por qué sube hoy la acción de Eutelsat?",
+      "title": "JPMorgan inicia cobertura de Entegris con calificación Neutral y objetivo de 155 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-08T09:11:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-eutelsat-93CH-3956759",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué se dispara hoy la acción de Rusta?",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T09:11:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-rusta-93CH-3956755",
+      "published": "2026-12-08T09:21:18Z",
+      "link": "https://es.investing.com/news/analyst-ratings/jpmorgan-inicia-cobertura-de-entegris-con-calificacion-neutral-y-objetivo-de-155-dolares-93CH-3956801",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Idex Biometrics?",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T09:11:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-idex-biometrics-93CH-3956754",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de TKMS?",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T09:11:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-tkms-93CH-3956752",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de British American Tobacco?",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T09:11:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-british-american-tobacco-93CH-3956750",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
       "matched_tickers": [
-        "BAC"
+        "JPM"
       ],
       "summary": ""
     },
     {
-      "title": "¿Por qué cae hoy la acción de Chemring?",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T09:11:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-chemring-93CH-3956749",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "Amazon.com, Microsoft Cloud Services Placed Under European Commission \"Big Tech\" Rules",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T09:12:33Z",
+      "link": "https://finance.yahoo.com/technology/articles/amazon-com-microsoft-cloud-services-091233652.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "MSFT",
+        "AMZN",
+        "ORCL"
+      ],
+      "summary": "Amazon.com (AMZN) and Microsoft (MSFT) have been designated as cloud services \"gatekeepers\" and will"
     },
     {
       "title": "Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle.",
@@ -161,6 +183,24 @@
         "SIE.DE"
       ],
       "summary": "Investing.com -- British stocks rose on Tuesday, taking the FTSE 100 back above 11,000 and close to its all-time peak, as gains in miners and industrials outweighed a U.S. tech selloff and slowing UK retail sales growth."
+    },
+    {
+      "title": "European shares rise on falling oil ahead of high-stakes Fed meeting",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T08:42:48Z",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-rise-falling-oil-084248994.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "XLE",
+        "USO",
+        "INTC",
+        "XOM",
+        "CVX",
+        "TTE.PA"
+      ],
+      "summary": "Investing.com - European equities broke out of their early-week torpor on Tuesday, climbing as retreating crude oil prices offered a welcome breather, even as lingering turmoil in the artificial intelligence sector an..."
     },
     {
       "title": "The Best 3 Subscription Stocks to Buy and Hold Through 2030",
@@ -272,21 +312,6 @@
       "summary": "Cathie Wood's Ark Invest continues to load up on key positions."
     },
     {
-      "title": "Musk Says Some Called Tesla’s Semi “Impossible.” Its Factory Now Aims for 50,000 a Year. Paccar Should Pay Attention",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T06:51:29Z",
-      "link": "https://www.tikr.com/blog/musk-says-some-called-teslas-semi-impossible-its-factory-now-aims-for-50000-a-year-paccar-should-pay-attention?ref=yahoofinance&tlnk=yf-261208-qc73hh6r&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "PLTR",
-        "LLY"
-      ],
-      "summary": "Key TakeawaysTesla (TSLA) says its Semi factory has started deliveries and is targeting 50,000 trucks annually over the long term. That target represents roughly 35% of the vehicles Paccar (PCAR) delivered worldwide o..."
-    },
-    {
       "title": "Los precedentes de la Fed que ponen en alerta a los mercados",
       "source": "Expansión Mercados",
       "published": "2026-12-08T06:44:13Z",
@@ -297,16 +322,6 @@
         "SPY"
       ],
       "summary": "Mañana miércoles la Reserva Federal dará una vuelta de tuerca más en sus presiones monetarias a los mercados. Los analistas observan con inquietud los precedentes de los anteriores ciclos de subidas de tipos. Leer"
-    },
-    {
-      "title": "AppViewX Strengthens Leadership Team Following Year of Growth and Product Expansion",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T06:29:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/appviewx-strengthens-leadership-team-following-062900155.html?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": "AppViewX Strengthens Leadership Team Following Year of Growth and Product Expansion AppViewX Strengthens Leadership Team Following Year of Growth and Product Expansion New York, USA, Dec. 08, 2026 (GLOBE NEWSWIRE) --..."
     },
     {
       "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
