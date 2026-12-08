@@ -1,13 +1,33 @@
 {
-  "last_updated": "2026-12-08T07:51:14Z",
-  "overall_sentiment": -0.067,
+  "last_updated": "2026-12-08T08:01:15Z",
+  "overall_sentiment": -0.052,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "BAT prevé un crecimiento en 2027 similar al de 2026 y eleva la recompra de acciones a 1.500 millones de libras",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T08:01:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/bat-preve-un-crecimiento-en-2027-similar-al-de-2026-y-eleva-la-recompra-de-acciones-a-1500-millones-de-libras-3956683",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Barclays recorta el precio objetivo de ADM a 80 dólares por perspectivas planas en 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T08:01:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/barclays-recorta-el-precio-objetivo-de-adm-a-80-dolares-por-perspectivas-planas-en-2027-93CH-3956677",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Barclays rebaja la calificación de Smithfield Foods por la debilidad del mercado porcino",
       "source": "Investing.com ES",
-      "published": "2026-12-08T07:51:14Z",
+      "published": "2026-12-08T08:01:15Z",
       "link": "https://es.investing.com/news/analyst-ratings/barclays-rebaja-la-calificacion-de-smithfield-foods-por-la-debilidad-del-mercado-porcino-93CH-3956662",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +37,7 @@
     {
       "title": "Barclays rebaja Hormel Foods por las débiles perspectivas para el ejercicio 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-08T07:51:14Z",
+      "published": "2026-12-08T08:01:15Z",
       "link": "https://es.investing.com/news/analyst-ratings/barclays-rebaja-hormel-foods-por-las-debiles-perspectivas-para-el-ejercicio-2027-93CH-3956661",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +47,7 @@
     {
       "title": "Pakistán lanza su primer bono en rupias en el extranjero con cupón del 12,5%",
       "source": "Investing.com ES",
-      "published": "2026-12-08T07:51:14Z",
+      "published": "2026-12-08T08:01:15Z",
       "link": "https://es.investing.com/news/stock-market-news/pakistan-lanza-su-primer-bono-en-rupias-en-el-extranjero-con-cupon-del-125-93CH-3956658",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,7 +59,7 @@
     {
       "title": "La producción industrial de Alemania cae un 2,8% en octubre, liderada por el sector del automóvil",
       "source": "Investing.com ES",
-      "published": "2026-12-08T07:51:14Z",
+      "published": "2026-12-08T08:01:15Z",
       "link": "https://es.investing.com/news/economic-indicators/la-produccion-industrial-de-alemania-cae-un-28-en-octubre-liderada-por-el-sector-del-automovil-93CH-3956657",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -53,7 +73,7 @@
     {
       "title": "Propietario del 10% de Vital Farms vende 446.400 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-08T07:51:14Z",
+      "published": "2026-12-08T08:01:15Z",
       "link": "https://es.investing.com/news/insider-trading-news/propietario-del-10-de-vital-farms-vende-446400-dolares-en-acciones-93CH-3956656",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -63,7 +83,7 @@
     {
       "title": "Lanxess recibe calificación Sector Perform de RBC Capital por preocupaciones sobre deuda",
       "source": "Investing.com ES",
-      "published": "2026-12-08T07:51:14Z",
+      "published": "2026-12-08T08:01:15Z",
       "link": "https://es.investing.com/news/analyst-ratings/lanxess-recibe-calificacion-sector-perform-de-rbc-capital-por-preocupaciones-sobre-deuda-93CH-3956655",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -73,7 +93,7 @@
     {
       "title": "Deutsche Bank elige cinco valores europeos de defensa y aeroespacial para 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-08T07:51:14Z",
+      "published": "2026-12-08T08:01:15Z",
       "link": "https://es.investing.com/news/stock-market-news/deutsche-bank-elige-cinco-valores-europeos-de-defensa-y-aeroespacial-para-2027-3956652",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -83,34 +103,12 @@
     {
       "title": "Las ventas minoristas del Reino Unido suben solo un 0,6% en noviembre",
       "source": "Investing.com ES",
-      "published": "2026-12-08T07:51:14Z",
+      "published": "2026-12-08T08:01:15Z",
       "link": "https://es.investing.com/news/economic-indicators/las-ventas-minoristas-del-reino-unido-suben-solo-un-06-en-noviembre-93CH-3956648",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
         "SOL-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Las ventas de coches en China caen un 10,7% en noviembre",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T07:51:14Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-ventas-de-coches-en-china-caen-un-107-en-noviembre-93CH-3956636",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Estas acciones del sector salud seleccionadas por IA acumulan ganancias de +64% y +26%",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T07:51:14Z",
-      "link": "https://es.investing.com/news/stock-market-news/estas-acciones-del-sector-salud-seleccionadas-por-ia-acumulan-ganancias-de-64-y-26-3956633",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "ADA-EUR"
       ],
       "summary": ""
     },
