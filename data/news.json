@@ -1,108 +1,163 @@
 {
-  "last_updated": "2026-12-08T21:11:10Z",
-  "overall_sentiment": 0.129,
+  "last_updated": "2026-12-08T21:21:22Z",
+  "overall_sentiment": 0.071,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "La acción de Diamondrock Hospitality alcanza un máximo de 52 semanas en 15,16 dólares",
+      "title": "Kinder Morgan proyecta un EBITDA de 9.200 millones de dólares para 2027 y sube el dividendo",
       "source": "Investing.com ES",
-      "published": "2026-12-08T21:11:10Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-diamondrock-hospitality-alcanza-un-maximo-de-52-semanas-en-1516-dolares-93CH-3957983",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "CrowdStrike en el Wells Fargo TMT Summit: la apuesta por la seguridad con IA se intensifica",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T21:11:10Z",
-      "link": "https://es.investing.com/news/transcripts/crowdstrike-en-el-wells-fargo-tmt-summit-la-apuesta-por-la-seguridad-con-ia-se-intensifica-93CH-3957982",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "First Watch en la conferencia TMT y de consumo de Raymond James: cambio en la estrategia de crecimiento",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T21:11:10Z",
-      "link": "https://es.investing.com/news/transcripts/first-watch-en-la-conferencia-tmt-y-de-consumo-de-raymond-james-cambio-en-la-estrategia-de-crecimiento-93CH-3957981",
+      "published": "2026-12-08T21:21:22Z",
+      "link": "https://es.investing.com/news/company-news/kinder-morgan-proyecta-un-ebitda-de-9200-millones-de-dolares-para-2027-y-sube-el-dividendo-93CH-3958023",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Vicepresidente de Williams Companies vende acciones por 290.240 dólares",
+      "title": "XTEND AI obtiene patente para tecnología de detección de aperturas en drones",
       "source": "Investing.com ES",
-      "published": "2026-12-08T21:11:10Z",
-      "link": "https://es.investing.com/news/insider-trading-news/vicepresidente-de-williams-companies-vende-acciones-por-290240-dolares-93CH-3957980",
+      "published": "2026-12-08T21:21:22Z",
+      "link": "https://es.investing.com/news/company-news/xtend-ai-obtiene-patente-para-tecnologia-de-deteccion-de-aperturas-en-drones-93CH-3958022",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Mondelēz realiza su tercera inversión en el Asia Fund II de Circulate Capital",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T21:21:22Z",
+      "link": "https://es.investing.com/news/company-news/mondelz-realiza-su-tercera-inversion-en-el-asia-fund-ii-de-circulate-capital-93CH-3958019",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "El COO de Williams, Larry Larsen, vende acciones por 948.220 dólares",
+      "title": "Neuronetics reembolsa un préstamo de 20 millones de dólares y elimina el riesgo de continuidad",
       "source": "Investing.com ES",
-      "published": "2026-12-08T21:11:10Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-coo-de-williams-larry-larsen-vende-acciones-por-948220-dolares-93CH-3957979",
+      "published": "2026-12-08T21:21:22Z",
+      "link": "https://es.investing.com/news/company-news/neuronetics-reembolsa-un-prestamo-de-20-millones-de-dolares-y-elimina-el-riesgo-de-continuidad-93CH-3958018",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "EEM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Intellicheck incorpora a su consejo a un exejecutivo de Google y Meta",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T21:21:22Z",
+      "link": "https://es.investing.com/news/company-news/intellicheck-incorpora-a-su-consejo-a-un-exejecutivo-de-google-y-meta-93CH-3958016",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GOOGL",
+        "META",
+        "INTC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "CEL-SCI cierra una oferta pública de 3,8 millones de dólares a 1 dólar por acción",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T21:21:22Z",
+      "link": "https://es.investing.com/news/company-news/celsci-cierra-una-oferta-publica-de-38-millones-de-dolares-a-1-dolar-por-accion-93CH-3958017",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Directiva de Williams Companies vende acciones por 2,15 millones de dólares",
+      "title": "AMD reorganiza su cúpula directiva y asciende a Papermaster a presidente y CTO",
       "source": "Investing.com ES",
-      "published": "2026-12-08T21:11:10Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directiva-de-williams-companies-vende-acciones-por-215-millones-de-dolares-93CH-3957978",
+      "published": "2026-12-08T21:21:22Z",
+      "link": "https://es.investing.com/news/company-news/amd-reorganiza-su-cupula-directiva-y-asciende-a-papermaster-a-presidente-y-cto-93CH-3958015",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "AMD"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Zeta Global completa la adquisición de Tealium y suma 170 millones de dólares en ingresos",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T21:21:22Z",
+      "link": "https://es.investing.com/news/company-news/zeta-global-completa-la-adquisicion-de-tealium-y-suma-170-millones-de-dolares-en-ingresos-93CH-3958013",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "El director ejecutivo de CF Bankshares vende 483.607 dólares en acciones",
+      "title": "SentinelOne nombra al exejecutivo de Boeing y Walmart para su consejo",
       "source": "Investing.com ES",
-      "published": "2026-12-08T21:11:10Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-cf-bankshares-vende-483607-dolares-en-acciones-93CH-3957977",
+      "published": "2026-12-08T21:21:22Z",
+      "link": "https://es.investing.com/news/company-news/sentinelone-nombra-al-exejecutivo-de-boeing-y-walmart-para-su-consejo-93CH-3958012",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
+      "matched_tickers": [
+        "WMT",
+        "BA"
+      ],
       "summary": ""
     },
     {
-      "title": "York Space Systems: escala, cadena de suministro y defensa",
+      "title": "Sanofi abandona la colaboración en STAT6 y devuelve los derechos a Nurix",
       "source": "Investing.com ES",
-      "published": "2026-12-08T21:11:10Z",
-      "link": "https://es.investing.com/news/transcripts/york-space-systems-escala-cadena-de-suministro-y-defensa-93CH-3957976",
+      "published": "2026-12-08T21:21:22Z",
+      "link": "https://es.investing.com/news/company-news/sanofi-abandona-la-colaboracion-en-stat6-y-devuelve-los-derechos-a-nurix-93CH-3958011",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
+      "matched_tickers": [
+        "SAN.PA"
+      ],
       "summary": ""
     },
     {
-      "title": "Rapid7 en la conferencia TMT de Raymond James: la atención se centra en el crecimiento",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T21:11:10Z",
-      "link": "https://es.investing.com/news/transcripts/rapid7-en-la-conferencia-tmt-de-raymond-james-la-atencion-se-centra-en-el-crecimiento-93CH-3957975",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T21:16:57Z",
+      "link": "https://finance.yahoo.com/m/484f3a21-4631-32a3-9a8b-23dcd9df5df3/musk-makes-merger-jokes-as.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "TSLA",
+        "CAT"
+      ],
+      "summary": "Elon Musk makes light of canceled merger. Space Force taps SpaceX, Rocket Lab for mission. Cathie Wood's ARK buys SPCX stock."
     },
     {
-      "title": "LiqTech en conferencia virtual de inversión: impulso hacia la escala comercial",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T21:11:10Z",
-      "link": "https://es.investing.com/news/transcripts/liqtech-en-conferencia-virtual-de-inversion-impulso-hacia-la-escala-comercial-93CH-3957974",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
+      "source": "MarketWatch",
+      "published": "2026-12-08T21:15:00Z",
+      "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "BAC"
+      ],
+      "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”"
+    },
+    {
+      "title": "Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T21:10:00Z",
+      "link": "https://finance.yahoo.com/m/4019a448-3752-308e-b976-c98802e94664/why-tesla-stock-could-drop-to.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "TSLA"
+      ],
+      "summary": "Tesla shares face a difficult couple of weeks now that a potential merger with SpaceX won’t happen anytime soon. One analyst says it’s time to sell the stock."
     },
     {
       "title": "Tesla-SpaceX Merger Talks Collapse – Dan Ives Still Expects a Deal at Some Point",
@@ -247,16 +302,16 @@
       "summary": "(Updates with index/price moves and company news from the first paragraph.) US equity indexes ros"
     },
     {
-      "title": "Market Chatter: Apple Pushing to Introduce Robotic HomeView Next Year",
+      "title": "The Tesla-SpaceX Merger Is Delayed, Not Dead. What It Means for Both Stocks.",
       "source": "Yahoo Finance",
-      "published": "2026-12-08T20:51:43Z",
-      "link": "https://finance.yahoo.com/technology/articles/market-chatter-apple-pushing-introduce-205143637.html?.tsrc=rss",
+      "published": "2026-12-08T20:53:00Z",
+      "link": "https://finance.yahoo.com/m/650d98de-fcd2-3f6e-8f1d-83dccd226d0c/the-tesla-spacex-merger-is.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "AAPL"
+        "TSLA"
       ],
-      "summary": "Apple (AAPL) is pushing to introduce a robotic version of its new HomeView smart display next year a"
+      "summary": "A SpaceX-Tesla merger will be hard to kill off in the minds of investors."
     },
     {
       "title": "How to stop money anxiety from ruining your holidays — without ignoring your finances",
@@ -267,31 +322,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "Even if your own financial house is in order, volatile swings in the stock market can sour your holiday mood."
-    },
-    {
-      "title": "Elon Musk's $3.4 trillion ambition hits a major roadblock",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T20:37:00Z",
-      "link": "https://www.thestreet.com/investing/elon-musks-3-4-trillion-ambition-hits-a-major-roadblock?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TSLA"
-      ],
-      "summary": "The collapse of a potential multitrillion-dollar deal leaves Tesla investors facing a difficult question."
-    },
-    {
-      "title": "US Justice Department Charges 3 Individuals Over Alleged Scheme to Illegally Ship Nvidia Tech to China",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T20:22:48Z",
-      "link": "https://finance.yahoo.com/technology/articles/us-justice-department-charges-3-202248535.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA",
-        "LLY"
-      ],
-      "summary": "The US Department of Justice charged three individuals with conspiring to illegally ship high-perfor"
     },
     {
       "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
@@ -415,16 +445,6 @@
         "LLY"
       ],
       "summary": "An exchange-traded fund that weights the S&P 500 by revenue has performed much better than the benchmark stock index this year, especially during the fourth quarter."
-    },
-    {
-      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-      "source": "MarketWatch",
-      "published": "2026-12-08T18:00:00Z",
-      "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "“He was with a man in a black suit, asking her to sign a document.”"
     },
     {
       "title": "El Ibex se deja un 0,51% y pierde los 19.400 puntos",
