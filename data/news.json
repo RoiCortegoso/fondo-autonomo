@@ -1,117 +1,119 @@
 {
-  "last_updated": "2026-12-08T17:14:13Z",
-  "overall_sentiment": -0.005,
-  "overall_sentiment_label": "Neutral",
+  "last_updated": "2026-12-08T17:21:16Z",
+  "overall_sentiment": 0.152,
+  "overall_sentiment_label": "Positivo",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Truist en Goldman Sachs: Lyons presenta su plan de recuperación",
+      "title": "Brookfield en Goldman Sachs: escala, IA y flujo de capital",
       "source": "Investing.com ES",
-      "published": "2026-12-08T17:14:13Z",
-      "link": "https://es.investing.com/news/transcripts/truist-en-goldman-sachs-lyons-presenta-su-plan-de-recuperacion-93CH-3957803",
+      "published": "2026-12-08T17:21:16Z",
+      "link": "https://es.investing.com/news/transcripts/brookfield-en-goldman-sachs-escala-ia-y-flujo-de-capital-93CH-3957834",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "GLD",
-        "GS"
+        "GS",
+        "MC.PA",
+        "RMS.PA"
       ],
       "summary": ""
     },
     {
-      "title": "Fluent en la Conferencia de Inversión Virtual Best Ideas Winter: auge de los medios de comercio",
+      "title": "Fox en la Conferencia Global de Medios y Comunicaciones de UBS: el giro digital",
       "source": "Investing.com ES",
-      "published": "2026-12-08T17:14:13Z",
-      "link": "https://es.investing.com/news/transcripts/fluent-en-la-conferencia-de-inversion-virtual-best-ideas-winter-auge-de-los-medios-de-comercio-93CH-3957802",
+      "published": "2026-12-08T17:21:16Z",
+      "link": "https://es.investing.com/news/transcripts/fox-en-la-conferencia-global-de-medios-y-comunicaciones-de-ubs-el-giro-digital-93CH-3957827",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "State Street en conferencia de Goldman Sachs: crecimiento, márgenes e IA",
+      "title": "La acción de Unum Group alcanza su mínimos de 52 semanas en 19,26 USD",
       "source": "Investing.com ES",
-      "published": "2026-12-08T17:14:13Z",
-      "link": "https://es.investing.com/news/transcripts/state-street-en-conferencia-de-goldman-sachs-crecimiento-margenes-e-ia-93CH-3957801",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "GLD",
-        "GS"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "TD Cowen elige a Mastercard como su mejor idea en servicios financieros para 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T17:14:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/td-cowen-elige-a-mastercard-como-su-mejor-idea-en-servicios-financieros-para-2027-3957800",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "MA"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Chubb en Goldman Sachs: crecimiento, disciplina y cautela ante la IA",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T17:14:13Z",
-      "link": "https://es.investing.com/news/transcripts/chubb-en-goldman-sachs-crecimiento-disciplina-y-cautela-ante-la-ia-93CH-3957799",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "GLD",
-        "GS"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Acción de Mineralys Therapeutics toca mínimos de 52 semanas en 13,55 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T17:14:13Z",
-      "link": "https://es.investing.com/news/company-news/accion-de-mineralys-therapeutics-toca-minimos-de-52-semanas-en-1355-dolares-93CH-3957797",
+      "published": "2026-12-08T17:21:16Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-unum-group-alcanza-su-minimos-de-52-semanas-en-1926-usd-93CH-3957825",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Las acciones de Dynex Capital alcanzan mínimos de 52 semanas a 9,59 dólares",
+      "title": "Faeth presentará datos de PIKTOR sobre cáncer de mama en SABCS",
       "source": "Investing.com ES",
-      "published": "2026-12-08T17:14:13Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-dynex-capital-alcanzan-minimos-de-52-semanas-a-959-dolares-93CH-3957795",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Ejecutivo de Kroger Yael Cosset vende acciones por 12,2 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T17:14:13Z",
-      "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-kroger-yael-cosset-vende-acciones-por-122-millones-de-dolares-93CH-3957793",
+      "published": "2026-12-08T17:21:16Z",
+      "link": "https://es.investing.com/news/company-news/faeth-presentara-datos-de-piktor-sobre-cancer-de-mama-en-sabcs-93CH-3957822",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ETH-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Weatherford sube tras el acuerdo para adquirir InflowControl de Noruega",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T17:21:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/la-accion-de-weatherford-sube-tras-el-acuerdo-para-adquirir-inflowcontrol-de-noruega-3957820",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "La acción de AT&T cae a su mínimos de 52 semanas en 17,52 USD",
+      "title": "Meta reduce los costes del modelo de IA Muse Ember un 30% para atraer más usuarios empresariales",
       "source": "Investing.com ES",
-      "published": "2026-12-08T17:14:13Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-att-cae-a-su-minimos-de-52-semanas-en-1752-usd-93CH-3957789",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Guggenheim rebaja Immunic a Neutral tras el fracaso de ensayos en fase III",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T17:14:13Z",
-      "link": "https://es.investing.com/news/analyst-ratings/guggenheim-rebaja-immunic-a-neutral-tras-el-fracaso-de-ensayos-en-fase-iii-93CH-3957788",
+      "published": "2026-12-08T17:21:16Z",
+      "link": "https://es.investing.com/news/company-news/meta-reduce-los-costes-del-modelo-de-ia-muse-ember-un-30-para-atraer-mas-usuarios-empresariales-3957818",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "META"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Parsons en la conferencia TMT y de consumo de Raymond James: impulso a los márgenes",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T17:21:16Z",
+      "link": "https://es.investing.com/news/transcripts/parsons-en-la-conferencia-tmt-y-de-consumo-de-raymond-james-impulso-a-los-margenes-93CH-3957815",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Visa en el Wells Fargo TMT Summit: la ejecución impulsa el crecimiento",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T17:21:16Z",
+      "link": "https://es.investing.com/news/transcripts/visa-en-el-wells-fargo-tmt-summit-la-ejecucion-impulsa-el-crecimiento-93CH-3957813",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "V"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "InterDigital en la 55ª Conferencia Anual de Inversores Nasdaq en Londres",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T17:21:16Z",
+      "link": "https://es.investing.com/news/transcripts/interdigital-en-la-55a-conferencia-anual-de-inversores-nasdaq-en-londres-93CH-3957809",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Intuit suben tras integrar QuickBooks con la IA Claude",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T17:21:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-intuit-suben-tras-integrar-quickbooks-con-la-ia-claude-3957811",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
@@ -144,6 +146,36 @@
       "summary": "El Ibex-35 cerró este martes en los 19.399,8 puntos, con lo que experimentó una caída diaria del 0,51% que le deja por debajo de los 19.400 puntos. Leer"
     },
     {
+      "title": "Top Midday Stories: DOJ Says Megaspeed Facilitated Nvidia Chip Diversions to China; Microsoft Calls for AI Safety Legislation in US",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T17:02:56Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-doj-says-170256632.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "XLK",
+        "MSFT",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "All three major US stock indexes were up in late-morning trading Tuesday, as the Federal Reserve's r"
+    },
+    {
+      "title": "What's Going On With Nvidia Stock Tuesday",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T17:02:33Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/whats-going-nvidia-stock-tuesday-170233780.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Nvidia Shares Rebound After a Sharp Slide but Two Big Tests Await This Week"
+    },
+    {
       "title": "LiteLLM Raises $24.7M Led by Kleiner Perkins to Become the Control Layer for Enterprise AI",
       "source": "Yahoo Finance",
       "published": "2026-12-08T17:00:00Z",
@@ -156,6 +188,39 @@
         "CAT"
       ],
       "summary": "LiteLLM, the world's most popular open-source AI gateway that sits between an organization's applications and every AI model, today announced $24.7M in funding led by Kleiner Perkins. Other participating investors inc..."
+    },
+    {
+      "title": "Musk: Tesla’s “Demand Exceeds Production.” Its China Retail Sales Rebounded 519% in November",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T16:59:06Z",
+      "link": "https://www.tikr.com/blog/musk-teslas-demand-exceeds-production-its-china-retail-sales-rebounded-519-in-november?ref=yahoofinance&tlnk=yf-261208-h7mwhhqp&.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "DIA",
+        "XLK",
+        "TSLA",
+        "PLTR",
+        "WMT",
+        "COST",
+        "HD"
+      ],
+      "summary": "Key TakeawaysTesla’s China retail sales jumped 519% in November from October, to 54,591 cars, but were still down 25% from a year earlier. Most of the jump came from where Tesla’s Shanghai plant sent its cars: exports..."
+    },
+    {
+      "title": "Opinion: Microsoft Is 19% Below Its High. 23x Fiscal 2028 Earnings Would Take It Back to $556",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T16:53:14Z",
+      "link": "https://www.tikr.com/blog/opinion-microsoft-is-19-below-its-high-23x-fiscal-2028-earnings-would-take-it-back-to-556?ref=yahoofinance&tlnk=yf-261208-wmxq7cg9&.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "PLTR",
+        "BAC"
+      ],
+      "summary": "Key TakeawaysMicrosoft is 19% below its Nov. 4 record close after reports that OpenAI’s revenue has stalled."
     },
     {
       "title": "3 Dividend-Paying Tech Stocks to Buy in 2027 and Hold for the Next Decade",
@@ -258,60 +323,6 @@
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": "Intuit and Anthropic put QuickBooks inside Claude on Dec. 8, and the stock jumped. The launch is interesting, but I'm not ready to buy the stock yet."
-    },
-    {
-      "title": "Scott Galloway makes a grim prediction about Nvidia's leadership",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T16:33:00Z",
-      "link": "https://www.thestreet.com/investing/galloway-nvidia-jensen-huang-prediction?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Jensen Huang’s second act as CEO may already have an expiration date."
-    },
-    {
-      "title": "Musk Admits Tesla Is Selling Its First $29,990 Cybercabs Partly Because Of A YouTuber’s Bet. ‘I Do Hate Losing Bets’",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T16:31:33Z",
-      "link": "https://247wallst.com/investing/2026/12/08/musk-admits-tesla-is-selling-its-first-29990-cybercabs-partly-because-of-a-youtubers-bet-i-do-hate-losing-bets/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "GOOGL",
-        "TSLA",
-        "PLTR",
-        "UBER"
-      ],
-      "summary": "A head-shaving pledge, a December 31 deadline, and a price tag with strings attached. Tesla's Cybercab launch carries fine print that Musk admits is unfinished, and the YouTuber at the center of it says his hair is safe."
-    },
-    {
-      "title": "Super Micro Sinks 7% as Nvidia Lawyer Testifies It Was Able to “Block Several Super Micro Opportunities”",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T16:29:22Z",
-      "link": "https://www.tikr.com/blog/super-micro-sinks-7-as-nvidia-lawyer-testifies-it-was-able-to-block-several-super-micro-opportunities?ref=yahoofinance&tlnk=yf-261208-3pxxv6p7&.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Key TakeawaysSuper Micro fell 7% after Nvidia’s top lawyer testified that Nvidia blocked several of its deals. That adds a supply risk, since GPU systems make up most of Super Micro’s sales."
-    },
-    {
-      "title": "Bezos’ Blue Origin Is Now Worth Over $140 Billion, and Amazon and Nvidia Just Bought In",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T16:27:14Z",
-      "link": "https://247wallst.com/investing/2026/12/08/bezos-blue-origin-is-now-worth-over-140-billion-and-amazon-and-nvidia-just-bought-in/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA",
-        "AMZN",
-        "LLY"
-      ],
-      "summary": "Amazon now owns a piece of the rocket company it relies on, and that company answers to Amazon's own founder. With its launch vehicle still grounded, the real question is what shareholders actually got for the bet."
     },
     {
       "title": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
