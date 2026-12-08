@@ -1,116 +1,181 @@
 {
-  "last_updated": "2026-12-08T13:31:18Z",
-  "overall_sentiment": 0.0,
+  "last_updated": "2026-12-08T13:41:14Z",
+  "overall_sentiment": 0.014,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "BuzzFeed recibe aviso de Nasdaq por incumplimiento del precio un mínimo de cotización",
+      "title": "H.C. Wainwright reitera su recomendación de compra en Stoke Therapeutics tras datos de la AES",
       "source": "Investing.com ES",
-      "published": "2026-12-08T13:31:18Z",
-      "link": "https://es.investing.com/news/sec-filings/buzzfeed-recibe-aviso-de-nasdaq-por-incumplimiento-del-precio-un-minimo-de-cotizacion-93CH-3957287",
+      "published": "2026-12-08T13:41:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/hc-wainwright-reitera-su-recomendacion-de-compra-en-stoke-therapeutics-tras-datos-de-la-aes-93CH-3957362",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "QQQ"
+        "XLK",
+        "VNQ",
+        "PLTR"
       ],
       "summary": ""
     },
     {
-      "title": "¿Por qué cae hoy la acción de Lyft?",
+      "title": "H.C. Wainwright eleva el precio objetivo de Balchem a 220 dólares tras dos adquisiciones",
       "source": "Investing.com ES",
-      "published": "2026-12-08T13:31:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-lyft-93CH-3957283",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "ARK de Cathie Wood vende acciones de Shopify y compra AMD y SpaceX",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T13:31:18Z",
-      "link": "https://es.investing.com/news/company-news/ark-de-cathie-wood-vende-acciones-de-shopify-y-compra-amd-y-spacex-93CH-3957282",
+      "published": "2026-12-08T13:41:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/hc-wainwright-eleva-el-precio-objetivo-de-balchem-a-220-dolares-tras-dos-adquisiciones-93CH-3957361",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "AMD",
-        "CAT",
-        "SHOP"
+        "XLK",
+        "PLTR"
       ],
       "summary": ""
     },
     {
-      "title": "ZenaTech ve oportunidad en la reforma de permisos de EE.UU. para sus servicios de drones",
+      "title": "Silicom lanza un acelerador criptográfico post-cuántico basado en FPGA",
       "source": "Investing.com ES",
-      "published": "2026-12-08T13:31:18Z",
-      "link": "https://es.investing.com/news/company-news/zenatech-ve-oportunidad-en-la-reforma-de-permisos-de-eeuu-para-sus-servicios-de-drones-93CH-3957281",
+      "published": "2026-12-08T13:41:14Z",
+      "link": "https://es.investing.com/news/company-news/silicom-lanza-un-acelerador-criptografico-postcuantico-basado-en-fpga-93CH-3957358",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Director ejecutivo de NeOnc compra 34.280 acciones por ~78.900 dólares",
+      "title": "Stewards cancela la adquisición de PIXL por las condiciones del mercado",
       "source": "Investing.com ES",
-      "published": "2026-12-08T13:31:18Z",
-      "link": "https://es.investing.com/news/company-news/director-ejecutivo-de-neonc-compra-34280-acciones-por-78900-dolares-93CH-3957280",
+      "published": "2026-12-08T13:41:14Z",
+      "link": "https://es.investing.com/news/company-news/stewards-cancela-la-adquisicion-de-pixl-por-las-condiciones-del-mercado-93CH-3957359",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Waters recibe autorización de la FDA para viales pediátricos de cultivo de sangre",
+      "title": "Weatherford adquirirá InflowControl de Noruega en una operación en efectivo",
       "source": "Investing.com ES",
-      "published": "2026-12-08T13:31:18Z",
-      "link": "https://es.investing.com/news/company-news/waters-recibe-autorizacion-de-la-fda-para-viales-pediatricos-de-cultivo-de-sangre-93CH-3957279",
+      "published": "2026-12-08T13:41:14Z",
+      "link": "https://es.investing.com/news/company-news/weatherford-adquirira-inflowcontrol-de-noruega-en-una-operacion-en-efectivo-93CH-3957357",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Aeries Technology se asocia con ACU-Serve para centro de operaciones en Hyderabad",
+      "title": "KULR Tecnología reorganiza su liderazgo para escalar su negocio de baterías",
       "source": "Investing.com ES",
-      "published": "2026-12-08T13:31:18Z",
-      "link": "https://es.investing.com/news/company-news/aeries-technology-se-asocia-con-acuserve-para-centro-de-operaciones-en-hyderabad-93CH-3957278",
+      "published": "2026-12-08T13:41:14Z",
+      "link": "https://es.investing.com/news/company-news/kulr-tecnologia-reorganiza-su-liderazgo-para-escalar-su-negocio-de-baterias-93CH-3957356",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Celsius Holdings nombra a Tanya Berman presidenta de Alani Nu",
+      "title": "NIRI nombra a Lynda Patterson nueva directora ejecutiva desde el 16 de diciembre",
       "source": "Investing.com ES",
-      "published": "2026-12-08T13:31:18Z",
-      "link": "https://es.investing.com/news/company-news/celsius-holdings-nombra-a-tanya-berman-presidenta-de-alani-nu-93CH-3957277",
+      "published": "2026-12-08T13:41:14Z",
+      "link": "https://es.investing.com/news/company-news/niri-nombra-a-lynda-patterson-nueva-directora-ejecutiva-desde-el-16-de-diciembre-93CH-3957355",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "MDA Space redirige el contrato de Canadarm3 hacia la robótica lunar",
+      "title": "El crecimiento del empleo privado en EE.UU. se ralentiza en noviembre",
       "source": "Investing.com ES",
-      "published": "2026-12-08T13:31:18Z",
-      "link": "https://es.investing.com/news/company-news/mda-space-redirige-el-contrato-de-canadarm3-hacia-la-robotica-lunar-93CH-3957276",
+      "published": "2026-12-08T13:41:14Z",
+      "link": "https://es.investing.com/news/company-news/el-crecimiento-del-empleo-privado-en-eeuu-se-ralentiza-en-noviembre-93CH-3957354",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "H.C. Wainwright respalda a Monte Rosa Therapeutics por avances en ensayo contra la gota",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T13:41:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/hc-wainwright-respalda-a-monte-rosa-therapeutics-por-avances-en-ensayo-contra-la-gota-93CH-3957351",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "ADA-EUR"
+        "XLK",
+        "PLTR"
       ],
       "summary": ""
     },
     {
-      "title": "La FDA avanza la revisión del dispositivo Quell CIPN de electroCore",
+      "title": "H.C. Wainwright reitera su recomendación de compra en Unusual Machines tras el Día del Inversor",
       "source": "Investing.com ES",
-      "published": "2026-12-08T13:31:18Z",
-      "link": "https://es.investing.com/news/company-news/la-fda-avanza-la-revision-del-dispositivo-quell-cipn-de-electrocore-93CH-3957274",
+      "published": "2026-12-08T13:41:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/hc-wainwright-reitera-su-recomendacion-de-compra-en-unusual-machines-tras-el-dia-del-inversor-93CH-3957350",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
+      "matched_tickers": [
+        "XLK",
+        "VNQ",
+        "PLTR"
+      ],
       "summary": ""
+    },
+    {
+      "title": "Nvidia stock poised to snap 4-day losing streak as Trump defends company, chip sector rises",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T13:38:34Z",
+      "link": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "Nvidia stock was on pace to snap a four-day losing streak on Tuesday."
+    },
+    {
+      "title": "Price Prediction: Nvidia Stock Will Hit $200 on This Date",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T13:33:57Z",
+      "link": "https://247wallst.com/investing/2026/12/08/price-prediction-nvidia-stock-will-hit-200-on-this-date/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA",
+        "AMZN",
+        "MELI"
+      ],
+      "summary": "Nvidia just doubled its revenue, yet the stock keeps sliding as a CEO exit and a shareholder lawsuit rattle investors. One model sets a timeline for the rebound, and the author thinks even that forecast is too cautious."
+    },
+    {
+      "title": "How Hyperlink InfoSystem Helps Enterprises Reduce AWS and Azure Cloud Costs in 2027",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T13:30:00Z",
+      "link": "https://finance.yahoo.com/technology/articles/hyperlink-infosystem-helps-enterprises-reduce-133000730.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "MSFT",
+        "AMZN",
+        "ORCL",
+        "LINK-EUR"
+      ],
+      "summary": "As enterprises accelerate their digital transformation initiatives in 2027, cloud platforms such as Amazon Web Services (AWS) and Microsoft Azure have become essential for building scalable, secure, and high-performan..."
+    },
+    {
+      "title": "Corvex Adds New Venture-Backed AI Customer on NVIDIA H200 Capacity, Increasing Revenue on the Same Servers by 76%",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T13:30:00Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/corvex-adds-venture-backed-ai-133000637.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "EEM",
+        "XLK",
+        "NVDA",
+        "PLTR",
+        "BAC",
+        "CAT"
+      ],
+      "summary": "Corvex, Inc. (Nasdaq: MOVE), an engineering-led AI computing platform specializing in GPU-accelerated infrastructure for AI workloads, today announced a one-year take-or-pay agreement to provide NVIDIA H200 computing..."
     },
     {
       "title": "The U.S. government has aggressively sought rare earths for AI and defense. It’s reportedly now seeking copper.",
@@ -296,51 +361,6 @@
       "summary": "Nvidia faces a lot of uncertainty; this AI chip giant is less risky."
     },
     {
-      "title": "Qualcomm Stock Could Gain 25% as AI Demand Expands",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T13:03:42Z",
-      "link": "https://247wallst.com/investing/2026/12/08/qualcomm-stock-could-gain-25-as-ai-demand-expands/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLK",
-        "AMZN",
-        "QCOM",
-        "PLTR",
-        "LLY"
-      ],
-      "summary": "Qualcomm is landing Amazon as a data center customer and posting record automotive sales, yet its shares keep sliding. What would it take for Wall Street to finally notice, and how fast could the stock move once it does?"
-    },
-    {
-      "title": "The Next-Gen Answer: Containerized AI Data Center, a New Option for AI Infrastructure",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T13:00:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/next-gen-answer-containerized-ai-130000030.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR",
-        "CAT"
-      ],
-      "summary": "ALT Group has launched the CDC-20, a containerized AI data center built into a 20 ft container, holding up to 32 NVIDIA B300 GPUs, with a 12-week factory lead time, giving enterprises a route to AI compute that requir..."
-    },
-    {
-      "title": "RoyaLand (RLNDF) Takes Viva Verdi: Card Battle to the Apple App Store, Its First Mobile Game on iOS and Android",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T13:00:00Z",
-      "link": "https://finance.yahoo.com/technology/articles/royaland-rlndf-takes-viva-verdi-130000114.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "AAPL"
-      ],
-      "summary": "In-game image. In-game image. In-game image. In-game image. In-game image. In-game image. Naples, Italy and Hamilton, Bermuda, Dec. 08, 2026 (GLOBE NEWSWIRE) -- The RoyaLand Company Ltd. (the “Company” or “RoyaLand”)..."
-    },
-    {
       "title": "My adviser wants me to sell my mutual funds before year-end and start tax-loss harvesting. Is that wise?",
       "source": "MarketWatch",
       "published": "2026-12-08T13:00:00Z",
@@ -390,19 +410,6 @@
         "LLY"
       ],
       "summary": "‘The door remains open, especially if market conditions shift:’ Musk’s thesis is alive even if the latest deal negotiation is not, Wall Street analysts say."
-    },
-    {
-      "title": "The Federal Reserve could be the stock market's next big problem",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T12:56:42Z",
-      "link": "https://finance.yahoo.com/markets/article/the-federal-reserve-could-be-the-stock-markets-next-big-problem-125642145.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "BAC"
-      ],
-      "summary": "Welcome back to the Fed market risk."
     },
     {
       "title": "Tech stocks are a ‘screaming buy’ right now, says a top Morgan Stanley fund manager. Here’s why.",
