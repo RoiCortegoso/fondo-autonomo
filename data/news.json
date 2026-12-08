@@ -1,116 +1,131 @@
 {
-  "last_updated": "2026-12-08T10:51:12Z",
-  "overall_sentiment": -0.057,
+  "last_updated": "2026-12-08T11:01:26Z",
+  "overall_sentiment": 0.029,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "UBS rebaja el precio objetivo de Nike a 33 dólares por la débil tendencia de ventas",
+      "title": "Raymond James recorta el precio objetivo de Cogent Biosciences por requisito REMS de la FDA",
       "source": "Investing.com ES",
-      "published": "2026-12-08T10:51:12Z",
-      "link": "https://es.investing.com/news/analyst-ratings/ubs-rebaja-el-precio-objetivo-de-nike-a-33-dolares-por-la-debil-tendencia-de-ventas-93CH-3956902",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
+      "published": "2026-12-08T11:01:26Z",
+      "link": "https://es.investing.com/news/analyst-ratings/raymond-james-recorta-el-precio-objetivo-de-cogent-biosciences-por-requisito-rems-de-la-fda-93CH-3956966",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Mizuho inicia cobertura de Helus Pharma con Mejor Rendimiento por impulso en psicodélicos",
+      "title": "Sportradar rebajada a Infraponderar por JPMorgan por escaso potencial alcista",
       "source": "Investing.com ES",
-      "published": "2026-12-08T10:51:12Z",
-      "link": "https://es.investing.com/news/analyst-ratings/mizuho-inicia-cobertura-de-helus-pharma-con-mejor-rendimiento-por-impulso-en-psicodelicos-93CH-3956899",
+      "published": "2026-12-08T11:01:26Z",
+      "link": "https://es.investing.com/news/analyst-ratings/sportradar-rebajada-a-infraponderar-por-jpmorgan-por-escaso-potencial-alcista-93CH-3956965",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
-        "XLV",
-        "JNJ",
-        "SAN.PA"
+        "JPM",
+        "ADA-EUR"
       ],
       "summary": ""
     },
     {
-      "title": "Mizuho inicia cobertura de GH Research con precio objetivo de 42 dólares",
+      "title": "JPMorgan rebaja Hilton Grand Vacations a infraponderar por dudas sobre su recuperación",
       "source": "Investing.com ES",
-      "published": "2026-12-08T10:51:12Z",
-      "link": "https://es.investing.com/news/analyst-ratings/mizuho-inicia-cobertura-de-gh-research-con-precio-objetivo-de-42-dolares-93CH-3956897",
+      "published": "2026-12-08T11:01:26Z",
+      "link": "https://es.investing.com/news/analyst-ratings/jpmorgan-rebaja-hilton-grand-vacations-a-infraponderar-por-dudas-sobre-su-recuperacion-93CH-3956964",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
+      "matched_tickers": [
+        "JPM",
+        "CAT"
+      ],
       "summary": ""
     },
     {
-      "title": "Las acciones de Philips caen tras las advertencias de UBS sobre China",
+      "title": "Oppenheimer reitera Mejor Rendimiento en Harmony Bio por datos de EPX-100",
       "source": "Investing.com ES",
-      "published": "2026-12-08T10:51:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-philips-caen-tras-las-advertencias-de-ubs-sobre-china-3956898",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Jefferies advierte de una desaceleración en la distribución alimentaria del Reino Unido",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T10:51:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/jefferies-advierte-de-una-desaceleracion-en-la-distribucion-alimentaria-del-reino-unido-93CH-3956895",
+      "published": "2026-12-08T11:01:26Z",
+      "link": "https://es.investing.com/news/analyst-ratings/oppenheimer-reitera-mejor-rendimiento-en-harmony-bio-por-datos-de-epx100-93CH-3956943",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
+      "matched_tickers": [
+        "VNQ"
+      ],
       "summary": ""
     },
     {
-      "title": "Stifel eleva el precio objetivo de Carnival a 40 dólares por las perspectivas para el año fiscal 2027",
+      "title": "Baird mejora la calificación de MSA Safety por perspectivas de contratos municipales",
       "source": "Investing.com ES",
-      "published": "2026-12-08T10:51:12Z",
-      "link": "https://es.investing.com/news/analyst-ratings/stifel-eleva-el-precio-objetivo-de-carnival-a-40-dolares-por-las-perspectivas-para-el-ano-fiscal-2027-93CH-3956894",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Cognex en la conferencia Nasdaq de Londres: IA, márgenes y crecimiento",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T10:51:12Z",
-      "link": "https://es.investing.com/news/transcripts/cognex-en-la-conferencia-nasdaq-de-londres-ia-margenes-y-crecimiento-93CH-3956884",
+      "published": "2026-12-08T11:01:26Z",
+      "link": "https://es.investing.com/news/analyst-ratings/baird-mejora-la-calificacion-de-msa-safety-por-perspectivas-de-contratos-municipales-93CH-3956942",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
-        "QQQ"
+        "XLK",
+        "PLTR"
       ],
       "summary": ""
     },
     {
-      "title": "UBS prevé un panorama bajista para la energía en 2027 tras su gira por EE.UU.",
+      "title": "El asesor jurídico de Chime Financial vende acciones por 288.000 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-08T10:51:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/ubs-preve-un-panorama-bajista-para-la-energia-en-2027-tras-su-gira-por-eeuu-93CH-3956883",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
+      "published": "2026-12-08T11:01:26Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-asesor-juridico-de-chime-financial-vende-acciones-por-288000-dolares-93CH-3956941",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Directivo de Vivmark Residential vende acciones por 16.315 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T11:01:26Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-vivmark-residential-vende-acciones-por-16315-dolares-93CH-3956940",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "JPMorgan sube la calificación de Rocket Cos a Sobreponderar y eleva el precio objetivo a 17,50 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T11:01:26Z",
+      "link": "https://es.investing.com/news/analyst-ratings/jpmorgan-sube-la-calificacion-de-rocket-cos-a-sobreponderar-y-eleva-el-precio-objetivo-a-1750-dolares-93CH-3956931",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "ENEL.MI"
+        "JPM"
       ],
       "summary": ""
     },
     {
-      "title": "Stifel recorta el precio objetivo de Micron a 1.000 dólares por la presión en NAND",
+      "title": "Jefferies sube Landstar System a compra por la recuperación del transporte de carga",
       "source": "Investing.com ES",
-      "published": "2026-12-08T10:51:12Z",
-      "link": "https://es.investing.com/news/analyst-ratings/stifel-recorta-el-precio-objetivo-de-micron-a-1000-dolares-por-la-presion-en-nand-93CH-3956880",
+      "published": "2026-12-08T11:01:26Z",
+      "link": "https://es.investing.com/news/analyst-ratings/jefferies-sube-landstar-system-a-compra-por-la-recuperacion-del-transporte-de-carga-93CH-3956930",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Jefferies rebaja Canadian Pacific Kansas City a Mantener por valoración",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T11:01:26Z",
+      "link": "https://es.investing.com/news/analyst-ratings/jefferies-rebaja-canadian-pacific-kansas-city-a-mantener-por-valoracion-93CH-3956929",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Truist recorta el precio objetivo de Centrus Energy a 162 dólares por compresión de múltiplos de homólogas",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T10:51:12Z",
-      "link": "https://es.investing.com/news/analyst-ratings/truist-recorta-el-precio-objetivo-de-centrus-energy-a-162-dolares-por-compresion-de-multiplos-de-homologas-93CH-3956877",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "Anthropic vs. SpaceX: Which Stock Is the Better Buy?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T10:40:02Z",
+      "link": "https://www.fool.com/investing/2026/12/08/anthropic-vs-spacex-which-stock-is-the-better-buy/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [],
-      "summary": ""
+      "summary": "Which of these massive new stocks has a brighter future?"
     },
     {
       "title": "The Stock Market Is Doing Something Witnessed Only 2 Times in 155 Years -- and History Is Very Clear About What May Happen in 2027.",
@@ -237,6 +252,20 @@
       "summary": "These two companies are in leading positions for the next phase of the AI build-out."
     },
     {
+      "title": "Why Nvidia Stock Is Finding Overnight Trading a New Catalyst",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T10:04:00Z",
+      "link": "https://finance.yahoo.com/m/55d86973-3c97-34b6-9e46-8837368637a6/why-nvidia-stock-is-finding.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIA",
+        "NVDA",
+        "CAT"
+      ],
+      "summary": "Already it’s clear that people are taking advantage of the new seven-hour window to trade Nvidia stock."
+    },
+    {
       "title": "The real reason ‘Sister, Sister’ star Tamera Mowry-Housley is building her dream farm in Napa Valley",
       "source": "MarketWatch",
       "published": "2026-12-08T10:04:00Z",
@@ -290,54 +319,20 @@
       "summary": "Nvidia stock is down 45%, but shares could nearly double in the next year."
     },
     {
-      "title": "Nvidia filing uncertainty, Fed decision and oil prices - What’s moving markets",
+      "title": "AI Stocks Rebound After Bad Start to the Week. Watch This Space.",
       "source": "Yahoo Finance",
-      "published": "2026-12-08T09:32:18Z",
-      "link": "https://finance.yahoo.com/markets/articles/nvidia-filing-uncertainty-fed-decision-093218912.html?.tsrc=rss",
+      "published": "2026-12-08T09:37:46Z",
+      "link": "https://finance.yahoo.com/m/0e261c4e-6813-3ee6-9c46-29beceb8faec/ai-stocks-rebound-after-bad.html?.tsrc=rss",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
-        "SPY",
-        "XLE",
-        "XLK",
-        "NVDA",
-        "PLTR",
-        "XOM",
-        "CVX",
-        "TTE.PA"
-      ],
-      "summary": "Investing.com - U.S. stock futures edged higher on Tuesday, although gains remained limited ahead of a closely watched Federal Reserve policy decision on Wednesday."
-    },
-    {
-      "title": "The Bond Market Appears to Be Foreshadowing the Bursting of the AI Bubble in 2027",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T09:26:02Z",
-      "link": "https://www.fool.com/investing/2026/12/08/the-bond-market-appears-to-be-foreshadowing-the-bursting-of-the-ai-bubble-in-2027/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "The math isn’t adding up for Wall Street’s hottest trend."
-    },
-    {
-      "title": "Amazon.com, Microsoft Cloud Services Placed Under European Commission \"Big Tech\" Rules",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T09:12:33Z",
-      "link": "https://finance.yahoo.com/technology/articles/amazon-com-microsoft-cloud-services-091233652.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
         "QQQ",
         "XLK",
-        "MSFT",
-        "AMZN",
-        "ORCL"
+        "INTC",
+        "PLTR",
+        "BAC"
       ],
-      "summary": "Amazon.com (AMZN) and Microsoft (MSFT) have been designated as cloud services \"gatekeepers\" and will"
+      "summary": "The artificial-intelligence trade was showing signs of life on Tuesday following a rough stretch–but don’t call it a comeback just yet."
     },
     {
       "title": "Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle.",
