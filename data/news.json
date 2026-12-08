@@ -1,113 +1,159 @@
 {
-  "last_updated": "2026-12-08T15:31:19Z",
-  "overall_sentiment": -0.105,
+  "last_updated": "2026-12-08T15:41:12Z",
+  "overall_sentiment": 0.02,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "La acción de A10 Networks alcanza máximos históricos en 38,52 dólares",
+      "title": "Ecora Royalties en conferencia virtual: giro estratégico hacia el cobre",
       "source": "Investing.com ES",
-      "published": "2026-12-08T15:31:19Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-a10-networks-alcanza-maximos-historicos-en-3852-dolares-93CH-3957638",
+      "published": "2026-12-08T15:41:12Z",
+      "link": "https://es.investing.com/news/transcripts/ecora-royalties-transicion-hacia-los-minerales-criticos-liderada-por-el-cobre-93CH-3950577",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué las acciones de Manchester United se disparan hoy?",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T15:41:12Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-manchester-united-se-disparan-hoy-93CH-3957709",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Dermata Therapeutics se declara en quiebra y cesa operaciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T15:41:12Z",
+      "link": "https://es.investing.com/news/sec-filings/dermata-therapeutics-se-declara-en-quiebra-y-cesa-operaciones-93CH-3957708",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción Serie C de Atlanta Braves Holdings alcanza máximos históricos de 55,10 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T15:41:12Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-serie-c-de-atlanta-braves-holdings-alcanza-maximos-historicos-de-5510-dolares-93CH-3957707",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "¿Por qué sube hoy la acción de Meta Platforms?",
+      "title": "Manchester United sube un 15% ante el interés saudí en una posible compra",
       "source": "Investing.com ES",
-      "published": "2026-12-08T15:31:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-meta-platforms-93CH-3957636",
+      "published": "2026-12-08T15:41:12Z",
+      "link": "https://es.investing.com/news/stock-market-news/manchester-united-sube-un-15-ante-el-interes-saudi-en-una-posible-compra-3957706",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "META"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Booz Allen Hamilton alcanza un máximo de 52 semanas en 109,44 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T15:31:19Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-booz-allen-hamilton-alcanza-un-maximo-de-52-semanas-en-10944-dolares-93CH-3957634",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "La acción de SentinelOne alcanza un máximo de 52 semanas a 33,60 dólares",
+      "title": "Guggenheim alcista en Airbnb y Booking, cauto con Expedia",
       "source": "Investing.com ES",
-      "published": "2026-12-08T15:31:19Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-sentinelone-alcanza-un-maximo-de-52-semanas-a-3360-dolares-93CH-3957633",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Stifel Financial toca mínimos de 52 semanas en 65,17 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T15:31:19Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-stifel-financial-toca-minimos-de-52-semanas-en-6517-dolares-93CH-3957632",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de AGNC toca mínimos de 52 semanas en 7,65 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T15:31:19Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-agnc-toca-minimos-de-52-semanas-en-765-dolares-93CH-3957631",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué las acciones de CrowdStrike se disparan hoy?",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T15:31:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-crowdstrike-se-disparan-hoy-93CH-3957629",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué caen hoy las acciones de IonQ?",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T15:31:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-ionq-93CH-3957625",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Stifel rebaja su valoración de Immunic tras el fracaso de vidofludimus en fase 3",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T15:31:19Z",
-      "link": "https://es.investing.com/news/analyst-ratings/stifel-rebaja-su-valoracion-de-immunic-tras-el-fracaso-de-vidofludimus-en-fase-3-93CH-3957624",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director de Gaia, Paul Sutherland, compra 2.135 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T15:31:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-gaia-paul-sutherland-compra-2135-dolares-en-acciones-93CH-3957623",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-08T15:41:12Z",
+      "link": "https://es.investing.com/news/stock-market-news/guggenheim-alcista-en-airbnb-y-booking-cauto-con-expedia-3957703",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
         "XLK",
         "PLTR"
       ],
       "summary": ""
+    },
+    {
+      "title": "VW fusionará su unidad de servicios financieros con su banco en 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T15:41:12Z",
+      "link": "https://es.investing.com/news/stock-market-news/vw-fusionara-su-unidad-de-servicios-financieros-con-su-banco-en-2027-93CH-3957700",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VOW3.DE"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Avnet en la 55ª Conferencia Anual de Inversores Nasdaq en Londres: el crecimiento se amplía",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T15:41:12Z",
+      "link": "https://es.investing.com/news/transcripts/avnet-en-la-55a-conferencia-anual-de-inversores-nasdaq-en-londres-el-crecimiento-se-amplia-93CH-3957699",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "QQQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Moomoo lanza operaciones en bolsa de EE.UU. los 7 días de la semana",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T15:41:12Z",
+      "link": "https://es.investing.com/news/company-news/moomoo-lanza-operaciones-en-bolsa-de-eeuu-los-7-dias-de-la-semana-93CH-3957698",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Citizens Financial en la conferencia de Goldman Sachs: el plan de crecimiento se consolida",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T15:41:12Z",
+      "link": "https://es.investing.com/news/transcripts/citizens-financial-en-la-conferencia-de-goldman-sachs-el-plan-de-crecimiento-se-consolida-93CH-3957695",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "GLD",
+        "GS",
+        "SOL-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "‘AI is veering off course,’ Microsoft executive says. Why this warning is different.",
+      "source": "MarketWatch",
+      "published": "2026-12-08T15:37:00Z",
+      "link": "https://www.marketwatch.com/story/ai-is-veering-off-course-microsoft-executive-says-why-this-warning-is-different-8a48f829?mod=mw_rss_topstories",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "PLTR"
+      ],
+      "summary": "Microsoft president Brad Smith is calling on Washington to act decisively on AI regulation and not to leave decisions in the hands of top AI model developers."
+    },
+    {
+      "title": "How Jensen Huang's testimony contradicted Nvidia's lawyer Tim Teter's",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T15:25:37Z",
+      "link": "https://finance.yahoo.com/video/how-jensen-huangs-testimony-contradicted-nvidias-lawyer-tim-teters-152537452.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA",
+        "INTC"
+      ],
+      "summary": "Nvidia (NVDA) CEO Jensen Huang is set to appear before the House Intelligence Committee in a classified briefing on Thursday. Meanwhile, the transcript of Nvidia lawyer Tim Teter's testimony was released on Tuesday. \"..."
+    },
+    {
+      "title": "Musk Makes Merger Jokes. Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T15:19:45Z",
+      "link": "https://finance.yahoo.com/m/484f3a21-4631-32a3-9a8b-23dcd9df5df3/musk-makes-merger-jokes..html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "TSLA",
+        "CAT"
+      ],
+      "summary": "Elon Musk makes light of canceled merger. Space Force taps SpaceX, Rocket Lab for mission. Cathie Wood's ARK buys SPCX stock."
     },
     {
       "title": "It feels like December 2018 in the stock market ahead of the Fed decision — and investors should be worried",
@@ -138,6 +184,20 @@
       "summary": "Investors dumped the largest technology stocks in November, Schwab data showed. But they \"bought the dip\" in one big loser."
     },
     {
+      "title": "Stock Market Today: Dow Rises As Fed Starts; Anthropic Undercuts Buy Point (Live Coverage)",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T15:11:25Z",
+      "link": "https://finance.yahoo.com/m/4a1379b3-e7f8-35d3-adc5-36b9612f58da/stock-market-today%3A-dow-rises.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "TSLA"
+      ],
+      "summary": "The stock market rises Tuesday as the Fed's two-day policy meeting kicks off. Tesla stock continues to fall in morning trading."
+    },
+    {
       "title": "Largest gold ETFs by market cap: fees, returns and key differences",
       "source": "Yahoo Finance",
       "published": "2026-12-08T15:10:50Z",
@@ -148,6 +208,35 @@
         "GLD"
       ],
       "summary": "Investing.com -- One fund dominates. SPDR Gold Shares (GLD) holds about $125.3B in market cap, more than twice the next fund. iShares Gold Trust (IAU) comes second at $55.9B. Both track physical gold, so their returns..."
+    },
+    {
+      "title": "Microsoft Stock Jumps After the US Open: A 5-Point Proposal from Brad Smith Says Why",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T15:08:16Z",
+      "link": "https://beincrypto.com/why-microsoft-stock-jumped-brad-smith/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "PLTR"
+      ],
+      "summary": "Microsoft stock jumped 3.55% after the US open as Brad Smith laid out a 5-point AI safety plan for Congress."
+    },
+    {
+      "title": "Mastercard Stock Just Hit a Record While the Market Fell. Time to Take Profits?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T15:08:15Z",
+      "link": "https://247wallst.com/investing/2026/12/08/mastercard-stock-just-hit-a-record-while-the-market-fell-time-to-take-profits/?.tsrc=rss",
+      "sentiment_score": 0.2,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "QQQ",
+        "V",
+        "MA",
+        "CAT"
+      ],
+      "summary": "While tech funds bled and the Nasdaq slid, one payments giant quietly set an all-time high. One cash flow warning sign and a hefty tax bill complicate the case for cashing out now."
     },
     {
       "title": "Why Tesla's valuation may have been too hard to price for a SpaceX merger",
@@ -173,6 +262,19 @@
         "CAT"
       ],
       "summary": "Cathie Wood continues increasing exposure to SpaceX as merger discussions with Tesla end."
+    },
+    {
+      "title": "Citi’s Tyler Radke Still Sees $270 for Oracle Even After Cutting His Target. The Stock Is Up 2% After a 50% Tumble This Year. Here’s What It Means for a 65-Year-Old With $100,000 in Oracle",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T15:02:15Z",
+      "link": "https://247wallst.com/investing/2026/12/08/citis-tyler-radke-still-sees-270-for-oracle-even-after-cutting-his-target-the-stock-is-up-2-after-a-50-tumble-this-year-heres-what-it-means-for-a-65-year-old-with-100000-in-oracle/?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "ORCL",
+        "ETH-EUR"
+      ],
+      "summary": "Two analysts just slashed their Oracle targets and landed more than $170 apart. For a retiree who bought at the start of the year, that gap could decide whether to hold, trim, or rebalance before earnings."
     },
     {
       "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
@@ -230,19 +332,6 @@
       "summary": "Congressional testimony reveals additional details about Nvidia's semiconductor export compliance practices."
     },
     {
-      "title": "Bitwarden Announces General Availability of Privileged Controls to Secure Business-Critical Credentials and Reduce Overprivileged Access Risk",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T15:00:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/bitwarden-announces-general-availability-privileged-150000817.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "SANTA BARBARA, Calif., December 08, 2026--Bitwarden, the trusted leader in passkey, password, and secrets management, today announced the general availability of Privileged Controls, enabling organizations to further..."
-    },
-    {
       "title": "A growing share of retirees say they saved far too little — and rising costs are hitting hard",
       "source": "MarketWatch",
       "published": "2026-12-08T15:00:00Z",
@@ -273,19 +362,6 @@
       "summary": "While AT&T boosted its profit forecast for the full year, investors are processing the potential for far weaker-than-expected fiber performance."
     },
     {
-      "title": "Stocks Stage Tentative Rebound",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T14:57:00Z",
-      "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-rise-as-ai-trade-steadies-9c00a546?.tsrc=rss",
-      "sentiment_score": 0.333,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "NVDA"
-      ],
-      "summary": "U.S. markets moved higher as tech stocks staged a tentative recovery after a two-day selloff, with Nvidia in focus ahead of a deadline to file its delayed quarterly report."
-    },
-    {
       "title": "I used to avoid returning things. These 3 tips helped me get $135 back this fall.",
       "source": "MarketWatch",
       "published": "2026-12-08T14:53:00Z",
@@ -298,48 +374,6 @@
       "summary": "It might be easier than you think to get your money back on impulse buys."
     },
     {
-      "title": "Microsoft calls for a major change in how Big Tech does business",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T14:52:50Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-calls-major-change-big-145250824.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "MSFT",
-        "ORCL",
-        "PLTR"
-      ],
-      "summary": "The proposed requirements aim to prevent malicious use of advanced AI technology and strengthen cloud security."
-    },
-    {
-      "title": "BNP Paribas cuts Tesla to Underperform after SpaceX merger talks end",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T14:51:32Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/bnp-paribas-cuts-tesla-underperform-145132198.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "TSLA"
-      ],
-      "summary": "Investing.com -- BNP Paribas has cut Tesla to Underperform from Neutral and lowered its price target to $268 from $420 after Tesla and SpaceX ended their merger discussions."
-    },
-    {
-      "title": "Nvidia's Greatest Asset Is Also Its Greatest Risk. Here's Why.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T14:50:02Z",
-      "link": "https://www.fool.com/investing/2026/12/08/nvidia-s-greatest-asset-is-also-its-greatest-risk-here-s-why/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Jensen Huang helped make Nvidia one of the most important companies in the AI revolution. But could its greatest strength also become a weakness?"
-    },
-    {
       "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
       "source": "MarketWatch",
       "published": "2026-12-08T14:45:00Z",
@@ -348,20 +382,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "“He was with a man in a black suit, asking her to sign a document.”"
-    },
-    {
-      "title": "Stock Market Today: Dow Rises As Fed Meeting Starts; Tesla Continues To Sell Off (Live Coverage)",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T14:43:37Z",
-      "link": "https://finance.yahoo.com/m/4a1379b3-e7f8-35d3-adc5-36b9612f58da/stock-market-today%3A-dow-rises.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "TSLA"
-      ],
-      "summary": "The stock market rises Tuesday as the Fed's two-day policy meeting kicks off. Tesla stock continues to fall in morning trading."
     },
     {
       "title": "IBM’s stock is sitting in the sweet spot of Washington’s cybersecurity overhaul, analysts say",
@@ -374,19 +394,6 @@
         "PANW"
       ],
       "summary": "As businesses look to enhance their security standards and brace for more powerful quantum computers, “the first call enterprises will make is to IBM,” according to one analyst."
-    },
-    {
-      "title": "The U.S. government has aggressively sought rare earths for AI and defense. It’s reportedly now seeking copper.",
-      "source": "MarketWatch",
-      "published": "2026-12-08T13:28:00Z",
-      "link": "https://www.marketwatch.com/story/the-u-s-government-has-aggressively-sought-rare-earths-for-ai-and-defense-its-reportedly-now-seeking-copper-199dd80f?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "The U.S. is reportedly in discussions with Glencore and a Canadian mining and exploration company to build a third copper smelter in the U.S."
     },
     {
       "title": "La española Abenójar Tungsten, en racha en Bolsa y con los analistas",
