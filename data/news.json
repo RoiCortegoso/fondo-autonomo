@@ -1,13 +1,81 @@
 {
-  "last_updated": "2026-12-08T07:11:15Z",
-  "overall_sentiment": -0.014,
+  "last_updated": "2026-12-08T07:21:22Z",
+  "overall_sentiment": -0.038,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Las ventas de coches en China caen un 10,7% en noviembre",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T07:21:22Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-ventas-de-coches-en-china-caen-un-107-en-noviembre-93CH-3956636",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Estas acciones del sector salud seleccionadas por IA acumulan ganancias de +64% y +26%",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T07:21:22Z",
+      "link": "https://es.investing.com/news/stock-market-news/estas-acciones-del-sector-salud-seleccionadas-por-ia-acumulan-ganancias-de-64-y-26-3956633",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Goldman Sachs inicia cobertura de vVardis con recomendación de compra",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T07:21:22Z",
+      "link": "https://es.investing.com/news/analyst-ratings/goldman-sachs-inicia-cobertura-de-vvardis-con-recomendacion-de-compra-93CH-3956629",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GLD",
+        "GS"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Booz Allen Hamilton recibe calificación de Sobreponderación de Morgan Stanley",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T07:21:22Z",
+      "link": "https://es.investing.com/news/analyst-ratings/booz-allen-hamilton-recibe-calificacion-de-sobreponderacion-de-morgan-stanley-93CH-3956628",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Deutsche Bank rebaja el precio objetivo de Rolls-Royce por varios ajustes",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T07:21:22Z",
+      "link": "https://es.investing.com/news/analyst-ratings/deutsche-bank-rebaja-el-precio-objetivo-de-rollsroyce-por-varios-ajustes-93CH-3956627",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Morgan Stanley otorga calificación Infraponderar a SAIC por valoración y riesgo de IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T07:21:22Z",
+      "link": "https://es.investing.com/news/analyst-ratings/morgan-stanley-otorga-calificacion-infraponderar-a-saic-por-valoracion-y-riesgo-de-ia-93CH-3956626",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Parsons inicia cobertura con sobreponderación en Morgan Stanley y objetivo de 70 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-08T07:11:15Z",
+      "published": "2026-12-08T07:21:22Z",
       "link": "https://es.investing.com/news/analyst-ratings/parsons-inicia-cobertura-con-sobreponderacion-en-morgan-stanley-y-objetivo-de-70-dolares-93CH-3956621",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +85,7 @@
     {
       "title": "Swiss Prime Site espera ganancias por ventas superiores a 60 millones de CHF en 2026",
       "source": "Investing.com ES",
-      "published": "2026-12-08T07:11:15Z",
+      "published": "2026-12-08T07:21:22Z",
       "link": "https://es.investing.com/news/stock-market-news/swiss-prime-site-espera-ganancias-por-ventas-superiores-a-60-millones-de-chf-en-2026-93CH-3956617",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -29,7 +97,7 @@
     {
       "title": "Nvidia no enviará los chips RTX Pro 5500 a China mientras el contrabando se traslada a Europa",
       "source": "Investing.com ES",
-      "published": "2026-12-08T07:11:15Z",
+      "published": "2026-12-08T07:21:22Z",
       "link": "https://es.investing.com/news/stock-market-news/nvidia-no-enviara-los-chips-rtx-pro-5500-a-china-mientras-el-contrabando-se-traslada-a-europa-93CH-3956616",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -46,7 +114,7 @@
     {
       "title": "Galenica recorta previsión de ventas 2026 por migración ERP, mantiene EBIT",
       "source": "Investing.com ES",
-      "published": "2026-12-08T07:11:15Z",
+      "published": "2026-12-08T07:21:22Z",
       "link": "https://es.investing.com/news/stock-market-news/galenica-recorta-prevision-de-ventas-2026-por-migracion-erp-mantiene-ebit-3956603",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -54,64 +122,36 @@
       "summary": ""
     },
     {
-      "title": "Morgan Stanley rebaja Zoetis a neutral y sube el precio objetivo a 87 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T07:11:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/morgan-stanley-rebaja-zoetis-a-neutral-y-sube-el-precio-objetivo-a-87-dolares-93CH-3956567",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Despidos por la IA: Miriam Lao (MKT Hackers) cree que el riesgo no es la tecnología, sino no saber usarla",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T07:11:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/despidos-por-la-ia-miriam-lao-mkt-hackers-cree-que-el-riesgo-no-es-la-tecnologia-sino-no-saber-usarla-3956566",
-      "sentiment_score": -1.0,
+      "title": "Asian stocks mostly rise after two-day drop but AI worries linger",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T07:12:24Z",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-two-025642471.html?.tsrc=rss",
+      "sentiment_score": -0.333,
       "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR",
+        "BAC"
+      ],
+      "summary": "Asian stocks clawed back some gains Tuesday following a two-day tech selloff but sentiment remains fragile as long-running worries about AI profitability are compounded by the Jensen Huang saga.He said that while the..."
     },
     {
-      "title": "El vicepresidente ejecutivo de Richardson Electronics vende 630.624 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T07:11:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-vicepresidente-ejecutivo-de-richardson-electronics-vende-630624-dolares-en-acciones-93CH-3956559",
+      "title": "IT sure Joins PSG-backed Be-Cloud and QualityHosting Group, Strengthening Microsoft Cloud and AI Capabilities Across Europe",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T07:00:00Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/sure-joins-psg-backed-cloud-070000698.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Morgan Stanley mejora su valoración de Elanco Animal Health por su cartera de productos",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T07:11:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/morgan-stanley-mejora-su-valoracion-de-elanco-animal-health-por-su-cartera-de-productos-93CH-3956558",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "EE.UU. negocia con Glencore y First Quantum una fundición de cobre en Alabama",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T07:11:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/eeuu-negocia-con-glencore-y-first-quantum-una-fundicion-de-cobre-en-alabama-93CH-3956549",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director ejecutivo de Guidewire Software vende 167.460 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T07:11:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-guidewire-software-vende-167460-dolares-en-acciones-93CH-3956547",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "EXS1.DE",
+        "XLK",
+        "MSFT",
+        "ORCL",
+        "PLTR",
+        "BAC"
+      ],
+      "summary": "NEU-ULM, Germany & GELNHAUSEN, Germany, December 08, 2026--The Be-Cloud and QualityHosting Group (the \"Group\"), a leading provider of cloud and managed services to small and medium-sized businesses (\"SMBs\") and IT par..."
     },
     {
       "title": "Cathie Wood Goes Bargain Hunting: 2 Growth Stocks Ark Bought Last Quarter",
@@ -126,6 +166,21 @@
         "CAT"
       ],
       "summary": "Cathie Wood's Ark Invest continues to load up on key positions."
+    },
+    {
+      "title": "Musk Says Some Called Tesla’s Semi “Impossible.” Its Factory Now Aims for 50,000 a Year. Paccar Should Pay Attention",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T06:51:29Z",
+      "link": "https://www.tikr.com/blog/musk-says-some-called-teslas-semi-impossible-its-factory-now-aims-for-50000-a-year-paccar-should-pay-attention?ref=yahoofinance&tlnk=yf-261208-qc73hh6r&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "TSLA",
+        "PLTR",
+        "LLY"
+      ],
+      "summary": "Key TakeawaysTesla (TSLA) says its Semi factory has started deliveries and is targeting 50,000 trucks annually over the long term. That target represents roughly 35% of the vehicles Paccar (PCAR) delivered worldwide o..."
     },
     {
       "title": "Los precedentes de la Fed que ponen en alerta a los mercados",
@@ -162,19 +217,6 @@
         "PLTR"
       ],
       "summary": "Nvidia's AI revenue keeps climbing, and new markets could add to it. Three earnings scenarios show how far the stock might go by 2031."
-    },
-    {
-      "title": "Infleqtion (INFQ) Lands £14 Million UK Deal To Build A 1,000 Qubit Quantum Computer",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T06:09:46Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/infleqtion-infq-lands-14-million-060946138.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA",
-        "ETH-EUR"
-      ],
-      "summary": "Infleqtion (NYSE: INFQ) has secured a £14 million UK contract to build a 1,000 qubit quantum computer under the ProQure programme. The project brings together Infleqtion, NVIDIA, Riverlane and leading UK researchers t..."
     },
     {
       "title": "Nvidia Faces Wednesday Filing Deadline as Some Directors Push for More Time: Report",
@@ -257,38 +299,6 @@
         "PLTR"
       ],
       "summary": "If strong results lift SpaceX shares, Tesla holders could receive a higher premium but own less of the combined company, ARK's Winton said."
-    },
-    {
-      "title": "Prediction: Dec. 9 Will Be a Huge Day for Nvidia Investors",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T04:35:02Z",
-      "link": "https://www.fool.com/investing/2026/12/07/prediction-dec-9-could-be-a-huge-day-for-nvidia-investors/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "AVGO",
-        "TXN",
-        "PLTR"
-      ],
-      "summary": "Nvidia's anticipated 10-Q filing on Dec. 9 could either reignite the AI trade or send semiconductor stocks tumbling."
-    },
-    {
-      "title": "'Elon Likes to Tweet Everything': Ross Gerber Says Musk Sank Merger as $105 Billion SpaceX Unlock Nears",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T04:22:38Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/elon-likes-tweet-everything-ross-042238728.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "TSLA",
-        "PLTR"
-      ],
-      "summary": "Investor Ross Gerber, the co-founder of Gerber Kawasaki Wealth Management, said on Monday that the failed merger talks between Space Exploration Technologies Corp. (NASDAQ:SPCX) and Tesla Inc. (NASDAQ:TSLA) should be..."
     },
     {
       "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
