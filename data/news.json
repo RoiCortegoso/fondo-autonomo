@@ -1,113 +1,193 @@
 {
-  "last_updated": "2026-12-08T13:11:14Z",
-  "overall_sentiment": -0.129,
+  "last_updated": "2026-12-08T13:21:14Z",
+  "overall_sentiment": -0.048,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Unidad de IM Cannabis entra en evaluación como proveedor único de defensa en la UE",
+      "title": "BuzzFeed recibe aviso de Nasdaq por incumplimiento del precio un mínimo de cotización",
       "source": "Investing.com ES",
-      "published": "2026-12-08T13:11:14Z",
-      "link": "https://es.investing.com/news/company-news/unidad-de-im-cannabis-entra-en-evaluacion-como-proveedor-unico-de-defensa-en-la-ue-93CH-3957248",
+      "published": "2026-12-08T13:21:14Z",
+      "link": "https://es.investing.com/news/sec-filings/buzzfeed-recibe-aviso-de-nasdaq-por-incumplimiento-del-precio-un-minimo-de-cotizacion-93CH-3957287",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
+      "matched_tickers": [
+        "QQQ"
+      ],
       "summary": ""
     },
     {
-      "title": "¿Por qué cae hoy la acción de Renault?",
+      "title": "¿Por qué cae hoy la acción de Lyft?",
       "source": "Investing.com ES",
-      "published": "2026-12-08T13:11:14Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-renault-93CH-3957247",
+      "published": "2026-12-08T13:21:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-lyft-93CH-3957283",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Towerview compra 14.637 dólares en acciones de Gyrodyne",
+      "title": "ARK de Cathie Wood vende acciones de Shopify y compra AMD y SpaceX",
       "source": "Investing.com ES",
-      "published": "2026-12-08T13:11:14Z",
-      "link": "https://es.investing.com/news/insider-trading-news/towerview-compra-14637-dolares-en-acciones-de-gyrodyne-93CH-3957245",
+      "published": "2026-12-08T13:21:14Z",
+      "link": "https://es.investing.com/news/company-news/ark-de-cathie-wood-vende-acciones-de-shopify-y-compra-amd-y-spacex-93CH-3957282",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "AMD",
+        "CAT",
+        "SHOP"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "ZenaTech ve oportunidad en la reforma de permisos de EE.UU. para sus servicios de drones",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T13:21:14Z",
+      "link": "https://es.investing.com/news/company-news/zenatech-ve-oportunidad-en-la-reforma-de-permisos-de-eeuu-para-sus-servicios-de-drones-93CH-3957281",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "¿Por qué sube hoy la acción de AutoZone?",
+      "title": "Director ejecutivo de NeOnc compra 34.280 acciones por ~78.900 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-08T13:11:14Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-autozone-93CH-3957243",
+      "published": "2026-12-08T13:21:14Z",
+      "link": "https://es.investing.com/news/company-news/director-ejecutivo-de-neonc-compra-34280-acciones-por-78900-dolares-93CH-3957280",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Waters recibe autorización de la FDA para viales pediátricos de cultivo de sangre",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T13:21:14Z",
+      "link": "https://es.investing.com/news/company-news/waters-recibe-autorizacion-de-la-fda-para-viales-pediatricos-de-cultivo-de-sangre-93CH-3957279",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Aeries Technology se asocia con ACU-Serve para centro de operaciones en Hyderabad",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T13:21:14Z",
+      "link": "https://es.investing.com/news/company-news/aeries-technology-se-asocia-con-acuserve-para-centro-de-operaciones-en-hyderabad-93CH-3957278",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Celsius Holdings nombra a Tanya Berman presidenta de Alani Nu",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T13:21:14Z",
+      "link": "https://es.investing.com/news/company-news/celsius-holdings-nombra-a-tanya-berman-presidenta-de-alani-nu-93CH-3957277",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "MDA Space redirige el contrato de Canadarm3 hacia la robótica lunar",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T13:21:14Z",
+      "link": "https://es.investing.com/news/company-news/mda-space-redirige-el-contrato-de-canadarm3-hacia-la-robotica-lunar-93CH-3957276",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La FDA avanza la revisión del dispositivo Quell CIPN de electroCore",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T13:21:14Z",
+      "link": "https://es.investing.com/news/company-news/la-fda-avanza-la-revision-del-dispositivo-quell-cipn-de-electrocore-93CH-3957274",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Nvidia’s stock is ‘a political target,’ claims analyst — and it’s given back nearly all the gains since Huang’s return",
+      "source": "MarketWatch",
+      "published": "2026-12-08T13:19:00Z",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-is-a-political-target-claims-analyst-and-its-given-back-nearly-all-the-gains-since-huangs-return-bf5dd41f?mod=mw_rss_topstories",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de AT&T?",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T13:11:14Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-att-93CH-3957242",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Ollie’s Bargain Outlet?",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T13:11:14Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-ollies-bargain-outlet-93CH-3957239",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
       "matched_tickers": [
         "XLK",
-        "PLTR"
+        "NVDA",
+        "PLTR",
+        "BAC"
       ],
-      "summary": ""
+      "summary": "Analysts say Nvidia’s business fundamentals look sound. But regulatory and accounting matters are weighing heavily on the shares."
     },
     {
-      "title": "Mayo Lake Minerals cierra segundo tramo y amplía plazo de colocación",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T13:11:14Z",
-      "link": "https://es.investing.com/news/company-news/mayo-lake-minerals-cierra-segundo-tramo-y-amplia-plazo-de-colocacion-93CH-3957237",
+      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+      "source": "MarketWatch",
+      "published": "2026-12-08T13:15:00Z",
+      "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "LLY"
+      ],
+      "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”"
     },
     {
-      "title": "¿Por qué se desploma hoy la acción de Cogent Biosciences?",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T13:11:14Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-cogent-biosciences-93CH-3957236",
+      "title": "Tesla China Retail Sales Rebound 519% In November; Shares Continue To Tumble",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T13:12:07Z",
+      "link": "https://finance.yahoo.com/m/d975364f-d71b-377d-8ffa-f29a4fa27ef4/tesla-china-retail-sales.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "XLK",
+        "TSLA",
+        "PLTR",
+        "WMT",
+        "COST",
+        "HD"
+      ],
+      "summary": "Tesla stock kept falling on Tuesday after news the company was no longer pursuing its blockbuster merger with SpaceX."
     },
     {
-      "title": "El valor razonable de InvestingPro anticipó la caída del 37% de Banco Macro",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T13:11:14Z",
-      "link": "https://es.investing.com/news/investment-ideas/el-valor-razonable-de-investingpro-anticipo-la-caida-del-37-de-banco-macro-93CH-3957235",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Johnson & Johnson?",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T13:11:14Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-johnson--johnson-93CH-3957234",
+      "title": "Jensen Huang's Return to Nvidia Sparked the Crypto Market. Here's Why Bitcoin Is Crashing.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T13:10:01Z",
+      "link": "https://www.fool.com/investing/2026/12/08/jensen-huang-s-return-to-nvidia-sparked-the-crypto-market-here-s-why-bitcoin-is-crashing/?.tsrc=rss",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [
-        "JNJ"
+        "NVDA",
+        "BTC-EUR",
+        "ETH-EUR",
+        "SOL-EUR",
+        "XRP-EUR",
+        "ADA-EUR",
+        "LINK-EUR"
       ],
-      "summary": ""
+      "summary": "Bitcoin's bounce on Huang's reinstatement lasted only hours. A government warning about encryption is now doing far more damage."
+    },
+    {
+      "title": "Stock Market Today: Tech Futures Rebound Ahead Of Fed Meet; Tesla Extends Losses (Live Coverage)",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T13:08:04Z",
+      "link": "https://finance.yahoo.com/m/4a1379b3-e7f8-35d3-adc5-36b9612f58da/stock-market-today%3A-tech.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "TSLA"
+      ],
+      "summary": "Tech futures rebound Tuesday ahead of the start of the Fed meeting. Tesla stock continue to fall in premarketing trading."
     },
     {
       "title": "‘McMansion’ maker’s surprise earnings miss signals even million-dollar home buyers are pulling back",
@@ -141,6 +221,43 @@
         "TSLA"
       ],
       "summary": "The Nasdaq nearly triggered a highly bearish market signal Monday as Tesla, Nvidia, Anthropic and CrowdStrike led big losers."
+    },
+    {
+      "title": "Semiconductor Stocks Have Bottomed Out, and This Is the 1 to Buy Heading Into 2027, According to Select Wall Street Analysts (Hint: Not Nvidia)",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T13:05:01Z",
+      "link": "https://www.fool.com/investing/2026/12/08/semiconductor-stocks-have-bottomed-and-this-is-the-1-to-buy-according-to-wall-street-analysts/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLK",
+        "SMH",
+        "NVDA",
+        "AVGO",
+        "TXN",
+        "PLTR"
+      ],
+      "summary": "Nvidia faces a lot of uncertainty; this AI chip giant is less risky."
+    },
+    {
+      "title": "Qualcomm Stock Could Gain 25% as AI Demand Expands",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T13:03:42Z",
+      "link": "https://247wallst.com/investing/2026/12/08/qualcomm-stock-could-gain-25-as-ai-demand-expands/?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLK",
+        "AMZN",
+        "QCOM",
+        "PLTR",
+        "LLY"
+      ],
+      "summary": "Qualcomm is landing Amazon as a data center customer and posting record automotive sales, yet its shares keep sliding. What would it take for Wall Street to finally notice, and how fast could the stock move once it does?"
     },
     {
       "title": "The Next-Gen Answer: Containerized AI Data Center, a New Option for AI Infrastructure",
@@ -246,6 +363,19 @@
       "summary": "Andrew Slimmon, the head of the Applied Equity Advisors team at Morgan Stanley, expects 2027 to be “an easy year to make money on stocks.”"
     },
     {
+      "title": "Shots Fired: Jim Cramer Says Sell Nvidia, Calls AMD “Such a Buy Here.” Their Multiples Say Otherwise",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T12:50:25Z",
+      "link": "https://www.tikr.com/blog/shots-fired-jim-cramer-says-sell-nvidia-calls-amd-such-a-buy-here-their-multiples-say-otherwise?ref=yahoofinance&tlnk=yf-261208-jr724g7q&.tsrc=rss",
+      "sentiment_score": 0.333,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "NVDA",
+        "AMD"
+      ],
+      "summary": "Key TakeawaysJim Cramer told investors to sell NVIDIA and called AMD “such a buy here,” days after NVIDIA delayed its quarterly filing, citing weak internal controls and an export-control review. Switching from NVIDIA..."
+    },
+    {
       "title": "Premarket movers: Nvidia rebounds, Cogent plunges on FDA safety requirements",
       "source": "Yahoo Finance",
       "published": "2026-12-08T12:44:04Z",
@@ -301,121 +431,6 @@
         "PLTR"
       ],
       "summary": "Jane Street is sitting on a deep paper loss from its April CoreWeave purchase, yet it just agreed to pay far above market for a much bigger stake. The real prize may have little to do with the share price."
-    },
-    {
-      "title": "Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T12:36:00Z",
-      "link": "https://finance.yahoo.com/m/4019a448-3752-308e-b976-c98802e94664/why-tesla-stock-could-drop-to.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "TSLA"
-      ],
-      "summary": "Tesla shares face a difficult couple of weeks now that a potential merger with SpaceX won’t happen anytime soon."
-    },
-    {
-      "title": "Tesla-SpaceX Merger: Dan Ives Says $430 To $450 Per Share Offer Could Bring Both Sides Back To The Table",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T12:33:30Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/tesla-spacex-merger-dan-ives-says-430-to-450-per-share-offer-could-bring-both-sides-back-to-the-table/cN5089BR9HJ?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TSLA",
-        "BAC"
-      ],
-      "summary": "Speaking to CNBC on Tuesday, Ives likened the termination of merger talks to a game of ‘high-stakes poker.’"
-    },
-    {
-      "title": "Ferrari CEO Admits Wrong Color but Luce Sold Out for 2027",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T12:30:16Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/ferrari-ceo-admits-wrong-color-123016206.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "RACE.MI",
-        "SOL-EUR"
-      ],
-      "summary": "Benedetto Vigna said the first electric Ferrari launched in the wrong shade"
-    },
-    {
-      "title": "Micron Looks ‘Eerily’ Like Apple Before Its Stock Buybacks",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T12:29:00Z",
-      "link": "https://finance.yahoo.com/m/afd0e929-624e-30fe-a6cd-e918a48ca706/micron-looks-%E2%80%98eerily%E2%80%99-like.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "AAPL",
-        "BAC",
-        "LLY"
-      ],
-      "summary": "The memory chip maker can finally restart stock buybacks Wednesday."
-    },
-    {
-      "title": "Why Meta stock is beating Apple, Amazon, and Google as investors rethink the AI trade",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T12:26:08Z",
-      "link": "https://finance.yahoo.com/markets/article/why-meta-stock-is-beating-apple-amazon-and-google-as-investors-rethink-the-ai-trade-122608322.html?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "AAPL",
-        "GOOGL",
-        "AMZN",
-        "META",
-        "PLTR",
-        "ETH-EUR"
-      ],
-      "summary": "Meta shares continue to outperform."
-    },
-    {
-      "title": "Will Nvidia Stock Plunge Below $100 in 2027? History Says There's a Clear Answer.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T12:26:02Z",
-      "link": "https://www.fool.com/investing/2026/12/08/will-nvidia-stock-plunge-below-100-in-2027-history-says-theres-a-clear-answer/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Past events have a knack for forecasting the future."
-    },
-    {
-      "title": "Tesla shed $168 billion in market value as SpaceX talks ended. Value stocks are on pace to beat growth by a record margin.",
-      "source": "MarketWatch",
-      "published": "2026-12-08T12:25:00Z",
-      "link": "https://www.marketwatch.com/story/tesla-shed-168-billion-in-market-value-as-spacex-talks-ended-value-stocks-are-on-pace-to-beat-growth-by-a-record-margin-a7848f69?mod=mw_rss_topstories",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "DIA",
-        "AAPL",
-        "TSLA",
-        "WMT",
-        "AMS.MC"
-      ],
-      "summary": "Plus, why one analyst compares Apple’s stock to Walmart’s, and what a government shutdown could mean for your travel plans if Congress misses Friday’s deadline."
-    },
-    {
-      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-      "source": "MarketWatch",
-      "published": "2026-12-08T12:15:00Z",
-      "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "EEM",
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled."
     },
     {
       "title": "La española Abenójar Tungsten, en racha en Bolsa y con los analistas",
