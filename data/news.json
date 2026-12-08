@@ -1,13 +1,79 @@
 {
-  "last_updated": "2026-12-08T17:51:18Z",
-  "overall_sentiment": 0.1,
+  "last_updated": "2026-12-08T18:01:14Z",
+  "overall_sentiment": -0.014,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "H.C. Wainwright rebaja Immunic tras el fracaso de su ensayo en fase 3",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T18:01:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/hc-wainwright-rebaja-immunic-tras-el-fracaso-de-su-ensayo-en-fase-3-93CH-3957857",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Director de Aura Minerals reporta venta de acciones por 4,9 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T18:01:14Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-aura-minerals-reporta-venta-de-acciones-por-49-millones-de-dolares-93CH-3957855",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Elutia en conferencia de inversión: lucha contra infecciones quirúrgicas",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T18:01:14Z",
+      "link": "https://es.investing.com/news/transcripts/elutia-en-conferencia-de-inversion-lucha-contra-infecciones-quirurgicas-93CH-3957854",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Applied Materials en el Wells Fargo TMT Summit: la demanda de servicios sigue siendo sólida",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T18:01:14Z",
+      "link": "https://es.investing.com/news/transcripts/applied-materials-en-el-wells-fargo-tmt-summit-la-demanda-de-servicios-sigue-siendo-solida-93CH-3957853",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "FBN Securities eleva el precio objetivo de SailPoint a 30 dólares por sólidos resultados de ARR",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T18:01:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/fbn-securities-eleva-el-precio-objetivo-de-sailpoint-a-30-dolares-por-solidos-resultados-de-arr-93CH-3957852",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "PayPal en el Wells Fargo TMT Summit: giro hacia los servicios financieros",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T18:01:14Z",
+      "link": "https://es.investing.com/news/transcripts/paypal-en-el-wells-fargo-tmt-summit-giro-hacia-los-servicios-financieros-93CH-3957851",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Pinnacle Financial Group en conferencia de Goldman Sachs: la fusión avanza",
       "source": "Investing.com ES",
-      "published": "2026-12-08T17:51:18Z",
+      "published": "2026-12-08T18:01:14Z",
       "link": "https://es.investing.com/news/transcripts/pinnacle-financial-group-en-conferencia-de-goldman-sachs-la-fusion-avanza-93CH-3957848",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -20,7 +86,7 @@
     {
       "title": "¿Por qué las acciones de Weatherford International se disparan hoy?",
       "source": "Investing.com ES",
-      "published": "2026-12-08T17:51:18Z",
+      "published": "2026-12-08T18:01:14Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-weatherford-international-se-disparan-hoy-93CH-3957847",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -30,7 +96,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Aevex?",
       "source": "Investing.com ES",
-      "published": "2026-12-08T17:51:18Z",
+      "published": "2026-12-08T18:01:14Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-aevex-93CH-3957846",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -40,7 +106,7 @@
     {
       "title": "¿Por qué se dispara hoy la acción de SentinelOne?",
       "source": "Investing.com ES",
-      "published": "2026-12-08T17:51:18Z",
+      "published": "2026-12-08T18:01:14Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-sentinelone-93CH-3957845",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -48,68 +114,42 @@
       "summary": ""
     },
     {
-      "title": "¿Por qué sube hoy la acción de Intuit?",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T17:51:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-intuit-93CH-3957844",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Celsius Holdings?",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T17:51:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-celsius-holdings-93CH-3957843",
+      "title": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.",
+      "source": "MarketWatch",
+      "published": "2026-12-08T17:56:00Z",
+      "link": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
-      "summary": ""
+      "summary": "Hundreds of millions of SpaceX shares are set to be unlocked for trading on Tuesday, but the stock’s decline may limit any selling, according to one analyst."
     },
     {
-      "title": "CTW en conferencia de inversión virtual: reinicio del crecimiento",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T17:51:18Z",
-      "link": "https://es.investing.com/news/transcripts/ctw-en-conferencia-de-inversion-virtual-reinicio-del-crecimiento-93CH-3957842",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "JPMorgan niega filtración de datos en la dark web tras caída bursátil",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T17:51:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/jpmorgan-niega-filtracion-de-datos-en-la-dark-web-tras-caida-bursatil-3957840",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "JPM"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de AEVEX suben tras ganar contrato de 24,7 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T17:51:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-aevex-suben-tras-ganar-contrato-de-247-millones-de-dolares-3957838",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Acciones de Deckers Outdoor rebajadas por Williams Trading por perspectivas débiles de UGG",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T17:51:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/acciones-de-deckers-outdoor-rebajadas-por-williams-trading-por-perspectivas-debiles-de-ugg-93CH-3957836",
+      "title": "Tesla Stocks Tumble 10.36% as SpaceX Merger Talks Collapse Over Valuation",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T17:55:15Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-tumble-10-36-175515785.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "ADA-EUR"
+        "TSLA",
+        "LLY",
+        "SOL-EUR"
       ],
-      "summary": ""
+      "summary": "Both special committees were dissolved after the boards could not agree terms, unwinding most of a two-week merger rally."
+    },
+    {
+      "title": "Stocks Edge Higher as Tesla Continues Slide",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T17:54:00Z",
+      "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-rise-as-ai-trade-steadies-9c00a546?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "TSLA"
+      ],
+      "summary": "U.S. markets ticked higher as tech stocks staged a tentative recovery after a two-day selloff, with Nvidia in focus ahead of a deadline to file its delayed quarterly report."
     },
     {
       "title": "DOJ charges Chinese executive working on Megaspeed’s behalf of diverting Nvidia chips, with two others also accused",
@@ -130,6 +170,20 @@
       "summary": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips."
     },
     {
+      "title": "Nvidia Stocks Fall 5.72% as Delayed 10-Q Flags Material Weaknesses in Controls",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T17:47:38Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stocks-fall-5-72-174738617.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "A fourth straight losing session leaves Nvidia fourth by market value, with an extended filing deadline landing Wednesday."
+    },
+    {
       "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
       "source": "MarketWatch",
       "published": "2026-12-08T17:46:00Z",
@@ -144,18 +198,119 @@
       "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”"
     },
     {
-      "title": "Blue Origin raises over $10B in first external funding round",
+      "title": "Justice Department indicts Chinese executive in Nvidia chip smuggling case",
       "source": "Yahoo Finance",
-      "published": "2026-12-08T17:34:22Z",
-      "link": "https://www.manufacturingdive.com/news/blue-origin-10b-funding-jeff-bezos-manufacturing-terawave-project-sunrise/876626/?.tsrc=rss",
+      "published": "2026-12-08T17:45:33Z",
+      "link": "https://finance.yahoo.com/technology/article/justice-department-indicts-chinese-executive-in-nvidia-chip-smuggling-case-174533464.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "CAT"
+        "NVDA"
       ],
-      "summary": "The money will help the Jeff Bezos-founded space company ramp up manufacturing and mobilize its satellite communications network TeraWave and Project Sunrise satellite constellations."
+      "summary": "The DOJ has unsealed an indictment charging a Chinese executive with facilitating Nvidia chip smuggling to China."
+    },
+    {
+      "title": "Update: US Equity Indexes March Higher as Fed Kicks Off Policy Meeting, Rumors Swirl Nvidia Could Delay Filing Second Time",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T17:43:45Z",
+      "link": "https://finance.yahoo.com/economy/policy/articles/us-equity-indexes-march-higher-174345509.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "NVDA"
+      ],
+      "summary": "(Updates with index/price moves and company news from the first paragraph.) US equity indexes ros"
+    },
+    {
+      "title": "Megaspeed Ally Worked to Divert Chips to China, DOJ Alleges. Nvidia Stock Falls.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T17:42:00Z",
+      "link": "https://finance.yahoo.com/m/f652d8d6-5db5-3b84-9035-11760f20f29d/megaspeed-ally-worked-to.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "LLY",
+        "TSM"
+      ],
+      "summary": "The indictment is another blow for Nvidia, after CEO Jensen Huang admitted to having an affair with a former Megaspeed executive."
+    },
+    {
+      "title": "Nvidia Is Supposed to Submit Its 10-Q Filing by Dec. 9. Here’s What Would Happen If It Misses the Deadline.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T17:41:54Z",
+      "link": "https://www.fool.com/investing/2026/12/08/nvidia-is-supposed-to-submit-its-10-q-filing-by-dec-9-here-s-what-would-happen-if-it-misses-the-deadline/?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "Nvidia already delayed its 10-Q filing on Dec. 4, giving it a five-day grace period."
+    },
+    {
+      "title": "US Department Of Justice Reportedly Alleges Megaspeed Did Smuggle Nvidia Chips To China",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T17:38:49Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/us-department-of-justice-reportedly-alleges-megaspeed-did-smuggle-nvidia-chips-to-china/cN50wL2R9Hr?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "XLK",
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
+      ],
+      "summary": "Federal prosecutors unsealed an indictment in Federal court on Tuesday alleging a Chinese executive conspired to smuggle Nvidia AI chips to China through Megaspeed, the Associated Press reported."
+    },
+    {
+      "title": "Three Defendants Charged by DOJ With Conspiring to Divert Nvidia Technology to China in Superseding Indictment",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T17:37:19Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/three-defendants-charged-doj-conspiring-173719097.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA",
+        "LLY"
+      ],
+      "summary": "Nvidia (NVDA) technology was illegally diverted to China by three individuals, who were charged with"
+    },
+    {
+      "title": "TSLA Stock Loses $168B After SpaceX Merger Talks Collapse, But Fund Manager Still Won’t Buy: ‘I Can’t Make the Math Work’",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T17:35:04Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/tsla-stock-loses-168-b-after-space-x-merger-talks-collapse-but-fund-manager-still-won-t-buy-i-can-t-make-the-math-work/cN50wfjR9HA?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "TSLA",
+        "PLTR"
+      ],
+      "summary": "The Future Fund managing partner Gary Black said that TSLA stock “remains overpriced relative to intrinsic value.”"
+    },
+    {
+      "title": "Space Stocks Are on Sale: 2 Beaten-Down Names I'd Buy Before the Sector Recovers",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T17:35:02Z",
+      "link": "https://www.fool.com/investing/2026/12/08/space-stocks-are-on-sale-2-beaten-down-names-i-d-buy-before-the-sector-recovers/?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "DIA",
+        "SOL-EUR"
+      ],
+      "summary": "SpaceX and Rocket Lab have sold off sharply, but both are still growing fast. Here's how their growth, valuations, and risks stack up for investors."
     },
     {
       "title": "Stock Market Midday, Dec. 8: Tesla Extends 10% Rout as Nasdaq Struggles Ahead of Fed Decision",
@@ -202,47 +357,6 @@
       "summary": "AT&T’s broadband stumble has sent shares of Charter and Comcast surging."
     },
     {
-      "title": "Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T17:18:47Z",
-      "link": "https://finance.yahoo.com/m/484f3a21-4631-32a3-9a8b-23dcd9df5df3/musk-makes-merger-jokes-as.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TSLA",
-        "CAT"
-      ],
-      "summary": "Elon Musk makes light of canceled merger. Space Force taps SpaceX, Rocket Lab for mission. Cathie Wood's ARK buys SPCX stock."
-    },
-    {
-      "title": "Apple Stock Holds Tight In Buy Zone During Holiday Shopping Season",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T17:15:50Z",
-      "link": "https://finance.yahoo.com/m/462f26e5-0e9c-335c-88a9-d8b26895ca8b/apple-stock-holds-tight-in.html?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "AAPL"
-      ],
-      "summary": "Apple stock is trading just below its all-time high as analysts expect the consumer electronics giant to deliver robust holiday sales."
-    },
-    {
-      "title": "Nvidia (NVDA) CEO Testimony And Delayed SEC Filings Put Governance In Focus",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T17:12:59Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-ceo-testimony-delayed-171259728.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "NVDA",
-        "INTC",
-        "PLTR"
-      ],
-      "summary": "Nvidia (NasdaqGS:NVDA) CEO Jensen Huang testified before the House Intelligence Committee on alleged undisclosed relationships and compliance failures. The board has launched an internal investigation into governance..."
-    },
-    {
       "title": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
       "source": "MarketWatch",
       "published": "2026-12-08T17:11:00Z",
@@ -269,114 +383,6 @@
         "FER.MC"
       ],
       "summary": "El Ibex-35 cerró este martes en los 19.399,8 puntos, con lo que experimentó una caída diaria del 0,51% que le deja por debajo de los 19.400 puntos. Leer"
-    },
-    {
-      "title": "Two AI Semiconductor Giants, One Explosive Growth Story: Is SK Hynix or TSMC the Smarter Buy for 2027?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T17:10:01Z",
-      "link": "https://www.fool.com/coverage/better-buy/2026/12/08/two-ai-semiconductor-giants-one-explosive-growth-story-is-sk-hynix-or-tsmc-the-smarter-buy-for-2027/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "AVGO",
-        "TXN",
-        "PLTR",
-        "CAT",
-        "TSM"
-      ],
-      "summary": "Both companies are positioned to benefit from the AI infrastructure boom, but their contrasting business models, growth trajectories, and risk profiles present investors with a difficult choice."
-    },
-    {
-      "title": "Musk Says Starlink Will Give Cybercab Riders “Super High Bandwidth WiFi.” The Merger Is Dead, but the Tie-Up Isn’t",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T17:09:49Z",
-      "link": "https://www.tikr.com/blog/musk-says-starlink-will-give-cybercab-riders-super-high-bandwidth-wifi-the-merger-is-dead-but-the-tie-up-isnt?ref=yahoofinance&tlnk=yf-261208-76gxprfv&.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "PLTR",
-        "LINK-EUR"
-      ],
-      "summary": "Key TakeawaysTesla and SpaceX ended their merger talks on Monday after failing to agree on terms, including valuation. Elon Musk said Starlink will give Cybercab riders high-bandwidth Wi-Fi, a perk for the Austin ride..."
-    },
-    {
-      "title": "The $7,000 Investment Plan: 3 Stocks With Potential to Double by 2030",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T17:03:38Z",
-      "link": "https://247wallst.com/investing/2026/12/08/the-7000-investment-plan-3-stocks-with-potential-to-double-by-2030/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Three AI giants, one $7,000 stake in each, and a model that says only some of them clear the double-your-money bar. Which stock falls just short, and what could drag every position toward the bear case?"
-    },
-    {
-      "title": "Top Midday Stories: DOJ Says Megaspeed Facilitated Nvidia Chip Diversions to China; Microsoft Calls for AI Safety Legislation in US",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T17:02:56Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-doj-says-170256632.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "XLK",
-        "MSFT",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "All three major US stock indexes were up in late-morning trading Tuesday, as the Federal Reserve's r"
-    },
-    {
-      "title": "What's Going On With Nvidia Stock Tuesday",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T17:02:33Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/whats-going-nvidia-stock-tuesday-170233780.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Nvidia Shares Rebound After a Sharp Slide but Two Big Tests Await This Week"
-    },
-    {
-      "title": "LiteLLM Raises $24.7M Led by Kleiner Perkins to Become the Control Layer for Enterprise AI",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T17:00:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/litellm-raises-24-7m-led-170000844.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "CAT"
-      ],
-      "summary": "LiteLLM, the world's most popular open-source AI gateway that sits between an organization's applications and every AI model, today announced $24.7M in funding led by Kleiner Perkins. Other participating investors inc..."
-    },
-    {
-      "title": "Musk: Tesla’s “Demand Exceeds Production.” Its China Retail Sales Rebounded 519% in November",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T16:59:06Z",
-      "link": "https://www.tikr.com/blog/musk-teslas-demand-exceeds-production-its-china-retail-sales-rebounded-519-in-november?ref=yahoofinance&tlnk=yf-261208-h7mwhhqp&.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "DIA",
-        "XLK",
-        "TSLA",
-        "PLTR",
-        "WMT",
-        "COST",
-        "HD"
-      ],
-      "summary": "Key TakeawaysTesla’s China retail sales jumped 519% in November from October, to 54,591 cars, but were still down 25% from a year earlier. Most of the jump came from where Tesla’s Shanghai plant sent its cars: exports..."
     },
     {
       "title": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
@@ -429,21 +435,6 @@
         "PLTR"
       ],
       "summary": "Microsoft president Brad Smith is calling on Washington to act decisively on AI regulation and not to leave decisions in the hands of top AI model developers."
-    },
-    {
-      "title": "It feels like December 2018 in the stock market ahead of the Fed decision — and investors should be worried",
-      "source": "MarketWatch",
-      "published": "2026-12-08T15:18:00Z",
-      "link": "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682?mod=mw_rss_topstories",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "XLK",
-        "PLTR",
-        "SAP.DE"
-      ],
-      "summary": "Should the S&P 500 only manage to hold its roughly 5% yearly gain, it would be a disappointment, one strategist said."
     },
     {
       "title": "La española Abenójar Tungsten, en racha en Bolsa y con los analistas",
