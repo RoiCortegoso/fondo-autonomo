@@ -1,120 +1,155 @@
 {
-  "last_updated": "2026-12-08T14:51:19Z",
-  "overall_sentiment": 0.014,
+  "last_updated": "2026-12-08T15:01:19Z",
+  "overall_sentiment": -0.057,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "La SEC acusa a 26 personas y 8 entidades en caso de fraude transfronterizo",
+      "title": "La acción de A10 Networks alcanza máximos históricos en 38,52 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-08T14:51:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/la-sec-acusa-a-26-personas-y-8-entidades-en-caso-de-fraude-transfronterizo-93CH-3957497",
+      "published": "2026-12-08T15:01:19Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-a10-networks-alcanza-maximos-historicos-en-3852-dolares-93CH-3957638",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de Meta Platforms?",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T15:01:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-meta-platforms-93CH-3957636",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "META"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Booz Allen Hamilton alcanza un máximo de 52 semanas en 109,44 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T15:01:19Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-booz-allen-hamilton-alcanza-un-maximo-de-52-semanas-en-10944-dolares-93CH-3957634",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Rubico fija precio de oferta de 3 millones de dólares a 0,402 dólares por unidad",
+      "title": "La acción de SentinelOne alcanza un máximo de 52 semanas a 33,60 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-08T14:51:19Z",
-      "link": "https://es.investing.com/news/company-news/rubico-fija-precio-de-oferta-de-3-millones-de-dolares-a-0402-dolares-por-unidad-93CH-3957493",
+      "published": "2026-12-08T15:01:19Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-sentinelone-alcanza-un-maximo-de-52-semanas-a-3360-dolares-93CH-3957633",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "AI OKTO registra caída de ingresos en el tercer trimestre tras la escisión de Toro",
+      "title": "La acción de Stifel Financial toca mínimos de 52 semanas en 65,17 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-08T14:51:19Z",
-      "link": "https://es.investing.com/news/company-news/ai-okto-registra-caida-de-ingresos-en-el-tercer-trimestre-tras-la-escision-de-toro-93CH-3957492",
+      "published": "2026-12-08T15:01:19Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-stifel-financial-toca-minimos-de-52-semanas-en-6517-dolares-93CH-3957632",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de AGNC toca mínimos de 52 semanas en 7,65 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T15:01:19Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-agnc-toca-minimos-de-52-semanas-en-765-dolares-93CH-3957631",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué las acciones de CrowdStrike se disparan hoy?",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T15:01:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-crowdstrike-se-disparan-hoy-93CH-3957629",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué caen hoy las acciones de IonQ?",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T15:01:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-ionq-93CH-3957625",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Stifel rebaja su valoración de Immunic tras el fracaso de vidofludimus en fase 3",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T15:01:19Z",
+      "link": "https://es.investing.com/news/analyst-ratings/stifel-rebaja-su-valoracion-de-immunic-tras-el-fracaso-de-vidofludimus-en-fase-3-93CH-3957624",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El director de Gaia, Paul Sutherland, compra 2.135 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T15:01:19Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-gaia-paul-sutherland-compra-2135-dolares-en-acciones-93CH-3957623",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [
         "XLK",
-        "GLD",
         "PLTR"
       ],
       "summary": ""
     },
     {
-      "title": "AEVEX gana un contrato de 24,7 millones de dólares del DHS para drones marítimos de la Guardia Costera",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T14:51:19Z",
-      "link": "https://es.investing.com/news/company-news/aevex-gana-un-contrato-de-247-millones-de-dolares-del-dhs-para-drones-maritimos-de-la-guardia-costera-93CH-3957490",
+      "title": "A growing share of retirees say they saved far too little — and rising costs are hitting hard",
+      "source": "MarketWatch",
+      "published": "2026-12-08T15:00:00Z",
+      "link": "https://www.marketwatch.com/story/standard-of-living-drops-in-retirement-as-emergency-savings-lag-and-costs-climb-a45e37da?mod=mw_rss_topstories",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": "35% of retirees reported saving much less than was needed for retirement, new research shows"
+    },
+    {
+      "title": "I’m 70, on Social Security and working some, but it isn’t enough. What now?",
+      "source": "MarketWatch",
+      "published": "2026-12-08T15:00:00Z",
+      "link": "https://www.marketwatch.com/story/im-70-on-social-security-and-working-some-but-it-isnt-enough-what-now-e49c2074?mod=mw_rss_topstories",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": "Here are your options when you’re already in retirement and money is tight"
+    },
+    {
+      "title": "Why AT&T’s stock is falling in the wake of new financial projections",
+      "source": "MarketWatch",
+      "published": "2026-12-08T14:59:00Z",
+      "link": "https://www.marketwatch.com/story/why-at-ts-stock-is-falling-in-the-wake-of-new-financial-projections-ab156f39?mod=mw_rss_topstories",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
-      "summary": ""
+      "summary": "While AT&T boosted its profit forecast for the full year, investors are processing the potential for far weaker-than-expected fiber performance."
     },
     {
-      "title": "Lucid presenta plataforma eléctrica de tamaño medio por menos de 50.000 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T14:51:19Z",
-      "link": "https://es.investing.com/news/company-news/lucid-presenta-plataforma-electrica-de-tamano-medio-por-menos-de-50000-dolares-93CH-3957489",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "I used to avoid returning things. These 3 tips helped me get $135 back this fall.",
+      "source": "MarketWatch",
+      "published": "2026-12-08T14:53:00Z",
+      "link": "https://www.marketwatch.com/story/i-used-to-avoid-returning-things-these-3-tips-helped-me-get-135-back-this-fall-3593c578?mod=mw_rss_topstories",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
-        "SLV"
+        "BAC"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Trex invierte 25 millones de dólares en Modern Mill con opción de compra",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T14:51:19Z",
-      "link": "https://es.investing.com/news/company-news/trex-invierte-25-millones-de-dolares-en-modern-mill-con-opcion-de-compra-93CH-3957488",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Vivakor planea una planta de residuos alimentarios para GNR e hidrógeno en un aeropuerto de Texas",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T14:51:19Z",
-      "link": "https://es.investing.com/news/company-news/vivakor-planea-una-planta-de-residuos-alimentarios-para-gnr-e-hidrogeno-en-un-aeropuerto-de-texas-93CH-3957487",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La IA Ledjr de SPYR gana contrato de finanzas hoteleras en Crowne Plaza Toronto",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T14:51:19Z",
-      "link": "https://es.investing.com/news/company-news/la-ia-ledjr-de-spyr-gana-contrato-de-finanzas-hoteleras-en-crowne-plaza-toronto-93CH-3957486",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "GLD"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "AT&T en la Conferencia Global de Medios y Comunicaciones de UBS: fibra y espectro",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T14:51:19Z",
-      "link": "https://es.investing.com/news/transcripts/att-en-la-conferencia-global-de-medios-y-comunicaciones-de-ubs-fibra-y-espectro-93CH-3957485",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Applied Aerospace nombra a Larry Barisciano nuevo director de operaciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T14:51:19Z",
-      "link": "https://es.investing.com/news/company-news/applied-aerospace-nombra-a-larry-barisciano-nuevo-director-de-operaciones-93CH-3957484",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "BA",
-        "AIR.PA"
-      ],
-      "summary": ""
+      "summary": "It might be easier than you think to get your money back on impulse buys."
     },
     {
       "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
@@ -125,6 +160,89 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "“He was with a man in a black suit, asking her to sign a document.”"
+    },
+    {
+      "title": "Stock Market Today: Dow Rises As Fed Meeting Starts; Tesla Continues To Sell Off (Live Coverage)",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T14:43:37Z",
+      "link": "https://finance.yahoo.com/m/4a1379b3-e7f8-35d3-adc5-36b9612f58da/stock-market-today%3A-dow-rises.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "TSLA"
+      ],
+      "summary": "The stock market rises Tuesday as the Fed's two-day policy meeting kicks off. Tesla stock continues to fall in morning trading."
+    },
+    {
+      "title": "Ulta Beauty upgraded, Tesla downgraded: Wall Street's top analyst calls",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T14:42:29Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/qorvo-downgraded-ulta-beauty-upgraded-133354484.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "TSLA"
+      ],
+      "summary": "Ulta Beauty upgraded, Tesla downgraded: Wall Street's top analyst calls"
+    },
+    {
+      "title": "Reputation and Trust Analytics study: Decathlon has France's best reputation - Tesla's reputation on the rise across Western Europe",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T14:42:00Z",
+      "link": "https://finance.yahoo.com/media-advertising/articles/reputation-trust-analytics-study-decathlon-144200746.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "TSLA",
+        "CAT"
+      ],
+      "summary": "The annual Reputation&Trust study by Nordic research company Reputation and Trust Analytics shows that, after a steep decline, Tesla's reputation has begun to rise across Western Europe. In France, Tesla's reputation..."
+    },
+    {
+      "title": "Citizen Services AI Market Forecast to Grow from $13.3 Billion (2024) to $102.3 Billion by 2030, Profiling Accenture, IBM, Microsoft, Nvidia, ServiceNow & 70 Other Key Players",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T14:40:00Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/citizen-services-ai-market-forecast-144000500.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "NVDA",
+        "PLTR",
+        "NOW",
+        "SOL-EUR"
+      ],
+      "summary": "Smart city and digital government programs drive public-sector AI adoption, with solutions forecast to reach $69.9 billion by 2030 and China set to grow at a 46.8% CAGR to $12.3 billion.Dublin, Dec. 08, 2026 (GLOBE NE..."
+    },
+    {
+      "title": "Could the Nasdaq Enter a Bear Market Before the End of 2026?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T14:38:01Z",
+      "link": "https://www.fool.com/investing/2026/12/08/could-the-nasdaq-enter-a-bear-market-before-the-end-of-2026/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ"
+      ],
+      "summary": "The Nasdaq has been falling in recent months, and things may not get better anytime soon."
+    },
+    {
+      "title": "Reputation and Trust Analytics study: Exceptionally strong reputation for Nationwide - Tesla's reputation on the rise across Western Europe",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T14:38:00Z",
+      "link": "https://finance.yahoo.com/media-advertising/articles/reputation-trust-analytics-study-exceptionally-143800003.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "TSLA",
+        "LLY"
+      ],
+      "summary": "The annual Reputation&Trust study by Nordic research company Reputation and Trust Analytics shows that Tesla's reputation has begun to recover across Western Europe after a steep decline. Of the countries surveyed, Te..."
     },
     {
       "title": "Tesla China Retail Sales Rebound 519% In November; Shares Continue To Tumble",
@@ -224,110 +342,6 @@
       "summary": "CNBC estimated that Nvidia's Nov. 23 rally lifted the value of Trump's related holdings by as much as $38.5 million in a single day."
     },
     {
-      "title": "AI Voice Interaction Service Market Forecast to Grow from $9.77 Billion (2026) to $13.47 Billion by 2030, Profiling Amazon, Apple, Google, Microsoft & 19 Other Key Players",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T14:24:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/ai-voice-interaction-market-forecast-142400241.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "AAPL",
-        "MSFT",
-        "GOOGL",
-        "AMZN",
-        "PLTR"
-      ],
-      "summary": "Voice-enabled smart devices, generative AI assistants and voice biometrics drive adoption, with North America the largest region in 2025 and Asia-Pacific set to grow fastest.Dublin, Dec. 08, 2026 (GLOBE NEWSWIRE) -- \"..."
-    },
-    {
-      "title": "Visual Merchandising AI Market Forecast to Grow from $2.1 Billion (2026) to $4.77 Billion by 2030, Profiling Google, Microsoft, Amazon Web Services, IBM, Oracle & 15 Other Key Players",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T14:23:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/visual-merchandising-ai-market-forecast-142300229.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "GOOGL",
-        "AMZN",
-        "ORCL",
-        "PLTR",
-        "COST",
-        "HD"
-      ],
-      "summary": "Omnichannel retail, automated planograms and real-time shelf monitoring drive adoption, with North America the largest region in 2025.Dublin, Dec. 08, 2026 (GLOBE NEWSWIRE) -- \"Visual Merchandising AI Global Market Re..."
-    },
-    {
-      "title": "Visual-Inertial Odometry AI Market Forecast to Grow from $1.93 Billion (2026) to $4.12 Billion by 2030, Profiling Apple, Google, Microsoft, NVIDIA, Qualcomm & 19 Other Key Players",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T14:22:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/visual-inertial-odometry-ai-market-142200925.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "AAPL",
-        "MSFT",
-        "NVDA",
-        "GOOGL",
-        "QCOM",
-        "PLTR"
-      ],
-      "summary": "Autonomous vehicles, drones and robotics drive demand for camera-and-inertial-sensor fusion that enables precise navigation in GPS-limited environments.Dublin, Dec. 08, 2026 (GLOBE NEWSWIRE) -- \"Visual-Inertial Odomet..."
-    },
-    {
-      "title": "AI Infrastructure Market Forecast to Grow from $72.33 Billion (2025) to $691.07 Billion by 2035, Profiling NVIDIA, Amazon, Microsoft, Google, Oracle & Other Key Players",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T14:18:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/ai-infrastructure-market-forecast-grow-141800642.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "NVDA",
-        "GOOGL",
-        "AMZN",
-        "ORCL",
-        "PLTR",
-        "CAT",
-        "TM"
-      ],
-      "summary": "Hardware held 54.6% and training 70.5% of the market in 2025, while server software, inference and hybrid deployment are set to grow fastest through 2030.Dublin, Dec. 08, 2026 (GLOBE NEWSWIRE) -- \"AI Infrastructure Gl..."
-    },
-    {
-      "title": "Own Nvidia Stock? Watch How Fast Customers Pay",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T14:17:01Z",
-      "link": "https://www.trefis.com/stock/nvda/articles/632098/own-nvidia-stock-watch-how-fast-customers-pay/2026-12-08?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA",
-        "BAC",
-        "LLY",
-        "ETH-EUR"
-      ],
-      "summary": "If you own Nvidia and are wondering whether the stock can come back, watch one thing when its late quarterly report is finally filed. Are its customers paying their bills as fast as they used to? The stock closed Mond..."
-    },
-    {
-      "title": "Nvidia, SpaceX, Tesla, AT&T, Toll Brothers, and More Stocks That Explain Today’s Market",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T14:17:00Z",
-      "link": "https://finance.yahoo.com/m/2b9f979b-2bbc-3ec9-944e-cd154def57f5/nvidia%2C-spacex%2C-tesla%2C-at%26t%2C.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "TSLA",
-        "PLTR"
-      ],
-      "summary": "SpaceX rises as relief from the shelved Tesla merger spreads."
-    },
-    {
       "title": "IBM’s stock is sitting in the sweet spot of Washington’s cybersecurity overhaul, analysts say",
       "source": "MarketWatch",
       "published": "2026-12-08T13:55:00Z",
@@ -398,57 +412,6 @@
         "RMS.PA"
       ],
       "summary": "Toll Brothers’ stock declined on Tuesday after the luxury homebuilder’s fourth-quarter financial results came in shy of Wall Street consensus, signalling that the U.S. housing market is even weighing on affluent buyers."
-    },
-    {
-      "title": "My adviser wants me to sell my mutual funds before year-end and start tax-loss harvesting. Is that wise?",
-      "source": "MarketWatch",
-      "published": "2026-12-08T13:00:00Z",
-      "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "“I have a $700,000 investment account.”"
-    },
-    {
-      "title": "Nvidia’s Jensen Huang will be back in the hot seat on Thursday — this time, in a classified setting",
-      "source": "MarketWatch",
-      "published": "2026-12-08T13:00:00Z",
-      "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-will-be-back-in-the-hot-seat-on-thursday-this-time-in-a-classified-setting-edc853bd?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA",
-        "INTC",
-        "BAC"
-      ],
-      "summary": "The chip company’s CEO is slated for a round of questioning on Thursday from the House Intelligence Committee."
-    },
-    {
-      "title": "The U.S. just took a historic step toward greater energy security — but it’s not enough to beat Russia and China",
-      "source": "MarketWatch",
-      "published": "2026-12-08T13:00:00Z",
-      "link": "https://www.marketwatch.com/story/the-u-s-just-took-a-historic-step-toward-greater-energy-security-but-its-not-enough-to-beat-russia-and-china-84b99673?mod=mw_rss_topstories",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": "America’s energy and manufacturing strength depends on producing more at home."
-    },
-    {
-      "title": "Elon Musk’s Tesla-SpaceX merger is dead. A resurrection isn’t off the table.",
-      "source": "MarketWatch",
-      "published": "2026-12-08T13:00:00Z",
-      "link": "https://www.marketwatch.com/story/elon-musks-tesla-spacex-merger-is-dead-a-resurrection-isnt-off-the-table-2a4a6726?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLK",
-        "TSLA",
-        "PLTR",
-        "LLY"
-      ],
-      "summary": "‘The door remains open, especially if market conditions shift:’ Musk’s thesis is alive even if the latest deal negotiation is not, Wall Street analysts say."
     },
     {
       "title": "La española Abenójar Tungsten, en racha en Bolsa y con los analistas",
