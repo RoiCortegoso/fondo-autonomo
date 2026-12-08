@@ -1,126 +1,135 @@
 {
-  "last_updated": "2026-12-08T20:51:16Z",
-  "overall_sentiment": 0.071,
+  "last_updated": "2026-12-08T21:01:15Z",
+  "overall_sentiment": 0.043,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Apple apunta a lanzar su dispositivo robótico HomeView en 2027",
+      "title": "La acción de Diamondrock Hospitality alcanza un máximo de 52 semanas en 15,16 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-08T20:51:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/apple-apunta-a-lanzar-su-dispositivo-robotico-homeview-en-2027-3957968",
+      "published": "2026-12-08T21:01:15Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-diamondrock-hospitality-alcanza-un-maximo-de-52-semanas-en-1516-dolares-93CH-3957983",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "CrowdStrike en el Wells Fargo TMT Summit: la apuesta por la seguridad con IA se intensifica",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T21:01:15Z",
+      "link": "https://es.investing.com/news/transcripts/crowdstrike-en-el-wells-fargo-tmt-summit-la-apuesta-por-la-seguridad-con-ia-se-intensifica-93CH-3957982",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "First Watch en la conferencia TMT y de consumo de Raymond James: cambio en la estrategia de crecimiento",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T21:01:15Z",
+      "link": "https://es.investing.com/news/transcripts/first-watch-en-la-conferencia-tmt-y-de-consumo-de-raymond-james-cambio-en-la-estrategia-de-crecimiento-93CH-3957981",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Vicepresidente de Williams Companies vende acciones por 290.240 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T21:01:15Z",
+      "link": "https://es.investing.com/news/insider-trading-news/vicepresidente-de-williams-companies-vende-acciones-por-290240-dolares-93CH-3957980",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El COO de Williams, Larry Larsen, vende acciones por 948.220 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T21:01:15Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-coo-de-williams-larry-larsen-vende-acciones-por-948220-dolares-93CH-3957979",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Directiva de Williams Companies vende acciones por 2,15 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T21:01:15Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directiva-de-williams-companies-vende-acciones-por-215-millones-de-dolares-93CH-3957978",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El director ejecutivo de CF Bankshares vende 483.607 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T21:01:15Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-cf-bankshares-vende-483607-dolares-en-acciones-93CH-3957977",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "York Space Systems: escala, cadena de suministro y defensa",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T21:01:15Z",
+      "link": "https://es.investing.com/news/transcripts/york-space-systems-escala-cadena-de-suministro-y-defensa-93CH-3957976",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Rapid7 en la conferencia TMT de Raymond James: la atención se centra en el crecimiento",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T21:01:15Z",
+      "link": "https://es.investing.com/news/transcripts/rapid7-en-la-conferencia-tmt-de-raymond-james-la-atencion-se-centra-en-el-crecimiento-93CH-3957975",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "LiqTech en conferencia virtual de inversión: impulso hacia la escala comercial",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T21:01:15Z",
+      "link": "https://es.investing.com/news/transcripts/liqtech-en-conferencia-virtual-de-inversion-impulso-hacia-la-escala-comercial-93CH-3957974",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Market Chatter: Apple Pushing to Introduce Robotic HomeView Next Year",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T20:51:43Z",
+      "link": "https://finance.yahoo.com/technology/articles/market-chatter-apple-pushing-introduce-205143637.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "AAPL"
       ],
-      "summary": ""
+      "summary": "Apple (AAPL) is pushing to introduce a robotic version of its new HomeView smart display next year a"
     },
     {
-      "title": "Chemed en conferencia de BofA: crecimiento equilibrado con cautela",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T20:51:16Z",
-      "link": "https://es.investing.com/news/transcripts/chemed-en-conferencia-de-bofa-crecimiento-equilibrado-con-cautela-93CH-3957966",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "BAC"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "BlackRock en conferencia de Goldman Sachs: el crecimiento se amplía más allá de los mercados",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T20:51:16Z",
-      "link": "https://es.investing.com/news/transcripts/blackrock-en-conferencia-de-goldman-sachs-el-crecimiento-se-amplia-mas-alla-de-los-mercados-93CH-3957963",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "GLD",
-        "GS"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Cantor Fitzgerald sube el precio objetivo de SailPoint a 32 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T20:51:16Z",
-      "link": "https://es.investing.com/news/analyst-ratings/cantor-fitzgerald-sube-el-precio-objetivo-de-sailpoint-a-32-dolares-93CH-3957962",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Exyn Technologies en la conferencia de inversión: impulso al crecimiento",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T20:51:16Z",
-      "link": "https://es.investing.com/news/transcripts/exyn-technologies-en-la-conferencia-de-inversion-impulso-al-crecimiento-93CH-3957961",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Capital One en la conferencia de Goldman Sachs: el acuerdo con Discover gana ritmo",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T20:51:16Z",
-      "link": "https://es.investing.com/news/transcripts/capital-one-en-la-conferencia-de-goldman-sachs-el-acuerdo-con-discover-gana-ritmo-93CH-3957959",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "GLD",
-        "GS"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Ocular Therapeutix toca mínimos de 52 semanas en 5,53 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T20:51:16Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-ocular-therapeutix-toca-minimos-de-52-semanas-en-553-dolares-93CH-3957960",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "TJX declara un dividendo trimestral de 0,48 dólares por acción pagadero en marzo de 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T20:51:16Z",
-      "link": "https://es.investing.com/news/company-news/tjx-declara-un-dividendo-trimestral-de-048-dolares-por-accion-pagadero-en-marzo-de-2027-93CH-3957957",
+      "title": "3 Non-AI Stocks That Look Like Good Buys Heading Into 2027",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T20:46:01Z",
+      "link": "https://www.fool.com/investing/2026/12/08/3-non-ai-stocks-that-look-like-good-buys-heading-into-2027/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El cobre sube sobre los 12.000 dólares antes de la decisión de la Fed",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T20:51:16Z",
-      "link": "https://es.investing.com/news/commodities-news/el-cobre-sube-sobre-los-12000-dolares-antes-de-la-decision-de-la-fed-93CH-3957956",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "SPY"
+        "QQQ",
+        "XLK",
+        "INTC",
+        "PLTR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "GATX en el foro de industriales de Bernstein: crecimiento disciplinado",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T20:51:16Z",
-      "link": "https://es.investing.com/news/transcripts/gatx-en-el-foro-de-industriales-de-bernstein-crecimiento-disciplinado-93CH-3957954",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "GLD",
-        "SIE.DE"
-      ],
-      "summary": ""
+      "summary": "These stocks have a lot of upside, and their success doesn't depend on artificial intelligence."
     },
     {
       "title": "How to stop money anxiety from ruining your holidays — without ignoring your finances",
@@ -249,41 +258,19 @@
       "summary": "LOS ANGELES, December 08, 2026--Manhattan West, an independent investment management firm, today announced its participation in Blue Origin’s inaugural Series A, joining Fidelity Management & Research Company, Frankli..."
     },
     {
-      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "title": "PayPal Sees Q4 Growth Near Low End as CEO Outlines Multiyear Turnaround",
       "source": "Yahoo Finance",
-      "published": "2026-12-08T20:08:46Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/interesting-fact-nvidia-took-enron-200846660.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-08T20:12:30Z",
+      "link": "https://www.marketbeat.com/instant-alerts/event-paypal-sees-q4-growth-near-low-end-as-ceo-outlines-multiyear-turnaround-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "SPY",
-        "NVDA"
+        "QQQ",
+        "XLK",
+        "PLTR",
+        "CAT"
       ],
-      "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies."
-    },
-    {
-      "title": "The Stock Market Now Trades Almost Around the Clock. 3 Ways to Prepare Your Portfolio.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T20:05:01Z",
-      "link": "https://www.fool.com/investing/2026/12/08/the-stock-market-now-trades-almost-around-the-clock-3-ways-to-prepare-your-portfolio/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ"
-      ],
-      "summary": "It's here: 23-hour trading, five days per week, has arrived for Nasdaq and NYSE Arca."
-    },
-    {
-      "title": "Tesla Merger Talks With SpaceX Ending May Shift Investor Focus to Automaking, UBS Says",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T20:04:41Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-merger-talks-spacex-ending-200441160.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TSLA"
-      ],
-      "summary": "Tesla (TSLA) ending business combination discussions with SpaceX (SPCX) may prompt investors to reas"
+      "summary": "PayPal (NASDAQ:PYPL) expects fourth-quarter branded growth to remain within its previously communicated range of 1% to 2%, though likely closer to the low end, CEO and President Enrique Lores said at the Wells Fargo 1..."
     },
     {
       "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
