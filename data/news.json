@@ -1,13 +1,87 @@
 {
-  "last_updated": "2026-12-08T19:51:28Z",
-  "overall_sentiment": 0.114,
+  "last_updated": "2026-12-08T20:01:10Z",
+  "overall_sentiment": 0.043,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "HeartBeam en la conferencia de inversión de invierno: la atención se centra en la FDA",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T20:01:10Z",
+      "link": "https://es.investing.com/news/transcripts/heartbeam-en-la-conferencia-de-inversion-de-invierno-la-atencion-se-centra-en-la-fda-93CH-3957944",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "TPG en la conferencia de Goldman Sachs: crédito y seguros impulsan el crecimiento",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T20:01:10Z",
+      "link": "https://es.investing.com/news/transcripts/tpg-en-la-conferencia-de-goldman-sachs-credito-y-seguros-impulsan-el-crecimiento-93CH-3957943",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "GLD",
+        "GS",
+        "ALV.DE"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Citigroup?",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T20:01:10Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-citigroup-93CH-3957941",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué se dispara hoy la acción de Yext?",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T20:01:10Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-yext-93CH-3957940",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué las acciones de Build-A-Bear Workshop se disparan hoy?",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T20:01:10Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-buildabear-workshop-se-disparan-hoy-93CH-3957939",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de Aura Minerals reporta venta de acciones por 4,28 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T20:01:10Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-aura-minerals-reporta-venta-de-acciones-por-428-millones-de-dolares-93CH-3957938",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué caen hoy las acciones de International Paper?",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T20:01:10Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-international-paper-93CH-3957937",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Yesway en la conferencia de Raymond James: plan de crecimiento más allá de nuevas tiendas",
       "source": "Investing.com ES",
-      "published": "2026-12-08T19:51:28Z",
+      "published": "2026-12-08T20:01:10Z",
       "link": "https://es.investing.com/news/transcripts/yesway-en-la-conferencia-de-raymond-james-plan-de-crecimiento-mas-alla-de-nuevas-tiendas-93CH-3957935",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -17,7 +91,7 @@
     {
       "title": "Versant Media en la conferencia TMT y de consumo de Raymond James: liquidez y contenidos",
       "source": "Investing.com ES",
-      "published": "2026-12-08T19:51:28Z",
+      "published": "2026-12-08T20:01:10Z",
       "link": "https://es.investing.com/news/transcripts/versant-media-en-la-conferencia-tmt-y-de-consumo-de-raymond-james-liquidez-y-contenidos-93CH-3957934",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +101,7 @@
     {
       "title": "ScanSource en la conferencia TMT y de consumo de Raymond James: impulso hacia los servicios",
       "source": "Investing.com ES",
-      "published": "2026-12-08T19:51:28Z",
+      "published": "2026-12-08T20:01:10Z",
       "link": "https://es.investing.com/news/transcripts/scansource-en-la-conferencia-tmt-y-de-consumo-de-raymond-james-impulso-hacia-los-servicios-93CH-3957931",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -35,82 +109,72 @@
       "summary": ""
     },
     {
-      "title": "Zions Bancorporation en Goldman Sachs: crecimiento con cautela",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T19:51:28Z",
-      "link": "https://es.investing.com/news/transcripts/zions-bancorporation-en-goldman-sachs-crecimiento-con-cautela-93CH-3957930",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "GLD",
-        "GS"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "HUB Cyber Security actualiza su reestructuración y revisión estratégica",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T19:51:28Z",
-      "link": "https://es.investing.com/news/company-news/hub-cyber-security-actualiza-su-reestructuracion-y-revision-estrategica-93CH-3957929",
+      "title": "The next big trade may have nothing to do with AI",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T20:00:00Z",
+      "link": "https://finance.yahoo.com/markets/article/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Moelis en Goldman Sachs: crecimiento, cautela y demanda de operaciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T19:51:28Z",
-      "link": "https://es.investing.com/news/transcripts/moelis-en-goldman-sachs-crecimiento-cautela-y-demanda-de-operaciones-93CH-3957928",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "GLD",
-        "GS"
+        "XLK",
+        "PLTR"
       ],
-      "summary": ""
+      "summary": "Investors are on the hunt for non-tech plays into year-end."
     },
     {
-      "title": "Jack Henry en el Summit TMT de Wells Fargo: el plan de crecimiento sigue en pie",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T19:51:28Z",
-      "link": "https://es.investing.com/news/transcripts/jack-henry-en-el-summit-tmt-de-wells-fargo-el-plan-de-crecimiento-sigue-en-pie-93CH-3957925",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Minerals Technologies en el foro Bernstein: plan de crecimiento y gran adquisición",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T19:51:28Z",
-      "link": "https://es.investing.com/news/transcripts/minerals-technologies-en-el-foro-bernstein-plan-de-crecimiento-y-gran-adquisicion-93CH-3957924",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "GLD"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Ananym presiona a Sotera Health para aumentar la recompra de acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T19:51:28Z",
-      "link": "https://es.investing.com/news/stock-market-news/ananym-presiona-a-sotera-health-para-aumentar-la-recompra-de-acciones-93CH-3957923",
+      "title": "Why Tesla was so hard to value in the SpaceX merger talks",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T19:58:19Z",
+      "link": "https://finance.yahoo.com/technology/article/why-tesla-was-so-hard-to-value-in-the-spacex-merger-talks-195819140.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "TSLA"
+      ],
+      "summary": "\"Tesla's valuation is based on a belief that they will create entirely new trillion dollar markets in robotics and self-driving cars — places where they're not necessarily the market leader,\" Gautam Mukunda, an execut..."
     },
     {
-      "title": "Clarion Partners adquiere dos centros comerciales en CA y SC",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T19:51:28Z",
-      "link": "https://es.investing.com/news/company-news/clarion-partners-adquiere-dos-centros-comerciales-en-ca-y-sc-93CH-3957922",
+      "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+      "source": "MarketWatch",
+      "published": "2026-12-08T19:56:00Z",
+      "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "TSM"
+      ],
+      "summary": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips."
+    },
+    {
+      "title": "A Historically Bad Month For Nvidia. It Was The Most Bought Stock.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T19:53:17Z",
+      "link": "https://finance.yahoo.com/m/2e0bb157-3334-3194-9163-8a306820527a/a-historically-bad-month-for.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA",
+        "LLY"
+      ],
+      "summary": "Investors dumped the largest technology stocks in November, Schwab data showed. But they \"bought the dip\" in one big loser."
+    },
+    {
+      "title": "The New York Times Wants to Own Your Entire Personality.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T19:47:43Z",
+      "link": "https://app.moby.co/home/news/news-the-new-york-times-wants-to-own-your-entire-personality?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "LLY"
+      ],
+      "summary": "The New York Times is paying about $330 million, or 22x EBITDA for the privilege of bringing Letterboxd into its coastal elitist lifestyle bundle. But the deal’s not really about the immediate business case."
     },
     {
       "title": "Huang's Return to Nvidia Keeps Sparking Controversy. A Shareholder Sued the Board Over Breached Fiduciary Duty.",
@@ -135,6 +199,20 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "The tech sector is filled with opportunities, and these tech ETFs ensure that you don't have to guess the next winner."
+    },
+    {
+      "title": "Stocks Gain as Tesla Continues Slide",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T19:43:00Z",
+      "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-rise-as-ai-trade-steadies-9c00a546?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "TSLA",
+        "PLTR"
+      ],
+      "summary": "U.S. markets climbed as tech stocks staged a tentative recovery after a two-day selloff, but Tesla shares resumed yesterday’s losses."
     },
     {
       "title": "Trump failed to stop rising trade deficits — but there’s a big silver lining for the U.S. economy",
@@ -227,38 +305,6 @@
       "summary": "(Updates with index/price moves, macroeconomic data, and company news from the first paragraph.)"
     },
     {
-      "title": "Mark Cuban has a reality check for investors betting on Elon Musk",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T19:17:00Z",
-      "link": "https://www.thestreet.com/investing/mark-cuban-elon-musk-tesla-investors?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "AMZN",
-        "TSLA",
-        "PLTR"
-      ],
-      "summary": "The billionaire draws a sharp line between a builder and a seller."
-    },
-    {
-      "title": "Microsoft Defends AI Spending as Revenue Climbs 18% and Shareholders Reject Proposals",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T19:12:41Z",
-      "link": "https://www.marketbeat.com/instant-alerts/event-microsoft-defends-ai-spending-as-revenue-climbs-18-and-shareholders-reject-proposals-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "MSFT",
-        "INTC",
-        "PLTR",
-        "CAT"
-      ],
-      "summary": "Microsoft (NASDAQ:MSFT) reported fiscal 2026 revenue growth of 18% at its annual shareholder meeting, while executives defended the company’s expanding investment in artificial intelligence infrastructure and sharehol..."
-    },
-    {
       "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
       "source": "MarketWatch",
       "published": "2026-12-08T19:12:00Z",
@@ -277,46 +323,6 @@
       "summary": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout."
     },
     {
-      "title": "Worried About the \"Magnificent Seven\" Heading Into 2027? These 3 ETFs Track the Market Without the Heavy Tech Exposure",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T19:11:01Z",
-      "link": "https://www.fool.com/investing/2026/12/08/worried-about-the-magnificent-seven-heading-into-2027-these-3-etfs-track-the-market-without-the-heavy-tech-exposure/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "QQQ",
-        "XLK"
-      ],
-      "summary": "Big tech stocks have been under pressure of late, and minimizing exposure to them next year could help reduce an investor's overall risk."
-    },
-    {
-      "title": "Update: Three Defendants Charged by DOJ With Conspiring to Divert Nvidia Technology to China in Superseding Indictment",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T19:09:02Z",
-      "link": "https://finance.yahoo.com/technology/articles/three-defendants-charged-doj-conspiring-190902330.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "(Updates with statement from Nvidia in the fifth paragraph.) Nvidia (NVDA) technology was illegal"
-    },
-    {
-      "title": "The Chances Of Jensen Huang Being Fired From Nvidia Just Jumped",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T19:06:16Z",
-      "link": "https://247wallst.com/videos/the-chances-of-jensen-huang-being-fired-from-nvidia-just-jumped/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "DIA",
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "The likelihood of Jensen Huang being fired from NVIDIA just jumped significantly following his testimony to Congress. A pair of our 24/7 Wall St. Analysts, Lee Jackson and Doug McIntyre, break down why things could be..."
-    },
-    {
       "title": "4 reasons inflation may have peaked",
       "source": "MarketWatch",
       "published": "2026-12-08T19:05:00Z",
@@ -325,24 +331,6 @@
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": "Bond giant Pimco has made a bold contrarian call. Here’s what investors need to consider."
-    },
-    {
-      "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
-      "source": "MarketWatch",
-      "published": "2026-12-08T18:58:00Z",
-      "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "SMH",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "TSM"
-      ],
-      "summary": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips."
     },
     {
       "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
