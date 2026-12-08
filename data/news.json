@@ -1,13 +1,103 @@
 {
-  "last_updated": "2026-12-08T09:51:16Z",
-  "overall_sentiment": -0.0,
+  "last_updated": "2026-12-08T10:01:15Z",
+  "overall_sentiment": 0.071,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "ADP en la 55ª Conferencia Anual de Inversores Nasdaq en Londres",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T10:01:15Z",
+      "link": "https://es.investing.com/news/transcripts/adp-en-la-55a-conferencia-anual-de-inversores-nasdaq-en-londres-93CH-3956863",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Intuit en la Conferencia de Inversores Nasdaq de Londres: cambio de estrategia de crecimiento",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T10:01:15Z",
+      "link": "https://es.investing.com/news/transcripts/intuit-en-la-conferencia-de-inversores-nasdaq-de-londres-cambio-de-estrategia-de-crecimiento-93CH-3956862",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "QQQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Dassault sube a máximos desde abril por optimismo de J.P. Morgan sobre India",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T10:01:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/dassault-sube-a-maximos-desde-abril-por-optimismo-de-jp-morgan-sobre-india-3956855",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Piper Sandler inicia cobertura de Dick’s Sporting Goods con precio objetivo de 150 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T10:01:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/piper-sandler-inicia-cobertura-de-dicks-sporting-goods-con-precio-objetivo-de-150-dolares-93CH-3956852",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de NVIDIA?",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T10:01:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-nvidia-93CH-3956851",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Piper Sandler inicia cobertura de Windward Bio con calificación Sobreponderada y objetivo de 48 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T10:01:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/piper-sandler-inicia-cobertura-de-windward-bio-con-calificacion-sobreponderada-y-objetivo-de-48-dolares-93CH-3956831",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La IATA prevé que los beneficios de las aerolíneas se reduzcan a la mitad en 2026 y sigan cayendo en 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T10:01:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/la-iata-preve-que-los-beneficios-de-las-aerolineas-se-reduzcan-a-la-mitad-en-2026-y-sigan-cayendo-en-2027-3956832",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "EWJ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Jefferies inicia cobertura de Windward Bio con recomendación de compra",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T10:01:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/jefferies-inicia-cobertura-de-windward-bio-con-recomendacion-de-compra-93CH-3956826",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "CoreWeave en la 55ª Conferencia Anual de Inversores Nasdaq en Londres",
       "source": "Investing.com ES",
-      "published": "2026-12-08T09:51:16Z",
+      "published": "2026-12-08T10:01:15Z",
       "link": "https://es.investing.com/news/transcripts/coreweave-en-la-55a-conferencia-anual-de-inversores-nasdaq-en-londres-93CH-3956819",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -19,93 +109,8 @@
     {
       "title": "La inflación en los supermercados del Reino Unido sube al 3,2% antes de Navidad",
       "source": "Investing.com ES",
-      "published": "2026-12-08T09:51:16Z",
+      "published": "2026-12-08T10:01:15Z",
       "link": "https://es.investing.com/news/economic-indicators/la-inflacion-en-los-supermercados-del-reino-unido-sube-al-32-antes-de-navidad-93CH-3956818",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "AppLovin en la conferencia Nasdaq de Londres: crecimiento y nuevo modelo",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T09:51:16Z",
-      "link": "https://es.investing.com/news/transcripts/applovin-en-la-conferencia-nasdaq-de-londres-crecimiento-y-nuevo-modelo-93CH-3956817",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "QQQ"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Toll Brothers?",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T09:51:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-toll-brothers-93CH-3956816",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué se desploman hoy las acciones de Moonpig?",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T09:51:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploman-hoy-las-acciones-de-moonpig-93CH-3956815",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "BOSS Zhipin planea una oferta de notas convertibles por 480 millones de dólares y recompra de acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T09:51:16Z",
-      "link": "https://es.investing.com/news/company-news/boss-zhipin-planea-una-oferta-de-notas-convertibles-por-480-millones-de-dolares-y-recompra-de-acciones-93CH-3956809",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Sopra Steria?",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T09:51:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-sopra-steria-93CH-3956808",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Mourad, de InterDigital, reelegido en la junta de ETSI para 2027-2029",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T09:51:16Z",
-      "link": "https://es.investing.com/news/company-news/mourad-de-interdigital-reelegido-en-la-junta-de-etsi-para-20272029-93CH-3956807",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Krystal Biotech inicia cobertura con Sobreponderar de JPMorgan por crecimiento de Vyjuvek",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T09:51:16Z",
-      "link": "https://es.investing.com/news/analyst-ratings/krystal-biotech-inicia-cobertura-con-sobreponderar-de-jpmorgan-por-crecimiento-de-vyjuvek-93CH-3956806",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLV",
-        "JPM"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "UBS inicia cobertura de Windward Bio con recomendación de compra",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T09:51:16Z",
-      "link": "https://es.investing.com/news/analyst-ratings/ubs-inicia-cobertura-de-windward-bio-con-recomendacion-de-compra-93CH-3956805",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
