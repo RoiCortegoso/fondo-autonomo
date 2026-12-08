@@ -1,13 +1,38 @@
 {
-  "last_updated": "2026-12-08T10:11:14Z",
+  "last_updated": "2026-12-08T10:21:11Z",
   "overall_sentiment": 0.086,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Mizuho reitera su calificación de Mejor Rendimiento para Strategy con objetivo de 165 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T10:21:11Z",
+      "link": "https://es.investing.com/news/analyst-ratings/mizuho-reitera-su-calificacion-de-mejor-rendimiento-para-strategy-con-objetivo-de-165-dolares-93CH-3956869",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Los bonos globales repuntan ante la pausa del RBA y la Fed",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T10:21:11Z",
+      "link": "https://es.investing.com/news/forex-news/los-bonos-globales-repuntan-ante-la-pausa-del-rba-y-la-fed-3956867",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "TLT"
+      ],
+      "summary": ""
+    },
+    {
       "title": "ADP en la 55ª Conferencia Anual de Inversores Nasdaq en Londres",
       "source": "Investing.com ES",
-      "published": "2026-12-08T10:11:14Z",
+      "published": "2026-12-08T10:21:11Z",
       "link": "https://es.investing.com/news/transcripts/adp-en-la-55a-conferencia-anual-de-inversores-nasdaq-en-londres-93CH-3956863",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -19,7 +44,7 @@
     {
       "title": "Intuit en la Conferencia de Inversores Nasdaq de Londres: cambio de estrategia de crecimiento",
       "source": "Investing.com ES",
-      "published": "2026-12-08T10:11:14Z",
+      "published": "2026-12-08T10:21:11Z",
       "link": "https://es.investing.com/news/transcripts/intuit-en-la-conferencia-de-inversores-nasdaq-de-londres-cambio-de-estrategia-de-crecimiento-93CH-3956862",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -31,7 +56,7 @@
     {
       "title": "Dassault sube a máximos desde abril por optimismo de J.P. Morgan sobre India",
       "source": "Investing.com ES",
-      "published": "2026-12-08T10:11:14Z",
+      "published": "2026-12-08T10:21:11Z",
       "link": "https://es.investing.com/news/stock-market-news/dassault-sube-a-maximos-desde-abril-por-optimismo-de-jp-morgan-sobre-india-3956855",
       "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
@@ -41,7 +66,7 @@
     {
       "title": "Piper Sandler inicia cobertura de Dick’s Sporting Goods con precio objetivo de 150 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-08T10:11:14Z",
+      "published": "2026-12-08T10:21:11Z",
       "link": "https://es.investing.com/news/analyst-ratings/piper-sandler-inicia-cobertura-de-dicks-sporting-goods-con-precio-objetivo-de-150-dolares-93CH-3956852",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -51,7 +76,7 @@
     {
       "title": "¿Por qué sube hoy la acción de NVIDIA?",
       "source": "Investing.com ES",
-      "published": "2026-12-08T10:11:14Z",
+      "published": "2026-12-08T10:21:11Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-nvidia-93CH-3956851",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -63,7 +88,7 @@
     {
       "title": "Piper Sandler inicia cobertura de Windward Bio con calificación Sobreponderada y objetivo de 48 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-08T10:11:14Z",
+      "published": "2026-12-08T10:21:11Z",
       "link": "https://es.investing.com/news/analyst-ratings/piper-sandler-inicia-cobertura-de-windward-bio-con-calificacion-sobreponderada-y-objetivo-de-48-dolares-93CH-3956831",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -75,7 +100,7 @@
     {
       "title": "La IATA prevé que los beneficios de las aerolíneas se reduzcan a la mitad en 2026 y sigan cayendo en 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-08T10:11:14Z",
+      "published": "2026-12-08T10:21:11Z",
       "link": "https://es.investing.com/news/stock-market-news/la-iata-preve-que-los-beneficios-de-las-aerolineas-se-reduzcan-a-la-mitad-en-2026-y-sigan-cayendo-en-2027-3956832",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -87,7 +112,7 @@
     {
       "title": "Jefferies inicia cobertura de Windward Bio con recomendación de compra",
       "source": "Investing.com ES",
-      "published": "2026-12-08T10:11:14Z",
+      "published": "2026-12-08T10:21:11Z",
       "link": "https://es.investing.com/news/analyst-ratings/jefferies-inicia-cobertura-de-windward-bio-con-recomendacion-de-compra-93CH-3956826",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -95,26 +120,20 @@
       "summary": ""
     },
     {
-      "title": "CoreWeave en la 55ª Conferencia Anual de Inversores Nasdaq en Londres",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T10:11:14Z",
-      "link": "https://es.investing.com/news/transcripts/coreweave-en-la-55a-conferencia-anual-de-inversores-nasdaq-en-londres-93CH-3956819",
+      "title": "The world’s hottest stock market has lost nearly half its value. Now JPMorgan is finally cutting its target",
+      "source": "MarketWatch",
+      "published": "2026-12-08T10:18:00Z",
+      "link": "https://www.marketwatch.com/story/the-worlds-hottest-stock-market-has-lost-nearly-half-its-value-now-jpmorgan-is-finally-cutting-its-target-9550d209?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "QQQ"
+        "DIA",
+        "XLK",
+        "PLTR",
+        "JPM",
+        "LLY"
       ],
-      "summary": ""
-    },
-    {
-      "title": "La inflación en los supermercados del Reino Unido sube al 3,2% antes de Navidad",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T10:11:14Z",
-      "link": "https://es.investing.com/news/economic-indicators/la-inflacion-en-los-supermercados-del-reino-unido-sube-al-32-antes-de-navidad-93CH-3956818",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "While JPMorgan remains ‘constructive’ on the global AI cycle, it acknowledges that risks are present, and the persistent threat of an AI capex slowdown is affecting how investors value markets"
     },
     {
       "title": "Tesla stock slides again as Elon Musk's SpaceX merger dream falls apart",
@@ -457,19 +476,6 @@
         "LLY"
       ],
       "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”"
-    },
-    {
-      "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
-      "source": "MarketWatch",
-      "published": "2026-12-07T21:30:00Z",
-      "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Micron’s stock is falling Monday as the AI trade comes under pressure and investors assess some cautious analyst commentary."
     }
   ]
 }
