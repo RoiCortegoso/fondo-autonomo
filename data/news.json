@@ -1,112 +1,130 @@
 {
-  "last_updated": "2026-12-08T20:11:13Z",
-  "overall_sentiment": 0.043,
+  "last_updated": "2026-12-08T20:21:15Z",
+  "overall_sentiment": 0.114,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "HeartBeam en la conferencia de inversión de invierno: la atención se centra en la FDA",
+      "title": "Capital One en la conferencia de Goldman Sachs: el acuerdo con Discover gana ritmo",
       "source": "Investing.com ES",
-      "published": "2026-12-08T20:11:13Z",
-      "link": "https://es.investing.com/news/transcripts/heartbeam-en-la-conferencia-de-inversion-de-invierno-la-atencion-se-centra-en-la-fda-93CH-3957944",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "TPG en la conferencia de Goldman Sachs: crédito y seguros impulsan el crecimiento",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T20:11:13Z",
-      "link": "https://es.investing.com/news/transcripts/tpg-en-la-conferencia-de-goldman-sachs-credito-y-seguros-impulsan-el-crecimiento-93CH-3957943",
+      "published": "2026-12-08T20:21:15Z",
+      "link": "https://es.investing.com/news/transcripts/capital-one-en-la-conferencia-de-goldman-sachs-el-acuerdo-con-discover-gana-ritmo-93CH-3957959",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
         "GLD",
-        "GS",
-        "ALV.DE"
+        "GS"
       ],
       "summary": ""
     },
     {
-      "title": "¿Por qué cae hoy la acción de Citigroup?",
+      "title": "TJX declara un dividendo trimestral de 0,48 dólares por acción pagadero en marzo de 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-08T20:11:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-citigroup-93CH-3957941",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué se dispara hoy la acción de Yext?",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T20:11:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-yext-93CH-3957940",
+      "published": "2026-12-08T20:21:15Z",
+      "link": "https://es.investing.com/news/company-news/tjx-declara-un-dividendo-trimestral-de-048-dolares-por-accion-pagadero-en-marzo-de-2027-93CH-3957957",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "¿Por qué las acciones de Build-A-Bear Workshop se disparan hoy?",
+      "title": "El cobre sube sobre los 12.000 dólares antes de la decisión de la Fed",
       "source": "Investing.com ES",
-      "published": "2026-12-08T20:11:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-buildabear-workshop-se-disparan-hoy-93CH-3957939",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
+      "published": "2026-12-08T20:21:15Z",
+      "link": "https://es.investing.com/news/commodities-news/el-cobre-sube-sobre-los-12000-dolares-antes-de-la-decision-de-la-fed-93CH-3957956",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY"
+      ],
       "summary": ""
     },
     {
-      "title": "Director de Aura Minerals reporta venta de acciones por 4,28 millones de dólares",
+      "title": "GATX en el foro de industriales de Bernstein: crecimiento disciplinado",
       "source": "Investing.com ES",
-      "published": "2026-12-08T20:11:13Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-aura-minerals-reporta-venta-de-acciones-por-428-millones-de-dolares-93CH-3957938",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
+      "published": "2026-12-08T20:21:15Z",
+      "link": "https://es.investing.com/news/transcripts/gatx-en-el-foro-de-industriales-de-bernstein-crecimiento-disciplinado-93CH-3957954",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "GLD",
+        "SIE.DE"
+      ],
       "summary": ""
     },
     {
-      "title": "¿Por qué caen hoy las acciones de International Paper?",
+      "title": "PagerDuty en la conferencia TMT y Consumer de Raymond James: el crecimiento se estabiliza",
       "source": "Investing.com ES",
-      "published": "2026-12-08T20:11:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-international-paper-93CH-3957937",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Yesway en la conferencia de Raymond James: plan de crecimiento más allá de nuevas tiendas",
-      "source": "Investing.com ES",
-      "published": "2026-12-08T20:11:13Z",
-      "link": "https://es.investing.com/news/transcripts/yesway-en-la-conferencia-de-raymond-james-plan-de-crecimiento-mas-alla-de-nuevas-tiendas-93CH-3957935",
+      "published": "2026-12-08T20:21:15Z",
+      "link": "https://es.investing.com/news/transcripts/pagerduty-en-la-conferencia-tmt-y-consumer-de-raymond-james-el-crecimiento-se-estabiliza-93CH-3957953",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Versant Media en la conferencia TMT y de consumo de Raymond James: liquidez y contenidos",
+      "title": "nCino en la conferencia TMT y de consumo de Raymond James: los motores de crecimiento se amplían",
       "source": "Investing.com ES",
-      "published": "2026-12-08T20:11:13Z",
-      "link": "https://es.investing.com/news/transcripts/versant-media-en-la-conferencia-tmt-y-de-consumo-de-raymond-james-liquidez-y-contenidos-93CH-3957934",
+      "published": "2026-12-08T20:21:15Z",
+      "link": "https://es.investing.com/news/transcripts/ncino-en-la-conferencia-tmt-y-de-consumo-de-raymond-james-los-motores-de-crecimiento-se-amplian-93CH-3957952",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Manhattan Associates alcanza su un máximo de 52 semanas en 263,88 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T20:21:15Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-manhattan-associates-alcanza-su-un-maximo-de-52-semanas-en-26388-dolares-93CH-3957951",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "ScanSource en la conferencia TMT y de consumo de Raymond James: impulso hacia los servicios",
+      "title": "Paymentus en conferencia de Raymond James: crecimiento y planes de BillWallet",
       "source": "Investing.com ES",
-      "published": "2026-12-08T20:11:13Z",
-      "link": "https://es.investing.com/news/transcripts/scansource-en-la-conferencia-tmt-y-de-consumo-de-raymond-james-impulso-hacia-los-servicios-93CH-3957931",
+      "published": "2026-12-08T20:21:15Z",
+      "link": "https://es.investing.com/news/transcripts/paymentus-en-conferencia-de-raymond-james-crecimiento-y-planes-de-billwallet-93CH-3957950",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
+    },
+    {
+      "title": "Intel en la Cumbre TMT de Wells Fargo: la oferta impulsa el crecimiento",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T20:21:15Z",
+      "link": "https://es.investing.com/news/transcripts/intel-en-la-cumbre-tmt-de-wells-fargo-la-oferta-impulsa-el-crecimiento-93CH-3957949",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "INTC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La acción de NAC alcanza un mínimos de 52 semanas en 9,37 USD",
+      "source": "Investing.com ES",
+      "published": "2026-12-08T20:21:15Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-nac-alcanza-un-minimos-de-52-semanas-en-937-usd-93CH-3957948",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Tesla Merger Talks With SpaceX Ending May Shift Investor Focus to Automaking, UBS Says",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T20:04:41Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-merger-talks-spacex-ending-200441160.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "TSLA"
+      ],
+      "summary": "Tesla (TSLA) ending business combination discussions with SpaceX (SPCX) may prompt investors to reas"
     },
     {
       "title": "The next big trade may have nothing to do with AI",
@@ -120,6 +138,25 @@
         "PLTR"
       ],
       "summary": "Investors are on the hunt for non-tech plays into year-end."
+    },
+    {
+      "title": "Smuggling of Nvidia Chips by Megaspeed Puts U.S. Export Controls Under New Pressure, Expert Says",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T19:58:52Z",
+      "link": "https://www.ibtimes.com/us-adds-chinese-executive-nvidia-server-diversion-case-3810651?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "NVDA",
+        "ORCL",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
+      ],
+      "summary": "Prosecutors say Shuwei \"Sam\" Shao helped finance and coordinate shipments tied to Singapore-based cloud company Megaspeed, intensifying scrutiny of AI hardware supply chains."
     },
     {
       "title": "Why Tesla was so hard to value in the SpaceX merger talks",
@@ -165,7 +202,7 @@
       "summary": "Investors dumped the largest technology stocks in November, Schwab data showed. But they \"bought the dip\" in one big loser."
     },
     {
-      "title": "The New York Times Wants to Own Your Entire Personality.",
+      "title": "The New York Times Wants to Own Your Entire Personality",
       "source": "Yahoo Finance",
       "published": "2026-12-08T19:47:43Z",
       "link": "https://app.moby.co/home/news/news-the-new-york-times-wants-to-own-your-entire-personality?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
@@ -174,7 +211,7 @@
       "matched_tickers": [
         "LLY"
       ],
-      "summary": "The New York Times is paying about $330 million, or 22x EBITDA for the privilege of bringing Letterboxd into its coastal elitist lifestyle bundle. But the deal’s not really about the immediate business case."
+      "summary": "The New York Times is paying about $330 million, or 22x EBITDA, for the privilege of bringing Letterboxd into its coastal elitist lifestyle bundle. But the deal’s not really about the immediate business case."
     },
     {
       "title": "Huang's Return to Nvidia Keeps Sparking Controversy. A Shareholder Sued the Board Over Breached Fiduciary Duty.",
@@ -278,31 +315,6 @@
         "SOL-EUR"
       ],
       "summary": "Los directivos de la región empiezan, por fin, a recuperar la confianza. Leer"
-    },
-    {
-      "title": "The SpaceX-Tesla Merger Is Off for Now, but Here's Why I Still Think It'll Happen",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T19:25:02Z",
-      "link": "https://www.fool.com/investing/2026/12/08/the-spacex-tesla-merger-is-off-for-now-but-here-s-why-i-still-think-it-ll-happen/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TSLA"
-      ],
-      "summary": "Just because a deal wasn't reached this month doesn't mean it's dead or can't be revisited later."
-    },
-    {
-      "title": "Update: Technology Helps Lift US Equity Indexes as Fed Kicks Off Policy Meeting, Nvidia's Quarterly Filing Deadline Approaches",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T19:19:01Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/technology-helps-lift-us-equity-191901740.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "NVDA"
-      ],
-      "summary": "(Updates with index/price moves, macroeconomic data, and company news from the first paragraph.)"
     },
     {
       "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
