@@ -1,126 +1,136 @@
 {
-  "last_updated": "2026-12-09T12:51:13Z",
-  "overall_sentiment": 0.014,
+  "last_updated": "2026-12-09T13:01:20Z",
+  "overall_sentiment": 0.049,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "El Valor Justo de InvestingPro anticipó la caída del 44% de BBVA Argentina",
+      "title": "¿Por qué se dispara hoy la acción de Dianthus Therapeutics?",
       "source": "Investing.com ES",
-      "published": "2026-12-09T12:51:13Z",
-      "link": "https://es.investing.com/news/investment-ideas/el-valor-justo-de-investingpro-anticipo-la-caida-del-44-de-bbva-argentina-93CH-3959003",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
+      "published": "2026-12-09T13:01:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-dianthus-therapeutics-93CH-3959073",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Mayo Lake Minerals cierra el segundo tramo y amplía el plazo de colocación",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T13:01:20Z",
+      "link": "https://es.investing.com/news/company-news/mayo-lake-minerals-cierra-el-segundo-tramo-y-amplia-el-plazo-de-colocacion-93CH-3959072",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "CLEAR obtiene la certificación FedRAMP para su plataforma de identidad federal",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T13:01:20Z",
+      "link": "https://es.investing.com/news/company-news/clear-obtiene-la-certificacion-fedramp-para-su-plataforma-de-identidad-federal-93CH-3959071",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [
-        "BBVA.MC"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Analista ve un \"malabarismo\" en semiconductores antes de los resultados de Broadcom",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T12:51:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/analista-ve-un-malabarismo-en-semiconductores-antes-de-los-resultados-de-broadcom-3959002",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SMH",
-        "AVGO",
-        "TXN",
-        "ASML.AS"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué se dispara hoy la acción de Chewy?",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T12:51:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-chewy-93CH-3958999",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "BNP Paribas inicia cobertura de SpaceX con recomendación de venta",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T12:51:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/bnp-paribas-inicia-cobertura-de-spacex-con-recomendacion-de-venta-3958990",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué se desploma hoy la acción de J.Jill?",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T12:51:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-jjill-93CH-3958988",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "NervGen se unirá a los índices Russell 3000, 2000 y Microcap",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T12:51:13Z",
-      "link": "https://es.investing.com/news/company-news/nervgen-se-unira-a-los-indices-russell-3000-2000-y-microcap-93CH-3958982",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Golden Sun Tecnología registra un crecimiento de ingresos del 30% y lanza plataforma de IA",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T12:51:13Z",
-      "link": "https://es.investing.com/news/company-news/golden-sun-tecnologia-registra-un-crecimiento-de-ingresos-del-30-y-lanza-plataforma-de-ia-93CH-3958981",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "GLD",
+        "SPY",
         "SLV"
       ],
       "summary": ""
     },
     {
-      "title": "¿Por qué se dispara hoy la acción de MBX Biosciences?",
+      "title": "Campbell’s actualiza su estructura de segmentos y traslada su negocio de congelados",
       "source": "Investing.com ES",
-      "published": "2026-12-09T12:51:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-mbx-biosciences-93CH-3958980",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Rosenblatt eleva el precio objetivo de SailPoint a 26 dólares por superar el ARR",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T12:51:13Z",
-      "link": "https://es.investing.com/news/analyst-ratings/rosenblatt-eleva-el-precio-objetivo-de-sailpoint-a-26-dolares-por-superar-el-arr-93CH-3958973",
+      "published": "2026-12-09T13:01:20Z",
+      "link": "https://es.investing.com/news/sec-filings/campbells-actualiza-su-estructura-de-segmentos-y-traslada-su-negocio-de-congelados-93CH-3959057",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "XLK",
-        "PLTR"
+        "ADA-EUR"
       ],
       "summary": ""
     },
     {
-      "title": "Needham eleva el precio objetivo de Navan a 45 dólares por aceleración de ingresos",
+      "title": "Directivo de Enanta vende acciones por valor de 21.026 dólares para cubrir impuestos",
       "source": "Investing.com ES",
-      "published": "2026-12-09T12:51:13Z",
-      "link": "https://es.investing.com/news/analyst-ratings/needham-eleva-el-precio-objetivo-de-navan-a-45-dolares-por-aceleracion-de-ingresos-93CH-3958971",
+      "published": "2026-12-09T13:01:20Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-enanta-vende-acciones-por-valor-de-21026-dolares-para-cubrir-impuestos-93CH-3959055",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Microsoft runs 1 million AI agents against 200,000 employees. Its security chief says frontier AI labs won’t win the cybersecurity battle.",
+      "title": "Acciones de Dianthus Therapeutics suben 21% tras datos positivos en ensayo MMN",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T13:01:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/acciones-de-dianthus-therapeutics-suben-21-tras-datos-positivos-en-ensayo-mmn-3959058",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Acciones de Energy Vault reciben calificación de mantener y precio objetivo de 3,33 dólares por parte de Jefferies",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T13:01:20Z",
+      "link": "https://es.investing.com/news/analyst-ratings/acciones-de-energy-vault-reciben-calificacion-de-mantener-y-precio-objetivo-de-333-dolares-por-parte-de-jefferies-93CH-3959047",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Ejecutiva de Clorox Kirsten Marriner se jubilará en mayo de 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T13:01:20Z",
+      "link": "https://es.investing.com/news/sec-filings/ejecutiva-de-clorox-kirsten-marriner-se-jubilara-en-mayo-de-2027-93CH-3959046",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GLD"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Los ingresos de Amesite aumentan un 230% en el año fiscal 2026",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T13:01:20Z",
+      "link": "https://es.investing.com/news/company-news/los-ingresos-de-amesite-aumentan-un-230-en-el-ano-fiscal-2026-93CH-3959034",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Sanofi presenta su estrategia de crecimiento y apunta a la adquisición de Insmed",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T13:01:20Z",
+      "link": "https://es.investing.com/news/company-news/sanofi-presenta-su-estrategia-de-crecimiento-y-apunta-a-la-adquisicion-de-insmed-93CH-3959033",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Nvidia poised to snap 5-day losing streak as investors await financial 10-Q report",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T13:00:48Z",
+      "link": "https://finance.yahoo.com/markets/article/nvidia-poised-to-snap-5-day-losing-streak-as-investors-await-financial-10-q-report-130048527.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Nvidia stock was poised to snap a 5-day losing streak on Wednesday as shares gained modestly."
+    },
+    {
+      "title": "Microsoft security chief says frontier AI labs won’t win the cybersecurity battle.",
       "source": "MarketWatch",
-      "published": "2026-12-09T12:42:00Z",
+      "published": "2026-12-09T12:57:00Z",
       "link": "https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -133,6 +143,103 @@
         "LLY"
       ],
       "summary": "Frontier artificial-intelligence labs aren’t going to win on cybersecurity, according to Microsoft’s top cybersecurity official, because they lack the understanding and ability to fully protect corporate networks."
+    },
+    {
+      "title": "The surprise loser of the Nvidia scandal could be Europe’s most valuable company",
+      "source": "MarketWatch",
+      "published": "2026-12-09T12:56:00Z",
+      "link": "https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "The Dutch government has pushed against Washington for its MATCH Act, which pushes allies to align their export controls with the U.S."
+    },
+    {
+      "title": "AI model picks 1 ETF and 3 stocks to hold for the next five years",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T12:52:11Z",
+      "link": "https://finance.yahoo.com/news/ai-model-picks-1-etf-125211353.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "CAT"
+      ],
+      "summary": "Investing.com -- A 5-year hold rewards durable earnings power, reasonable valuation and diversification. Here is a hypothetical lineup built from live screener data. It is not a recommendation. The figures are screene..."
+    },
+    {
+      "title": "Microsoft's new workplace reality: Give 1,000% or take a buyout",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T12:49:44Z",
+      "link": "https://finance.yahoo.com/markets/article/microsofts-new-workplace-reality-give-1000-or-take-a-buyout-124944770.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "MSFT"
+      ],
+      "summary": "MSFT is requiring a new level of employee commitment."
+    },
+    {
+      "title": "TSX futures point lower ahead of Bank of Canada, Fed rate decisions",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T12:46:17Z",
+      "link": "https://finance.yahoo.com/economy/policy/articles/tsx-futures-point-lower-ahead-124617799.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "XLK",
+        "PLTR",
+        "ADA-EUR",
+        "LINK-EUR"
+      ],
+      "summary": "Investing.com - Futures linked to Canada’s main stock index ticked lower on Wednesday ahead of a slate of key central bank interest rate decisions."
+    },
+    {
+      "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T12:44:37Z",
+      "link": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "NVDA"
+      ],
+      "summary": "The major indexes face key support and resistance. A Fed rate hike and, probably, Nvidia's 10-Q filing are on tap."
+    },
+    {
+      "title": "Premarket movers: Lululemon plunges; AeroVironment, Synopsys jump",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T12:36:35Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-lululemon-plunges-aerovironment-123635883.html?.tsrc=rss",
+      "sentiment_score": 0.2,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "NVDA",
+        "AVGO"
+      ],
+      "summary": "Investing.com - U.S. stock futures fell on Wednesday as a recovery in technology shares lost momentum, with investors looking ahead to Nvidia’s deadline for filing its delayed quarterly report and Broadcom’s earnings..."
+    },
+    {
+      "title": "Apple Fights the EU’s $2 Billion Fine, but Its Track Record in Courts There Isn’t Great",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T12:33:26Z",
+      "link": "https://247wallst.com/investing/2026/12/09/apple-fights-the-eus-2-billion-fine-but-its-track-record-in-courts-there-isnt-great/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "AAPL",
+        "PLTR"
+      ],
+      "summary": "Apple's lawyers faced EU judges over a fine the company calls unprecedented, yet the bigger fight has little to do with the money. A string of recent court defeats raises the question of what the real prize is."
     },
     {
       "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
@@ -195,20 +302,6 @@
         "PLTR"
       ],
       "summary": "Wall Street’s hottest trend may be nearing an unceremonious end."
-    },
-    {
-      "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T12:24:27Z",
-      "link": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "NVDA"
-      ],
-      "summary": "The major indexes face key support and resistance. A Fed rate hike and, probably, Nvidia's 10-Q filing are on tap."
     },
     {
       "title": "Apple opens first European developer centre in Berlin",
@@ -274,82 +367,6 @@
         "BAC"
       ],
       "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”"
-    },
-    {
-      "title": "How Much Upside Is Left In Apple Stock Now?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T12:04:42Z",
-      "link": "https://www.trefis.com/stock/aapl/articles/632402/how-much-upside-is-left-in-apple-stock-now/2026-12-09?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "AAPL"
-      ],
-      "summary": "If you own Apple or have watched it climb, the stock has returned about 27% over the past year. It closed on Tuesday near its highest close of the year. So how much could Apple still make you over the next three years..."
-    },
-    {
-      "title": "Harsh: Nvidia “Is Dead Money for Probably the Next Few Quarters,” per Jason Snipe",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T12:03:00Z",
-      "link": "https://www.tikr.com/blog/harsh-nvidia-is-dead-money-for-probably-the-next-few-quarters-per-jason-snipe?ref=yahoofinance&tlnk=yf-261209-462rrc54&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysJason Snipe has owned Nvidia since 2016. On CNBC’s Halftime Report, he said the stock is likely dead money for the next few quarters while its 10-Q runs late."
-    },
-    {
-      "title": "The SEC Wants to Let Your Stockbroker Hold Actual Bitcoin",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T12:02:24Z",
-      "link": "https://thewolfden.substack.com/p/the-sec-wants-to-let-your-stockbroker?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "BTC-EUR"
-      ],
-      "summary": "Wall Street has spent years selling investors Bitcoin ETFs. Now regulators want to let brokers hold the real thing. Plus: how The Wolf Pack works."
-    },
-    {
-      "title": "Congress Could Ban Trump From Buying Stocks This Week",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T12:02:11Z",
-      "link": "https://247wallst.com/investing/2026/12/09/congress-could-ban-trump-from-buying-stocks-this-week/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "A House vote on Rep. Luna's stock-trading ban could land this week, but one carve-out in the text matters more to index fund owners than the ban itself. Why does the bill leave your fund alone, and who still stands in..."
-    },
-    {
-      "title": "Railtown AI Announces the Agent Continuity Kit(TM) to Enable Cross-Device and Distributed AI Agent Execution Across Apple's Ecosystem",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T12:00:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/railtown-ai-announces-agent-continuity-120000895.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "AAPL",
-        "PLTR",
-        "LLY",
-        "CAT"
-      ],
-      "summary": "Railtown AI successfully demonstrates first version of its cross-device agent technology and files a U.S. provisional patent application. The new extension to Railtracks Swift ADK is designed to enable a new generatio..."
-    },
-    {
-      "title": "YieldMax® ETFs Announces Weekly Distributions for Group 2 ETFs",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T11:55:00Z",
-      "link": "https://finance.yahoo.com/news/yieldmax-etfs-announces-weekly-distributions-115500610.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": "CHICAGO and MILWAUKEE and NEW YORK, Dec. 09, 2026 (GLOBE NEWSWIRE) -- YieldMax® ETFs today announced distributions for the YieldMax® Group 2 weekly pay ETFs. Group 2 Distribution Announcement Ex. & Record Date: Decemb..."
     },
     {
       "title": "Euríbor hoy, 9 de diciembre: El Euríbor se cae del 3,3% y alivia parcialmente a los hipotecados",
@@ -442,16 +459,6 @@
         "BTC-EUR"
       ],
       "summary": "Asciende el precio del bitcoin hoy 9 de diciembre y se queda en 48.225,66 dólares. Leer"
-    },
-    {
-      "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
-      "source": "MarketWatch",
-      "published": "2026-12-09T10:15:00Z",
-      "link": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "“I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”"
     }
   ]
 }
