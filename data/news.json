@@ -1,13 +1,97 @@
 {
-  "last_updated": "2026-12-09T01:31:12Z",
-  "overall_sentiment": -0.043,
+  "last_updated": "2026-12-09T01:41:23Z",
+  "overall_sentiment": 0.0,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "El RBNZ sube los tipos ante la persistencia de riesgos inflacionarios",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T01:41:23Z",
+      "link": "https://es.investing.com/news/economy-news/el-rbnz-sube-los-tipos-ante-la-persistencia-de-riesgos-inflacionarios-3958294",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Apple alerta de fallos en App Store, música y streaming de TV",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T01:41:23Z",
+      "link": "https://es.investing.com/news/stock-market-news/apple-alerta-de-fallos-en-app-store-musica-y-streaming-de-tv-3958292",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "AAPL",
+        "NFLX",
+        "DIS"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Directivo de Alphatec vende acciones por valor de 145.894 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T01:41:23Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-alphatec-vende-acciones-por-valor-de-145894-dolares-93CH-3958291",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de StepStone Group vende acciones por 2,27 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T01:41:23Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-stepstone-group-vende-acciones-por-227-millones-de-dolares-93CH-3958290",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Directivo de Alphatec vende acciones por valor de 143.271 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T01:41:23Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-alphatec-vende-acciones-por-valor-de-143271-dolares-93CH-3958289",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El CFO de Ichor Holdings, Greg Swyt, vende 35.564 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T01:41:23Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-ichor-holdings-greg-swyt-vende-35564-dolares-en-acciones-93CH-3958288",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Saba Capital compra 36.736 dólares en BNY Mellon Strategic Municipals",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T01:41:23Z",
+      "link": "https://es.investing.com/news/insider-trading-news/saba-capital-compra-36736-dolares-en-bny-mellon-strategic-municipals-93CH-3958287",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "SpaceX en la Cumbre TMT de Wells Fargo: escala, reutilización e IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T01:41:23Z",
+      "link": "https://es.investing.com/news/transcripts/spacex-en-la-cumbre-tmt-de-wells-fargo-escala-reutilizacion-e-ia-93CH-3958286",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Gorilla Technology busca préstamo de 1.700 millones para hub de IA en India",
       "source": "Investing.com ES",
-      "published": "2026-12-09T01:31:12Z",
+      "published": "2026-12-09T01:41:23Z",
       "link": "https://es.investing.com/news/stock-market-news/gorilla-technology-busca-prestamo-de-1700-millones-para-hub-de-ia-en-india-93CH-3958285",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +101,7 @@
     {
       "title": "Directivo de MannKind vende acciones por 1,18 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-09T01:31:12Z",
+      "published": "2026-12-09T01:41:23Z",
       "link": "https://es.investing.com/news/insider-trading-news/directivo-de-mannkind-vende-acciones-por-118-millones-de-dolares-93CH-3958283",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -25,89 +109,59 @@
       "summary": ""
     },
     {
-      "title": "Saba Capital compra 528 dólares en acciones de Highland Opportunities & Income Fund",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T01:31:12Z",
-      "link": "https://es.investing.com/news/insider-trading-news/saba-capital-compra-528-dolares-en-acciones-de-highland-opportunities--income-fund-93CH-3958282",
+      "title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T01:26:19Z",
+      "link": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures%3A-stocks.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director legal de Keurig Dr Pepper vende 475.470 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T01:31:12Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-legal-de-keurig-dr-pepper-vende-475470-dolares-en-acciones-93CH-3958281",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué caen hoy las acciones de Woolworths?",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T01:31:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-woolworths-93CH-3958280",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Northern Star Resources?",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T01:31:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-northern-star-resources-93CH-3958279",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El vicepresidente de Illumina Jakob Wedel Christensen vende 144.179 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T01:31:12Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-vicepresidente-de-illumina-jakob-wedel-christensen-vende-144179-dolares-en-acciones-93CH-3958277",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de Coastal Financial compra acciones por 119.268 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T01:31:12Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-coastal-financial-compra-acciones-por-119268-dolares-93CH-3958276",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directora de Lensar Elizabeth G. O’Farrell vende 57.649 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T01:31:12Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directora-de-lensar-elizabeth-g-ofarrell-vende-57649-dolares-en-acciones-93CH-3958275",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ETH-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Los futuros de las acciones caen antes de la decisión de la Fed y el caso Nvidia",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T01:31:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/los-futuros-de-las-acciones-caen-antes-de-la-decision-de-la-fed-y-el-caso-nvidia-3958278",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
       "matched_tickers": [
         "SPY",
+        "DIA",
         "NVDA"
       ],
-      "summary": ""
+      "summary": "The major indexes face key support and resistance. A Fed rate hike and, probably, Nvidia's 10-Q filing are on tap."
+    },
+    {
+      "title": "Why Usana Health Services Stock Zoomed Almost 14% Higher Today",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T01:25:14Z",
+      "link": "https://www.fool.com/investing/2026/12/08/why-usana-health-services-stock-zoomed-almost-14-higher-today/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SOL-EUR"
+      ],
+      "summary": "The company sold a strategic asset."
+    },
+    {
+      "title": "Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here’s How Many Shares You’d Need to Earn $1,000 a Year in Dividends.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T01:25:02Z",
+      "link": "https://www.fool.com/investing/2026/12/08/apple-is-still-hovering-within-3-of-an-all-time-high-despite-the-nasdaq-correction-heres-how-many-shares-youd-need-to-earn-1000-a-year-in-dividends/?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "AAPL",
+        "PLTR"
+      ],
+      "summary": "Apple continues to produce strong cash flows while other tech giants have been investing heavily in AI data centers."
+    },
+    {
+      "title": "22% of Berkshire Hathaway's Portfolio Is in 1 Unstoppable Stock. Here's What It Says About Warren Buffett.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T01:25:02Z",
+      "link": "https://www.fool.com/investing/2026/12/08/22-of-berkshire-hathaway-portfolio-is-in-1-unstoppable-stock-heres-what-it-says-about-warren-buffett/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIA",
+        "ORCL",
+        "BRK-B"
+      ],
+      "summary": "The conglomerate's largest holding may be the clearest window into how the Oracle of Omaha handled concentration and winners."
     },
     {
       "title": "U.S. stock futures dip with Fed rate hike, Nvidia filing in focus",
@@ -121,20 +175,6 @@
         "NVDA"
       ],
       "summary": "Investing.com-- U.S. stock futures fell on Tuesday evening as a recovery in technology shares lost steam before the conclusion of a Federal Reserve meeting where the central bank is widely expected to hike interest ra..."
-    },
-    {
-      "title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T01:04:45Z",
-      "link": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures%3A-stocks.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "NVDA"
-      ],
-      "summary": "The major indexes face key support and resistance. A Fed rate hike and, probably, Nvidia's 10-Q filing are on tap."
     },
     {
       "title": "Your $300,000 in VGT Holds $140,505 in Apple, Microsoft and Nvidia",
@@ -161,6 +201,22 @@
         "DIA"
       ],
       "summary": "The yoga-wear maker trimmed its full-year forecast, citing “softer sales trends during the Cyber Five period.”"
+    },
+    {
+      "title": "DOJ Case Increases Focus on What Nvidia Knew About ‘Beautiful Boss’",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T00:39:00Z",
+      "link": "https://finance.yahoo.com/technology/articles/doj-case-increases-focus-nvidia-003900093.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "TSM"
+      ],
+      "summary": "A freshly unsealed indictment by the US Justice Department is amplifying lawmakers’ concerns that Nvidia Corp.’s chips were being smuggled into China right under the noses of its senior leaders."
     },
     {
       "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
@@ -206,18 +262,6 @@
       "summary": "El Banco Central Europeo (BCE) solo intervendrá para contener una escalada de los costes de financiación de Francia si detecta una situación de pánico \"desordenado e injustificado\" en los mercados, pero no acudirá en..."
     },
     {
-      "title": "5 Most Popular Robotics and Automation Stocks Among Hedge Funds Heading into 2027",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T00:22:13Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/5-most-popular-robotics-automation-002213988.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "INTC"
-      ],
-      "summary": "Leopold Aschenbrenner, founder of the artificial intelligence-focused investment firm Situational Awareness LP, believes robotics could be approaching a major technological breakthrough in 2027. In his firm’s third-qu..."
-    },
-    {
       "title": "Here’s Why You Should Buy Tesla (TSLA) Heading into 2027",
       "source": "Yahoo Finance",
       "published": "2026-12-09T00:20:54Z",
@@ -254,20 +298,6 @@
       "summary": "Why have spot Bitcoin exchange-traded fund assets dropped from $134 billion to $59.2 billion? Spoiler alert: it's probably not because crypto ETF holders are moving to tech IPO's by the busload."
     },
     {
-      "title": "Rivian's Biggest Software Customer Is Coming Back for More",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T00:09:02Z",
-      "link": "https://www.fool.com/investing/2026/12/08/rivian-s-biggest-software-customer-is-coming-back-for-more/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "BAC",
-        "VOW3.DE",
-        "ETH-EUR"
-      ],
-      "summary": "Rivian investors know just how crucial the partnership with Volkswagen has been for additional capital and shared development costs, but now Volkswagen is ordering something new from Rivian's menu."
-    },
-    {
       "title": "Anthony Pompliano Challenges Nvidia and Microsoft Investors Who See No Value in Bitcoin",
       "source": "Yahoo Finance",
       "published": "2026-12-09T00:07:38Z",
@@ -296,18 +326,6 @@
         "LLY"
       ],
       "summary": "Investors dumped the largest technology stocks in November, Schwab data showed. But they \"bought the dip\" in one big loser."
-    },
-    {
-      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T23:54:44Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-tesla-spacex-mega-235444239.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TSLA"
-      ],
-      "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer."
     },
     {
       "title": "Los cincos valores del Ibex que ningún analista aconseja vender",
@@ -342,18 +360,6 @@
         "ADA-EUR"
       ],
       "summary": "Soitec, Austria Technologie, Allegro, Frontline y Saipem lideran las alzas en el índice de referencia de Europa, el Stoxx 600. Leer"
-    },
-    {
-      "title": "1 Metric That Makes Nvidia a Screaming Buy for 2027",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T23:20:02Z",
-      "link": "https://www.fool.com/investing/2026/12/08/1-metric-that-makes-nvidia-a-screaming-buy-for-2027/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Nvidia trades at a dirt-cheap price tag."
     },
     {
       "title": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
