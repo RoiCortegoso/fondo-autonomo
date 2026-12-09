@@ -1,118 +1,173 @@
 {
-  "last_updated": "2026-12-09T09:31:13Z",
-  "overall_sentiment": 0.086,
+  "last_updated": "2026-12-09T09:41:15Z",
+  "overall_sentiment": -0.057,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "¿Por qué cae hoy la acción de Lululemon?",
+      "title": "Director de Ethan Allen compra acciones por 71.975 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-09T09:31:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-lululemon-93CH-3958576",
+      "published": "2026-12-09T09:41:15Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-ethan-allen-compra-acciones-por-71975-dolares-93CH-3958640",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ETH-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Estas 2 estrategias son las más rentables de ProPicks: +165% desde el lanzamiento",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T09:41:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/estas-2-estrategias-son-las-mas-rentables-de-propicks-165-desde-el-lanzamiento-3958638",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué caen hoy las acciones de Medexus Pharmaceuticals?",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T09:41:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-medexus-pharmaceuticals-93CH-3958637",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLV",
+        "JNJ",
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Pinnacle West sube de calificación en KeyBanc por mejora regulatoria",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T09:41:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/pinnacle-west-sube-de-calificacion-en-keybanc-por-mejora-regulatoria-93CH-3958636",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Dropbox recibe calificación de rendimiento de mercado de Citizens tras sólidos resultados del tercer trimestre",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T09:41:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/dropbox-recibe-calificacion-de-rendimiento-de-mercado-de-citizens-tras-solidos-resultados-del-tercer-trimestre-93CH-3958630",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué las acciones de Modine Manufacturing se disparan hoy?",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T09:41:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-modine-manufacturing-se-disparan-hoy-93CH-3958628",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de GameStop?",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T09:41:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-gamestop-93CH-3958623",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Filial de Farmmi firma acuerdo de entrega con mayorista de California",
+      "title": "Melrose recibe propuesta de adquisición de 8.790 millones de libras",
       "source": "Investing.com ES",
-      "published": "2026-12-09T09:31:13Z",
-      "link": "https://es.investing.com/news/company-news/filial-de-farmmi-firma-acuerdo-de-entrega-con-mayorista-de-california-93CH-3958563",
+      "published": "2026-12-09T09:41:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/melrose-recibe-propuesta-de-adquisicion-de-8790-millones-de-libras-93CH-3958621",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "¿Por qué sube hoy la acción de RENK?",
+      "title": "Los rendimientos del euro se mantienen cerca de mínimos de 4 meses antes de la decisión sobre los tipos de la Fed",
       "source": "Investing.com ES",
-      "published": "2026-12-09T09:31:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-renk-93CH-3958562",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
+      "published": "2026-12-09T09:41:15Z",
+      "link": "https://es.investing.com/news/forex-news/los-rendimientos-del-euro-se-mantienen-cerca-de-minimos-de-4-meses-antes-de-la-decision-sobre-los-tipos-de-la-fed-3958624",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Directiva de Enanta Kathleen S. Capps vende 3.245 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T09:41:15Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directiva-de-enanta-kathleen-s-capps-vende-3245-dolares-en-acciones-93CH-3958619",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "¿Por qué sube hoy la acción de Hornbach VZO O.N.?",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T09:31:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-hornbach-vzo-on-93CH-3958561",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "BAC"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Volkswagen sube tras contabilizar 3.500 millones en costes de despidos",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T09:31:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/volkswagen-sube-tras-contabilizar-3500-millones-en-costes-de-despidos-3958575",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "VOW3.DE"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Plazo de presentación del 10-Q de Nvidia y decisión de la Fed",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T09:31:13Z",
-      "link": "https://es.investing.com/news/economy-news/plazo-de-presentacion-del-10q-de-nvidia-y-decision-de-la-fed-3958577",
+      "title": "Nvidia 10-Q filing deadline; Fed decision ahead - what’s moving markets",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T09:31:55Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-deadline-093155871.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "SPY",
-        "NVDA"
+        "NVDA",
+        "INTC"
       ],
-      "summary": ""
+      "summary": "Investing.com - U.S. stock futures point lower on Wednesday following a short-lived revival in sentiment around the artificial intelligence trade, as investors keep an eye out for a delayed 10-Q filing from embattled..."
     },
     {
-      "title": "¿Por qué sube hoy la acción de Thyssenkrupp?",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T09:31:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-thyssenkrupp-93CH-3958554",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "Ramsey: ‘Most News Outlets Are Run by Drama Queens Who Think It’s Their Job to Change Your Heart Rate’",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T09:31:34Z",
+      "link": "https://247wallst.com/personal-finance/2026/12/09/ramsey-most-news-outlets-are-run-by-drama-queens-who-think-its-their-job-to-change-your-heart-rate/?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "ETH-EUR"
+      ],
+      "summary": "Dave Ramsey says fear is a terrible investment advisor, and he has a point. But a $10,000 test on two very different stocks reveals the risk he skipped, and it decides whether staying calm pays or costs you."
     },
     {
-      "title": "La OCDE prevé un crecimiento del 2% para la economía griega en 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T09:31:13Z",
-      "link": "https://es.investing.com/news/economic-indicators/la-ocde-preve-un-crecimiento-del-2-para-la-economia-griega-en-2027-93CH-3958522",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué se desploma hoy la acción de Nexans?",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T09:31:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-nexans-93CH-3958521",
+      "title": "Market Chatter: Gorilla Technology Seeks $1.7 Billion Loan to Finance Nvidia AI Infrastructure in India",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T09:22:58Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-gorilla-technology-seeks-092258308.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "INTC",
+        "PLTR",
+        "CAT"
+      ],
+      "summary": "Gorilla Technology (GRRR) is seeking a $1.7 billion credit facility to finance artificial intelligen"
     },
     {
-      "title": "Encuesta del BCE: la mitad de los usuarios de IA en la eurozona dice que mejora su trabajo",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T09:31:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/encuesta-del-bce-la-mitad-de-los-usuarios-de-ia-en-la-eurozona-dice-que-mejora-su-trabajo-93CH-3958518",
+      "title": "NOK Stock Eyes Third Straight Annual Gain: Nokia Connects The Dots On AI-Native Networks With Nvidia, SK Telecom",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T09:19:40Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/nok-stock-eyes-third-straight-annual-gain-nokia-connects-the-dots-on-ai-native-networks-with-nvidia-sk-telecom/cN5jqBGR9v6?.tsrc=rss",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
-        "SAN.MC",
-        "BBVA.MC"
+        "XLK",
+        "NVDA",
+        "PLTR",
+        "TEF.MC"
       ],
-      "summary": ""
+      "summary": "Nokia is teaming up with SK Telecom and Nvidia to test AI-RAN capabilities."
     },
     {
       "title": "Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed",
@@ -127,6 +182,18 @@
         "PLTR"
       ],
       "summary": "President Donald Trump reportedly took a new tack in his efforts to sway Federal Reserve interest-rate policy by directly emailing board members of his monetary-policy views."
+    },
+    {
+      "title": "3 US Chip Stocks to Watch as China Export Controls Shift Fab Spending",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T09:12:44Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/3-us-chip-stocks-watch-091244711.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "Sudden legal heat around diverted Nvidia GPU servers to China has turned a niche export control story into a front-page risk for chip hardware, compliance teams and investors alike. When rules tighten, capital often l..."
     },
     {
       "title": "TSLA Stock Slips Overnight: Retail Debates A SpaceX Selloff As The Lockup On Tesla’s Stake Ends This Month",
@@ -188,26 +255,6 @@
       "summary": "Anthropic CEO Dario Amodei has said that the AI lab is \"very glad to see\" new efforts to regulate advanced AI."
     },
     {
-      "title": "European shares tread water ahead of Fed dot-plot and ECB’s comments",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T08:35:24Z",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-tread-water-ahead-083524413.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "XLE",
-        "NVDA",
-        "INTC",
-        "XOM",
-        "CVX",
-        "TTE.PA",
-        "SAN.MC",
-        "BBVA.MC"
-      ],
-      "summary": "Investing.com - European equities treaded water on Wednesday, struggling to latch onto a modest global rebound as deepening regulatory turmoil around Nvidia and nagging doubts over the artificial intelligence spending..."
-    },
-    {
       "title": "Kalshi Trader Made Nearly $1 Million Betting on Jensen Huang’s Return — Now He Sees Tesla-SpaceX Merger Talks Resuming",
       "source": "Yahoo Finance",
       "published": "2026-12-09T08:30:08Z",
@@ -236,20 +283,6 @@
       "summary": "The market has been volatile over the last month, and history has good and bad news for investors."
     },
     {
-      "title": "Pfizer Offers the Highest Dividend Yield in Big Pharma. Here's How Much $10,000 Invested Pays You.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T08:20:02Z",
-      "link": "https://www.fool.com/investing/2026/12/09/pfizer-offers-the-highest-dividend-yield-in-big-pharma-here-s-how-much-usd10-000-invested-pays-you/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLV",
-        "JNJ",
-        "SAN.PA"
-      ],
-      "summary": "Pfizer’s big dividend could be a double-edged sword."
-    },
-    {
       "title": "Nvidia Fears Overshadow the FOMC: Market Analysis",
       "source": "Yahoo Finance",
       "published": "2026-12-09T08:16:24Z",
@@ -263,21 +296,6 @@
       "summary": "Anna Edwards, Tom Mackenzie and Mark Cudmore break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\""
     },
     {
-      "title": "Nokia and SK Telecom collaborate on RAN Digital Twin using NVIDIA technology to advance AI-native networks",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T08:00:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/nokia-sk-telecom-collaborate-ran-080000942.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR",
-        "TEF.MC"
-      ],
-      "summary": "Nokia and SK Telecom collaborate on RAN Digital Twin using NVIDIA technology to advance AI-native networks Live demonstration recreates part of SK Telecom’s 5G network in a virtual environment, bringing network simula..."
-    },
-    {
       "title": "SpaceX calienta motores: a por la directriz bajista",
       "source": "Expansión Mercados",
       "published": "2026-12-09T07:49:10Z",
@@ -288,39 +306,6 @@
         "TSLA"
       ],
       "summary": "Tesla y SpaceX no logran ponerse de acuerdo en los términos de su unión, dando al traste con la macrooperación que habría dado lugar a un gigante de más de 3,5 billones de dólares. Leer"
-    },
-    {
-      "title": "Assofranchising with Audiencerate and Prezzo.it to Implement AI Data Software for Franchise Networks",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T07:36:00Z",
-      "link": "https://finance.yahoo.com/small-business/articles/assofranchising-audiencerate-prezzo-implement-ai-073600929.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "EEM",
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "MILAN & LONDON, December 09, 2026--Assofranchising – the Italian Franchise Association, a member of Confcommercio – Imprese per l’Italia, has signed a framework agreement with Audiencerate Ltd and Prezzo.it S.r.l. app..."
-    },
-    {
-      "title": "NVDA Stock Could Follow Apple’s Playbook, Gene Munster Says — Even 85% Sales Growth May Not Ease 2028 Fears",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T07:26:49Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-apple-playbook-gene-munster-2028-fears/cN5jF7vR9vY?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "AAPL",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": "Analyst Gene Munster said that Nvidia could earn an Apple-like valuation if customers return for faster chips in five years."
     },
     {
       "title": "¿Qué fondos brillan más en este final de año?",
