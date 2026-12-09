@@ -1,112 +1,170 @@
 {
-  "last_updated": "2026-12-09T19:11:15Z",
-  "overall_sentiment": -0.014,
+  "last_updated": "2026-12-09T19:21:14Z",
+  "overall_sentiment": -0.086,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "El Departamento de Energía ofrece a Hawaiian Electric un préstamo de 3.000 millones de dólares",
+      "title": "La acción de Axos Financial toca mínimos de 52 semanas en 80,97 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-09T19:11:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/el-departamento-de-energia-ofrece-a-hawaiian-electric-un-prestamo-de-3000-millones-de-dolares-93CH-3959592",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-09T19:21:14Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-axos-financial-toca-minimos-de-52-semanas-en-8097-dolares-93CH-3959640",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de First Merchants Corporation caen a mínimos de 52 semanas en 35,64 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T19:21:14Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-first-merchants-corporation-caen-a-minimos-de-52-semanas-en-3564-dolares-93CH-3959637",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Texas Capital Bancshares toca mínimos de 52 semanas en 87,16 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T19:21:14Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-texas-capital-bancshares-toca-minimos-de-52-semanas-en-8716-dolares-93CH-3959635",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Bright Horizons alcanzan mínimos de 52 semanas en 47,83 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T19:21:14Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-bright-horizons-alcanzan-minimos-de-52-semanas-en-4783-dolares-93CH-3959634",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de BlackRock Enhanced Equity Div Trust cae a mínimos de 52 semanas",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T19:21:14Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-blackrock-enhanced-equity-div-trust-cae-a-minimos-de-52-semanas-93CH-3959633",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La Fed sube los tipos por segunda vez en el año y apunta a dos alzas más en 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T19:21:14Z",
+      "link": "https://es.investing.com/news/economy-news/la-fed-sube-su-tasa-de-politica-monetaria-clave-25-puntos-basicos-3959636",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "ENEL.MI"
+        "SPY"
       ],
       "summary": ""
     },
     {
-      "title": "El director ejecutivo de Webull compra 777.500 dólares en acciones",
+      "title": "Bank of America en conferencia de Goldman Sachs: la banca impulsa el crecimiento",
       "source": "Investing.com ES",
-      "published": "2026-12-09T19:11:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-webull-compra-777500-dolares-en-acciones-93CH-3959589",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Electra Battery Materials en el Q4 Investor Virtual Summit: impulso al refino",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T19:11:15Z",
-      "link": "https://es.investing.com/news/transcripts/electra-battery-materials-en-el-q4-investor-virtual-summit-impulso-al-refino-93CH-3959586",
+      "published": "2026-12-09T19:21:14Z",
+      "link": "https://es.investing.com/news/transcripts/bank-of-america-en-conferencia-de-goldman-sachs-la-banca-impulsa-el-crecimiento-93CH-3959629",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
-      "matched_tickers": [],
+      "matched_tickers": [
+        "GLD",
+        "BAC",
+        "GS",
+        "SAN.MC",
+        "BBVA.MC"
+      ],
       "summary": ""
     },
     {
-      "title": "Nexon nombra a Daehyun Kang como próximo director ejecutivo",
+      "title": "AMD en la conferencia tecnológica de Barclays: la demanda de IA supera a la oferta",
       "source": "Investing.com ES",
-      "published": "2026-12-09T19:11:15Z",
-      "link": "https://es.investing.com/news/company-news/nexon-nombra-a-daehyun-kang-como-proximo-director-ejecutivo-93CH-3959584",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Equinix en la Cumbre TMT de Wells Fargo: apuesta por el edge de IA",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T19:11:15Z",
-      "link": "https://es.investing.com/news/transcripts/equinix-en-la-cumbre-tmt-de-wells-fargo-apuesta-por-el-edge-de-ia-93CH-3959582",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Datadog en la conferencia de Barclays: la IA y la complejidad en la nube impulsan el crecimiento",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T19:11:15Z",
-      "link": "https://es.investing.com/news/transcripts/datadog-en-la-conferencia-de-barclays-la-ia-y-la-complejidad-en-la-nube-impulsan-el-crecimiento-93CH-3959581",
+      "published": "2026-12-09T19:21:14Z",
+      "link": "https://es.investing.com/news/transcripts/amd-en-la-conferencia-tecnologica-de-barclays-la-demanda-de-ia-supera-a-la-oferta-93CH-3959628",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
-      "matched_tickers": [],
+      "matched_tickers": [
+        "AMD"
+      ],
       "summary": ""
     },
     {
-      "title": "Nexstar en la cumbre TMT de Wells Fargo: la publicidad política compensa la presión",
+      "title": "LPL Financial en conferencia de Goldman Sachs: la atención se centra en el crecimiento",
       "source": "Investing.com ES",
-      "published": "2026-12-09T19:11:15Z",
-      "link": "https://es.investing.com/news/transcripts/nexstar-en-la-cumbre-tmt-de-wells-fargo-la-publicidad-politica-compensa-la-presion-93CH-3959580",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Marvell en la conferencia de Barclays: la fusión apuesta por la óptica de IA",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T19:11:15Z",
-      "link": "https://es.investing.com/news/transcripts/marvell-en-la-conferencia-de-barclays-la-fusion-apuesta-por-la-optica-de-ia-93CH-3959579",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "TD Cowen elige a Edwards Lifesciences como su mejor opción en MedTech para 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T19:11:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/td-cowen-elige-a-edwards-lifesciences-como-su-mejor-opcion-en-medtech-para-2027-3959577",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Appian en conferencia tecnológica de Barclays: la IA impulsa crecimiento y márgenes",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T19:11:15Z",
-      "link": "https://es.investing.com/news/transcripts/appian-en-conferencia-tecnologica-de-barclays-la-ia-impulsa-crecimiento-y-margenes-93CH-3959575",
+      "published": "2026-12-09T19:21:14Z",
+      "link": "https://es.investing.com/news/transcripts/lpl-financial-en-conferencia-de-goldman-sachs-la-atencion-se-centra-en-el-crecimiento-93CH-3959627",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "GLD",
+        "GS"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Director de Winchester Bancorp compra 40.147 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T19:21:14Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-winchester-bancorp-compra-40147-dolares-en-acciones-93CH-3959626",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
+    },
+    {
+      "title": "Hawkish Fed Signals Two More Rate Hikes In 2027; S&P 500 Falls (Live Coverage)",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T19:04:52Z",
+      "link": "https://finance.yahoo.com/m/2b410be3-3f8d-37d4-890a-50ca0d805630/hawkish-fed-signals-two-more.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "EEM"
+      ],
+      "summary": "Fed projections may not be as hawkish as they seem."
+    },
+    {
+      "title": "Tesla Is Down 14% in a Week and Now Flat Over Five Years. Could a $450 Offer Revive the SpaceX Deal?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T19:03:59Z",
+      "link": "https://247wallst.com/investing/2026/12/09/tesla-is-down-14-in-a-week-and-now-flat-over-five-years-could-a-450-offer-revive-the-spacex-deal/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIA",
+        "TSLA"
+      ],
+      "summary": "Merger talks with SpaceX collapsed over valuation, and Tesla shares promptly sank. Bulls and bears now see wildly different futures, and one rival trades at a multiple that may change how you judge the whole debate."
+    },
+    {
+      "title": "Amazon Stock Is Down 9% From Its High. Here's the Price at Which I'd Buy.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T19:01:04Z",
+      "link": "https://www.fool.com/investing/2026/12/09/amazon-stock-is-down-9-from-its-high-here-s-the-price-at-which-i-d-buy/?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "DIA",
+        "AMZN"
+      ],
+      "summary": "Amazon stock is tumbling, but this tech giant still looks like a buy."
+    },
+    {
+      "title": "Why Perma-Pipe International Holdings Stock Popped Today",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T19:01:03Z",
+      "link": "https://www.fool.com/investing/2026/12/09/why-perma-pipe-international-holdings-stock-popped-today/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": "Perma-Pipe International Holdings soared after earnings this morning."
     },
     {
       "title": "La Fed planta cara a las presiones de Trump y vuelve a elevar los tipos hasta el 4,25%",
@@ -119,6 +177,53 @@
         "SPY"
       ],
       "summary": "La Reserva Federal aprueba un incremento moderado del precio del dinero para contener la inflación, en 25 puntos básicos, hasta la horquilla del 4% al 4,25%, pese a las presiones del presidente estadounidense para que..."
+    },
+    {
+      "title": "Bitcoin developers unveil 'Plan B' amid AI, Quantum fears",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T19:00:00Z",
+      "link": "https://www.thestreet.com/crypto/markets/bitcoin-developers-unveil-plan-b-amid-ai-quantum-fears?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "BAC",
+        "BTC-EUR"
+      ],
+      "summary": "Ten developers propose a backup signature system for Bitcoin, but coins in existing wallets would still need to be moved."
+    },
+    {
+      "title": "AMD Has More Than Doubled in 2026 and Just Climbed Another 4% on a Strong Day for Chip Stocks. Can the Stock Reach $500 by 2027?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T18:58:21Z",
+      "link": "https://247wallst.com/investing/2026/12/09/amd-has-more-than-doubled-in-2026-and-just-climbed-another-4-on-a-strong-day-for-chip-stocks-can-the-stock-reach-500-by-2027/?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "SMH",
+        "AVGO",
+        "AMD",
+        "TXN",
+        "PLTR"
+      ],
+      "summary": "Advanced Micro Devices (NASDAQ:AMD) has become one of 2026's standout semiconductor stocks, and it's rising again alongside other chipmakers on a strong day for the group. AMD stock is at $435 in afternoon trading, up..."
+    },
+    {
+      "title": "Warren Buffett Never Touched His American Express Stock Since 1995—Here’s What $10,000 Invested 25 Years Ago Is Worth Today",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T18:56:01Z",
+      "link": "https://247wallst.com/investing/2026/12/09/warren-buffett-never-touched-his-american-express-stock-since-1995-heres-what-10000-invested-25-years-ago-is-worth-today/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "BRK-B"
+      ],
+      "summary": "Buffett has outlasted hundreds of stock picks, yet American Express remains among the few he never let go. After a rough year, can the premium card strategy keep rewarding patient holders, or are rising expenses about..."
     },
     {
       "title": "Update: US Equity Indexes Decline as Investors Await Fed's Policy Projections, Nvidia's Regulatory Filing on Quarterly Results",
@@ -134,6 +239,27 @@
         "PLTR"
       ],
       "summary": "(Updates with index/price moves, macroeconomic data, and company news from the first paragraph.)"
+    },
+    {
+      "title": "G Squared’s Victoria Greene Says Broadcom Needs ‘a Beat and a Raise and a Solid Raise’ Ahead of Earnings. Here’s What It Means for a 65-Year-Old With $200,000 in Broadcom",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T18:52:22Z",
+      "link": "https://247wallst.com/investing/2026/12/09/g-squareds-victoria-greene-says-broadcom-needs-a-beat-and-a-raise-and-a-solid-raise-ahead-of-earnings-heres-what-it-means-for-a-65-year-old-with-200000-in-broadcom/?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "NVDA",
+        "GOOGL",
+        "AVGO",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM",
+        "SOL-EUR"
+      ],
+      "summary": "Broadcom's bulls own it across multiple portfolios, yet one wealth chief says a plain earnings beat won't cut it. Three nagging questions about financing, Google chips, and NVIDIA could decide what a $200,000 stake do..."
     },
     {
       "title": "Jensen Huang's Nvidia has $48 billion riding on just 3 stocks",
@@ -163,19 +289,18 @@
       "summary": "Investors are blaming AI and quantum computing for the selloff in bank stocks, but they are missing a deeper message about the economy that the rest of the market hasn’t absorbed."
     },
     {
-      "title": "Stock Market Today: Nasdaq Skids Ahead Of Warsh Comments; Cisco Extending Win Streak (Live Coverage)",
+      "title": "Musk Sees GPU Rents “Increase Significantly.” IREN Rented Microsoft Its Biggest Block at $9.7 Million per MW",
       "source": "Yahoo Finance",
-      "published": "2026-12-09T18:43:33Z",
-      "link": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss",
+      "published": "2026-12-09T18:35:34Z",
+      "link": "https://www.tikr.com/blog/musk-sees-gpu-rents-increase-significantly-iren-rented-microsoft-its-biggest-block-at-9-7-million-per-mw?ref=yahoofinance&tlnk=yf-261209-84m44whp&.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "SPY",
-        "QQQ",
-        "DIA",
-        "NVDA"
+        "MSFT",
+        "NVDA",
+        "TSLA"
       ],
-      "summary": "The Dow Jones index slips Wednesday ahead of the Fed's rate decision and Warsh's comments. Nvidia's 10-Q report is due today."
+      "summary": "Key TakeawaysElon Musk says SpaceX sees GPU rents rising significantly for large blocks, even as SemiAnalysis saw some GPU rents ease in November. IREN’s Microsoft contract pays $9."
     },
     {
       "title": "Kioxia Stocks Fall 5.68% as Memory Shares Slide Ahead of a 2.2 Trillion Yen Buyback",
@@ -203,68 +328,6 @@
       "summary": "La venta de participaciones podría indicar confianza en las perspectivas a largo plazo de la firma, pero si el comprador sólo invierte a una valoración baja, podría conseguir el efecto contrario. Leer"
     },
     {
-      "title": "Hyperscale Data Center Market Forecast to Grow from $234.60 Billion (2026) to $708.83 Billion by 2032, Profiling Amazon Web Services, Microsoft, Google, Equinix, Digital Realty & 25 Other Key Players",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T18:35:00Z",
-      "link": "https://finance.yahoo.com/technology/articles/hyperscale-data-center-market-forecast-183500452.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "GOOGL",
-        "AMZN",
-        "ORCL",
-        "PLTR"
-      ],
-      "summary": "AI workloads and cloud expansion are driving demand for higher rack densities, liquid cooling, modular construction and automated energy management across hyperscale facilities.Dublin, Dec. 09, 2026 (GLOBE NEWSWIRE) -..."
-    },
-    {
-      "title": "What investors are looking for from Broadcom's earnings today",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T18:34:59Z",
-      "link": "https://finance.yahoo.com/markets/article/what-investors-are-looking-for-from-broadcoms-earnings-today-183459049.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "AVGO",
-        "PLTR"
-      ],
-      "summary": "Broadcom's results this afternoon will provide the latest test for the AI trade."
-    },
-    {
-      "title": "Nvidia and PwC are Wall Street's 'will they, won't they' story right now",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T18:33:39Z",
-      "link": "https://finance.yahoo.com/video/nvidia-and-pwc-are-wall-streets-will-they-wont-they-story-right-now-183339563.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLK",
-        "SMH",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Host Turney Duff and his panel of experts weigh in on what Nvidia's (NVDA) withdrawn reliance on long-time auditor PwC represents for the AI chipmaker as investors await its third quarter 10-Q filing. Today's panel in..."
-    },
-    {
-      "title": "AVGO Stock Faces High Earnings Bar, Says Market Strategist Seeking Clarity On Google, Nvidia Impact",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T18:33:32Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/avgo-stock-faces-high-earnings-bar-says-market-strategist-seeking-clarity-on-google-nvidia-impact/cN5k5RcR9D2?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "NVDA",
-        "GOOGL",
-        "AVGO"
-      ],
-      "summary": "G Squared Private Wealth's CIO Victoria Greene told CNBC that the company needs to beat estimates and deliver a meaningful increase to its 2027 outlook to support its stock."
-    },
-    {
       "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
       "source": "MarketWatch",
       "published": "2026-12-09T18:30:00Z",
@@ -285,57 +348,6 @@
         "LINK-EUR"
       ],
       "summary": "Many 401(k) already offer hedge funds, gold and crypto. Few take the option to buy them — usually for good reason."
-    },
-    {
-      "title": "Sector Update: Tech Stocks Rise Wednesday Afternoon",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T18:28:17Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/sector-tech-stocks-rise-wednesday-182817820.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK"
-      ],
-      "summary": "Tech stocks were higher Wednesday afternoon, with the State Street Technology Select Sector SPDR ETF"
-    },
-    {
-      "title": "CoreWeave Stocks Rise 4.5% as $3 Billion Jane Street Deal Closes and Canaccord Starts at Buy",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T18:27:22Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/coreweave-stocks-rise-4-5-182722477.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "ORCL",
-        "PLTR"
-      ],
-      "summary": "The equity sale completes a financing package above $9.5 billion that the AI cloud provider says funds parent-level needs through 2027."
-    },
-    {
-      "title": "Prediction: Nvidia Will Be Worth More Than $5 Trillion by 2028. Here's the Math.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T18:25:01Z",
-      "link": "https://www.fool.com/investing/2026/12/09/prediction-nvidia-will-be-worth-more-than-usd5-trillion-by-2028-here-s-the-math/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Nvidia's stock has been hammered by a real corporate governance crisis, but the underlying math still points to a $5 trillion-plus company by 2028."
-    },
-    {
-      "title": "Why Did Lucid Stock Pop Today?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T18:21:49Z",
-      "link": "https://www.fool.com/investing/2026/12/09/why-did-lucid-stock-pop-today/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "A Lucid analyst just cut the price target by 82%, and Lucid stock went up. Wait. What?"
     },
     {
       "title": "This ‘mega backdoor’ Roth strategy lets high earners stash $75,000 in their 401(k) in 2027",
