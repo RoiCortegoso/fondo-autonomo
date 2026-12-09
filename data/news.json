@@ -1,13 +1,106 @@
 {
-  "last_updated": "2026-12-09T16:31:13Z",
-  "overall_sentiment": 0.029,
+  "last_updated": "2026-12-09T16:41:13Z",
+  "overall_sentiment": 0.063,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "PNC en la conferencia de Goldman Sachs: crecimiento, IA y disciplina de capital",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T16:41:13Z",
+      "link": "https://es.investing.com/news/transcripts/pnc-en-la-conferencia-de-goldman-sachs-crecimiento-ia-y-disciplina-de-capital-93CH-3959512",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "GLD",
+        "GS"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "BNY Mellon en conferencia de Goldman Sachs: plan de crecimiento se amplía",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T16:41:13Z",
+      "link": "https://es.investing.com/news/transcripts/bny-mellon-en-conferencia-de-goldman-sachs-plan-de-crecimiento-se-amplia-93CH-3959511",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "GLD",
+        "GS"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Rollins en el foro Bernstein: racha de crecimiento ante el cambio en la búsqueda con IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T16:41:13Z",
+      "link": "https://es.investing.com/news/transcripts/rollins-en-el-foro-bernstein-racha-de-crecimiento-ante-el-cambio-en-la-busqueda-con-ia-93CH-3959510",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "GLD"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Snowflake en conferencia de Barclays: la IA impulsa crecimiento y márgenes",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T16:41:13Z",
+      "link": "https://es.investing.com/news/transcripts/snowflake-en-conferencia-de-barclays-la-ia-impulsa-crecimiento-y-margenes-93CH-3959509",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Cardiol Therapeutics en el 21º Foro Internacional de Inversión: avance en fase tardía",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T16:41:13Z",
+      "link": "https://es.investing.com/news/transcripts/cardiol-therapeutics-en-el-21o-foro-internacional-de-inversion-avance-en-fase-tardia-93CH-3959508",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GLD"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Meta enfrenta investigación antimonopolio en Reino Unido por WhatsApp",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T16:41:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/meta-enfrenta-investigacion-antimonopolio-en-reino-unido-por-whatsapp-3959506",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "META",
+        "SAP.DE"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Tecnoglass Holdings alcanza un máximo de 52 semanas en 59,77 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T16:41:13Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-tecnoglass-holdings-alcanza-un-maximo-de-52-semanas-en-5977-dolares-93CH-3959505",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Nature’s Miracle firma una carta de intención para un centro de datos de IA de 55 millones de dólares en Alberta",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T16:41:13Z",
+      "link": "https://es.investing.com/news/sec-filings/natures-miracle-firma-una-carta-de-intencion-para-un-centro-de-datos-de-ia-de-55-millones-de-dolares-en-alberta-93CH-3959504",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Circle8 Group apunta a escala global en TI en la Conferencia Emerging Growth 98",
       "source": "Investing.com ES",
-      "published": "2026-12-09T16:31:13Z",
+      "published": "2026-12-09T16:41:13Z",
       "link": "https://es.investing.com/news/transcripts/circle8-group-apunta-a-escala-global-en-ti-en-la-conferencia-emerging-growth-98-93CH-3959500",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -17,7 +110,7 @@
     {
       "title": "Inflación de noviembre en México no llega a las estimaciones y refuerza pausa de Banxico",
       "source": "Investing.com ES",
-      "published": "2026-12-09T16:31:13Z",
+      "published": "2026-12-09T16:41:13Z",
       "link": "https://es.investing.com/news/world-news/inflacion-de-noviembre-en-mexico-no-llega-a-las-estimaciones-y-refuerza-pausa-de-banxico-3959501",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -25,99 +118,86 @@
       "summary": ""
     },
     {
-      "title": "Axon en la conferencia de inversores de Nasdaq en Londres: el software lidera el crecimiento",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T16:31:13Z",
-      "link": "https://es.investing.com/news/transcripts/axon-en-la-conferencia-de-inversores-de-nasdaq-en-londres-el-software-lidera-el-crecimiento-93CH-3959499",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "QQQ"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "CNH Industrial nombra a Alvaro Pacini presidente para Latinoamérica",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T16:31:13Z",
-      "link": "https://es.investing.com/news/company-news/cnh-industrial-nombra-a-alvaro-pacini-presidente-para-latinoamerica-93CH-3959498",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SIE.DE"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Atlanticus Holdings toca mínimos de 52 semanas en 19,35 USD",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T16:31:13Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-atlanticus-holdings-toca-minimos-de-52-semanas-en-1935-usd-93CH-3959497",
+      "title": "President Trump Made a Big Demand of the Federal Reserve. Wall Street Expects the Exact Opposite.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T16:30:02Z",
+      "link": "https://www.fool.com/investing/2026/12/09/president-trump-demand-federal-reserve-wall-street-expects-opposite/?.tsrc=rss",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLK",
+        "PLTR",
+        "LLY"
+      ],
+      "summary": "President Trump wants substantially lower interest rates, but persistent inflation could force the Federal Reserve to raise rates several times in 2027."
     },
     {
-      "title": "Las mejores selecciones de salud tecnológica de BTIG para 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T16:31:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-mejores-selecciones-de-salud-tecnologica-de-btig-para-2027-3959493",
+      "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+      "source": "MarketWatch",
+      "published": "2026-12-09T16:30:00Z",
+      "link": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
-      "summary": ""
+      "summary": "“I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”"
     },
     {
-      "title": "JPMorgan en la conferencia de Goldman Sachs: perspectivas estables y costes al alza",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T16:31:13Z",
-      "link": "https://es.investing.com/news/transcripts/jpmorgan-en-la-conferencia-de-goldman-sachs-perspectivas-estables-y-costes-al-alza-93CH-3959489",
+      "title": "AI agents are now communicating with each other in a language humans don’t understand, Microsoft executive warns",
+      "source": "MarketWatch",
+      "published": "2026-12-09T16:30:00Z",
+      "link": "https://www.marketwatch.com/story/ai-is-veering-off-course-microsoft-executive-says-why-this-warning-is-different-8a48f829?mod=mw_rss_topstories",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "PLTR",
+        "CAT"
+      ],
+      "summary": "Microsoft president Brad Smith is calling on Washington to act decisively on AI regulation and not to leave decisions in the hands of top AI model developers."
+    },
+    {
+      "title": "Trump Tells the Fed “There Is No Inflation” Before Expected Rate Hike",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T16:27:01Z",
+      "link": "https://247wallst.com/investing/2026/12/09/trump-tells-the-fed-there-is-no-inflation-before-expected-rate-hike/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "GLD",
-        "JPM",
-        "GS"
+        "SPY",
+        "TLT"
       ],
-      "summary": ""
+      "summary": "The president says growth should never be stifled, but the bond market keeps its own score. While the Fed weighs its next move, long-term Treasury holders may be the ones who pay for any pressure from the White House."
     },
     {
-      "title": "Ambarella apuesta por el crecimiento de la IA física en Nasdaq Londres",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T16:31:13Z",
-      "link": "https://es.investing.com/news/transcripts/ambarella-apuesta-por-el-crecimiento-de-la-ia-fisica-en-nasdaq-londres-93CH-3959487",
-      "sentiment_score": 0.5,
+      "title": "Astera Labs Rises 4% as Canaccord Starts It at Buy, Says “Fear Is a Poor Appraiser”",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T16:21:07Z",
+      "link": "https://www.tikr.com/blog/astera-labs-rises-4-as-canaccord-starts-it-at-buy-says-fear-is-a-poor-appraiser?ref=yahoofinance&tlnk=yf-261209-2jqq9mvf&.tsrc=rss",
+      "sentiment_score": 0.2,
       "sentiment_label": "Positivo",
       "matched_tickers": [
-        "QQQ"
+        "QQQ",
+        "XLK",
+        "NVDA",
+        "PLTR"
       ],
-      "summary": ""
+      "summary": "Key TakeawaysAstera Labs rose 4% today after Canaccord Genuity initiated coverage with a Buy and a $300 target, and also rated Nvidia a Buy. Canaccord argues fear has punished AI stocks with intact fundamentals, and t..."
     },
     {
-      "title": "Cboe en la conferencia de Goldman Sachs: el crecimiento va más allá de las opciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T16:31:13Z",
-      "link": "https://es.investing.com/news/transcripts/cboe-en-la-conferencia-de-goldman-sachs-el-crecimiento-va-mas-alla-de-las-opciones-93CH-3959485",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "GLD",
-        "GS"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Director de XBiotech Thomas Kuendig compra acciones por 54.910 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T16:31:13Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-xbiotech-thomas-kuendig-compra-acciones-por-54910-dolares-93CH-3959484",
+      "title": "Apple (AAPL) Is Fast Tracking A HomeView Robot For 2027",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T16:10:32Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/apple-aapl-fast-tracking-homeview-161032577.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "XLV"
+        "QQQ",
+        "AAPL"
       ],
-      "summary": ""
+      "summary": "Apple (NasdaqGS:AAPL) is fast tracking a robotic version of its HomeView smart display for a planned consumer launch in 2027. The company has reached internal engineering milestones on the HomeView robot that support..."
     },
     {
       "title": "Micron stock surges as lockup for stock repurchases expires",
@@ -171,6 +251,33 @@
       "summary": "Key TakeawaysArgus cut its NVIDIA price target to $175 from $220 and kept its Buy rating, after the stock fell 44% from its October closing high. The target cuts at Argus, Citi and UBS followed Jensen Huang’s exit and..."
     },
     {
+      "title": "SpaceX and Anthropic Opened the IPO Floodgates. Here Are 3 Tech IPOs to Watch for Next.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T15:51:02Z",
+      "link": "https://www.fool.com/investing/2026/12/09/spacex-and-anthropic-opened-the-ipo-floodgates-here-are-3-tech-ipos-to-watch-next/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "PLTR"
+      ],
+      "summary": "OpenAI, Canva, and Databricks could all be on deck for 2027 IPOs."
+    },
+    {
+      "title": "4 Stocks Down 50% or More That Could Be 2027’s Biggest Comeback Stories",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T15:51:02Z",
+      "link": "https://www.fool.com/investing/2026/12/09/4-stocks-down-50-or-more-that-could-be-2027-s-biggest-comeback-stories/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIA",
+        "BAC"
+      ],
+      "summary": "These businesses kept growing in 2026. Their stock prices didn’t."
+    },
+    {
       "title": "3 Stocks That Can Double in 2027 After Being Cut in Half in 2026",
       "source": "Yahoo Finance",
       "published": "2026-12-09T15:50:02Z",
@@ -201,102 +308,6 @@
         "BRK-B"
       ],
       "summary": "Buffett was right, too, recognizing that stocks don’t necessarily reflect their underlying company’s actual value in shorter-term time frames."
-    },
-    {
-      "title": "Nvidia Rallies As Investors Brace For 10-Q Report",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T15:48:44Z",
-      "link": "https://finance.yahoo.com/m/3d48863e-8202-35cb-af5f-c64ad1af4073/nvidia-rallies-as-investors.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "NVDA",
-        "INTC"
-      ],
-      "summary": "Drama surrounding Nvidia continues as the artificial intelligence chipmaker is scheduled to release its 10-Q report on Wednesday."
-    },
-    {
-      "title": "Nvidia’s 10-Q and Huang Baggage Are ‘Distractions,’ Why the Stock Will Still Double",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T15:48:00Z",
-      "link": "https://finance.yahoo.com/m/8d1fafe9-0868-36a5-bc6c-1076a9e56b5c/nvidia%E2%80%99s-10-q-and-huang.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SMH",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "BAC",
-        "TSM"
-      ],
-      "summary": "Demand for Nvidia's chips still outruns supply, its competitive moat holds, and stock buybacks should double."
-    },
-    {
-      "title": "Opinion: Nvidia “May Not Grow 75% Next Year,” per Gil Luria. 50% Would Still Be a Monster Year",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T15:46:34Z",
-      "link": "https://www.tikr.com/blog/opinion-nvidia-may-not-grow-75-next-year-per-gil-luria-50-would-still-be-a-monster-year?ref=yahoofinance&tlnk=yf-261209-hrqv7648&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "DIA",
-        "XLK",
-        "SMH",
-        "NVDA",
-        "ORCL",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": "Key TakeawaysD. A. Davidson’s Gil Luria said Nvidia may grow 50% next year instead of 75%, pointing to sales at risk in Asia and a slowdown in AI clouds that borrow to buy chips."
-    },
-    {
-      "title": "Big Tech Can’t Quit Broadcom—It’s Paying $100 Billion to Stay Locked In",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T15:45:11Z",
-      "link": "https://247wallst.com/investing/2026/12/09/big-tech-cant-quit-broadcom-its-paying-100-billion-to-stay-locked-in/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "AVGO",
-        "PLTR"
-      ],
-      "summary": "Broadcom's stock has slid over the past year while the world's biggest AI spenders keep signing multiyear contracts with it. One investor keeps buying ahead of earnings, but a hidden financing risk could still turn th..."
-    },
-    {
-      "title": "VIX Today: What Wall Street’s Fear Gauge Is Telling Investors After the Opening Bell",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T15:44:07Z",
-      "link": "https://247wallst.com/investing/2026/12/09/vix-today-what-wall-streets-fear-gauge-is-telling-investors-after-the-opening-bell-2/?.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "BAC"
-      ],
-      "summary": "Fear crept back into the market in just three sessions, and the blame doesn't fall on the Fed alone. One megacap stock with a delayed filing is quietly steering the volatility outlook for every index investor."
-    },
-    {
-      "title": "Canada Digital Transformation Market Report 2026-2035: Sovereign AI and Cloud Investment Drive Demand, Profiling CGI, OpenText, TELUS, Microsoft, Bell Canada & Other Key Players",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T15:44:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/canada-digital-transformation-market-report-154400370.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "XLK",
-        "MSFT",
-        "ORCL",
-        "PLTR",
-        "ADA-EUR"
-      ],
-      "summary": "AI adoption among Canadian businesses doubled to 12.2% in the second quarter of 2025, while federal sovereign compute funding and Microsoft's C$19 billion commitment are expanding domestic cloud and AI capacity.Dublin..."
     },
     {
       "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
@@ -380,30 +391,6 @@
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": "Pimco has made a bold contrarian call. Here’s what investors need to consider."
-    },
-    {
-      "title": "The surprise loser of the Nvidia scandal could be Europe’s most valuable company",
-      "source": "MarketWatch",
-      "published": "2026-12-09T14:41:00Z",
-      "link": "https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "The Dutch government has pushed against Washington for its MATCH Act, which is designed to pressure allies into aligning their export controls with the U.S."
-    },
-    {
-      "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
-      "source": "MarketWatch",
-      "published": "2026-12-09T14:30:00Z",
-      "link": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "“I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”"
     },
     {
       "title": "Navarra juega al límite con la CNMV al comprar un 17% de Azkoyen en plena opa de Jainaga",
