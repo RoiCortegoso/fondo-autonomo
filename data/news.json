@@ -1,106 +1,48 @@
 {
-  "last_updated": "2026-12-09T20:11:16Z",
-  "overall_sentiment": -0.133,
+  "last_updated": "2026-12-09T20:21:16Z",
+  "overall_sentiment": -0.076,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "La acción de Axos Financial toca mínimos de 52 semanas en 80,97 dólares",
+      "title": "El director ejecutivo de Equity Bancshares compra casi 30.000 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-09T20:11:16Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-axos-financial-toca-minimos-de-52-semanas-en-8097-dolares-93CH-3959640",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
+      "published": "2026-12-09T20:21:16Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-equity-bancshares-compra-casi-30000-dolares-en-acciones-93CH-3959711",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Las acciones de First Merchants Corporation caen a mínimos de 52 semanas en 35,64 dólares",
+      "title": "La acción Serie A de Atlanta Braves Holdings alcanza máximos históricos en 60,63 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-09T20:11:16Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-first-merchants-corporation-caen-a-minimos-de-52-semanas-en-3564-dolares-93CH-3959637",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Texas Capital Bancshares toca mínimos de 52 semanas en 87,16 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T20:11:16Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-texas-capital-bancshares-toca-minimos-de-52-semanas-en-8716-dolares-93CH-3959635",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Bright Horizons alcanzan mínimos de 52 semanas en 47,83 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T20:11:16Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-bright-horizons-alcanzan-minimos-de-52-semanas-en-4783-dolares-93CH-3959634",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de BlackRock Enhanced Equity Div Trust cae a mínimos de 52 semanas",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T20:11:16Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-blackrock-enhanced-equity-div-trust-cae-a-minimos-de-52-semanas-93CH-3959633",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La Fed sube los tipos por segunda vez en el año y apunta a dos alzas más en 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T20:11:16Z",
-      "link": "https://es.investing.com/news/economy-news/la-fed-sube-su-tasa-de-politica-monetaria-clave-25-puntos-basicos-3959636",
+      "published": "2026-12-09T20:21:16Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-serie-a-de-atlanta-braves-holdings-alcanza-maximos-historicos-en-6063-dolares-93CH-3959710",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Brady en Sidoti: plataforma más grande y la atención más precisa",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T20:21:16Z",
+      "link": "https://es.investing.com/news/transcripts/brady-en-sidoti-plataforma-mas-grande-y-la-atencion-mas-precisa-93CH-3959709",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [
-        "SPY"
+        "SLV"
       ],
       "summary": ""
     },
     {
-      "title": "Bank of America en conferencia de Goldman Sachs: la banca impulsa el crecimiento",
+      "title": "Blue Owl en la Conferencia de Servicios Financieros de Goldman Sachs 2026",
       "source": "Investing.com ES",
-      "published": "2026-12-09T20:11:16Z",
-      "link": "https://es.investing.com/news/transcripts/bank-of-america-en-conferencia-de-goldman-sachs-la-banca-impulsa-el-crecimiento-93CH-3959629",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "GLD",
-        "BAC",
-        "GS",
-        "SAN.MC",
-        "BBVA.MC"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "AMD en la conferencia tecnológica de Barclays: la demanda de IA supera a la oferta",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T20:11:16Z",
-      "link": "https://es.investing.com/news/transcripts/amd-en-la-conferencia-tecnologica-de-barclays-la-demanda-de-ia-supera-a-la-oferta-93CH-3959628",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "AMD"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "LPL Financial en conferencia de Goldman Sachs: la atención se centra en el crecimiento",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T20:11:16Z",
-      "link": "https://es.investing.com/news/transcripts/lpl-financial-en-conferencia-de-goldman-sachs-la-atencion-se-centra-en-el-crecimiento-93CH-3959627",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
+      "published": "2026-12-09T20:21:16Z",
+      "link": "https://es.investing.com/news/transcripts/blue-owl-en-la-conferencia-de-servicios-financieros-de-goldman-sachs-2026-93CH-3959708",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [
         "GLD",
         "GS"
@@ -108,13 +50,72 @@
       "summary": ""
     },
     {
-      "title": "Director de Winchester Bancorp compra 40.147 dólares en acciones",
+      "title": "JPMorgan crea un laboratorio de IA para competir con los grandes fondos de trading",
       "source": "Investing.com ES",
-      "published": "2026-12-09T20:11:16Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-winchester-bancorp-compra-40147-dolares-en-acciones-93CH-3959626",
+      "published": "2026-12-09T20:21:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/jpmorgan-crea-un-laboratorio-de-ia-para-competir-con-los-grandes-fondos-de-trading-93CH-3959707",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "JPM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "NorthStar Earth & Space nombra nueva vicepresidenta de relaciones con inversores",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T20:21:16Z",
+      "link": "https://es.investing.com/news/company-news/northstar-earth--space-nombra-nueva-vicepresidenta-de-relaciones-con-inversores-93CH-3959705",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Raymond James recorta el precio objetivo de Toll Bros. por débil demanda",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T20:21:16Z",
+      "link": "https://es.investing.com/news/analyst-ratings/raymond-james-recorta-el-precio-objetivo-de-toll-bros-por-debil-demanda-93CH-3959704",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Ingevity en el foro Bernstein: negocio más ágil y flujo de caja estable",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T20:21:16Z",
+      "link": "https://es.investing.com/news/transcripts/ingevity-en-el-foro-bernstein-negocio-mas-agil-y-flujo-de-caja-estable-93CH-3959702",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GLD",
+        "MC.PA",
+        "RMS.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Director de Omega Flex compra 5.907 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T20:21:16Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-omega-flex-compra-5907-dolares-en-acciones-93CH-3959701",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Moody’s Analytics en conferencia de Goldman Sachs: la IA como motor de crecimiento unificado",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T20:21:16Z",
+      "link": "https://es.investing.com/news/transcripts/moodys-analytics-en-conferencia-de-goldman-sachs-la-ia-como-motor-de-crecimiento-unificado-93CH-3959699",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "GLD",
+        "GS"
+      ],
       "summary": ""
     },
     {
