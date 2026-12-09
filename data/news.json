@@ -1,114 +1,278 @@
 {
-  "last_updated": "2026-12-09T15:51:14Z",
-  "overall_sentiment": 0.014,
+  "last_updated": "2026-12-09T16:01:14Z",
+  "overall_sentiment": 0.029,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Nuveen Muni. H Income Opp. Fund cae a mínimos de 52 semanas en 8,20 dólares",
+      "title": "JPMorgan en la conferencia de Goldman Sachs: perspectivas estables y costes al alza",
       "source": "Investing.com ES",
-      "published": "2026-12-09T15:51:14Z",
-      "link": "https://es.investing.com/news/company-news/nuveen-muni-h-income-opp-fund-cae-a-minimos-de-52-semanas-en-820-dolares-93CH-3959465",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Spotify recorta 400 empleos y advierte de 250 más en 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T15:51:14Z",
-      "link": "https://es.investing.com/news/stock-market-news/spotify-recorta-400-empleos-y-advierte-de-250-mas-en-2027-3959463",
+      "published": "2026-12-09T16:01:14Z",
+      "link": "https://es.investing.com/news/transcripts/jpmorgan-en-la-conferencia-de-goldman-sachs-perspectivas-estables-y-costes-al-alza-93CH-3959489",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
+      "matched_tickers": [
+        "GLD",
+        "JPM",
+        "GS"
+      ],
       "summary": ""
     },
     {
-      "title": "Las opciones de Lennar apuntan a un movimiento del 6,4% antes de resultados del 16 de diciembre",
+      "title": "Ambarella apuesta por el crecimiento de la IA física en Nasdaq Londres",
       "source": "Investing.com ES",
-      "published": "2026-12-09T15:51:14Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-opciones-de-lennar-apuntan-a-un-movimiento-del-64-antes-de-resultados-del-16-de-diciembre-93CH-3959461",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las opciones de Jabil apuntan a un movimiento del 8,3% antes de resultados",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T15:51:14Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-opciones-de-jabil-apuntan-a-un-movimiento-del-83-antes-de-resultados-93CH-3959460",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las opciones de Scorpio Tankers implican un movimiento del 1,8% en resultados",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T15:51:14Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-opciones-de-scorpio-tankers-implican-un-movimiento-del-18-en-resultados-93CH-3959459",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Super Micro Computer?",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T15:51:14Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-super-micro-computer-93CH-3959458",
+      "published": "2026-12-09T16:01:14Z",
+      "link": "https://es.investing.com/news/transcripts/ambarella-apuesta-por-el-crecimiento-de-la-ia-fisica-en-nasdaq-londres-93CH-3959487",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "QQQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Cboe en la conferencia de Goldman Sachs: el crecimiento va más allá de las opciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T16:01:14Z",
+      "link": "https://es.investing.com/news/transcripts/cboe-en-la-conferencia-de-goldman-sachs-el-crecimiento-va-mas-alla-de-las-opciones-93CH-3959485",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "GLD",
+        "GS"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Director de XBiotech Thomas Kuendig compra acciones por 54.910 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T16:01:14Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-xbiotech-thomas-kuendig-compra-acciones-por-54910-dolares-93CH-3959484",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Exclusiva: el director ejecutivo de dLocal sobre economía de pagos y crecimiento",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T16:01:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/exclusiva-el-director-ejecutivo-de-dlocal-sobre-economia-de-pagos-y-crecimiento-3959488",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "V",
+        "MA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué se desploman hoy las acciones de Photronics?",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T16:01:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploman-hoy-las-acciones-de-photronics-93CH-3959483",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "La acción de BPYPN alcanza su mínimos de 52 semanas en 12,7 USD",
+      "title": "¿Por qué caen hoy las acciones de Campbell’s?",
       "source": "Investing.com ES",
-      "published": "2026-12-09T15:51:14Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-bpypn-alcanza-su-minimos-de-52-semanas-en-127-usd-93CH-3959457",
+      "published": "2026-12-09T16:01:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-campbells-93CH-3959482",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "¿Por qué caen hoy las acciones de Adobe?",
+      "title": "¿Por qué sube hoy la acción de Sunbelt Rentals?",
       "source": "Investing.com ES",
-      "published": "2026-12-09T15:51:14Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-adobe-93CH-3959456",
+      "published": "2026-12-09T16:01:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-sunbelt-rentals-93CH-3959481",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Acciones de RUM Group alcanzan mínimos de 52 semanas a 0,4 USD",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T16:01:14Z",
+      "link": "https://es.investing.com/news/company-news/acciones-de-rum-group-alcanzan-minimos-de-52-semanas-a-04-usd-93CH-3959479",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "L.B. Foster en la conferencia Sidoti: la empresa profundiza su estrategia de crecimiento",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T16:01:14Z",
+      "link": "https://es.investing.com/news/transcripts/lb-foster-en-la-conferencia-sidoti-la-empresa-profundiza-su-estrategia-de-crecimiento-93CH-3959477",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "The affordability crisis is barreling down on retirees. Here’s what might help.",
+      "source": "MarketWatch",
+      "published": "2026-12-09T15:59:00Z",
+      "link": "https://www.marketwatch.com/story/the-affordability-crisis-is-barreling-down-on-retirees-heres-what-might-help-2e0c0dc7?mod=mw_rss_topstories",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [
-        "ADBE"
+        "DIA"
       ],
-      "summary": ""
+      "summary": "As costs rise, the old rules of saving for retirement no longer apply. Lawmakers should pay attention."
     },
     {
-      "title": "Japón Post Holdings vende 1,5 millones de dólares en acciones de Aflac",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T15:51:14Z",
-      "link": "https://es.investing.com/news/insider-trading-news/japon-post-holdings-vende-15-millones-de-dolares-en-acciones-de-aflac-93CH-3959455",
+      "title": "3 Stocks That Can Double in 2027 After Being Cut in Half in 2026",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T15:50:02Z",
+      "link": "https://www.fool.com/investing/2026/12/09/3-stocks-that-can-double-in-2027-after-being-cut-in-half-in-2026/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": "Doubling from here would still leave each of these three stocks below where it started in 2026. Here is what could get them moving."
+    },
+    {
+      "title": "Altria Stock Is Up 35% in 2026. Is the 5.6%-Yielding Dividend King Still a Buy for 2027?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T15:50:02Z",
+      "link": "https://www.fool.com/investing/2026/12/09/altria-stock-is-up-35-in-2026-is-the-5-6-yielding-dividend-king-still-a-buy-for-2027/?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": "Altria's yield has compressed nearly two full percentage points below its five-year average. Here is what that historical valuation signal means for income investors heading into 2027."
+    },
+    {
+      "title": "Warren Buffett Wanted Berkshire Owners Who Think in Decades. Its Stock Has Been Higher After Every 10-Year Stretch Since 1980.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T15:50:02Z",
+      "link": "https://www.fool.com/investing/2026/12/09/warren-buffett-wanted-berkshire-owners-who-think-in-decades-its-stock-has-been-higher-after-every-10-year-stretch-since-1980/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "EWJ"
+        "BRK-B"
       ],
-      "summary": ""
+      "summary": "Buffett was right, too, recognizing that stocks don’t necessarily reflect their underlying company’s actual value in shorter-term time frames."
     },
     {
-      "title": "¿Por qué sube hoy la acción de Intel?",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T15:51:14Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-intel-93CH-3959453",
+      "title": "Nvidia Rallies As Investors Brace For 10-Q Report",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T15:48:44Z",
+      "link": "https://finance.yahoo.com/m/3d48863e-8202-35cb-af5f-c64ad1af4073/nvidia-rallies-as-investors.html?.tsrc=rss",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
+        "NVDA",
         "INTC"
       ],
-      "summary": ""
+      "summary": "Drama surrounding Nvidia continues as the artificial intelligence chipmaker is scheduled to release its 10-Q report on Wednesday."
+    },
+    {
+      "title": "Nvidia’s 10-Q and Huang Baggage Are ‘Distractions,’ Why the Stock Will Still Double",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T15:48:00Z",
+      "link": "https://finance.yahoo.com/m/8d1fafe9-0868-36a5-bc6c-1076a9e56b5c/nvidia%E2%80%99s-10-q-and-huang.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "BAC",
+        "TSM"
+      ],
+      "summary": "Demand for Nvidia's chips still outruns supply, its competitive moat holds, and stock buybacks should double."
+    },
+    {
+      "title": "Opinion: Nvidia “May Not Grow 75% Next Year,” per Gil Luria. 50% Would Still Be a Monster Year",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T15:46:34Z",
+      "link": "https://www.tikr.com/blog/opinion-nvidia-may-not-grow-75-next-year-per-gil-luria-50-would-still-be-a-monster-year?ref=yahoofinance&tlnk=yf-261209-hrqv7648&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIA",
+        "XLK",
+        "SMH",
+        "NVDA",
+        "ORCL",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
+      ],
+      "summary": "Key TakeawaysD. A. Davidson’s Gil Luria said Nvidia may grow 50% next year instead of 75%, pointing to sales at risk in Asia and a slowdown in AI clouds that borrow to buy chips."
+    },
+    {
+      "title": "VIX Today: What Wall Street’s Fear Gauge Is Telling Investors After the Opening Bell",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T15:44:07Z",
+      "link": "https://247wallst.com/investing/2026/12/09/vix-today-what-wall-streets-fear-gauge-is-telling-investors-after-the-opening-bell-2/?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "DIA"
+      ],
+      "summary": "The Cboe Volatility Index (VIX), Wall Street's fear gauge, closed at about 23 on December 7, up 7.3% from the prior session. That is the most recent official close, and it puts the VIX in elevated territory ahead of t..."
+    },
+    {
+      "title": "Canada Digital Transformation Market Report 2026-2035: Sovereign AI and Cloud Investment Drive Demand, Profiling CGI, OpenText, TELUS, Microsoft, Bell Canada & Other Key Players",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T15:44:00Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/canada-digital-transformation-market-report-154400370.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "XLK",
+        "MSFT",
+        "ORCL",
+        "PLTR",
+        "ADA-EUR"
+      ],
+      "summary": "AI adoption among Canadian businesses doubled to 12.2% in the second quarter of 2025, while federal sovereign compute funding and Microsoft's C$19 billion commitment are expanding domestic cloud and AI capacity.Dublin..."
+    },
+    {
+      "title": "No Merger, No Problem: SpaceX Will Work With Tesla Even At 'Arm's Length,' CFO Says",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T15:41:48Z",
+      "link": "https://finance.yahoo.com/m/8c52b46f-3d0d-33f1-a4f3-72eba95462b1/no-merger%2C-no-problem%3A-spacex.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLK",
+        "TSLA",
+        "PLTR"
+      ],
+      "summary": "SpaceX CFO Bret Johnsen said it will keep working with Tesla even at \"arm's length.\" Wall Street believes merger talks could restart as soon as next year."
+    },
+    {
+      "title": "Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T15:40:05Z",
+      "link": "https://finance.yahoo.com/video/broadcom-earnings-microns-stock-buyback-the-fed--nvidia-key-stories-to-watch-154005341.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "NVDA",
+        "AVGO",
+        "BAC"
+      ],
+      "summary": "It's a big day for Wall Street, with the Federal Reserve's policy decision on deck, Nvidia's (NVDA) 10-Q filing deadline looming, Broadcom's (AVGO) quarterly earnings release, and Micron's (MU) $130 billion stock buyb..."
     },
     {
       "title": "Rivian takes aim at Tesla FSD with new 'Point-to-Point' self-driving",
@@ -125,153 +289,23 @@
       "summary": "Rivian's bid to take on Tesla self-driving took a step forward on Wednesday."
     },
     {
-      "title": "BC-Most Active Stocks",
+      "title": "OpenAI Reportedly Makes Its Chips Its Top Investment Priority for 2027 and Plans to Sell Them. Broadcom Reports December 9",
       "source": "Yahoo Finance",
-      "published": "2026-12-09T15:33:14Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153314832.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "QQQ",
-        "INTC",
-        "ADA-EUR"
-      ],
-      "summary": "NEW YORK (AP) — prices for the Nasdaq composite, NYSE and NYSE American listed most active stocks. Nasdaq most active stocks:Stock Name Volume High Low Last Change Faraday Future Intel."
-    },
-    {
-      "title": "Nvidia is not Enron: Why JPMorgan says the comparison goes too far",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T15:28:42Z",
-      "link": "https://finance.yahoo.com/video/nvidia-is-not-enron-why-jpmorgan-says-the-comparison-goes-too-far-152842945.html?.tsrc=rss",
+      "published": "2026-12-09T15:36:18Z",
+      "link": "https://www.tikr.com/blog/openai-reportedly-makes-its-chips-its-top-investment-priority-for-2027-and-plans-to-sell-them-broadcom-reports-december-9?ref=yahoofinance&tlnk=yf-261209-q7w3643j&.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "NVDA",
-        "JPM"
-      ],
-      "summary": "JPMorgan (JPM) released a note on Tuesday addressing the frequent comparisons between Nvidia (NVDA) and Enron. Yahoo Finance Executive Editor Brian Sozzi takes a closer look."
-    },
-    {
-      "title": "Opinion: “Tesla FSD Is Now Superhuman,” and People Don’t Appreciate It Yet, per a Sequoia Partner",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T15:26:46Z",
-      "link": "https://www.tikr.com/blog/opinion-tesla-fsd-is-now-superhuman-and-people-dont-appreciate-it-yet-per-a-sequoia-partner?ref=yahoofinance&tlnk=yf-261209-vc5fm5m7&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "EEM",
-        "XLK",
-        "TSLA",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysOn Bloomberg Tech, Sequoia Capital partner Shaun Maguire said Tesla’s Full Self-Driving software is “now superhuman” and that few people know it yet. Investors seem to know it already: Tesla trades at 172..."
-    },
-    {
-      "title": "Lium Pays GPU Owners For Idle Time As Well As Rentals, As It Seeks B300, B200 And H200 Capacity",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T15:26:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/lium-pays-gpu-owners-idle-152600477.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "B300 providers on Lium earned $5,830 to $6,340 per GPU over the past 30 days, gross, and more than 80% of listed B300s are rented DUBAI, United Arab Emirates, Dec. 09, 2026 (GLOBE NEWSWIRE) -- Lium, a GPU marketplace,..."
-    },
-    {
-      "title": "Stock Market Today: Nasdaq Leads Charge As Fed Decision, Warsh Comments Loom; AI Stock Surges (Live Coverage)",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T15:21:59Z",
-      "link": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "QQQ",
-        "DIA",
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "The Dow Jones index wavers Wednesday ahead of the Fed's rate decision and Warsh's comments. Nvidia's 10-Q report is due today."
-    },
-    {
-      "title": "AMD Is Down 32% From Its Record: Where Is the AI Chip Stock Headed in 2027?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T15:20:02Z",
-      "link": "https://www.fool.com/investing/2026/12/09/amd-is-down-32-from-its-record-where-is-the-ai-chip-stock-headed-in-2027/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "DIA",
         "XLK",
         "SMH",
-        "AMD",
-        "PLTR"
+        "MSFT",
+        "AVGO",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
       ],
-      "summary": "AMD is caught up in its own problems and those of an archrival, but it could be a buying opportunity despite those challenges."
-    },
-    {
-      "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T15:18:47Z",
-      "link": "https://247wallst.com/investing/2026/12/09/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-7/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "QQQ",
-        "DIA",
-        "NVDA",
-        "ETH-EUR"
-      ],
-      "summary": "NVIDIA is climbing while the rest of the market sags, and a filing deadline lands on the same day as a Fed decision. Which one will decide whether tech holds its ground by Thursday?"
-    },
-    {
-      "title": "Nvidia stock rises 2% amid speculation company will meet 10-Q deadline",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T15:18:04Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-rises-2-amid-151804073.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "NVDA"
-      ],
-      "summary": "Investing.com -- Nvidia (NASDAQ: NVDA) shares rose about 2% Wednesday amid speculation that the chipmaker would meet the extended deadline to file its delayed quarterly 10-Q, with a subsequent Semafor report reinforci..."
-    },
-    {
-      "title": "S&P 500 Today: What Investors Need to Know as Stock Market Awaits NVIDIA Filing",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T15:16:20Z",
-      "link": "https://247wallst.com/investing/2026/12/09/sp-500-today-what-investors-need-to-know-as-stock-market-awaits-nvidia-filing/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Two high-stakes events collide on Wednesday for Wall Street: a central bank decision and a deadline that could confirm or deepen doubts about the market's biggest chip giant. Index investors have reason to watch both..."
-    },
-    {
-      "title": "Apple Could Be Synopsys' Unnamed AI Customer, Says Citi: 'IP Issues Weighing On SNPS Are Behind Us'",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T15:15:35Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/apple-could-be-synopsys-unnamed-ai-customer-says-citi-ip-issues-weighing-on-snps-are-behind-us/cN5jCreR9wF?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "VNQ",
-        "AAPL",
-        "PLTR"
-      ],
-      "summary": "The firm reiterated its ‘Buy’ rating and $610 price target on Synopsys, which implies a potential upside of around 45% from Tuesday’s closing price of roughly $420."
+      "summary": "Key TakeawaysOpenAI CFO Sarah Friar reportedly said the company’s chip program is its top investment priority for 2027 and that OpenAI will sell its chips to other companies. Selling Jalapeño, the chip OpenAI designed..."
     },
     {
       "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
@@ -295,20 +329,6 @@
         "RMS.PA"
       ],
       "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”"
-    },
-    {
-      "title": "What Is Tesla (TSLA) Signaling With Megapack Demand Surging And Its Battery Chief Leaving?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T15:09:30Z",
-      "link": "https://finance.yahoo.com/energy/articles/tesla-tsla-signaling-megapack-demand-150930911.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "TSLA",
-        "SOL-EUR"
-      ],
-      "summary": "Tesla (NasdaqGS:TSLA) reports its Megapack grid battery orders are nearly sold out for 2027 as of early December 2026. The company is expanding capacity at its Texas Megafactory to increase Megapack output in response..."
     },
     {
       "title": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
@@ -393,18 +413,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "“I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”"
-    },
-    {
-      "title": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
-      "source": "MarketWatch",
-      "published": "2026-12-09T14:17:00Z",
-      "link": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "DIA"
-      ],
-      "summary": "The yoga-wear maker trimmed its full-year forecast, citing “softer sales trends during the Cyber Five period.”"
     },
     {
       "title": "Navarra juega al límite con la CNMV al comprar un 17% de Azkoyen en plena opa de Jainaga",
