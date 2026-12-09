@@ -1,13 +1,60 @@
 {
-  "last_updated": "2026-12-09T03:31:15Z",
-  "overall_sentiment": -0.01,
+  "last_updated": "2026-12-09T03:41:16Z",
+  "overall_sentiment": -0.024,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "La Torre Kingdom de Arabia Saudí es atacada por los hutíes",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T03:41:16Z",
+      "link": "https://es.investing.com/news/economy-news/la-torre-kingdom-de-arabia-saudi-es-atacada-por-los-huties-3958339",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Las divisas asiáticas se mantienen estables; el kiwi sube tras la subida del RBNZ",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T03:41:16Z",
+      "link": "https://es.investing.com/news/forex-news/las-divisas-asiaticas-se-mantienen-estables-el-kiwi-sube-tras-la-subida-del-rbnz-3958337",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "V"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Carl Icahn vende acciones de Monro por 19,6 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T03:41:16Z",
+      "link": "https://es.investing.com/news/insider-trading-news/carl-icahn-vende-acciones-de-monro-por-196-millones-de-dolares-93CH-3958336",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Bitcoin se estabiliza en 47.000 dólares con la atención puesta en la Fed; GameStop vende todas sus monedas",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T03:41:16Z",
+      "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-estabiliza-en-47000-dolares-con-la-atencion-puesta-en-la-fed-gamestop-vende-todas-sus-monedas-3958334",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "BTC-EUR"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Las bolsas asiáticas caen por pérdidas tecnológicas antes de la decisión de la Fed; el RBNZ sube tipos",
       "source": "Investing.com ES",
-      "published": "2026-12-09T03:31:15Z",
+      "published": "2026-12-09T03:41:16Z",
       "link": "https://es.investing.com/news/stock-market-news/las-bolsas-asiaticas-caen-por-perdidas-tecnologicas-antes-de-la-decision-de-la-fed-el-rbnz-sube-los-tipos-3958333",
       "sentiment_score": -0.333,
       "sentiment_label": "Negativo",
@@ -20,7 +67,7 @@
     {
       "title": "GCAC firma un MOU para adquirir la empresa de ciberseguridad Altavane",
       "source": "Investing.com ES",
-      "published": "2026-12-09T03:31:15Z",
+      "published": "2026-12-09T03:41:16Z",
       "link": "https://es.investing.com/news/company-news/gcac-firma-un-mou-para-adquirir-la-empresa-de-ciberseguridad-altavane-93CH-3958331",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -30,7 +77,7 @@
     {
       "title": "Un gran accionista compra 324.657 dólares en acciones de Ark Restaurants",
       "source": "Investing.com ES",
-      "published": "2026-12-09T03:31:15Z",
+      "published": "2026-12-09T03:41:16Z",
       "link": "https://es.investing.com/news/insider-trading-news/un-gran-accionista-compra-324657-dolares-en-acciones-de-ark-restaurants-93CH-3958330",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -42,7 +89,7 @@
     {
       "title": "El presidente de Accel Entertainment vende 1,22 millones de dólares en acciones ordinarias",
       "source": "Investing.com ES",
-      "published": "2026-12-09T03:31:15Z",
+      "published": "2026-12-09T03:41:16Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-presidente-de-accel-entertainment-vende-122-millones-de-dolares-en-acciones-ordinarias-93CH-3958329",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -55,7 +102,7 @@
     {
       "title": "El presidente de Accel Entertainment vende acciones por 600.574 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-09T03:31:15Z",
+      "published": "2026-12-09T03:41:16Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-presidente-de-accel-entertainment-vende-acciones-por-600574-dolares-93CH-3958328",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -68,7 +115,7 @@
     {
       "title": "Directivo de Accel Entertainment vende 136.426 dólares en acciones ordinarias",
       "source": "Investing.com ES",
-      "published": "2026-12-09T03:31:15Z",
+      "published": "2026-12-09T03:41:16Z",
       "link": "https://es.investing.com/news/insider-trading-news/directivo-de-accel-entertainment-vende-136426-dolares-en-acciones-ordinarias-93CH-3958327",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -79,52 +126,24 @@
       "summary": ""
     },
     {
-      "title": "La Bolsa de Singapur planea lanzar un mercado de predicción regulado",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T03:31:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/la-bolsa-de-singapur-planea-lanzar-un-mercado-de-prediccion-regulado-3958326",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Cloudflare sufre interrupciones del servicio, según Downdetector",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T03:31:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/cloudflare-sufre-interrupciones-del-servicio-segun-downdetector-3958325",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "Asia stocks slip on tech losses ahead of Fed decision; RBNZ raises rates",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T03:25:45Z",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-slip-tech-losses-032545401.html?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
-        "DIA",
-        "ORCL"
+        "SPY",
+        "XLK",
+        "INTC",
+        "PLTR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Hasta un 40% y subiendo: las selecciones de IA que mantuvimos y añadimos en diciembre",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T03:31:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/hasta-un-40-y-subiendo-las-selecciones-de-ia-que-mantuvimos-y-anadimos-en-diciembre-3958322",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director ejecutivo de Venu Holding compra 10.000 dólares en acciones ordinarias",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T03:31:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-venu-holding-compra-10000-dolares-en-acciones-ordinarias-93CH-3958320",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "Investing.com-- Asian stocks fell on Wednesday as technology shares retreated amid persistent concerns over artificial intelligence investments and regulatory risks, while investors braced for a widely expected U.S. F..."
     },
     {
       "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
       "source": "Yahoo Finance",
-      "published": "2026-12-09T03:09:18Z",
+      "published": "2026-12-09T03:20:26Z",
       "link": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -134,6 +153,20 @@
         "NVDA"
       ],
       "summary": "The major indexes face key support and resistance. A Fed rate hike and, probably, Nvidia's 10-Q filing are on tap."
+    },
+    {
+      "title": "Morningstar (MORN) Could Be 4% Undervalued Following Its AI Push",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T03:14:38Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/morningstar-morn-could-4-undervalued-031438604.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "PLTR"
+      ],
+      "summary": "Morningstar (MORN) just pushed deeper into AI, allowing Direct Advisory Suite and Advisor Workstation users to tap Morningstar research through platforms like Claude, ChatGPT and Microsoft Copilot via new MCP connecto..."
     },
     {
       "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
@@ -278,16 +311,6 @@
       "summary": "The conglomerate's largest holding may be the clearest window into how the Oracle of Omaha handled concentration and winners."
     },
     {
-      "title": "Should You Buy Anthropic Stock Before Dec. 14? Here's What History Suggests.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T01:25:02Z",
-      "link": "https://www.fool.com/investing/2026/12/08/should-you-buy-anthropic-stock-before-dec-14-here-s-what-history-suggests/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": "Anthropic is approaching three major post-IPO milestones, but SpaceX's trading history suggests investors should temper their enthusiasm."
-    },
-    {
       "title": "U.S. stock futures dip with Fed rate hike, Nvidia filing in focus",
       "source": "Yahoo Finance",
       "published": "2026-12-09T01:08:59Z",
@@ -299,20 +322,6 @@
         "NVDA"
       ],
       "summary": "Investing.com-- U.S. stock futures fell on Tuesday evening as a recovery in technology shares lost steam before the conclusion of a Federal Reserve meeting where the central bank is widely expected to hike interest ra..."
-    },
-    {
-      "title": "Your $300,000 in VGT Holds $140,505 in Apple, Microsoft and Nvidia",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T01:03:13Z",
-      "link": "https://247wallst.com/investing/etf/2026/12/08/your-300000-in-vgt-holds-140505-in-apple-microsoft-and-nvidia/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "AAPL",
-        "MSFT",
-        "NVDA"
-      ],
-      "summary": "A 320-stock fund sounds like a safe way to own all of tech, and its fee is only 0.09%. But the real price of VGT never shows up on a fee table, and retirees drawing income may feel it first."
     },
     {
       "title": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
