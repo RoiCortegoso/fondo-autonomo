@@ -1,13 +1,87 @@
 {
-  "last_updated": "2026-12-09T10:41:20Z",
-  "overall_sentiment": -0.029,
+  "last_updated": "2026-12-09T10:51:14Z",
+  "overall_sentiment": -0.129,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "¿Por qué cae hoy la acción de Modivo?",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T10:51:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-modivo-93CH-3958771",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué se dispara hoy la acción de AeroVironment?",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T10:51:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-aerovironment-93CH-3958770",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de Sportradar?",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T10:51:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-sportradar-93CH-3958769",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de Zimmer Biomet?",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T10:51:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-zimmer-biomet-93CH-3958765",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Avantor?",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T10:51:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-avantor-93CH-3958764",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de LYFT?",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T10:51:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-lyft-93CH-3958763",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Uber?",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T10:51:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-uber-93CH-3958760",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "UBER"
+      ],
+      "summary": ""
+    },
+    {
       "title": "El director de contabilidad de Five9 vende acciones por 137.865 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-09T10:41:20Z",
+      "published": "2026-12-09T10:51:14Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-de-contabilidad-de-five9-vende-acciones-por-137865-dolares-93CH-3958755",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +91,7 @@
     {
       "title": "Las acciones de Enagás suben tras la doble mejora de BofA",
       "source": "Investing.com ES",
-      "published": "2026-12-09T10:41:20Z",
+      "published": "2026-12-09T10:51:14Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-enagas-suben-tras-la-doble-mejora-de-bofa-93CH-3958754",
       "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
@@ -29,7 +103,7 @@
     {
       "title": "Match Group en la Conferencia de Inversores de Nasdaq en Londres: la recuperación avanza",
       "source": "Investing.com ES",
-      "published": "2026-12-09T10:41:20Z",
+      "published": "2026-12-09T10:51:14Z",
       "link": "https://es.investing.com/news/transcripts/match-group-en-la-conferencia-de-inversores-de-nasdaq-en-londres-la-recuperacion-avanza-93CH-3958742",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,78 +113,16 @@
       "summary": ""
     },
     {
-      "title": "Jefferies inicia cobertura de Remix con compra por potencial del fármaco MYB contra el cáncer",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T10:41:20Z",
-      "link": "https://es.investing.com/news/analyst-ratings/jefferies-inicia-cobertura-de-remix-con-compra-por-potencial-del-farmaco-myb-contra-el-cancer-93CH-3958739",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Truist Securities inicia cobertura de Oracle con calificación de compra",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T10:41:20Z",
-      "link": "https://es.investing.com/news/analyst-ratings/truist-securities-inicia-cobertura-de-oracle-con-calificacion-de-compra-93CH-3958737",
+      "title": "Nvidia Outlook Damps Asian Stock Markets",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T10:35:24Z",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/nvidia-outlook-damps-asian-stock-103524654.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "ORCL"
+        "NVDA"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Jefferies inicia cobertura de Permian Resources con compra por perspectivas de crecimiento",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T10:41:20Z",
-      "link": "https://es.investing.com/news/analyst-ratings/jefferies-inicia-cobertura-de-permian-resources-con-compra-por-perspectivas-de-crecimiento-93CH-3958738",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Mettler-Toledo recibe calificación Overweight y objetivo de 2.000 dólares de Wells Fargo",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T10:41:20Z",
-      "link": "https://es.investing.com/news/analyst-ratings/mettlertoledo-recibe-calificacion-overweight-y-objetivo-de-2000-dolares-de-wells-fargo-93CH-3958736",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Thermo Fisher recibe calificación de Sobreponderar y objetivo de 850 dólares de Wells Fargo",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T10:41:20Z",
-      "link": "https://es.investing.com/news/analyst-ratings/thermo-fisher-recibe-calificacion-de-sobreponderar-y-objetivo-de-850-dolares-de-wells-fargo-93CH-3958734",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Allegro MicroSystems en la conferencia Nasdaq de Londres: crecimiento cerca del pico del ciclo",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T10:41:20Z",
-      "link": "https://es.investing.com/news/transcripts/allegro-microsystems-en-la-conferencia-nasdaq-de-londres-crecimiento-cerca-del-pico-del-ciclo-93CH-3958733",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "QQQ"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Acciones de Agilent reciben calificación Sobreponderado y objetivo de 220 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T10:41:20Z",
-      "link": "https://es.investing.com/news/analyst-ratings/acciones-de-agilent-reciben-calificacion-sobreponderado-y-objetivo-de-220-dolares-93CH-3958732",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "Asian stock markets largely tracked lower Wednesday after the US Department of Justice charged three"
     },
     {
       "title": "President Donald Trump's Investment Team Is Piling Into 2 of Wall Street's Hottest Stock-Split Stocks",
@@ -151,6 +163,38 @@
       "summary": "Asciende el precio del bitcoin hoy 9 de diciembre y se queda en 48.225,66 dólares. Leer"
     },
     {
+      "title": "Top VC: You Can Be Right About AI “and Still Pay the Wrong Price.” Oracle Holders Know It",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T10:20:23Z",
+      "link": "https://www.tikr.com/blog/top-vc-you-can-be-right-about-ai-and-still-pay-the-wrong-price-oracle-holders-know-it?ref=yahoofinance&tlnk=yf-261209-5hgq37g9&.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "ORCL",
+        "PLTR"
+      ],
+      "summary": "Key TakeawaysVenture capitalist Sarah Guo told CNBC investors can be right about AI and still overpay. Oracle’s EPS is expected to more than double by fiscal 2029, while its forward P/E fell from 46."
+    },
+    {
+      "title": "US Stock Futures Decline Ahead of Nvidia Filing Deadline, Broadcom Earnings and Federal Reserve Decision: Dow Jones, S&P, Nasdaq, Wall Street",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T10:17:54Z",
+      "link": "https://investorshub.advfn.com/market-news/article/41505/us-stock-futures-decline-ahead-of-nvidia-filing-deadline-broadcom-earnings-and-federal-reserve-decision-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "QQQ",
+        "DIA",
+        "XLK",
+        "NVDA",
+        "AVGO",
+        "PLTR"
+      ],
+      "summary": "US stock futures moved lower on Wednesday as investors awaited Nvidia’s (NASDAQ:NVDA) delayed quarterly financial filing, earnings from Broadcom (NASDAQ:AVGO) and the Federal Reserve’s interest rate decision. Concerns..."
+    },
+    {
       "title": "Nvidia's Enron problem: Why JPMorgan says the comparison goes too far",
       "source": "Yahoo Finance",
       "published": "2026-12-09T10:16:24Z",
@@ -162,6 +206,21 @@
         "JPM"
       ],
       "summary": "Nvidia continues to be compared to Enron."
+    },
+    {
+      "title": "Nvidia's premature victory lap: 5 revelations since Huang's reinstatement",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T10:15:05Z",
+      "link": "https://www.axios.com/2026/12/09/nvidia-huang-crisis-stock#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Sixteen days after President Trump brokered Jensen Huang's return to Nvidia , a steady drumbeat of revelations has only deepened the crisis engulfing America's most vital AI chip company."
     },
     {
       "title": "Ranking the \"Magnificent Seven\" for 2027: Here's My No. 1 Pick (Hint: It's Not Nvidia)",
@@ -271,50 +330,6 @@
       "summary": "Dave Ramsey says fear is a terrible investment advisor, and he has a point. But a $10,000 test on two very different stocks reveals the risk he skipped, and it decides whether staying calm pays or costs you."
     },
     {
-      "title": "Nscale Axes $1.65 Billion Anyscale Deal in Deepening Cash Crunch",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T09:24:42Z",
-      "link": "https://finance.yahoo.com/technology/articles/nscale-axes-1-65-billion-092442824.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA",
-        "BAC"
-      ],
-      "summary": "Nscale Plc is dropping a $1.65 billion deal for software startup Anyscale to help alleviate a cash crunch after the British data center startup hit delays in a crucial credit backstop with Nvidia Corp. and put off its..."
-    },
-    {
-      "title": "Market Chatter: Gorilla Technology Seeks $1.7 Billion Loan to Finance Nvidia AI Infrastructure in India",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T09:22:58Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-gorilla-technology-seeks-092258308.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "INTC",
-        "PLTR",
-        "CAT"
-      ],
-      "summary": "Gorilla Technology (GRRR) is seeking a $1.7 billion credit facility to finance artificial intelligen"
-    },
-    {
-      "title": "NOK Stock Eyes Third Straight Annual Gain: Nokia Connects The Dots On AI-Native Networks With Nvidia, SK Telecom",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T09:19:40Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nok-stock-eyes-third-straight-annual-gain-nokia-connects-the-dots-on-ai-native-networks-with-nvidia-sk-telecom/cN5jqBGR9v6?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR",
-        "TEF.MC"
-      ],
-      "summary": "Nokia is teaming up with SK Telecom and Nvidia to test AI-RAN capabilities."
-    },
-    {
       "title": "Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed",
       "source": "MarketWatch",
       "published": "2026-12-09T09:19:00Z",
@@ -327,18 +342,6 @@
         "PLTR"
       ],
       "summary": "President Donald Trump reportedly took a new tack in his efforts to sway Federal Reserve interest-rate policy by directly emailing board members of his monetary-policy views."
-    },
-    {
-      "title": "3 US Chip Stocks to Watch as China Export Controls Shift Fab Spending",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T09:12:44Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/3-us-chip-stocks-watch-091244711.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Sudden legal heat around diverted Nvidia GPU servers to China has turned a niche export control story into a front-page risk for chip hardware, compliance teams and investors alike. When rules tighten, capital often l..."
     },
     {
       "title": "SpaceX calienta motores: a por la directriz bajista",
