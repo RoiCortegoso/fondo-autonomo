@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-09T18:41:19Z",
-  "overall_sentiment": 0.0,
+  "last_updated": "2026-12-09T18:51:17Z",
+  "overall_sentiment": 0.029,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
       "title": "El Departamento de Energía ofrece a Hawaiian Electric un préstamo de 3.000 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-09T18:41:19Z",
+      "published": "2026-12-09T18:51:17Z",
       "link": "https://es.investing.com/news/stock-market-news/el-departamento-de-energia-ofrece-a-hawaiian-electric-un-prestamo-de-3000-millones-de-dolares-93CH-3959592",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -21,7 +21,7 @@
     {
       "title": "El director ejecutivo de Webull compra 777.500 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-09T18:41:19Z",
+      "published": "2026-12-09T18:51:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-webull-compra-777500-dolares-en-acciones-93CH-3959589",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -31,7 +31,7 @@
     {
       "title": "Electra Battery Materials en el Q4 Investor Virtual Summit: impulso al refino",
       "source": "Investing.com ES",
-      "published": "2026-12-09T18:41:19Z",
+      "published": "2026-12-09T18:51:17Z",
       "link": "https://es.investing.com/news/transcripts/electra-battery-materials-en-el-q4-investor-virtual-summit-impulso-al-refino-93CH-3959586",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -41,7 +41,7 @@
     {
       "title": "Nexon nombra a Daehyun Kang como próximo director ejecutivo",
       "source": "Investing.com ES",
-      "published": "2026-12-09T18:41:19Z",
+      "published": "2026-12-09T18:51:17Z",
       "link": "https://es.investing.com/news/company-news/nexon-nombra-a-daehyun-kang-como-proximo-director-ejecutivo-93CH-3959584",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -51,7 +51,7 @@
     {
       "title": "Equinix en la Cumbre TMT de Wells Fargo: apuesta por el edge de IA",
       "source": "Investing.com ES",
-      "published": "2026-12-09T18:41:19Z",
+      "published": "2026-12-09T18:51:17Z",
       "link": "https://es.investing.com/news/transcripts/equinix-en-la-cumbre-tmt-de-wells-fargo-apuesta-por-el-edge-de-ia-93CH-3959582",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -61,7 +61,7 @@
     {
       "title": "Datadog en la conferencia de Barclays: la IA y la complejidad en la nube impulsan el crecimiento",
       "source": "Investing.com ES",
-      "published": "2026-12-09T18:41:19Z",
+      "published": "2026-12-09T18:51:17Z",
       "link": "https://es.investing.com/news/transcripts/datadog-en-la-conferencia-de-barclays-la-ia-y-la-complejidad-en-la-nube-impulsan-el-crecimiento-93CH-3959581",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -71,7 +71,7 @@
     {
       "title": "Nexstar en la cumbre TMT de Wells Fargo: la publicidad política compensa la presión",
       "source": "Investing.com ES",
-      "published": "2026-12-09T18:41:19Z",
+      "published": "2026-12-09T18:51:17Z",
       "link": "https://es.investing.com/news/transcripts/nexstar-en-la-cumbre-tmt-de-wells-fargo-la-publicidad-politica-compensa-la-presion-93CH-3959580",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -81,7 +81,7 @@
     {
       "title": "Marvell en la conferencia de Barclays: la fusión apuesta por la óptica de IA",
       "source": "Investing.com ES",
-      "published": "2026-12-09T18:41:19Z",
+      "published": "2026-12-09T18:51:17Z",
       "link": "https://es.investing.com/news/transcripts/marvell-en-la-conferencia-de-barclays-la-fusion-apuesta-por-la-optica-de-ia-93CH-3959579",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -91,7 +91,7 @@
     {
       "title": "TD Cowen elige a Edwards Lifesciences como su mejor opción en MedTech para 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-09T18:41:19Z",
+      "published": "2026-12-09T18:51:17Z",
       "link": "https://es.investing.com/news/stock-market-news/td-cowen-elige-a-edwards-lifesciences-como-su-mejor-opcion-en-medtech-para-2027-3959577",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -101,12 +101,40 @@
     {
       "title": "Appian en conferencia tecnológica de Barclays: la IA impulsa crecimiento y márgenes",
       "source": "Investing.com ES",
-      "published": "2026-12-09T18:41:19Z",
+      "published": "2026-12-09T18:51:17Z",
       "link": "https://es.investing.com/news/transcripts/appian-en-conferencia-tecnologica-de-barclays-la-ia-impulsa-crecimiento-y-margenes-93CH-3959575",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
+    },
+    {
+      "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of market hasn’t caught onto yet",
+      "source": "MarketWatch",
+      "published": "2026-12-09T18:46:00Z",
+      "link": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "Investors are blaming AI and quantum computing for the selloff in bank stocks, but they are missing a deeper message about the economy that the rest of the market hasn’t caught up to."
+    },
+    {
+      "title": "Stock Market Today: Nasdaq Skids Ahead Of Warsh Comments; Cisco Extending Win Streak (Live Coverage)",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T18:43:33Z",
+      "link": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "QQQ",
+        "DIA",
+        "NVDA"
+      ],
+      "summary": "The Dow Jones index slips Wednesday ahead of the Fed's rate decision and Warsh's comments. Nvidia's 10-Q report is due today."
     },
     {
       "title": "Cinven intenta una estrategia arriesgada para superar la sequía de liquidez que sufre el capital riesgo",
@@ -119,6 +147,68 @@
         "ADA-EUR"
       ],
       "summary": "La venta de participaciones podría indicar confianza en las perspectivas a largo plazo de la firma, pero si el comprador sólo invierte a una valoración baja, podría conseguir el efecto contrario. Leer"
+    },
+    {
+      "title": "Hyperscale Data Center Market Forecast to Grow from $234.60 Billion (2026) to $708.83 Billion by 2032, Profiling Amazon Web Services, Microsoft, Google, Equinix, Digital Realty & 25 Other Key Players",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T18:35:00Z",
+      "link": "https://finance.yahoo.com/technology/articles/hyperscale-data-center-market-forecast-183500452.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "GOOGL",
+        "AMZN",
+        "ORCL",
+        "PLTR"
+      ],
+      "summary": "AI workloads and cloud expansion are driving demand for higher rack densities, liquid cooling, modular construction and automated energy management across hyperscale facilities.Dublin, Dec. 09, 2026 (GLOBE NEWSWIRE) -..."
+    },
+    {
+      "title": "What investors are looking for from Broadcom's earnings today",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T18:34:59Z",
+      "link": "https://finance.yahoo.com/markets/article/what-investors-are-looking-for-from-broadcoms-earnings-today-183459049.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "AVGO",
+        "PLTR"
+      ],
+      "summary": "Broadcom's results this afternoon will provide the latest test for the AI trade."
+    },
+    {
+      "title": "Nvidia and PwC are Wall Street's 'will they, won't they' story right now",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T18:33:39Z",
+      "link": "https://finance.yahoo.com/video/nvidia-and-pwc-are-wall-streets-will-they-wont-they-story-right-now-183339563.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLK",
+        "SMH",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Host Turney Duff and his panel of experts weigh in on what Nvidia's (NVDA) withdrawn reliance on long-time auditor PwC represents for the AI chipmaker as investors await its third quarter 10-Q filing. Today's panel in..."
+    },
+    {
+      "title": "AVGO Stock Faces High Earnings Bar, Says Market Strategist Seeking Clarity On Google, Nvidia Impact",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T18:33:32Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/avgo-stock-faces-high-earnings-bar-says-market-strategist-seeking-clarity-on-google-nvidia-impact/cN5k5RcR9D2?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "NVDA",
+        "GOOGL",
+        "AVGO"
+      ],
+      "summary": "G Squared Private Wealth's CIO Victoria Greene told CNBC that the company needs to beat estimates and deliver a meaningful increase to its 2027 outlook to support its stock."
     },
     {
       "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
@@ -143,6 +233,57 @@
       "summary": "Many 401(k) already offer hedge funds, gold and crypto. Few take the option to buy them — usually for good reason."
     },
     {
+      "title": "Sector Update: Tech Stocks Rise Wednesday Afternoon",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T18:28:17Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/sector-tech-stocks-rise-wednesday-182817820.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK"
+      ],
+      "summary": "Tech stocks were higher Wednesday afternoon, with the State Street Technology Select Sector SPDR ETF"
+    },
+    {
+      "title": "CoreWeave Stocks Rise 4.5% as $3 Billion Jane Street Deal Closes and Canaccord Starts at Buy",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T18:27:22Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/coreweave-stocks-rise-4-5-182722477.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "ORCL",
+        "PLTR"
+      ],
+      "summary": "The equity sale completes a financing package above $9.5 billion that the AI cloud provider says funds parent-level needs through 2027."
+    },
+    {
+      "title": "Prediction: Nvidia Will Be Worth More Than $5 Trillion by 2028. Here's the Math.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T18:25:01Z",
+      "link": "https://www.fool.com/investing/2026/12/09/prediction-nvidia-will-be-worth-more-than-usd5-trillion-by-2028-here-s-the-math/?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "Nvidia's stock has been hammered by a real corporate governance crisis, but the underlying math still points to a $5 trillion-plus company by 2028."
+    },
+    {
+      "title": "Why Did Lucid Stock Pop Today?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T18:21:49Z",
+      "link": "https://www.fool.com/investing/2026/12/09/why-did-lucid-stock-pop-today/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "A Lucid analyst just cut the price target by 82%, and Lucid stock went up. Wait. What?"
+    },
+    {
       "title": "This ‘mega backdoor’ Roth strategy lets high earners stash $75,000 in their 401(k) in 2027",
       "source": "MarketWatch",
       "published": "2026-12-09T18:21:00Z",
@@ -155,6 +296,38 @@
       "summary": "Tax-savvy savers can funnel even more into their Roth retirement accounts next year."
     },
     {
+      "title": "Vertiv Sinks 12% in a Week on AI Spending Fears. Is a Capex “Plateau” Already in the Price?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T18:20:42Z",
+      "link": "https://www.tikr.com/blog/vertiv-sinks-12-in-a-week-on-ai-spending-fears-is-a-capex-plateau-already-in-the-price?ref=yahoofinance&tlnk=yf-261209-x8r63vfr&.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "NVDA",
+        "PLTR",
+        "CAT"
+      ],
+      "summary": "Key TakeawaysVertiv fell 12% in a week as OpenAI and Nvidia news hit AI infrastructure stocks, Bloom Energy included. Three firms cut their price targets, but analysts’ 2027 earnings estimates kept rising."
+    },
+    {
+      "title": "Apple Stocks Edge Lower as EU Court Hears Its $2 Billion Fine Appeal",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T18:17:36Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-edge-lower-eu-181736215.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "AAPL",
+        "NFLX",
+        "PLTR",
+        "DIS"
+      ],
+      "summary": "The two-day hearing targets a 1.8 billion deterrent lump sum, the bulk of the 2024 music-streaming penalty that stemmed from Spotify's complaint."
+    },
+    {
       "title": "Why Ormat Technologies Stock Is Plunging Today",
       "source": "Yahoo Finance",
       "published": "2026-12-09T18:15:40Z",
@@ -163,74 +336,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "Investors are turning cold shoulders to this geothemal specialist."
-    },
-    {
-      "title": "Exchange-Traded Funds Mixed as US Equities Fall After Midday",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T18:09:18Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-mixed-us-180918769.html?.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "IWM",
-        "CAT"
-      ],
-      "summary": "Broad Market Indicators Broad-market exchange-traded fund IWM rose while IVV fell. Actively tr"
-    },
-    {
-      "title": "Codenotary Brings AI Agent Security to NVIDIA NemoClaw and Joins NVIDIA Inception",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T18:09:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/codenotary-brings-ai-agent-security-180900910.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "HOUSTON, December 09, 2026--Codenotary, leaders in assuring safe and secure use of AI, today announced the integration of its AgentMon platform with NVIDIA NemoClaw, bringing continuous security monitoring, observabil..."
-    },
-    {
-      "title": "Nvidia Stock Rises. Megaspeed Distances Itself From China Chip Allegations",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T18:04:45Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-rises-megaspeed-distances-180445510.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Nvidia's China Chip Probe Takes a New Turn. Megaspeed Rejects Ties to Accused Executive."
-    },
-    {
-      "title": "After Nvidia hearing, Sen. Warren says AI executives could face jail time if their models hurt people",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T18:00:00Z",
-      "link": "https://finance.yahoo.com/technology/article/after-nvidia-hearing-sen-warren-says-ai-executives-could-face-jail-time-if-their-models-hurt-people-180000638.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR",
-        "ETH-EUR"
-      ],
-      "summary": "Sen. Elizabeth Warren (D-Mass.) plans to call for possible jail time for executives who release dangerous AI models that end up hurting people."
-    },
-    {
-      "title": "Tesla looks to build AI lab inside Austin’s historic Seaholm Power Plant",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T17:59:42Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/tesla-looks-build-ai-lab-175942643.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "PLTR"
-      ],
-      "summary": "Elon Musk and the Seaholm Power Plant at 800 West Cesar Chavez Street (Getty, Larry D. Moore, CC BY 4.0, via Wikimedia Commons)About a year after multiple Elon Musk-affiliated companies moved into the old Seaholm Powe..."
     },
     {
       "title": "The AI buildout is proving lucrative for SpaceX — and it shows no signs of slowing down",
@@ -247,89 +352,6 @@
         "CAT"
       ],
       "summary": "SpaceX has made selling access to artificial-intelligence infrastructure core to its business, and demand doesn’t appear to be cooling, according to a key executive."
-    },
-    {
-      "title": "Microsoft Stocks Fall 2.11% After President Asks Congress to Let Government Halt AI Releases",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T17:55:44Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-stocks-fall-2-11-175544612.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "ORCL",
-        "PLTR"
-      ],
-      "summary": "Brad Smith wants a bipartisan AI safety law in the first half of 2027, including pre-release government evaluations and customer checks for cloud providers."
-    },
-    {
-      "title": "Tesla Says Its Lithium Refinery Is Now Making “Battery-Grade Lithium.” That’s a Problem for Albemarle",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T17:50:36Z",
-      "link": "https://www.tikr.com/blog/tesla-says-its-lithium-refinery-is-now-making-battery-grade-lithium-thats-a-problem-for-albemarle?ref=yahoofinance&tlnk=yf-261209-379prw8g&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysTesla said on Dec. 3 that its Texas lithium refinery is now producing battery-grade lithium."
-    },
-    {
-      "title": "Photronics, Inc. Q4 2026 Earnings Call Summary",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T17:50:35Z",
-      "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-photronics-inc-q4-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "Moby summary of Photronics, Inc.'s Q4 2026 earnings call"
-    },
-    {
-      "title": "Canaccord’s Kingsley Crane Just Set a $190 Target on Nebius. The Stock Is Up 4%. Here’s What It Means for a 65-Year-Old With $150,000 in Nebius",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T17:50:23Z",
-      "link": "https://247wallst.com/investing/2026/12/09/canaccords-kingsley-crane-just-set-a-190-target-on-nebius-the-stock-is-up-4-heres-what-it-means-for-a-65-year-old-with-150000-in-nebius/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "PLTR",
-        "ETH-EUR"
-      ],
-      "summary": "Canaccord sees a rare discount in AI stocks, but one deadline in 2027 could decide whether Nebius rewards patient holders or punishes those with little time to recover. Why are the bulls and bears both pointing to the..."
-    },
-    {
-      "title": "Stock Market Today: Nasdaq Turns Red As Fed's Policy Comments Loom; Bitcoin Jumps On Google News (Live Coverage)",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T17:50:02Z",
-      "link": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "QQQ",
-        "DIA",
-        "NVDA",
-        "GOOGL",
-        "BTC-EUR"
-      ],
-      "summary": "The Dow Jones index slips Wednesday ahead of the Fed's rate decision and Warsh's comments. Nvidia's 10-Q report is due today."
-    },
-    {
-      "title": "Nvidia Stocks Rise 1.25% as Delayed 10-Q Deadline Arrives With Controls Under Review",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T17:47:22Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stocks-rise-1-25-174722982.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "The chipmaker told the SEC that three earlier control sign-offs can no longer be relied upon, while saying past financial statements were not misstated."
     },
     {
       "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
@@ -409,18 +431,6 @@
         "CAT"
       ],
       "summary": "Microsoft president Brad Smith is calling on Washington to act decisively on AI regulation and not to leave decisions in the hands of top AI model developers."
-    },
-    {
-      "title": "The affordability crisis is barreling down on retirees. Here’s what might help.",
-      "source": "MarketWatch",
-      "published": "2026-12-09T15:59:00Z",
-      "link": "https://www.marketwatch.com/story/the-affordability-crisis-is-barreling-down-on-retirees-heres-what-might-help-2e0c0dc7?mod=mw_rss_topstories",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "DIA"
-      ],
-      "summary": "As costs rise, the old rules of saving for retirement no longer apply. Lawmakers should pay attention."
     },
     {
       "title": "Navarra juega al límite con la CNMV al comprar un 17% de Azkoyen en plena opa de Jainaga",
