@@ -1,13 +1,94 @@
 {
-  "last_updated": "2026-12-09T17:31:15Z",
-  "overall_sentiment": 0.071,
+  "last_updated": "2026-12-09T17:41:17Z",
+  "overall_sentiment": -0.086,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Spar Group nombra al director ejecutivo William Linnane como CFO interino",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T17:41:17Z",
+      "link": "https://es.investing.com/news/sec-filings/spar-group-nombra-al-director-ejecutivo-william-linnane-como-cfo-interino-93CH-3959572",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "PJT Partners en conferencia de Goldman Sachs: la independencia como ventaja",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T17:41:17Z",
+      "link": "https://es.investing.com/news/transcripts/pjt-partners-en-conferencia-de-goldman-sachs-la-independencia-como-ventaja-93CH-3959570",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GLD",
+        "GS"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Kobo Resources en el Foro Internacional de Inversión: Kossou gana impulso",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T17:41:17Z",
+      "link": "https://es.investing.com/news/transcripts/kobo-resources-en-el-foro-internacional-de-inversion-kossou-gana-impulso-93CH-3959569",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "GLD"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Forum Energy Technologies presenta su plan de crecimiento a largo plazo",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T17:41:17Z",
+      "link": "https://es.investing.com/news/transcripts/forum-energy-technologies-presenta-su-plan-de-crecimiento-a-largo-plazo-93CH-3959568",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Carlyle en la conferencia de Goldman Sachs: apunta a un superciclo de captación de fondos",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T17:41:17Z",
+      "link": "https://es.investing.com/news/transcripts/carlyle-en-la-conferencia-de-goldman-sachs-apunta-a-un-superciclo-de-captacion-de-fondos-93CH-3959567",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GLD",
+        "GS"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "M&T Bank en conferencia de Goldman Sachs: apunta a un retorno del 17%",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T17:41:17Z",
+      "link": "https://es.investing.com/news/transcripts/mt-bank-en-conferencia-de-goldman-sachs-apunta-a-un-retorno-del-17-93CH-3959566",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GLD",
+        "GS"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Director de Lakeland Financial compra 278.000 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T17:41:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-lakeland-financial-compra-278000-dolares-en-acciones-93CH-3959565",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "¿Por qué se dispara hoy la acción de Nu Skin Enterprises?",
       "source": "Investing.com ES",
-      "published": "2026-12-09T17:31:15Z",
+      "published": "2026-12-09T17:41:17Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-nu-skin-enterprises-93CH-3959563",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +98,7 @@
     {
       "title": "¿Por qué las acciones de Nurix Therapeutics se disparan hoy?",
       "source": "Investing.com ES",
-      "published": "2026-12-09T17:31:15Z",
+      "published": "2026-12-09T17:41:17Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-nurix-therapeutics-se-disparan-hoy-93CH-3959562",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +108,7 @@
     {
       "title": "HPE en conferencia tecnológica de Barclays: el auge de las redes mejora las perspectivas",
       "source": "Investing.com ES",
-      "published": "2026-12-09T17:31:15Z",
+      "published": "2026-12-09T17:41:17Z",
       "link": "https://es.investing.com/news/transcripts/hpe-en-conferencia-tecnologica-de-barclays-el-auge-de-las-redes-mejora-las-perspectivas-93CH-3959558",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -35,76 +116,45 @@
       "summary": ""
     },
     {
-      "title": "La acción de NuScale Power alcanza un mínimos de 52 semanas en 2,95 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T17:31:15Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-nuscale-power-alcanza-un-minimos-de-52-semanas-en-295-dolares-93CH-3959555",
+      "title": "Musk’s favorite coin must crash for Bitcoin’s bottom, analyst warns",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T17:30:00Z",
+      "link": "https://www.thestreet.com/crypto/markets/musks-favorite-coin-must-crash-for-bitcoins-bottom-analyst-warns?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "BTC-EUR",
+        "ETH-EUR",
+        "SOL-EUR",
+        "XRP-EUR",
+        "ADA-EUR",
+        "LINK-EUR"
+      ],
+      "summary": "A Bloomberg strategist says two of crypto’s best-known coins still have billions to lose, and Bitcoin may not bottom until they do."
+    },
+    {
+      "title": "An Argument for Why Inflation Shouldn't Be the Fed's Biggest Concern",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T17:28:54Z",
+      "link": "https://finance.yahoo.com/m/0b7df2dd-0a36-3e6b-87e0-d9c4bc60ee39/an-argument-for-why-inflation.html?.tsrc=rss",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El volumen de bonos corporativos de EE.UU. alcanza máximos históricos en 2026",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T17:31:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/el-volumen-de-bonos-corporativos-de-eeuu-alcanza-maximos-historicos-en-2026-93CH-3959554",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "TLT"
+        "SPY"
       ],
-      "summary": ""
+      "summary": "The Fed has two official mandates: price stability and maximum employment."
     },
     {
-      "title": "Ejecutivo de eBay Jordania Sweetnam vende acciones por 3,9 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T17:31:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-ebay-jordania-sweetnam-vende-acciones-por-39-millones-de-dolares-93CH-3959550",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director ejecutivo internacional de Starbucks vende 244.788 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T17:31:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-internacional-de-starbucks-vende-244788-dolares-en-acciones-93CH-3959548",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Nurix suben al recuperar los derechos del programa STAT6",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T17:31:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-nurix-suben-al-recuperar-los-derechos-del-programa-stat6-3959547",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "PubMatic en la conferencia TMT y de consumo de Raymond James: el impulso de la IA gana terreno",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T17:31:15Z",
-      "link": "https://es.investing.com/news/transcripts/pubmatic-en-la-conferencia-tmt-y-de-consumo-de-raymond-james-el-impulso-de-la-ia-gana-terreno-93CH-3959544",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Acciones de Nu Skin suben un 42% tras acuerdo de adquisición con Sandlot Partners",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T17:31:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/acciones-de-nu-skin-suben-un-42-tras-acuerdo-de-adquisicion-con-sandlot-partners-3959541",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "Lasertec Stocks Fall 3.63% in Tokyo Chip Selloff Despite New Inspection Tools",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T17:26:48Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/lasertec-stocks-fall-3-63-172648133.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "BAC"
+      ],
+      "summary": "The EUV inspection specialist launched wafer backside and die-to-wafer overlay tools in late November, but quarterly profit fell 46%."
     },
     {
       "title": "Planning to pay off debt and save more in 2027? Why Wednesday’s Fed decision is critical for your financial resolutions.",
@@ -132,17 +182,74 @@
       "summary": "One analyst argues that Oracle’s stock has been “overly punished” and that investors overlook its business units beyond data centers."
     },
     {
-      "title": "Google Quantum Computing Push Advances With MIT Deal. IBM On Deck.",
+      "title": "Nebius Sinks 7% in a Week as Bloomberg Intelligence Warns “Nearly Every Enabling Condition Has Since Weakened.” Time to Buy?",
       "source": "Yahoo Finance",
-      "published": "2026-12-09T17:09:58Z",
-      "link": "https://finance.yahoo.com/m/79c852c7-05ce-3f77-948b-56db08fce258/google-quantum-computing-push.html?.tsrc=rss",
+      "published": "2026-12-09T17:20:56Z",
+      "link": "https://www.tikr.com/blog/nebius-sinks-11-in-a-week-as-bloomberg-intelligence-warns-nearly-every-enabling-condition-has-since-weakened-time-to-buy?ref=yahoofinance&tlnk=yf-261209-59842hc3&.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "INTC",
+        "PLTR"
+      ],
+      "summary": "Key TakeawaysNebius fell 7% in the past week as an OpenAI report and a Bloomberg Intelligence forecast cut hit CoreWeave and IREN too. Nebius’s customers are set to fund most of its 2027 build, far cheaper money than..."
+    },
+    {
+      "title": "Andy Jassy Calls AI a \"Once-in-a-Lifetime\" Opportunity. Is This \"Magnificent Seven\" Stock a Buy?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T17:20:02Z",
+      "link": "https://www.fool.com/investing/2026/12/09/andy-jassy-calls-ai-a-once-in-a-lifetime-opportunity-is-this-magnificent-seven-stock-a-buy/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "Investors remain focused on huge capital expenditures and deteriorating free cash flow."
+    },
+    {
+      "title": "Veteran Economist Drops Surprising Verdict on Nvidia Stock",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T17:18:20Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/veteran-economist-drops-surprising-verdict-171820466.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "NVDA"
+      ],
+      "summary": "Wall Street could be overlooking an important competitive shift."
+    },
+    {
+      "title": "Fed Meeting: Get Ready For S&P 500 Whiplash. Here's Why. (Live Coverage)",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T17:17:27Z",
+      "link": "https://finance.yahoo.com/m/2b410be3-3f8d-37d4-890a-50ca0d805630/fed-meeting%3A-get-ready-for.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "GOOGL",
-        "CAT"
+        "SPY",
+        "EEM"
       ],
-      "summary": "MIT will install a Google quantum computer in a lab next year. Quantum computing has been viewed as a catalyst for Google stock."
+      "summary": "Fed projections may not be as hawkish as they seem."
+    },
+    {
+      "title": "Nvidia, Micron, Broadcom, Coinbase, AeroVironment, and More Stocks That Explain Today’s Market",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T17:09:00Z",
+      "link": "https://finance.yahoo.com/m/f94f232b-66ef-3d10-96f5-61c2492c1c29/nvidia%2C-micron%2C-broadcom%2C.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "AVGO",
+        "PLTR"
+      ],
+      "summary": "Nvidia rises ahead of the company’s deadline to file its 10-Q."
     },
     {
       "title": "Musk Says FSD “Truly Shines” at Its “Third Significant Point Release.” So Should FSD 15 Buyers Wait?",
@@ -159,70 +266,57 @@
       "summary": "Key TakeawaysOn Dec. 8, Elon Musk said most people should wait until a major new FSD release reaches its third significant point release, after an owner called FSD 15 jerky at times."
     },
     {
-      "title": "Fed Meeting: Get Ready For S&P 500 Whiplash. Here's Why. (Live Coverage)",
+      "title": "Jim Cramer Says the Fed’s Rate Hike Is “Not Going to Work”",
       "source": "Yahoo Finance",
-      "published": "2026-12-09T17:07:18Z",
-      "link": "https://finance.yahoo.com/m/2b410be3-3f8d-37d4-890a-50ca0d805630/fed-meeting%3A-get-ready-for.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-09T17:07:03Z",
+      "link": "https://247wallst.com/investing/2026/12/09/jim-cramer-says-the-feds-rate-hike-is-not-going-to-work/?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
         "SPY",
-        "EEM"
-      ],
-      "summary": "Fed projections may not be as hawkish as they seem."
-    },
-    {
-      "title": "Top Midday Stories: Nvidia Reportedly on Track to File 10-Q by Wednesday Deadline; Apollo Shuffles Asset Management Leadership",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T17:03:42Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-nvidia-reportedly-170342937.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "QQQ",
         "DIA",
-        "NVDA",
-        "SIE.DE"
+        "XLE",
+        "XLK",
+        "PLTR",
+        "XOM",
+        "CVX",
+        "TTE.PA"
       ],
-      "summary": "The Nasdaq Composite, S&P 500 index and the Dow Jones Industrial Average were edging lower in late-m"
+      "summary": "Wall Street expects the Fed to hike again Wednesday, but Jim Cramer says tariffs and Iran war oil costs sit beyond its reach. Homebuilders already feel the squeeze, and one big name just posted a troubling signal."
     },
     {
-      "title": "The Best 3 Consumer Stocks to Buy Before the End of the Year",
+      "title": "Microsoft President Issues Stark AI Warning for 2027",
       "source": "Yahoo Finance",
-      "published": "2026-12-09T17:02:51Z",
-      "link": "https://www.fool.com/investing/2026/12/09/the-best-3-consumer-stocks-to-buy-before-the-end-of-the-year/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": "Shoppers are spending like it’s a boom while telling pollsters it’s a squeeze. These three consumer stocks are built for exactly that gap heading into 2027."
+      "published": "2026-12-09T17:06:49Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-president-issues-stark-ai-170649381.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLK",
+        "MSFT",
+        "PLTR",
+        "CAT"
+      ],
+      "summary": "Wall Street's biggest technology bet faces another potential complication."
     },
     {
-      "title": "Apple's iPhone $250M settlement claim deadline is coming up",
+      "title": "Super Micro stock rebounds after company addresses DOJ scrutiny",
       "source": "Yahoo Finance",
-      "published": "2026-12-09T17:01:04Z",
-      "link": "https://www.usatoday.com/story/money/personal-finance/income/2026/12/09/apple-iphone-siri-settlement-claim-deadline/93158946007/?.tsrc=rss",
+      "published": "2026-12-09T17:05:30Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/super-micro-stock-rebounds-company-170530126.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "XLK",
-        "AAPL",
+        "SMH",
+        "AVGO",
+        "TXN",
         "PLTR",
         "NVO"
       ],
-      "summary": "iPhone owners eligible for money from a $250 million class action settlement involving Apple have just a few weeks left to file a claim."
-    },
-    {
-      "title": "Jensen Huang’s Net Worth: Where It Stands After Dramatic Exit and Return to Nvidia",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T17:00:45Z",
-      "link": "https://moneylion.com/trending/money/jensen-huang-net-worth-dramatic-exit-nvidia-return?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Jensen Huang’s wealth has seen dramatic swings alongside Nvidia amid his shocking scandal. See where his net worth stands now."
+      "summary": "The AI server manufacturer denies involvement in an alleged $2.5 billion semiconductor diversion scheme."
     },
     {
       "title": "These inflation numbers will be key to the Fed’s interest-rate hikes in 2027. Here’s what to know.",
@@ -239,83 +333,6 @@
         "TTE.PA"
       ],
       "summary": "The consumer-price index could decline due to cheaper oil, but the problems go deeper than that."
-    },
-    {
-      "title": "Wall Street Veteran Says Best Days of AI Trade Are Over",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T16:55:47Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/wall-street-veteran-says-best-165547261.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLK",
-        "PLTR",
-        "ETH-EUR"
-      ],
-      "summary": "America's biggest technology stocks may no longer rise together."
-    },
-    {
-      "title": "‘Very Glad to See’ New AI Safety Bills, Says Anthropic CEO Dario Amodei. Anthropic Is Up 3%. Here’s What It Means for a 65-Year-Old With $150,000 in the Stock",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T16:53:58Z",
-      "link": "https://247wallst.com/investing/2026/12/09/very-glad-to-see-new-ai-safety-bills-says-anthropic-ceo-dario-amodei-anthropic-is-up-3-heres-what-it-means-for-a-65-year-old-with-150000-in-the-stock/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "PLTR",
-        "BAC"
-      ],
-      "summary": "Anthropic (NASDAQ:ANT) CEO Dario Amodei is publicly backing California's newest push to regulate advanced AI, which puts the company at the center of the coming policy fight. Amodei posted on X. In it, he wrote that \"..."
-    },
-    {
-      "title": "NBIS Stock Could Double On AI Demand Being 'Real And Still Compounding,' Canaccord Says",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T16:53:32Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nbis-stock-could-double-on-ai-demand-being-real-and-still-compounding-canaccord-says/cN5kRQAR9wt?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "CAT"
-      ],
-      "summary": "Canaccord initiated coverage on eight AI infrastructure stocks, with ‘Buy’ ratings on seven and a ‘Hold’ on Cerebras Systems."
-    },
-    {
-      "title": "Is Nvidia a Millionaire-Maker Stock After Its 43% Pullback?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T16:35:02Z",
-      "link": "https://www.fool.com/investing/2026/12/09/is-nvidia-a-millionaire-maker-stock-after-its-43-pullback/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR",
-        "BAC"
-      ],
-      "summary": "Nvidia delayed a key filing, but AI demand is still strong and the valuation looks low. Here's what long-term investors should weigh."
-    },
-    {
-      "title": "Tesla Stock Slides Again. The SpaceX Merger Dream Is Dead",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T16:34:25Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-slides-again-spacex-163425015.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLK",
-        "TSLA",
-        "PLTR",
-        "ETH-EUR"
-      ],
-      "summary": "Tesla Shares Keep Falling. Wall Street Is Rethinking the Company Without SpaceX"
     },
     {
       "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
