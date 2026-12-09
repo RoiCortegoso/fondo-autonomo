@@ -1,13 +1,78 @@
 {
-  "last_updated": "2026-12-09T07:31:17Z",
-  "overall_sentiment": 0.0,
+  "last_updated": "2026-12-09T07:41:16Z",
+  "overall_sentiment": 0.043,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Directivo de Gevo vende acciones por valor de 5.412 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T07:41:16Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-gevo-vende-acciones-por-valor-de-5412-dolares-93CH-3958438",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Calificación de Rentokil recortada a Neutral por BofA por perspectivas de año de transición",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T07:41:16Z",
+      "link": "https://es.investing.com/news/analyst-ratings/calificacion-de-rentokil-recortada-a-neutral-por-bofa-por-perspectivas-de-ano-de-transicion-93CH-3958437",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "BAC",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "UBS inicia cobertura de Talos Energy con recomendación de compra y precio objetivo de 21 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T07:41:16Z",
+      "link": "https://es.investing.com/news/analyst-ratings/ubs-inicia-cobertura-de-talos-energy-con-recomendacion-de-compra-y-precio-objetivo-de-21-dolares-93CH-3958436",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Barclays sube la calificación de Clorox a neutral ante señales de estabilización",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T07:41:16Z",
+      "link": "https://es.investing.com/news/analyst-ratings/barclays-sube-la-calificacion-de-clorox-a-neutral-ante-senales-de-estabilizacion-93CH-3958433",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "GLD"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Berenberg sube Vulcan Materials a compra por perspectivas de márgenes",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T07:41:16Z",
+      "link": "https://es.investing.com/news/analyst-ratings/berenberg-sube-vulcan-materials-a-compra-por-perspectivas-de-margenes-93CH-3958430",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Holley en la conferencia de Raymond James: la recuperación avanza, pero la acción se rezaga",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T07:41:16Z",
+      "link": "https://es.investing.com/news/transcripts/holley-en-la-conferencia-de-raymond-james-la-recuperacion-avanza-pero-la-accion-se-rezaga-93CH-3958426",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Accor lanza el primer tramo de 250 millones de euros de su recompra de acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-09T07:31:17Z",
+      "published": "2026-12-09T07:41:16Z",
       "link": "https://es.investing.com/news/company-news/accor-lanza-el-primer-tramo-de-250-millones-de-euros-de-su-recompra-de-acciones-93CH-3958423",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -19,7 +84,7 @@
     {
       "title": "TUI prevé mayores beneficios en 2027 y propone un aumento del 80% en el dividendo",
       "source": "Investing.com ES",
-      "published": "2026-12-09T07:31:17Z",
+      "published": "2026-12-09T07:41:16Z",
       "link": "https://es.investing.com/news/stock-market-news/tui-preve-mayores-beneficios-en-2027-y-propone-un-aumento-del-80-en-el-dividendo-3958421",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -29,7 +94,7 @@
     {
       "title": "Japón rechaza la petición de EE.UU. de financiar proyectos nucleares y minerales",
       "source": "Investing.com ES",
-      "published": "2026-12-09T07:31:17Z",
+      "published": "2026-12-09T07:41:16Z",
       "link": "https://es.investing.com/news/stock-market-news/japon-rechaza-la-peticion-de-eeuu-de-financiar-proyectos-nucleares-y-minerales-93CH-3958409",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -41,85 +106,8 @@
     {
       "title": "El director de tecnología de Dynatrace, Bernd Greifeneder, vende acciones por 4.968 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-09T07:31:17Z",
+      "published": "2026-12-09T07:41:16Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-de-tecnologia-de-dynatrace-bernd-greifeneder-vende-acciones-por-4968-dolares-93CH-3958408",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Alibaba crea una nueva unidad de IA empresarial para clientes corporativos",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T07:31:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/alibaba-crea-una-nueva-unidad-de-ia-empresarial-para-clientes-corporativos-93CH-3958404",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "BABA"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Lightspeed vende acciones de Netskope por 158.556 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T07:31:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/lightspeed-vende-acciones-de-netskope-por-158556-dolares-93CH-3958401",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Lightspeed vende 158.556 dólares en acciones de Netskope tras distribuciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T07:31:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/lightspeed-vende-158556-dolares-en-acciones-de-netskope-tras-distribuciones-93CH-3958400",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director de contabilidad de Extra Space Storage vende acciones por 910.633 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T07:31:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-contabilidad-de-extra-space-storage-vende-acciones-por-910633-dolares-93CH-3958399",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La bolsa hoy: IBEX 35, Euro Dólar, decisión de tipos de la Fed, Bitcoin y petróleo",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T07:31:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/la-bolsa-hoy-ibex-35-euro-dolar-decision-de-tipos-de-la-fed-bitcoin-y-petroleo-3958398",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "XLE",
-        "USO",
-        "XOM",
-        "CVX",
-        "TTE.PA",
-        "ITX.MC",
-        "IBE.MC",
-        "BBVA.MC",
-        "CABK.MC",
-        "AMS.MC",
-        "TEF.MC",
-        "FER.MC",
-        "BTC-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "El CFO de Neurocrine Biosciences vende acciones por 4,54 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T07:31:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-neurocrine-biosciences-vende-acciones-por-454-millones-de-dolares-93CH-3958396",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
@@ -274,6 +262,19 @@
       "summary": "Morgan Stanley is arranging the proposed loan to expand Gorilla Technology’s India AI project."
     },
     {
+      "title": "AI Token Use Skyrocketed This Year. Here's What It Means for Anthropic in 2027",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T05:27:45Z",
+      "link": "https://www.fool.com/investing/2026/12/09/ai-token-use-skyrocketed-this-year-here-s-what-it-means-for-anthropic-in-2027/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "Anthropic is well-positioned for continued growth in 2027."
+    },
+    {
       "title": "Zacks Value Investor Highlights: Berkshire Hathaway, and Apple",
       "source": "Yahoo Finance",
       "published": "2026-12-09T04:54:00Z",
@@ -287,35 +288,16 @@
       "summary": "Berkshire Hathaway, and Apple have been highlighted in this Value Investor article."
     },
     {
-      "title": "Nvidia 10-Q filing risks: delay, disclosure, and governance concerns",
+      "title": "XRP Has a Quantum Plan. It Still Needs a Better Track Record.",
       "source": "Yahoo Finance",
-      "published": "2026-12-09T04:25:59Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-risks-042559803.html?.tsrc=rss",
+      "published": "2026-12-09T04:40:51Z",
+      "link": "https://www.fool.com/investing/2026/12/08/xrp-has-a-quantum-plan-it-still-needs-a-better-track-record/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "NVDA"
+        "XRP-EUR"
       ],
-      "summary": "Investing.com -- NVIDIA Corporation (NVDA) faces a Wednesday, Dec 9 deadline to file its Form 10-Q for the October quarter, after the company announced a delay last week and received a five-day extension."
-    },
-    {
-      "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T04:21:08Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/intc-stock-intel-nvidia-ai-server-cpu-share-ai-agents-double-opportunity/cN5jjaBR9vO?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "LLY",
-        "TSM"
-      ],
-      "summary": "The firm sees AI agents eventually accounting for 50% of the server market, twice the 25% it expects for host chips."
+      "summary": "XRP fell 8% on Dec. 3. Its record on recovering from crashes is why I'm staying on the sidelines."
     },
     {
       "title": "How to stop money anxiety from ruining your holidays",
