@@ -1,116 +1,178 @@
 {
-  "last_updated": "2026-12-09T09:11:12Z",
-  "overall_sentiment": 0.0,
+  "last_updated": "2026-12-09T09:21:11Z",
+  "overall_sentiment": 0.086,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Deutsche Bank mejora su recomendación sobre BNP Paribas por sus sólidos resultados",
+      "title": "¿Por qué cae hoy la acción de Lululemon?",
       "source": "Investing.com ES",
-      "published": "2026-12-09T09:11:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/deutsche-bank-mejora-su-recomendacion-sobre-bnp-paribas-por-sus-solidos-resultados-3958515",
+      "published": "2026-12-09T09:21:11Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-lululemon-93CH-3958576",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Filial de Farmmi firma acuerdo de entrega con mayorista de California",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T09:21:11Z",
+      "link": "https://es.investing.com/news/company-news/filial-de-farmmi-firma-acuerdo-de-entrega-con-mayorista-de-california-93CH-3958563",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de RENK?",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T09:21:11Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-renk-93CH-3958562",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Directivo de Enanta Pharmaceuticals vende acciones por 5.412 dólares",
+      "title": "¿Por qué sube hoy la acción de Hornbach VZO O.N.?",
       "source": "Investing.com ES",
-      "published": "2026-12-09T09:11:12Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-enanta-pharmaceuticals-vende-acciones-por-5412-dolares-93CH-3958512",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-09T09:21:11Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-hornbach-vzo-on-93CH-3958561",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "XLV",
-        "JNJ",
-        "SAN.PA"
+        "BAC"
       ],
       "summary": ""
     },
     {
-      "title": "Las acciones de Nexans caen un 20% tras acuerdo de 4.400 millones de dólares",
+      "title": "Volkswagen sube tras contabilizar 3.500 millones en costes de despidos",
       "source": "Investing.com ES",
-      "published": "2026-12-09T09:11:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-nexans-caen-un-20-tras-acuerdo-de-4400-millones-de-dolares-3958514",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Deutsche Bank: la inflación, y no los volúmenes, impulsará los resultados del sector del automóvil en 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T09:11:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/deutsche-bank-la-inflacion-y-no-los-volumenes-impulsara-los-resultados-del-sector-del-automovil-en-2027-3958511",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Volkswagen?",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T09:11:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-volkswagen-93CH-3958509",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
+      "published": "2026-12-09T09:21:11Z",
+      "link": "https://es.investing.com/news/stock-market-news/volkswagen-sube-tras-contabilizar-3500-millones-en-costes-de-despidos-3958575",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [
         "VOW3.DE"
       ],
       "summary": ""
     },
     {
-      "title": "¿Por qué se dispara hoy la acción de TUI?",
+      "title": "Plazo de presentación del 10-Q de Nvidia y decisión de la Fed",
       "source": "Investing.com ES",
-      "published": "2026-12-09T09:11:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-tui-93CH-3958508",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Dónde invertir según la decisión de tipos de la Fed de hoy",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T09:11:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/donde-invertir-segun-la-decision-de-tipos-de-la-fed-de-hoy-3958505",
+      "published": "2026-12-09T09:21:11Z",
+      "link": "https://es.investing.com/news/economy-news/plazo-de-presentacion-del-10q-de-nvidia-y-decision-de-la-fed-3958577",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "SPY"
+        "SPY",
+        "NVDA"
       ],
       "summary": ""
     },
     {
-      "title": "¿Por qué se desploma hoy la acción de Cohort?",
+      "title": "¿Por qué sube hoy la acción de Thyssenkrupp?",
       "source": "Investing.com ES",
-      "published": "2026-12-09T09:11:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-cohort-93CH-3958504",
+      "published": "2026-12-09T09:21:11Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-thyssenkrupp-93CH-3958554",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La OCDE prevé un crecimiento del 2% para la economía griega en 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T09:21:11Z",
+      "link": "https://es.investing.com/news/economic-indicators/la-ocde-preve-un-crecimiento-del-2-para-la-economia-griega-en-2027-93CH-3958522",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué se desploma hoy la acción de Nexans?",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T09:21:11Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-nexans-93CH-3958521",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Guggenheim rebaja Inventiva a Neutral tras fallo en lectura de datos de Fase 3",
+      "title": "Encuesta del BCE: la mitad de los usuarios de IA en la eurozona dice que mejora su trabajo",
       "source": "Investing.com ES",
-      "published": "2026-12-09T09:11:12Z",
-      "link": "https://es.investing.com/news/analyst-ratings/guggenheim-rebaja-inventiva-a-neutral-tras-fallo-en-lectura-de-datos-de-fase-3-93CH-3958503",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
+      "published": "2026-12-09T09:21:11Z",
+      "link": "https://es.investing.com/news/stock-market-news/encuesta-del-bce-la-mitad-de-los-usuarios-de-ia-en-la-eurozona-dice-que-mejora-su-trabajo-93CH-3958518",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SAN.MC",
+        "BBVA.MC"
+      ],
       "summary": ""
     },
     {
-      "title": "Stifel rebaja Lindblad Expeditions a Mantener tras oferta de compra a 41 dólares por acción",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T09:11:12Z",
-      "link": "https://es.investing.com/news/analyst-ratings/stifel-rebaja-lindblad-expeditions-a-mantener-tras-oferta-de-compra-a-41-dolares-por-accion-93CH-3958502",
+      "title": "Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed",
+      "source": "MarketWatch",
+      "published": "2026-12-09T09:19:00Z",
+      "link": "https://www.marketwatch.com/story/trump-reportedly-emailed-fed-board-members-but-theres-still-one-line-he-hasnt-crossed-62ad23ab?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "SPY",
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "President Donald Trump reportedly took a new tack in his efforts to sway Federal Reserve interest-rate policy by directly emailing board members of his monetary-policy views."
+    },
+    {
+      "title": "TSLA Stock Slips Overnight: Retail Debates A SpaceX Selloff As The Lockup On Tesla’s Stake Ends This Month",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T09:01:01Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/tsla-stock-retail-spacex-selloff-lockup-tesla-stake-ends-this-month/cN5jpsQR9vC?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "TSLA",
+        "PLTR",
+        "COST",
+        "HD"
+      ],
+      "summary": "Tesla's SpaceX stake, valued at $2.87 billion in September, unlocks this month."
+    },
+    {
+      "title": "London’s FTSE 100 edges up near record territory ahead of Fed",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T08:56:24Z",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/london-ftse-100-edges-near-085624215.html?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "SMH",
+        "QCOM",
+        "INTC",
+        "BAC",
+        "TSM"
+      ],
+      "summary": "Investing.com - London’s benchmark FTSE 100 climbed 0.4% on Wednesday, creeping back toward the record highs notched a day earlier as an upbeat Wall Street handover helped British blue chips shrug off lingering artifi..."
+    },
+    {
+      "title": "Schools and Businesses Buy Tech Through CDW—Has It Run Too Far?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T08:51:55Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/schools-businesses-buy-tech-cdw-085155889.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "LINK-EUR"
+      ],
+      "summary": "Investing.com and Yahoo Finance LLC may earn commission or revenue on some items through the links below."
     },
     {
       "title": "Anthropic CEO Welcomes New State AI Safety Bills, Sees Promising Safeguards But Reserves Position",
@@ -216,20 +278,6 @@
       "summary": "Nokia and SK Telecom collaborate on RAN Digital Twin using NVIDIA technology to advance AI-native networks Live demonstration recreates part of SK Telecom’s 5G network in a virtual environment, bringing network simula..."
     },
     {
-      "title": "Blue Origin Raises Over $10 Billion at a $140 Billion-Plus Valuation. SpaceX Is Worth About $1.8 Trillion",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T07:50:16Z",
-      "link": "https://www.tikr.com/blog/blue-origin-raises-over-10-billion-at-a-140-billion-plus-valuation-spacex-is-worth-about-1-8-trillion?ref=yahoofinance&tlnk=yf-261209-mj9xwvfx&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "LINK-EUR"
-      ],
-      "summary": "Key TakeawaysSpaceX (SPCX) is worth approximately $1. 8 trillion, reflecting its established launch business, growing Starlink subscriber base, and expanding AI operations."
-    },
-    {
       "title": "SpaceX calienta motores: a por la directriz bajista",
       "source": "Expansión Mercados",
       "published": "2026-12-09T07:49:10Z",
@@ -273,37 +321,6 @@
         "TSM"
       ],
       "summary": "Analyst Gene Munster said that Nvidia could earn an Apple-like valuation if customers return for faster chips in five years."
-    },
-    {
-      "title": "SpaceX Targets 10-Gigawatt AI Expansion, Cites Valuation Gap in Dropped Tesla Deal",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T07:12:12Z",
-      "link": "https://www.marketbeat.com/instant-alerts/event-spacex-targets-10-gigawatt-ai-expansion-cites-valuation-gap-in-dropped-tesla-deal-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "TSLA",
-        "INTC",
-        "PLTR"
-      ],
-      "summary": "SpaceX (NASDAQ:SPCX) is targeting a sharp increase in rocket launches and artificial intelligence computing capacity, Chief Financial Officer Bret Johnsen said at the Wells Fargo TMT Summit, outlining plans that depen..."
-    },
-    {
-      "title": "‘Months Of Scrutiny And Headline Risks’: JPMorgan Reportedly Maintains Underweight On NVDA Stock — Analyst Flags Financial Risks Building",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T06:50:28Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/months-of-scrutiny-and-headline-risks-jp-morgan-reportedly-maintains-underweight-on-nvda-stock-analyst-flags-financial-risks-building/cN5jVJyR9vF?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR",
-        "JPM"
-      ],
-      "summary": "NVDA has tumbled nearly 15% already this month, taking its year-to-date fall to 30%."
     },
     {
       "title": "¿Qué fondos brillan más en este final de año?",
@@ -446,20 +463,6 @@
         "SLV"
       ],
       "summary": "Plataformas como Coinbase, Binance y OKX intensifican su transición a la criptografía poscuántica tras las advertencias de EEUU. Leer"
-    },
-    {
-      "title": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
-      "source": "MarketWatch",
-      "published": "2026-12-08T22:26:00Z",
-      "link": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "VNQ",
-        "BAC",
-        "MELI"
-      ],
-      "summary": "Micron could reach a higher valuation that could send shares up 80% in the next two years, according to Melius analyst Ben Reitzes."
     }
   ]
 }
