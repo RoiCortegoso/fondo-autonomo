@@ -1,13 +1,85 @@
 {
-  "last_updated": "2026-12-09T17:51:17Z",
-  "overall_sentiment": -0.086,
+  "last_updated": "2026-12-09T18:01:13Z",
+  "overall_sentiment": 0.014,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Equinix en la Cumbre TMT de Wells Fargo: apuesta por el edge de IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T18:01:13Z",
+      "link": "https://es.investing.com/news/transcripts/equinix-en-la-cumbre-tmt-de-wells-fargo-apuesta-por-el-edge-de-ia-93CH-3959582",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Datadog en la conferencia de Barclays: la IA y la complejidad en la nube impulsan el crecimiento",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T18:01:13Z",
+      "link": "https://es.investing.com/news/transcripts/datadog-en-la-conferencia-de-barclays-la-ia-y-la-complejidad-en-la-nube-impulsan-el-crecimiento-93CH-3959581",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Nexstar en la cumbre TMT de Wells Fargo: la publicidad política compensa la presión",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T18:01:13Z",
+      "link": "https://es.investing.com/news/transcripts/nexstar-en-la-cumbre-tmt-de-wells-fargo-la-publicidad-politica-compensa-la-presion-93CH-3959580",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Marvell en la conferencia de Barclays: la fusión apuesta por la óptica de IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T18:01:13Z",
+      "link": "https://es.investing.com/news/transcripts/marvell-en-la-conferencia-de-barclays-la-fusion-apuesta-por-la-optica-de-ia-93CH-3959579",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "TD Cowen elige a Edwards Lifesciences como su mejor opción en MedTech para 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T18:01:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/td-cowen-elige-a-edwards-lifesciences-como-su-mejor-opcion-en-medtech-para-2027-3959577",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Appian en conferencia tecnológica de Barclays: la IA impulsa crecimiento y márgenes",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T18:01:13Z",
+      "link": "https://es.investing.com/news/transcripts/appian-en-conferencia-tecnologica-de-barclays-la-ia-impulsa-crecimiento-y-margenes-93CH-3959575",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Ethos en la conferencia tecnológica de Barclays: crecimiento antes que márgenes",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T18:01:13Z",
+      "link": "https://es.investing.com/news/transcripts/ethos-en-la-conferencia-tecnologica-de-barclays-crecimiento-antes-que-margenes-93CH-3959574",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "ETH-EUR"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Spar Group nombra al director ejecutivo William Linnane como CFO interino",
       "source": "Investing.com ES",
-      "published": "2026-12-09T17:51:17Z",
+      "published": "2026-12-09T18:01:13Z",
       "link": "https://es.investing.com/news/sec-filings/spar-group-nombra-al-director-ejecutivo-william-linnane-como-cfo-interino-93CH-3959572",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +89,7 @@
     {
       "title": "PJT Partners en conferencia de Goldman Sachs: la independencia como ventaja",
       "source": "Investing.com ES",
-      "published": "2026-12-09T17:51:17Z",
+      "published": "2026-12-09T18:01:13Z",
       "link": "https://es.investing.com/news/transcripts/pjt-partners-en-conferencia-de-goldman-sachs-la-independencia-como-ventaja-93CH-3959570",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -30,7 +102,7 @@
     {
       "title": "Kobo Resources en el Foro Internacional de Inversión: Kossou gana impulso",
       "source": "Investing.com ES",
-      "published": "2026-12-09T17:51:17Z",
+      "published": "2026-12-09T18:01:13Z",
       "link": "https://es.investing.com/news/transcripts/kobo-resources-en-el-foro-internacional-de-inversion-kossou-gana-impulso-93CH-3959569",
       "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
@@ -40,80 +112,72 @@
       "summary": ""
     },
     {
-      "title": "Forum Energy Technologies presenta su plan de crecimiento a largo plazo",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T17:51:17Z",
-      "link": "https://es.investing.com/news/transcripts/forum-energy-technologies-presenta-su-plan-de-crecimiento-a-largo-plazo-93CH-3959568",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Carlyle en la conferencia de Goldman Sachs: apunta a un superciclo de captación de fondos",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T17:51:17Z",
-      "link": "https://es.investing.com/news/transcripts/carlyle-en-la-conferencia-de-goldman-sachs-apunta-a-un-superciclo-de-captacion-de-fondos-93CH-3959567",
+      "title": "After Nvidia hearing, Sen. Warren says AI executives could face jail time if their models hurt people",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T18:00:00Z",
+      "link": "https://finance.yahoo.com/technology/article/after-nvidia-hearing-sen-warren-says-ai-executives-could-face-jail-time-if-their-models-hurt-people-180000638.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "GLD",
-        "GS"
+        "XLK",
+        "NVDA",
+        "PLTR",
+        "ETH-EUR"
       ],
-      "summary": ""
+      "summary": "Sen. Elizabeth Warren (D-Mass.) plans to call for possible jail time for executives who release dangerous AI models that end up hurting people."
     },
     {
-      "title": "M&T Bank en conferencia de Goldman Sachs: apunta a un retorno del 17%",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T17:51:17Z",
-      "link": "https://es.investing.com/news/transcripts/mt-bank-en-conferencia-de-goldman-sachs-apunta-a-un-retorno-del-17-93CH-3959566",
+      "title": "The AI buildout is proving lucrative for SpaceX — and it shows no signs of slowing down",
+      "source": "MarketWatch",
+      "published": "2026-12-09T17:59:00Z",
+      "link": "https://www.marketwatch.com/story/the-ai-buildout-is-proving-lucrative-for-spacex-and-it-shows-no-signs-of-slowing-down-4d69601f?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "GLD",
-        "GS"
+        "DIA",
+        "XLK",
+        "INTC",
+        "PLTR",
+        "CAT"
       ],
-      "summary": ""
+      "summary": "SpaceX has made selling access to artificial-intelligence infrastructure core to its business, and demand doesn’t appear to be cooling, according to a key executive."
     },
     {
-      "title": "Director de Lakeland Financial compra 278.000 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T17:51:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-lakeland-financial-compra-278000-dolares-en-acciones-93CH-3959565",
+      "title": "Microsoft Stocks Fall 2.11% After President Asks Congress to Let Government Halt AI Releases",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T17:55:44Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-stocks-fall-2-11-175544612.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "ORCL",
+        "PLTR"
+      ],
+      "summary": "Brad Smith wants a bipartisan AI safety law in the first half of 2027, including pre-release government evaluations and customer checks for cloud providers."
+    },
+    {
+      "title": "Photronics, Inc. Q4 2026 Earnings Call Summary",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T17:50:35Z",
+      "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-photronics-inc-q4-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
-      "summary": ""
+      "summary": "Moby summary of Photronics, Inc.'s Q4 2026 earnings call"
     },
     {
-      "title": "¿Por qué se dispara hoy la acción de Nu Skin Enterprises?",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T17:51:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-nu-skin-enterprises-93CH-3959563",
+      "title": "Nvidia Stocks Rise 1.25% as Delayed 10-Q Deadline Arrives With Controls Under Review",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T17:47:22Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stocks-rise-1-25-174722982.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué las acciones de Nurix Therapeutics se disparan hoy?",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T17:51:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-nurix-therapeutics-se-disparan-hoy-93CH-3959562",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "HPE en conferencia tecnológica de Barclays: el auge de las redes mejora las perspectivas",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T17:51:17Z",
-      "link": "https://es.investing.com/news/transcripts/hpe-en-conferencia-tecnologica-de-barclays-el-auge-de-las-redes-mejora-las-perspectivas-93CH-3959558",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "The chipmaker told the SEC that three earlier control sign-offs can no longer be relied upon, while saying past financial statements were not misstated."
     },
     {
       "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
@@ -129,45 +193,123 @@
       "summary": "The case against converting disregards an expiring tax break and what tax rates may be in the future"
     },
     {
-      "title": "Musk’s favorite coin must crash for Bitcoin’s bottom, analyst warns",
+      "title": "Wall Street Sees Planet Labs Hitting $30—And One Satellite Catalyst Explains Why",
       "source": "Yahoo Finance",
-      "published": "2026-12-09T17:30:00Z",
-      "link": "https://www.thestreet.com/crypto/markets/musks-favorite-coin-must-crash-for-bitcoins-bottom-analyst-warns?.tsrc=rss",
+      "published": "2026-12-09T17:45:26Z",
+      "link": "https://247wallst.com/investing/2026/12/09/wall-street-sees-planet-labs-hitting-30-and-one-satellite-catalyst-explains-why/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLK",
+        "PLTR",
+        "CAT"
+      ],
+      "summary": "Planet Labs stock has lost nearly half its value this year, yet its CEO says satellite demand has never been bigger. Sovereign contracts, defense AI, and a new fleet may explain the gap between the price and Wall Stre..."
+    },
+    {
+      "title": "Micron Is Up ~130% While Nvidia Is Down ~31%—Memory Bottlenecks Flipped the Chip Trade",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T17:45:02Z",
+      "link": "https://247wallst.com/investing/2026/12/09/micron-is-up-130-while-nvidia-is-down-31-memory-bottlenecks-flipped-the-chip-trade/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "DIA",
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Both companies posted record AI quarters, yet their stocks moved in opposite directions. One scarce component now decides who gets paid first in every AI rack, and it is reshaping who holds the leverage."
+    },
+    {
+      "title": "Update: US Equity Indexes Retreat Ahead of Fed's Policy Announcements, Nvidia's Quarterly Filing",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T17:44:21Z",
+      "link": "https://finance.yahoo.com/economy/policy/articles/us-equity-indexes-retreat-ahead-174421182.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "NVDA"
+      ],
+      "summary": "(Updates with index/price moves, and economic/company news from the first paragraph.) US equity i"
+    },
+    {
+      "title": "Starbucks Stock Just Hit a 20-Month High. Is Wall Street Getting Ahead of Itself?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T17:44:01Z",
+      "link": "https://www.fool.com/investing/2026/12/09/starbucks-stock-just-hit-a-20-month-high-is-wall-street-getting-ahead-of-itself/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "DIA"
+      ],
+      "summary": "The coffee giant’s turnaround is working, but the stock now prices in a lot of good news."
+    },
+    {
+      "title": "Eli Lilly Is Near a Record High. Novo Nordisk Is Down 70%. Here's My Honest Take on Both",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T17:44:01Z",
+      "link": "https://www.fool.com/investing/2026/12/09/eli-lilly-is-near-a-record-high-novo-nordisk-is-down-70-here-s-my-honest-take-on-both/?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "DIA",
+        "BAC",
+        "LLY",
+        "NVO"
+      ],
+      "summary": "Don't forget that Eli Lilly and Novo Nordisk have timers ticking in the background."
+    },
+    {
+      "title": "Advantest Stocks Fall 4.55% as Tokyo Chip Selloff Overshadows SEMICON Japan Launches",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T17:40:42Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/advantest-stocks-fall-4-55-174042077.html?.tsrc=rss",
       "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
       "matched_tickers": [
-        "BTC-EUR",
-        "ETH-EUR",
-        "SOL-EUR",
-        "XRP-EUR",
-        "ADA-EUR",
-        "LINK-EUR"
+        "DIA",
+        "EWJ",
+        "XLK",
+        "SMH",
+        "PLTR",
+        "SONY",
+        "TM"
       ],
-      "summary": "A Bloomberg strategist says two of crypto’s best-known coins still have billions to lose, and Bitcoin may not bottom until they do."
+      "summary": "The AI chip-test leader showcased co-packaged optics testing on the first day of SEMICON Japan as Tokyo chip equipment names slid."
     },
     {
-      "title": "An Argument for Why Inflation Shouldn't Be the Fed's Biggest Concern",
+      "title": "ASML Drops Sobering Warning for Semiconductor Investors",
       "source": "Yahoo Finance",
-      "published": "2026-12-09T17:28:54Z",
-      "link": "https://finance.yahoo.com/m/0b7df2dd-0a36-3e6b-87e0-d9c4bc60ee39/an-argument-for-why-inflation.html?.tsrc=rss",
-      "sentiment_score": -0.5,
+      "published": "2026-12-09T17:38:44Z",
+      "link": "https://finance.yahoo.com/technology/articles/asml-drops-sobering-warning-semiconductor-173844735.html?.tsrc=rss",
+      "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
       "matched_tickers": [
-        "SPY"
+        "SMH",
+        "AVGO",
+        "TXN",
+        "ASML.AS"
       ],
-      "summary": "The Fed has two official mandates: price stability and maximum employment."
+      "summary": "The chipmaking giant sees trouble beyond its own business."
     },
     {
-      "title": "Lasertec Stocks Fall 3.63% in Tokyo Chip Selloff Despite New Inspection Tools",
+      "title": "Germany Sees ‘Good Chance’ Of EU Greenlight On Tesla Assisted Driving In ‘Few Days’, Ahead Of Musk’s Timeline Before Q1 2027",
       "source": "Yahoo Finance",
-      "published": "2026-12-09T17:26:48Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/lasertec-stocks-fall-3-63-172648133.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
+      "published": "2026-12-09T17:37:38Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/germany-sees-good-chance-of-eu-greenlight-on-tesla-assisted-driving-in-few-days-ahead-of-musk-s-timeline-before-q1-2027/cN5kckfR9wU?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [
-        "BAC"
+        "EXS1.DE",
+        "TSLA",
+        "MELI"
       ],
-      "summary": "The EUV inspection specialist launched wafer backside and die-to-wafer overlay tools in late November, but quarterly profit fell 46%."
+      "summary": "Bilger told reporters in Berlin that discussions are under way on FSD at the technical level and that a decision is expected soon, Reuters reported."
     },
     {
       "title": "Planning to pay off debt and save more in 2027? Why Wednesday’s Fed decision is critical for your financial resolutions.",
@@ -193,143 +335,6 @@
         "ORCL"
       ],
       "summary": "One analyst argues that Oracle’s stock has been “overly punished” and that investors overlook its business units beyond data centers."
-    },
-    {
-      "title": "Nebius Sinks 7% in a Week as Bloomberg Intelligence Warns “Nearly Every Enabling Condition Has Since Weakened.” Time to Buy?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T17:20:56Z",
-      "link": "https://www.tikr.com/blog/nebius-sinks-11-in-a-week-as-bloomberg-intelligence-warns-nearly-every-enabling-condition-has-since-weakened-time-to-buy?ref=yahoofinance&tlnk=yf-261209-59842hc3&.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "INTC",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysNebius fell 7% in the past week as an OpenAI report and a Bloomberg Intelligence forecast cut hit CoreWeave and IREN too. Nebius’s customers are set to fund most of its 2027 build, far cheaper money than..."
-    },
-    {
-      "title": "Andy Jassy Calls AI a \"Once-in-a-Lifetime\" Opportunity. Is This \"Magnificent Seven\" Stock a Buy?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T17:20:02Z",
-      "link": "https://www.fool.com/investing/2026/12/09/andy-jassy-calls-ai-a-once-in-a-lifetime-opportunity-is-this-magnificent-seven-stock-a-buy/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Investors remain focused on huge capital expenditures and deteriorating free cash flow."
-    },
-    {
-      "title": "Veteran Economist Drops Surprising Verdict on Nvidia Stock",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T17:18:20Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/veteran-economist-drops-surprising-verdict-171820466.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "NVDA"
-      ],
-      "summary": "Wall Street could be overlooking an important competitive shift."
-    },
-    {
-      "title": "Fed Meeting: Get Ready For S&P 500 Whiplash. Here's Why. (Live Coverage)",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T17:17:27Z",
-      "link": "https://finance.yahoo.com/m/2b410be3-3f8d-37d4-890a-50ca0d805630/fed-meeting%3A-get-ready-for.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "EEM"
-      ],
-      "summary": "Fed projections may not be as hawkish as they seem."
-    },
-    {
-      "title": "Nvidia, Micron, Broadcom, Coinbase, AeroVironment, and More Stocks That Explain Today’s Market",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T17:09:00Z",
-      "link": "https://finance.yahoo.com/m/f94f232b-66ef-3d10-96f5-61c2492c1c29/nvidia%2C-micron%2C-broadcom%2C.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "AVGO",
-        "PLTR"
-      ],
-      "summary": "Nvidia rises ahead of the company’s deadline to file its 10-Q."
-    },
-    {
-      "title": "Musk Says FSD “Truly Shines” at Its “Third Significant Point Release.” So Should FSD 15 Buyers Wait?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T17:07:49Z",
-      "link": "https://www.tikr.com/blog/musk-says-fsd-truly-shines-at-its-third-significant-point-release-so-should-fsd-15-buyers-wait?ref=yahoofinance&tlnk=yf-261209-rjp6f8q7&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysOn Dec. 8, Elon Musk said most people should wait until a major new FSD release reaches its third significant point release, after an owner called FSD 15 jerky at times."
-    },
-    {
-      "title": "Jim Cramer Says the Fed’s Rate Hike Is “Not Going to Work”",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T17:07:03Z",
-      "link": "https://247wallst.com/investing/2026/12/09/jim-cramer-says-the-feds-rate-hike-is-not-going-to-work/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLE",
-        "XLK",
-        "PLTR",
-        "XOM",
-        "CVX",
-        "TTE.PA"
-      ],
-      "summary": "Wall Street expects the Fed to hike again Wednesday, but Jim Cramer says tariffs and Iran war oil costs sit beyond its reach. Homebuilders already feel the squeeze, and one big name just posted a troubling signal."
-    },
-    {
-      "title": "Microsoft President Issues Stark AI Warning for 2027",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T17:06:49Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-president-issues-stark-ai-170649381.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLK",
-        "MSFT",
-        "PLTR",
-        "CAT"
-      ],
-      "summary": "Wall Street's biggest technology bet faces another potential complication."
-    },
-    {
-      "title": "Super Micro stock rebounds after company addresses DOJ scrutiny",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T17:05:30Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/super-micro-stock-rebounds-company-170530126.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "AVGO",
-        "TXN",
-        "PLTR",
-        "NVO"
-      ],
-      "summary": "The AI server manufacturer denies involvement in an alleged $2.5 billion semiconductor diversion scheme."
     },
     {
       "title": "These inflation numbers will be key to the Fed’s interest-rate hikes in 2027. Here’s what to know.",
@@ -406,16 +411,6 @@
         "RMS.PA"
       ],
       "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”"
-    },
-    {
-      "title": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
-      "source": "MarketWatch",
-      "published": "2026-12-09T14:56:00Z",
-      "link": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "“I’ve been applying for jobs for the last year, but nothing has worked out.”"
     },
     {
       "title": "Navarra juega al límite con la CNMV al comprar un 17% de Azkoyen en plena opa de Jainaga",
