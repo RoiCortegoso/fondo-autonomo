@@ -1,13 +1,57 @@
 {
-  "last_updated": "2026-12-09T18:11:17Z",
-  "overall_sentiment": 0.014,
+  "last_updated": "2026-12-09T18:21:19Z",
+  "overall_sentiment": -0.014,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "El Departamento de Energía ofrece a Hawaiian Electric un préstamo de 3.000 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T18:21:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/el-departamento-de-energia-ofrece-a-hawaiian-electric-un-prestamo-de-3000-millones-de-dolares-93CH-3959592",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "ENEL.MI"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El director ejecutivo de Webull compra 777.500 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T18:21:19Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-webull-compra-777500-dolares-en-acciones-93CH-3959589",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Electra Battery Materials en el Q4 Investor Virtual Summit: impulso al refino",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T18:21:19Z",
+      "link": "https://es.investing.com/news/transcripts/electra-battery-materials-en-el-q4-investor-virtual-summit-impulso-al-refino-93CH-3959586",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Nexon nombra a Daehyun Kang como próximo director ejecutivo",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T18:21:19Z",
+      "link": "https://es.investing.com/news/company-news/nexon-nombra-a-daehyun-kang-como-proximo-director-ejecutivo-93CH-3959584",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Equinix en la Cumbre TMT de Wells Fargo: apuesta por el edge de IA",
       "source": "Investing.com ES",
-      "published": "2026-12-09T18:11:17Z",
+      "published": "2026-12-09T18:21:19Z",
       "link": "https://es.investing.com/news/transcripts/equinix-en-la-cumbre-tmt-de-wells-fargo-apuesta-por-el-edge-de-ia-93CH-3959582",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +61,7 @@
     {
       "title": "Datadog en la conferencia de Barclays: la IA y la complejidad en la nube impulsan el crecimiento",
       "source": "Investing.com ES",
-      "published": "2026-12-09T18:11:17Z",
+      "published": "2026-12-09T18:21:19Z",
       "link": "https://es.investing.com/news/transcripts/datadog-en-la-conferencia-de-barclays-la-ia-y-la-complejidad-en-la-nube-impulsan-el-crecimiento-93CH-3959581",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -27,7 +71,7 @@
     {
       "title": "Nexstar en la cumbre TMT de Wells Fargo: la publicidad política compensa la presión",
       "source": "Investing.com ES",
-      "published": "2026-12-09T18:11:17Z",
+      "published": "2026-12-09T18:21:19Z",
       "link": "https://es.investing.com/news/transcripts/nexstar-en-la-cumbre-tmt-de-wells-fargo-la-publicidad-politica-compensa-la-presion-93CH-3959580",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +81,7 @@
     {
       "title": "Marvell en la conferencia de Barclays: la fusión apuesta por la óptica de IA",
       "source": "Investing.com ES",
-      "published": "2026-12-09T18:11:17Z",
+      "published": "2026-12-09T18:21:19Z",
       "link": "https://es.investing.com/news/transcripts/marvell-en-la-conferencia-de-barclays-la-fusion-apuesta-por-la-optica-de-ia-93CH-3959579",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,7 +91,7 @@
     {
       "title": "TD Cowen elige a Edwards Lifesciences como su mejor opción en MedTech para 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-09T18:11:17Z",
+      "published": "2026-12-09T18:21:19Z",
       "link": "https://es.investing.com/news/stock-market-news/td-cowen-elige-a-edwards-lifesciences-como-su-mejor-opcion-en-medtech-para-2027-3959577",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -57,7 +101,7 @@
     {
       "title": "Appian en conferencia tecnológica de Barclays: la IA impulsa crecimiento y márgenes",
       "source": "Investing.com ES",
-      "published": "2026-12-09T18:11:17Z",
+      "published": "2026-12-09T18:21:19Z",
       "link": "https://es.investing.com/news/transcripts/appian-en-conferencia-tecnologica-de-barclays-la-ia-impulsa-crecimiento-y-margenes-93CH-3959575",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -65,51 +109,43 @@
       "summary": ""
     },
     {
-      "title": "Ethos en la conferencia tecnológica de Barclays: crecimiento antes que márgenes",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T18:11:17Z",
-      "link": "https://es.investing.com/news/transcripts/ethos-en-la-conferencia-tecnologica-de-barclays-crecimiento-antes-que-margenes-93CH-3959574",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
+      "title": "Exchange-Traded Funds Mixed as US Equities Fall After Midday",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T18:09:18Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-mixed-us-180918769.html?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
-        "ETH-EUR"
+        "IWM",
+        "CAT"
       ],
-      "summary": ""
+      "summary": "Broad Market Indicators Broad-market exchange-traded fund IWM rose while IVV fell. Actively tr"
     },
     {
-      "title": "Spar Group nombra al director ejecutivo William Linnane como CFO interino",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T18:11:17Z",
-      "link": "https://es.investing.com/news/sec-filings/spar-group-nombra-al-director-ejecutivo-william-linnane-como-cfo-interino-93CH-3959572",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "PJT Partners en conferencia de Goldman Sachs: la independencia como ventaja",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T18:11:17Z",
-      "link": "https://es.investing.com/news/transcripts/pjt-partners-en-conferencia-de-goldman-sachs-la-independencia-como-ventaja-93CH-3959570",
+      "title": "Codenotary Brings AI Agent Security to NVIDIA NemoClaw and Joins NVIDIA Inception",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T18:09:00Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/codenotary-brings-ai-agent-security-180900910.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "GLD",
-        "GS"
+        "XLK",
+        "NVDA",
+        "PLTR"
       ],
-      "summary": ""
+      "summary": "HOUSTON, December 09, 2026--Codenotary, leaders in assuring safe and secure use of AI, today announced the integration of its AgentMon platform with NVIDIA NemoClaw, bringing continuous security monitoring, observabil..."
     },
     {
-      "title": "Kobo Resources en el Foro Internacional de Inversión: Kossou gana impulso",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T18:11:17Z",
-      "link": "https://es.investing.com/news/transcripts/kobo-resources-en-el-foro-internacional-de-inversion-kossou-gana-impulso-93CH-3959569",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
+      "title": "Nvidia Stock Rises. Megaspeed Distances Itself From China Chip Allegations",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T18:04:45Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-rises-megaspeed-distances-180445510.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [
-        "GLD"
+        "NVDA"
       ],
-      "summary": ""
+      "summary": "Nvidia's China Chip Probe Takes a New Turn. Megaspeed Rejects Ties to Accused Executive."
     },
     {
       "title": "After Nvidia hearing, Sen. Warren says AI executives could face jail time if their models hurt people",
@@ -125,6 +161,20 @@
         "ETH-EUR"
       ],
       "summary": "Sen. Elizabeth Warren (D-Mass.) plans to call for possible jail time for executives who release dangerous AI models that end up hurting people."
+    },
+    {
+      "title": "Tesla looks to build AI lab inside Austin’s historic Seaholm Power Plant",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T17:59:42Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/tesla-looks-build-ai-lab-175942643.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "TSLA",
+        "PLTR"
+      ],
+      "summary": "Elon Musk and the Seaholm Power Plant at 800 West Cesar Chavez Street (Getty, Larry D. Moore, CC BY 4.0, via Wikimedia Commons)About a year after multiple Elon Musk-affiliated companies moved into the old Seaholm Powe..."
     },
     {
       "title": "The AI buildout is proving lucrative for SpaceX — and it shows no signs of slowing down",
@@ -166,6 +216,38 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "Moby summary of Photronics, Inc.'s Q4 2026 earnings call"
+    },
+    {
+      "title": "Canaccord’s Kingsley Crane Just Set a $190 Target on Nebius. The Stock Is Up 4%. Here’s What It Means for a 65-Year-Old With $150,000 in Nebius",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T17:50:23Z",
+      "link": "https://247wallst.com/investing/2026/12/09/canaccords-kingsley-crane-just-set-a-190-target-on-nebius-the-stock-is-up-4-heres-what-it-means-for-a-65-year-old-with-150000-in-nebius/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "PLTR",
+        "ETH-EUR"
+      ],
+      "summary": "Canaccord sees a rare discount in AI stocks, but one deadline in 2027 could decide whether Nebius rewards patient holders or punishes those with little time to recover. Why are the bulls and bears both pointing to the..."
+    },
+    {
+      "title": "Stock Market Today: Nasdaq Turns Red As Fed's Policy Comments Loom; Bitcoin Jumps On Google News (Live Coverage)",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T17:50:02Z",
+      "link": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "QQQ",
+        "DIA",
+        "NVDA",
+        "GOOGL",
+        "BTC-EUR"
+      ],
+      "summary": "The Dow Jones index slips Wednesday ahead of the Fed's rate decision and Warsh's comments. Nvidia's 10-Q report is due today."
     },
     {
       "title": "Nvidia Stocks Rise 1.25% as Delayed 10-Q Deadline Arrives With Controls Under Review",
@@ -222,94 +304,6 @@
         "PLTR"
       ],
       "summary": "Both companies posted record AI quarters, yet their stocks moved in opposite directions. One scarce component now decides who gets paid first in every AI rack, and it is reshaping who holds the leverage."
-    },
-    {
-      "title": "Update: US Equity Indexes Retreat Ahead of Fed's Policy Announcements, Nvidia's Quarterly Filing",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T17:44:21Z",
-      "link": "https://finance.yahoo.com/economy/policy/articles/us-equity-indexes-retreat-ahead-174421182.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "NVDA"
-      ],
-      "summary": "(Updates with index/price moves, and economic/company news from the first paragraph.) US equity i"
-    },
-    {
-      "title": "Starbucks Stock Just Hit a 20-Month High. Is Wall Street Getting Ahead of Itself?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T17:44:01Z",
-      "link": "https://www.fool.com/investing/2026/12/09/starbucks-stock-just-hit-a-20-month-high-is-wall-street-getting-ahead-of-itself/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "DIA"
-      ],
-      "summary": "The coffee giant’s turnaround is working, but the stock now prices in a lot of good news."
-    },
-    {
-      "title": "Eli Lilly Is Near a Record High. Novo Nordisk Is Down 70%. Here's My Honest Take on Both",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T17:44:01Z",
-      "link": "https://www.fool.com/investing/2026/12/09/eli-lilly-is-near-a-record-high-novo-nordisk-is-down-70-here-s-my-honest-take-on-both/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "DIA",
-        "BAC",
-        "LLY",
-        "NVO"
-      ],
-      "summary": "Don't forget that Eli Lilly and Novo Nordisk have timers ticking in the background."
-    },
-    {
-      "title": "Advantest Stocks Fall 4.55% as Tokyo Chip Selloff Overshadows SEMICON Japan Launches",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T17:40:42Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/advantest-stocks-fall-4-55-174042077.html?.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "DIA",
-        "EWJ",
-        "XLK",
-        "SMH",
-        "PLTR",
-        "SONY",
-        "TM"
-      ],
-      "summary": "The AI chip-test leader showcased co-packaged optics testing on the first day of SEMICON Japan as Tokyo chip equipment names slid."
-    },
-    {
-      "title": "ASML Drops Sobering Warning for Semiconductor Investors",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T17:38:44Z",
-      "link": "https://finance.yahoo.com/technology/articles/asml-drops-sobering-warning-semiconductor-173844735.html?.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SMH",
-        "AVGO",
-        "TXN",
-        "ASML.AS"
-      ],
-      "summary": "The chipmaking giant sees trouble beyond its own business."
-    },
-    {
-      "title": "Germany Sees ‘Good Chance’ Of EU Greenlight On Tesla Assisted Driving In ‘Few Days’, Ahead Of Musk’s Timeline Before Q1 2027",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T17:37:38Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/germany-sees-good-chance-of-eu-greenlight-on-tesla-assisted-driving-in-few-days-ahead-of-musk-s-timeline-before-q1-2027/cN5kckfR9wU?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "EXS1.DE",
-        "TSLA",
-        "MELI"
-      ],
-      "summary": "Bilger told reporters in Berlin that discussions are under way on FSD at the technical level and that a decision is expected soon, Reuters reported."
     },
     {
       "title": "Planning to pay off debt and save more in 2027? Why Wednesday’s Fed decision is critical for your financial resolutions.",
