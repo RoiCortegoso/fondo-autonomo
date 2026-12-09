@@ -1,13 +1,109 @@
 {
-  "last_updated": "2026-12-09T01:51:10Z",
-  "overall_sentiment": -0.014,
+  "last_updated": "2026-12-09T02:01:17Z",
+  "overall_sentiment": 0.0,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "La inflación del IPC de China se modera en noviembre según lo previsto",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T02:01:17Z",
+      "link": "https://es.investing.com/news/economic-indicators/la-inflacion-del-ipc-de-china-se-modera-en-noviembre-segun-lo-previsto-3958305",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Directora de Edwards Lifesciences vende acciones por 509.000 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T02:01:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directora-de-edwards-lifesciences-vende-acciones-por-509000-dolares-93CH-3958304",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Directivo de Edwards Lifesciences vende 193.554 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T02:01:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-edwards-lifesciences-vende-193554-dolares-en-acciones-93CH-3958302",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Ejecutivo de InfuSystem Jerod Funke vende 164.418 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T02:01:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-infusystem-jerod-funke-vende-164418-dolares-en-acciones-93CH-3958303",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de Five Star Bancorp compra 197.450 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T02:01:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-five-star-bancorp-compra-197450-dolares-en-acciones-93CH-3958301",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El oro se estabiliza mientras los traders esperan la decisión de la Fed",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T02:01:17Z",
+      "link": "https://es.investing.com/news/commodities-news/el-oro-se-estabiliza-mientras-los-traders-esperan-la-decision-de-la-fed-3958300",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "GLD"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El director ejecutivo de CrowdStrike vende acciones por 4.700 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T02:01:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-crowdstrike-vende-acciones-por-4700-millones-de-dolares-93CH-3958298",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de Lee Enterprises compra 246.456 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T02:01:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-lee-enterprises-compra-246456-dolares-en-acciones-93CH-3958297",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El director de inversiones de Omega Healthcare vende 388.440 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-09T02:01:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-inversiones-de-omega-healthcare-vende-388440-dolares-en-acciones-93CH-3958296",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV",
+        "UNH"
+      ],
+      "summary": ""
+    },
+    {
       "title": "El RBNZ sube los tipos ante la persistencia de riesgos inflacionarios",
       "source": "Investing.com ES",
-      "published": "2026-12-09T01:51:10Z",
+      "published": "2026-12-09T02:01:17Z",
       "link": "https://es.investing.com/news/economy-news/el-rbnz-sube-los-tipos-ante-la-persistencia-de-riesgos-inflacionarios-3958294",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -15,104 +111,10 @@
       "summary": ""
     },
     {
-      "title": "Apple alerta de fallos en App Store, música y streaming de TV",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T01:51:10Z",
-      "link": "https://es.investing.com/news/stock-market-news/apple-alerta-de-fallos-en-app-store-musica-y-streaming-de-tv-3958292",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "AAPL",
-        "NFLX",
-        "DIS"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Alphatec vende acciones por valor de 145.894 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T01:51:10Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-alphatec-vende-acciones-por-valor-de-145894-dolares-93CH-3958291",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de StepStone Group vende acciones por 2,27 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T01:51:10Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-stepstone-group-vende-acciones-por-227-millones-de-dolares-93CH-3958290",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Alphatec vende acciones por valor de 143.271 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T01:51:10Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-alphatec-vende-acciones-por-valor-de-143271-dolares-93CH-3958289",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El CFO de Ichor Holdings, Greg Swyt, vende 35.564 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T01:51:10Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-ichor-holdings-greg-swyt-vende-35564-dolares-en-acciones-93CH-3958288",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Saba Capital compra 36.736 dólares en BNY Mellon Strategic Municipals",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T01:51:10Z",
-      "link": "https://es.investing.com/news/insider-trading-news/saba-capital-compra-36736-dolares-en-bny-mellon-strategic-municipals-93CH-3958287",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "SpaceX en la Cumbre TMT de Wells Fargo: escala, reutilización e IA",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T01:51:10Z",
-      "link": "https://es.investing.com/news/transcripts/spacex-en-la-cumbre-tmt-de-wells-fargo-escala-reutilizacion-e-ia-93CH-3958286",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Gorilla Technology busca préstamo de 1.700 millones para hub de IA en India",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T01:51:10Z",
-      "link": "https://es.investing.com/news/stock-market-news/gorilla-technology-busca-prestamo-de-1700-millones-para-hub-de-ia-en-india-93CH-3958285",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de MannKind vende acciones por 1,18 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-09T01:51:10Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-mannkind-vende-acciones-por-118-millones-de-dolares-93CH-3958283",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Dow Jones Futures Fall Ahead Of Fed Rate Hike, Nvidia 10-Q; Watch These Market Levels",
+      "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
       "source": "Yahoo Finance",
-      "published": "2026-12-09T01:36:56Z",
-      "link": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall-ahead.html?.tsrc=rss",
+      "published": "2026-12-09T01:55:08Z",
+      "link": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [
@@ -183,6 +185,16 @@
         "BRK-B"
       ],
       "summary": "The conglomerate's largest holding may be the clearest window into how the Oracle of Omaha handled concentration and winners."
+    },
+    {
+      "title": "Should You Buy Anthropic Stock Before Dec. 14? Here's What History Suggests.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T01:25:02Z",
+      "link": "https://www.fool.com/investing/2026/12/08/should-you-buy-anthropic-stock-before-dec-14-here-s-what-history-suggests/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": "Anthropic is approaching three major post-IPO milestones, but SpaceX's trading history suggests investors should temper their enthusiasm."
     },
     {
       "title": "U.S. stock futures dip with Fed rate hike, Nvidia filing in focus",
@@ -317,23 +329,6 @@
         "LINK-EUR"
       ],
       "summary": "Why have spot Bitcoin exchange-traded fund assets dropped from $134 billion to $59.2 billion? Spoiler alert: it's probably not because crypto ETF holders are moving to tech IPO's by the busload."
-    },
-    {
-      "title": "Anthony Pompliano Challenges Nvidia and Microsoft Investors Who See No Value in Bitcoin",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T00:07:38Z",
-      "link": "https://247wallst.com/investing/2026/12/08/anthony-pompliano-challenges-nvidia-and-microsoft-investors-who-see-no-value-in-bitcoin/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "MSFT",
-        "NVDA",
-        "PLTR",
-        "BTC-EUR"
-      ],
-      "summary": "Pompliano says anyone who dismisses Bitcoin should dump their AI stocks too, because both bets run on the same scarce resource. The comparison sounds airtight until you follow the money, and one side of it has a gap h..."
     },
     {
       "title": "Los cincos valores del Ibex que ningún analista aconseja vender",
