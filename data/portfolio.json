@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 1,
   "eur_usd_rate": 1.0883,
-  "last_updated": "2026-12-10T02:31:25Z",
+  "last_updated": "2026-12-10T02:41:19Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.05).",
   "positions": [
@@ -117,18 +117,6 @@
       "above_sma20": true
     },
     {
-      "ticker": "PLTR",
-      "name": "Palantir Technologies",
-      "category": "Tech EEUU",
-      "price_eur": 172.75,
-      "change_1d_pct": 1.94,
-      "rsi_14": 60.36,
-      "momentum_5d": 2.26,
-      "sentiment": 0.325,
-      "score": 0.54,
-      "above_sma20": true
-    },
-    {
       "ticker": "RACE.MI",
       "name": "Ferrari N.V.",
       "category": "Europa",
@@ -138,6 +126,18 @@
       "momentum_5d": 3.89,
       "sentiment": 0.048,
       "score": 0.539,
+      "above_sma20": true
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Palantir Technologies",
+      "category": "Tech EEUU",
+      "price_eur": 172.75,
+      "change_1d_pct": 1.94,
+      "rsi_14": 60.36,
+      "momentum_5d": 2.26,
+      "sentiment": 0.262,
+      "score": 0.528,
       "above_sma20": true
     },
     {
@@ -297,6 +297,18 @@
       "above_sma20": true
     },
     {
+      "ticker": "LLY",
+      "name": "Eli Lilly & Co.",
+      "category": "EEUU Blue Chip",
+      "price_eur": 1293.22,
+      "change_1d_pct": -1.17,
+      "rsi_14": 55.35,
+      "momentum_5d": -0.22,
+      "sentiment": -0.113,
+      "score": 0.37,
+      "above_sma20": true
+    },
+    {
       "ticker": "ENEL.MI",
       "name": "Enel S.p.A.",
       "category": "Europa",
@@ -318,18 +330,6 @@
       "momentum_5d": 0.93,
       "sentiment": 0.2,
       "score": 0.359,
-      "above_sma20": true
-    },
-    {
-      "ticker": "LLY",
-      "name": "Eli Lilly & Co.",
-      "category": "EEUU Blue Chip",
-      "price_eur": 1293.22,
-      "change_1d_pct": -1.17,
-      "rsi_14": 55.35,
-      "momentum_5d": -0.22,
-      "sentiment": -0.175,
-      "score": 0.358,
       "above_sma20": true
     },
     {
@@ -489,6 +489,18 @@
       "above_sma20": true
     },
     {
+      "ticker": "BTC-EUR",
+      "name": "Bitcoin (EUR)",
+      "category": "Cripto",
+      "price_eur": 45041.9,
+      "change_1d_pct": 3.47,
+      "rsi_14": 31.41,
+      "momentum_5d": 7.55,
+      "sentiment": 0.387,
+      "score": 0.14,
+      "above_sma20": false
+    },
+    {
       "ticker": "IBE.MC",
       "name": "Iberdrola",
       "category": "IBEX 35",
@@ -633,18 +645,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "BTC-EUR",
-      "name": "Bitcoin (EUR)",
-      "category": "Cripto",
-      "price_eur": 45053.9,
-      "change_1d_pct": 3.5,
-      "rsi_14": 31.45,
-      "momentum_5d": 7.58,
-      "sentiment": 0.048,
-      "score": 0.072,
-      "above_sma20": false
-    },
-    {
       "ticker": "TEF.MC",
       "name": "Telefónica",
       "category": "IBEX 35",
@@ -685,11 +685,23 @@
       "name": "XRP (EUR)",
       "category": "Cripto",
       "price_eur": 0.74,
-      "change_1d_pct": 2.05,
-      "rsi_14": 33.71,
-      "momentum_5d": 9.31,
+      "change_1d_pct": 2.13,
+      "rsi_14": 33.84,
+      "momentum_5d": 9.4,
       "sentiment": 0.048,
       "score": -0.028,
+      "above_sma20": false
+    },
+    {
+      "ticker": "SOL-EUR",
+      "name": "Solana (EUR)",
+      "category": "Cripto",
+      "price_eur": 56.22,
+      "change_1d_pct": 2.4,
+      "rsi_14": 35.01,
+      "momentum_5d": 5.74,
+      "sentiment": 0.012,
+      "score": -0.044,
       "above_sma20": false
     },
     {
@@ -705,15 +717,15 @@
       "above_sma20": false
     },
     {
-      "ticker": "SOL-EUR",
-      "name": "Solana (EUR)",
+      "ticker": "ADA-EUR",
+      "name": "Cardano (EUR)",
       "category": "Cripto",
-      "price_eur": 56.08,
-      "change_1d_pct": 2.15,
-      "rsi_14": 34.68,
-      "momentum_5d": 5.48,
-      "sentiment": 0.012,
-      "score": -0.052,
+      "price_eur": 0.12,
+      "change_1d_pct": 1.15,
+      "rsi_14": 34.08,
+      "momentum_5d": 6.34,
+      "sentiment": -0.113,
+      "score": -0.06,
       "above_sma20": false
     },
     {
@@ -753,18 +765,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "ADA-EUR",
-      "name": "Cardano (EUR)",
-      "category": "Cripto",
-      "price_eur": 0.12,
-      "change_1d_pct": 1.21,
-      "rsi_14": 34.17,
-      "momentum_5d": 6.4,
-      "sentiment": -0.175,
-      "score": -0.072,
-      "above_sma20": false
-    },
-    {
       "ticker": "BRK-B",
       "name": "Berkshire Hathaway",
       "category": "EEUU Blue Chip",
@@ -780,10 +780,10 @@
       "ticker": "ETH-EUR",
       "name": "Ethereum (EUR)",
       "category": "Cripto",
-      "price_eur": 1362.01,
-      "change_1d_pct": 3.57,
-      "rsi_14": 34.88,
-      "momentum_5d": 4.44,
+      "price_eur": 1361.81,
+      "change_1d_pct": 3.55,
+      "rsi_14": 34.85,
+      "momentum_5d": 4.43,
       "sentiment": 0.048,
       "score": -0.08,
       "above_sma20": false
@@ -957,18 +957,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "XLK",
-      "name": "Technology Select Sector ETF",
-      "category": "ETF Sectorial",
-      "price_eur": 147.75,
-      "change_1d_pct": 0.78,
-      "rsi_14": 44.34,
-      "momentum_5d": -1.99,
-      "sentiment": 0.325,
-      "score": -0.239,
-      "above_sma20": false
-    },
-    {
       "ticker": "BABA",
       "name": "Alibaba Group",
       "category": "Asia / Global",
@@ -1002,6 +990,18 @@
       "momentum_5d": -0.58,
       "sentiment": 0.048,
       "score": -0.247,
+      "above_sma20": false
+    },
+    {
+      "ticker": "XLK",
+      "name": "Technology Select Sector ETF",
+      "category": "ETF Sectorial",
+      "price_eur": 147.75,
+      "change_1d_pct": 0.78,
+      "rsi_14": 44.34,
+      "momentum_5d": -1.99,
+      "sentiment": 0.262,
+      "score": -0.251,
       "above_sma20": false
     },
     {
@@ -1053,18 +1053,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "SPY",
-      "name": "SPDR S&P 500 ETF",
-      "category": "ETF Global",
-      "price_eur": 665.02,
-      "change_1d_pct": -0.09,
-      "rsi_14": 43.4,
-      "momentum_5d": -2.05,
-      "sentiment": 0.059,
-      "score": -0.294,
-      "above_sma20": false
-    },
-    {
       "ticker": "SU.PA",
       "name": "Schneider Electric",
       "category": "Europa",
@@ -1086,6 +1074,18 @@
       "momentum_5d": -4.18,
       "sentiment": 0.387,
       "score": -0.299,
+      "above_sma20": false
+    },
+    {
+      "ticker": "SPY",
+      "name": "SPDR S&P 500 ETF",
+      "category": "ETF Global",
+      "price_eur": 665.02,
+      "change_1d_pct": -0.09,
+      "rsi_14": 43.4,
+      "momentum_5d": -2.05,
+      "sentiment": 0.012,
+      "score": -0.303,
       "above_sma20": false
     },
     {
@@ -1221,6 +1221,18 @@
       "above_sma20": false
     },
     {
+      "ticker": "ORCL",
+      "name": "Oracle Corp.",
+      "category": "Tech EEUU",
+      "price_eur": 92.02,
+      "change_1d_pct": 3.06,
+      "rsi_14": 39.35,
+      "momentum_5d": -6.57,
+      "sentiment": 0.262,
+      "score": -0.385,
+      "above_sma20": false
+    },
+    {
       "ticker": "ADBE",
       "name": "Adobe Inc.",
       "category": "Tech EEUU",
@@ -1230,18 +1242,6 @@
       "momentum_5d": -10.02,
       "sentiment": -0.238,
       "score": -0.385,
-      "above_sma20": false
-    },
-    {
-      "ticker": "ORCL",
-      "name": "Oracle Corp.",
-      "category": "Tech EEUU",
-      "price_eur": 92.02,
-      "change_1d_pct": 3.06,
-      "rsi_14": 39.35,
-      "momentum_5d": -6.57,
-      "sentiment": 0.2,
-      "score": -0.397,
       "above_sma20": false
     },
     {
@@ -1300,8 +1300,8 @@
       "change_1d_pct": 3.49,
       "rsi_14": 34.89,
       "momentum_5d": -11.42,
-      "sentiment": -0.175,
-      "score": -0.472,
+      "sentiment": -0.55,
+      "score": -0.547,
       "above_sma20": false
     }
   ]
