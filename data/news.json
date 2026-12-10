@@ -1,124 +1,172 @@
 {
-  "last_updated": "2026-12-10T11:11:19Z",
-  "overall_sentiment": 0.014,
+  "last_updated": "2026-12-10T11:21:25Z",
+  "overall_sentiment": 0.029,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "HSBC mejora su recomendación sobre Pfizer por el potencial de su cartera oncológica",
+      "title": "Rocket Cos recibe calificación de Mejor Rendimiento de William Blair por eficiencia con IA",
       "source": "Investing.com ES",
-      "published": "2026-12-10T11:11:19Z",
-      "link": "https://es.investing.com/news/analyst-ratings/hsbc-mejora-su-recomendacion-sobre-pfizer-por-el-potencial-de-su-cartera-oncologica-93CH-3960532",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "HSBC sube la recomendación de GlaxoSmithKline por valor de cartera y potencial en VIH",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T11:11:19Z",
-      "link": "https://es.investing.com/news/analyst-ratings/hsbc-sube-la-recomendacion-de-glaxosmithkline-por-valor-de-cartera-y-potencial-en-vih-93CH-3960531",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La subida de tipos del RBNZ al 3% cambia las perspectivas del NZD/AUD",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T11:11:19Z",
-      "link": "https://es.investing.com/news/forex-news/la-subida-de-tipos-del-rbnz-al-3-cambia-las-perspectivas-del-nzdaud-93CH-3960530",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Citi eleva el precio objetivo de Airbus por la caída del euro",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T11:11:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/citi-eleva-el-precio-objetivo-de-airbus-por-la-caida-del-euro-93CH-3960529",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
+      "published": "2026-12-10T11:21:25Z",
+      "link": "https://es.investing.com/news/analyst-ratings/rocket-cos-recibe-calificacion-de-mejor-rendimiento-de-william-blair-por-eficiencia-con-ia-93CH-3960565",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [
         "XLK",
-        "PLTR",
-        "AIR.PA"
+        "PLTR"
       ],
       "summary": ""
     },
     {
-      "title": "Air France-KLM recibe una doble mejora de BofA: las razones",
+      "title": "Citi ve los semiconductores en ciclo tardío y apuesta por AVGO, TXN y KLAC",
       "source": "Investing.com ES",
-      "published": "2026-12-10T11:11:19Z",
-      "link": "https://es.investing.com/news/analyst-ratings/air-franceklm-recibe-una-doble-mejora-de-bofa-las-razones-3960533",
+      "published": "2026-12-10T11:21:25Z",
+      "link": "https://es.investing.com/news/stock-market-news/citi-ve-los-semiconductores-en-ciclo-tardio-y-apuesta-por-avgo-txn-y-klac-93CH-3960563",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SMH",
+        "AVGO",
+        "TXN",
+        "ASML.AS"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Las reservas de Eldorado Gold suben 1% a 12,7 millones de oz; recursos crecen 11%",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T11:21:25Z",
+      "link": "https://es.investing.com/news/company-news/las-reservas-de-eldorado-gold-suben-1-a-127-millones-de-oz-recursos-crecen-11-93CH-3960562",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
+        "GLD"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Eldorado Gold reporta un recurso de 42,5 millones de toneladas en Saskatchewan",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T11:21:25Z",
+      "link": "https://es.investing.com/news/company-news/eldorado-gold-reporta-un-recurso-de-425-millones-de-toneladas-en-saskatchewan-93CH-3960561",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GLD",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "BMS adquirirá Halia Therapeutics por 1.800 millones de dólares en efectivo",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T11:21:25Z",
+      "link": "https://es.investing.com/news/company-news/bms-adquirira-halia-therapeutics-por-1800-millones-de-dolares-en-efectivo-93CH-3960560",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "MindWave firma un acuerdo para desarrollar la plataforma farmacéutica MEDSChain",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T11:21:25Z",
+      "link": "https://es.investing.com/news/company-news/mindwave-firma-un-acuerdo-para-desarrollar-la-plataforma-farmaceutica-medschain-93CH-3960559",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
         "XLK",
-        "PLTR",
-        "BAC"
+        "SLV",
+        "PLTR"
       ],
       "summary": ""
     },
     {
-      "title": "El vicepresidente ejecutivo de Strategy Thomas Chow vende 57.717 dólares en acciones",
+      "title": "Diginex aprueba una consolidación de acciones 10 por 1 efectiva el 14 de diciembre",
       "source": "Investing.com ES",
-      "published": "2026-12-10T11:11:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-vicepresidente-ejecutivo-de-strategy-thomas-chow-vende-57717-dolares-en-acciones-93CH-3960527",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La directiva de Concentra Danielle Kendall vende acciones por 133.754 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T11:11:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/la-directiva-de-concentra-danielle-kendall-vende-acciones-por-133754-dolares-93CH-3960526",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director de Talen Energy Gizman I. Abbas vende 100.176 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T11:11:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-talen-energy-gizman-i-abbas-vende-100176-dolares-en-acciones-93CH-3960525",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "JPMorgan rebaja la calificación de UPS por presiones laborales y de volumen",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T11:11:19Z",
-      "link": "https://es.investing.com/news/analyst-ratings/jpmorgan-rebaja-la-calificacion-de-ups-por-presiones-laborales-y-de-volumen-93CH-3960520",
+      "published": "2026-12-10T11:21:25Z",
+      "link": "https://es.investing.com/news/company-news/diginex-aprueba-una-consolidacion-de-acciones-10-por-1-efectiva-el-14-de-diciembre-93CH-3960558",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "JPM"
+        "SOL-EUR"
       ],
       "summary": ""
     },
     {
-      "title": "Precios de chips Nvidia se disparan en mercado negro chino por restricciones de exportación de EE.UU. - Bloomberg",
+      "title": "Beam Global planea despliegues de carga para VE en Cuba a través de acuerdos con embajadas",
       "source": "Investing.com ES",
-      "published": "2026-12-10T11:11:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/precios-de-chips-nvidia-se-disparan-en-mercado-negro-chino-por-restricciones-de-exportacion-de-eeuu--bloomberg-3960523",
+      "published": "2026-12-10T11:21:25Z",
+      "link": "https://es.investing.com/news/company-news/beam-global-planea-despliegues-de-carga-para-ve-en-cuba-a-traves-de-acuerdos-con-embajadas-93CH-3960557",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "TransUnion amplía la protección contra llamadas falsificadas en Canadá con Bell",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T11:21:25Z",
+      "link": "https://es.investing.com/news/company-news/transunion-amplia-la-proteccion-contra-llamadas-falsificadas-en-canada-con-bell-93CH-3960556",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "N-able añade copia de seguridad de Google Workspace a la plataforma Cove",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T11:21:25Z",
+      "link": "https://es.investing.com/news/company-news/nable-anade-copia-de-seguridad-de-google-workspace-a-la-plataforma-cove-93CH-3960555",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SLV",
+        "GOOGL"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Nvidia chip prices surge in China black market amid U.S. export curbs - Bloomberg",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T11:13:28Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-chip-prices-surge-china-111328883.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "DIA",
         "SMH",
         "NVDA",
         "QCOM",
         "INTC",
         "TSM"
       ],
-      "summary": ""
+      "summary": "Investing.com - A fresh drive by the Trump administration to crack down on China’s access to advanced artificial intelligence chips has sent black-market costs for these processors surging, according to Bloomberg News."
+    },
+    {
+      "title": "The AI Boom Depends On Nvidia For More Than Just Chips. Apollo's CEO Warns Of Risks If The Company Steps Back.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T11:10:02Z",
+      "link": "https://www.ibtimes.com/apollo-ceo-warns-ai-industry-nvidia-dependence-3810711?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "BAC",
+        "LLY",
+        "CAT",
+        "TSM"
+      ],
+      "summary": "Apollo CEO Marc Rowan warned that rival chipmakers could eventually provide alternative computing capacity, but replacing Nvidia's role as a major financier of AI infrastructure could prove more difficult."
     },
     {
       "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
@@ -148,6 +196,16 @@
       "summary": "Thinking through Nvidia's stock post 10-Q drop."
     },
     {
+      "title": "How Arc'teryx gets people to buy $1K jackets in this economy: CEO",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T11:00:00Z",
+      "link": "https://finance.yahoo.com/video/arcteryx-gets-people-buy-1k-110000431.html?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": "Arc'teryx isn't cheap, and that's exactly the point. CEO Stuart Haselden tells Yahoo Finance Executive Editor Brian Sozzi how the Amer Sports brand turned high price tags into a growth engine: an uncompromising design..."
+    },
+    {
       "title": "N-able Expands Cove Data Protection to Google Workspace, Simplifying Backup and Recovery",
       "source": "Yahoo Finance",
       "published": "2026-12-10T11:00:00Z",
@@ -164,6 +222,19 @@
       "summary": "BURLINGTON, Mass., December 10, 2026--N-able, Inc. (NYSE: NABL), a global cybersecurity company delivering business resilience, today announced the general availability of Cove Data Protection™ for Google Workspace™,..."
     },
     {
+      "title": "Eldorado Gold Releases Updated Mineral Reserve and Mineral Resource Statement; Highlights Growth at the Lamaque Complex and Announces Inaugural Inferred Mineral Resource at Tesla",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T11:00:00Z",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/eldorado-gold-releases-updated-mineral-110000183.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "GLD",
+        "TSLA"
+      ],
+      "summary": "VANCOUVER, British Columbia, Dec. 10, 2026 (GLOBE NEWSWIRE) -- Eldorado Gold Corporation (TSX:ELD) (NYSE:EGO) (“Eldorado” or “the Company”) today releases its updated Mineral Reserve and Mineral Resource (“MRMR”) esti..."
+    },
+    {
       "title": "Why the Fed may be 'fighting the wrong battle' with higher rates",
       "source": "Yahoo Finance",
       "published": "2026-12-10T11:00:00Z",
@@ -176,24 +247,6 @@
         "PLTR"
       ],
       "summary": "Higher rates \"have slowed rate-sensitive sectors but not AI-driven investment,\" Apollo chief economist Torsten Sløk says."
-    },
-    {
-      "title": "TSMC Reports 63.5% Year-on-Year Increase in November Revenue Amid Continued AI Chip Demand",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T10:56:13Z",
-      "link": "https://investorshub.advfn.com/market-news/article/41620/tsmc-reports-63-5-year-on-year-increase-in-november-revenue-amid-continued-ai-chip-demand?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "AVGO",
-        "INTC",
-        "TXN",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": "Taiwan Semiconductor Manufacturing Company (NYSE:TSM) reported a 63. 5% year-on-year increase in November revenue on Thursday, reflecting continued demand from customers developing artificial intelligence technologies."
     },
     {
       "title": "Nvidia Reduces Jensen Huang’s Salary to $1 as Regulatory Filings Detail Export-Control, Governance and AI Financing Risks",
@@ -246,25 +299,6 @@
       "summary": "Nvidia (NASDAQ:NVDA) shares traded near unchanged levels in premarket trading on Thursday after the semiconductor manufacturer released its delayed quarterly Form 10-Q filing, disclosing potential regulatory penalties..."
     },
     {
-      "title": "Stock Futures Fall After Fed Decision — AAPL, ADBE, AVGO In Focus",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T10:45:27Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/stock-futures-fall-after-fed-decision-apple-adobe-broadcom-in-focus/cN5ZCoTR9xE?.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "XLE",
-        "AAPL",
-        "AVGO",
-        "ADBE",
-        "XOM",
-        "CVX",
-        "TTE.PA"
-      ],
-      "summary": "Oil prices extended losses as a stronger dollar and signs of ample U.S. supply weighed on crude."
-    },
-    {
       "title": "US Fed, Nvidia Outcomes Lift Asian Stock Markets",
       "source": "Yahoo Finance",
       "published": "2026-12-10T10:44:20Z",
@@ -315,32 +349,6 @@
         "PLTR"
       ],
       "summary": "Nvidia's delayed quarterly filing reveals a grand jury subpoena over Megaspeed and a review of chip deliveries to a Taiwanese customer."
-    },
-    {
-      "title": "Warren Buffett Died at Age 96. Here Are His 5 Greatest Lessons for Everyday Investors.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T10:25:02Z",
-      "link": "https://www.fool.com/investing/2026/12/10/warren-buffett-died-at-age-96-here-are-his-5-greatest-lessons-for-everyday-investors/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "ORCL",
-        "BRK-B"
-      ],
-      "summary": "The Oracle of Omaha's record may owe less to brilliance and more to a handful of simple habits."
-    },
-    {
-      "title": "Apple and Amazon Are by Far the Best-Performing “Magnificent Seven” Stocks This Year. Here’s the Better Buy for 2027.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T10:25:02Z",
-      "link": "https://www.fool.com/investing/2026/12/10/apple-and-amazon-are-by-far-the-best-performing-magnificent-seven-stocks-this-year-heres-the-better-buy-for-2027/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "AAPL",
-        "AMZN"
-      ],
-      "summary": "Amazon's custom chip business could become a fourth pillar, and that's what tips the scales for Amazon heading into 2027."
     },
     {
       "title": "‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
