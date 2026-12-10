@@ -1,116 +1,199 @@
 {
-  "last_updated": "2026-12-10T17:11:19Z",
-  "overall_sentiment": -0.086,
+  "last_updated": "2026-12-10T17:21:10Z",
+  "overall_sentiment": -0.014,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "MetaVia presenta en foro virtual su giro estratégico hacia enfermedades hepáticas",
+      "title": "American Coastal Insurance presenta plan de crecimiento en conferencia Sidoti",
       "source": "Investing.com ES",
-      "published": "2026-12-10T17:11:19Z",
-      "link": "https://es.investing.com/news/transcripts/metavia-presenta-en-foro-virtual-su-giro-estrategico-hacia-enfermedades-hepaticas-93CH-3961436",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "GLD",
-        "META"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Koil Energy en la conferencia Sidoti: su expansión global gana impulso",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T17:11:19Z",
-      "link": "https://es.investing.com/news/transcripts/koil-energy-en-la-conferencia-sidoti-su-expansion-global-gana-impulso-93CH-3961435",
-      "sentiment_score": 1.0,
+      "published": "2026-12-10T17:21:10Z",
+      "link": "https://es.investing.com/news/transcripts/american-coastal-insurance-presenta-plan-de-crecimiento-en-conferencia-sidoti-93CH-3961465",
+      "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
-        "XLE",
-        "XOM",
-        "CVX",
-        "TTE.PA"
+        "ALV.DE"
       ],
       "summary": ""
     },
     {
-      "title": "El director ejecutivo de Cleveland-Cliffs compra 1,1 millones de dólares en acciones",
+      "title": "Alaska Air Group nombra nuevo director jurídico y jefe de ingresos",
       "source": "Investing.com ES",
-      "published": "2026-12-10T17:11:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-clevelandcliffs-compra-11-millones-de-dolares-en-acciones-93CH-3961432",
+      "published": "2026-12-10T17:21:10Z",
+      "link": "https://es.investing.com/news/company-news/alaska-air-group-nombra-nuevo-director-juridico-y-jefe-de-ingresos-93CH-3961462",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "VPG en la conferencia Sidoti: apuesta por IA y robótica",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T17:21:10Z",
+      "link": "https://es.investing.com/news/transcripts/vpg-en-la-conferencia-sidoti-apuesta-por-ia-y-robotica-93CH-3961461",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Directivo de Cleveland-Cliffs compra acciones por 99.591 dólares",
+      "title": "Red Cat gana 150.000 dólares en competición de drones del Ejército de EE.UU.",
       "source": "Investing.com ES",
-      "published": "2026-12-10T17:11:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-clevelandcliffs-compra-acciones-por-99591-dolares-93CH-3961431",
+      "published": "2026-12-10T17:21:10Z",
+      "link": "https://es.investing.com/news/company-news/red-cat-gana-150000-dolares-en-competicion-de-drones-del-ejercito-de-eeuu-93CH-3961452",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "CAT"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "PACCAR nombra a Kevin Baney como director ejecutivo en sustitución de Preston Feight",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T17:21:10Z",
+      "link": "https://es.investing.com/news/company-news/paccar-nombra-a-kevin-baney-como-director-ejecutivo-en-sustitucion-de-preston-feight-93CH-3961451",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Las acciones de Cummins caen tras la rebaja de Morgan Stanley",
+      "title": "Roze AI Korea gana premio de la agencia nacional de bomberos por detector IA-IoT",
       "source": "Investing.com ES",
-      "published": "2026-12-10T17:11:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-cummins-caen-tras-la-rebaja-de-morgan-stanley-3961433",
+      "published": "2026-12-10T17:21:10Z",
+      "link": "https://es.investing.com/news/company-news/roze-ai-korea-gana-premio-de-la-agencia-nacional-de-bomberos-por-detector-iaiot-93CH-3961450",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Caída de la BMV: 5 acciones a comprar, 5 a evitar tras golpe por el alza de la Fed",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T17:21:10Z",
+      "link": "https://es.investing.com/news/stock-market-news/caida-de-la-bmv-5-acciones-a-comprar-5-a-evitar-tras-golpe-por-el-alza-de-la-fed-3961447",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Acciones de ImageneBio caen un 25% tras suspensión clínica de la FDA",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T17:21:10Z",
+      "link": "https://es.investing.com/news/stock-market-news/acciones-de-imagenebio-caen-un-25-tras-suspension-clinica-de-la-fda-3961441",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Philip Morris declara un dividendo trimestral de 1,60 dólares por acción",
+      "title": "Salesforce en la conferencia tecnológica de Barclays: la IA impulsa su plan de crecimiento",
       "source": "Investing.com ES",
-      "published": "2026-12-10T17:11:19Z",
-      "link": "https://es.investing.com/news/company-news/philip-morris-declara-un-dividendo-trimestral-de-160-dolares-por-accion-93CH-3961429",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
+      "published": "2026-12-10T17:21:10Z",
+      "link": "https://es.investing.com/news/transcripts/salesforce-en-la-conferencia-tecnologica-de-barclays-la-ia-impulsa-su-plan-de-crecimiento-93CH-3961437",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "CRM"
+      ],
       "summary": ""
     },
     {
-      "title": "La acción de Golub Capital BDC toca mínimos de 52 semanas en 11,77 dólares",
+      "title": "VW retrasa hasta Navidad su decisión sobre la fábrica de Audi en EE.UU.",
       "source": "Investing.com ES",
-      "published": "2026-12-10T17:11:19Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-golub-capital-bdc-toca-minimos-de-52-semanas-en-1177-dolares-93CH-3961426",
+      "published": "2026-12-10T17:21:10Z",
+      "link": "https://es.investing.com/news/stock-market-news/vw-retrasa-hasta-navidad-su-decision-sobre-la-fabrica-de-audi-en-eeuu-3961439",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VOW3.DE"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "This ‘mega backdoor’ Roth strategy lets high earners stash $75,000 in their 401(k) in 2027",
+      "source": "MarketWatch",
+      "published": "2026-12-10T17:18:00Z",
+      "link": "https://www.marketwatch.com/story/this-mega-backdoor-roth-strategy-lets-high-earners-stash-75-000-in-their-401-k-in-2027-42f9c8df?mod=mw_rss_topstories",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "BAC"
+      ],
+      "summary": "Tax-savvy savers can funnel even more into their Roth retirement accounts next year."
+    },
+    {
+      "title": "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
+      "source": "MarketWatch",
+      "published": "2026-12-10T17:09:00Z",
+      "link": "https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf?mod=mw_rss_topstories",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "INTC"
+      ],
+      "summary": "As the year ends, stock investors are taking a tougher look at the artificial-intelligence buildout, bracing for higher interest rates — and hoping income-tax rules can soften 2026’s rocky finish."
+    },
+    {
+      "title": "Anthropic CEO Admitted to Approving Book Piracy, Publishers Claim in $3 Billion Lawsuit",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T17:06:15Z",
+      "link": "https://decrypt.co/384949/anthropic-ceo-book-piracy-3-billion-lawsuit?.tsrc=rss",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "DIA",
+        "XLK",
+        "AMZN",
+        "PLTR",
+        "LLY"
+      ],
+      "summary": "Music publishers allege Dario Amodei personally authorized downloading pirated material containing copyrighted musical compositions, with potential damages exceeding $107 million for the torrenting claims alone."
     },
     {
-      "title": "El sueño eléctrico de Harley-Davidson llega al tribunal de quiebras",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T17:11:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/el-sueno-electrico-de-harleydavidson-llega-al-tribunal-de-quiebras-3961423",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "Dow Sinks Over 1,200 Points As AI Trade Unravels, Rate Hike Concerns Hurt Sentiment — Musk Says Debt Crisis ‘Already Here’",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T17:04:07Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/dow-sinks-over-1-200-points-as-ai-trade-unravels-rate-hike-concerns-hurt-sentiment-musk-says-debt-crisis-already-here/cN5NJMnR9Ub?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLK",
+        "GLD",
+        "PLTR",
+        "GS"
+      ],
+      "summary": "Continued inflation strength puts a January Fed hike \"firmly on the table,\" according to Goldman Sachs Asset Management."
     },
     {
-      "title": "El presidente de Cleveland-Cliffs compra 1,1 millones de dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T17:11:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-presidente-de-clevelandcliffs-compra-11-millones-de-dolares-en-acciones-93CH-3961420",
+      "title": "AMD Falls 4% Despite Broadcom Gaining 4% After an Upbeat Earnings Report, as AI Chip Stocks Go Their Separate Ways",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T17:04:04Z",
+      "link": "https://247wallst.com/investing/2026/12/10/amd-falls-4-despite-broadcom-gaining-4-after-an-upbeat-earnings-report-as-ai-chip-stocks-go-their-separate-ways/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las 10 mejores selecciones de Mizuho en América por sectores clave",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T17:11:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-10-mejores-selecciones-de-mizuho-en-america-por-sectores-clave-3961422",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "AVGO",
+        "AMD",
+        "PLTR",
+        "ETH-EUR",
+        "SOL-EUR"
+      ],
+      "summary": "One AI chip giant reported blowout numbers and rallied while its rivals sold off together. The split reveals how differently these businesses make money, and why AMD's 96% run this year now faces a harder test."
     },
     {
       "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
@@ -140,6 +223,47 @@
         "CAT"
       ],
       "summary": "The Dow Jones index sells off Thursday on the CPI inflation report. Broadcom and Nvidia are key movers."
+    },
+    {
+      "title": "SpaceX Tried to Buy Tesla. If They Try Again, It Should Be the Other Way Around.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T16:58:29Z",
+      "link": "https://www.fool.com/investing/2026/12/10/spacex-tried-to-buy-tesla-if-they-try-again-it-should-be-the-other-way-around/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "TSLA",
+        "PLTR"
+      ],
+      "summary": "SpaceX would have been the technical acquirer in the merger."
+    },
+    {
+      "title": "Dell Has a $132 Billion AI Backlog and Trades at 10 Times Forward Earnings. Buy the Dip?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T16:57:09Z",
+      "link": "https://247wallst.com/investing/2026/12/10/dell-has-a-132-billion-ai-backlog-and-trades-at-10-times-forward-earnings-buy-the-dip/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "BAC",
+        "CAT"
+      ],
+      "summary": "Dell's AI order book has more than doubled in six months, yet the stock sits roughly 40% below its September peak. Thin margins, net debt, and a surprisingly ordinary valuation complicate the bull case."
+    },
+    {
+      "title": "Should You Downsize in Retirement in 2027? Here Are the Pros and Cons",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T16:53:02Z",
+      "link": "https://www.fool.com/retirement/2026/12/10/should-you-downsize-in-retirement-in-2027-here-are-the-pros-and-cons/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIA"
+      ],
+      "summary": "Moving to a small place might work out well, but be aware of the pitfalls."
     },
     {
       "title": "Nvidia Is Now Guaranteeing Up to $105 Billion of OpenAI’s Data-Center Leases",
@@ -172,6 +296,40 @@
       "summary": "Jensen Huang is taking a measly salary after being reinstated as Nvidia’s CEO. CNBC reported on Wednesday, December 9, that the 63-year-old billionaire’s annual base salary through the end of fiscal 2028 will be just..."
     },
     {
+      "title": "Nvidia cuts Jensen Huang's pay to $1",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T16:46:40Z",
+      "link": "http://videos.coindesk.com/previews/S9ZntSlN?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "TSM"
+      ],
+      "summary": "Nvidia cut reinstated CEO Jensen Huang's base salary to $1 and barred him from cash incentives until 2028. In the same delayed 10-Q, the company warned it could face material fines over export-controlled chips shipped..."
+    },
+    {
+      "title": "What Sent Cerebras Stock Higher?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T16:43:46Z",
+      "link": "https://www.trefis.com/stock/cbrs/articles/633664/what-sent-cerebras-stock-higher/2026-12-10?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "XLK",
+        "SMH",
+        "AVGO",
+        "TXN",
+        "PLTR",
+        "BAC"
+      ],
+      "summary": "Cerebras Systems stock rose 10.2% on Wednesday, December 9, 2026, a day the S&P 500 ended flat. Every one of the 32 other semiconductor companies with a market value of $2 billion or more rose too. The gain won back o..."
+    },
+    {
       "title": "Nvidia Just Committed $390 Billion to Suppliers, Mainly for Memory and Capacity. Here’s What That Means for Micron",
       "source": "Yahoo Finance",
       "published": "2026-12-10T16:41:28Z",
@@ -198,114 +356,6 @@
         "NVDA"
       ],
       "summary": "Nvidia’s delayed 10-Q included a more expansive discussion of governance and regulatory risks, and analysts are split on how manageable these issues will be."
-    },
-    {
-      "title": "Vanguard's star ETF holding Nvidia could be among the worst in a crash",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T16:36:48Z",
-      "link": "https://www.thestreet.com/investing/vanguard-vgt-etf-concentration-risk-2027?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "More than 300 names fill its portfolio, but nearly half your money rides on just three."
-    },
-    {
-      "title": "The Veiled Warning for Elon Musk and SpaceX Buried in Nvidia’s New 10-Q",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T16:36:08Z",
-      "link": "https://www.tikr.com/blog/the-veiled-warning-for-elon-musk-and-spacex-buried-in-nvidias-new-10-q?ref=yahoofinance&tlnk=yf-261210-xvqqwcrj&.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "NVDA",
-        "TSLA"
-      ],
-      "summary": "Key TakeawaysNvidia’s delayed 10-Q, filed Dec. 9, flagged rising memory prices, a gross margin dip to 74."
-    },
-    {
-      "title": "With SpaceX Merger Talks Over, Is Tesla Stock More Likely to Hit $500 or $300 in 2027?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T16:35:01Z",
-      "link": "https://www.fool.com/investing/2026/12/10/with-spacex-merger-talks-over-is-tesla-stock-more-likely-to-hit-usd500-or-usd300-in-2027/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TSLA",
-        "UBER"
-      ],
-      "summary": "Tesla's robotaxi and humanoid robot bets could be enormous, but Tesla is priced for perfection."
-    },
-    {
-      "title": "Apple Crushed the Rest of the “Magnificent Seven” This Year. Could It Do the Same in 2027?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T16:35:01Z",
-      "link": "https://www.fool.com/investing/2026/12/10/apple-crushed-the-rest-of-the-magnificent-seven-this-year-could-it-do-the-same-in-2027/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "AAPL"
-      ],
-      "summary": "The stock soared 30%, surpassing its tech peers."
-    },
-    {
-      "title": "Nvidia’s Private Investments Jumped From $8 Billion to $62 Billion in a Year",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T16:27:18Z",
-      "link": "https://247wallst.com/investing/2026/12/10/nvidias-private-investments-jumped-from-8-billion-to-62-billion-in-a-year/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA",
-        "SOL-EUR"
-      ],
-      "summary": "Nvidia's latest filing reveals a side bet that has quietly grown far larger than most investors realize, and it can swing reported profit without a single chip sold. Does it hide value or hide risk the market hasn't p..."
-    },
-    {
-      "title": "Trends & Strategies Shaping the $5.68 Billion AI Image Recognition Market 2026-2031 Featuring Google, Clarifai, IBM, Intel, Micron Technology, Microsoft, NVIDIA & Other Key Players",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T16:19:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/trends-strategies-shaping-5-68-161900364.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "NVDA",
-        "GOOGL",
-        "INTC",
-        "PLTR"
-      ],
-      "summary": "Dublin, Dec. 10, 2026 (GLOBE NEWSWIRE) -- \"AI Image Recognition - Market Share Analysis, Industry Trends & Statistics, Growth Forecasts (2026-2031)\" has been added to ResearchAndMarkets.com's offering. The global AI i..."
-    },
-    {
-      "title": "Bitcoin Just Did Something It Hasn't Done Since 2023. History Says This Happens Next.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T16:18:24Z",
-      "link": "https://www.fool.com/investing/2026/12/10/bitcoin-just-did-something-it-hasnt-done-since-2023-history-says-this-happens-next/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "BTC-EUR",
-        "ETH-EUR"
-      ],
-      "summary": "About 60% of Bitcoin investors are now underwater on their holdings."
-    },
-    {
-      "title": "An Analyst Cuts Tesla’s “Price Target to $375.” Here’s What His 2030 EBITDA Math Needs",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T16:18:05Z",
-      "link": "https://www.tikr.com/blog/an-analyst-cuts-teslas-price-target-to-375-heres-what-his-2030-ebitda-math-needs?ref=yahoofinance&tlnk=yf-261210-p527h7c2&.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "DIA",
-        "XLK",
-        "TSLA",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysTesla (TSLA) received a downgrade from Baird, which cut its price target from $475 to $375 after Tesla’s merger talks with SpaceX collapsed. General Motors (GM) expects $14."
     },
     {
       "title": "Planning to pay off debt and save more in 2027? What more Fed rate hikes mean for your financial resolutions.",
@@ -382,26 +432,6 @@
         "PLTR"
       ],
       "summary": "Central bank buying, cleaner positioning and government debt concerns all favor gold, say Morgan Stanley commodity strategists."
-    },
-    {
-      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-      "source": "MarketWatch",
-      "published": "2026-12-10T13:30:00Z",
-      "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "“He was with a man in a black suit, asking her to sign a document.”"
-    },
-    {
-      "title": "‘I work full time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
-      "source": "MarketWatch",
-      "published": "2026-12-10T13:15:00Z",
-      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”"
     },
     {
       "title": "Euríbor hoy, 10 de diciembre: cae a su nivel más bajo en 30 días",
