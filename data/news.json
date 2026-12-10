@@ -1,49 +1,56 @@
 {
-  "last_updated": "2026-12-10T08:31:15Z",
-  "overall_sentiment": -0.01,
+  "last_updated": "2026-12-10T08:41:17Z",
+  "overall_sentiment": 0.048,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "¿Por qué cae hoy la acción de Serco?",
+      "title": "Noruega estudia pausar la fusión de redes de Telia e Ice",
       "source": "Investing.com ES",
-      "published": "2026-12-10T08:31:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-serco-93CH-3960210",
+      "published": "2026-12-10T08:41:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/noruega-estudia-pausar-la-fusion-de-redes-de-telia-e-ice-93CH-3960236",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El FTSE 100 de Londres se mantiene estable cerca de máximos históricos",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T08:41:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/el-ftse-100-de-londres-se-mantiene-estable-cerca-de-maximos-historicos-3960258",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El director financiero de Mercedes-Benz, Harald Wilhelm, dejará la empresa en marzo de 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T08:41:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/el-director-financiero-de-mercedesbenz-harald-wilhelm-dejara-la-empresa-en-marzo-de-2027-93CH-3960225",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "MBG.DE"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Aker caen tras la paralización de la construcción de Nscale",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T08:41:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-aker-caen-tras-la-paralizacion-de-la-construccion-de-nscale-93CH-3960224",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Las bolsas europeas caen por la Fed restrictiva y el riesgo de Nvidia",
+      "title": "Directivo de Royalty Pharma vende acciones por 1,8 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-10T08:31:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-bolsas-europeas-caen-por-la-fed-restrictiva-y-el-riesgo-de-nvidia-3960208",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "NVDA"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "HSBC sube AstraZeneca a Comprar por catalizadores de 2027 y posibles acuerdos",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T08:31:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/hsbc-sube-astrazeneca-a-comprar-por-catalizadores-de-2027-y-posibles-acuerdos-3960209",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "CAT"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "El director ejecutivo de NRX Pharmaceuticals compra 50.820 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T08:31:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-nrx-pharmaceuticals-compra-50820-dolares-en-acciones-93CH-3960204",
+      "published": "2026-12-10T08:41:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-royalty-pharma-vende-acciones-por-18-millones-de-dolares-93CH-3960223",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
@@ -54,65 +61,52 @@
       "summary": ""
     },
     {
-      "title": "El director de AudioEye, James Hawkins, compra 26.080 dólares en acciones",
+      "title": "Directora de Ulta Beauty Lorna Nagler vende acciones por 536.800 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-10T08:31:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-audioeye-james-hawkins-compra-26080-dolares-en-acciones-93CH-3960203",
+      "published": "2026-12-10T08:41:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directora-de-ulta-beauty-lorna-nagler-vende-acciones-por-536800-dolares-93CH-3960217",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Jefferies rebaja J.Jill a neutral y recorta precio objetivo a 15 dólares",
+      "title": "¿Por qué sube hoy la acción de Diploma?",
       "source": "Investing.com ES",
-      "published": "2026-12-10T08:31:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/jefferies-rebaja-jjill-a-neutral-y-recorta-precio-objetivo-a-15-dolares-93CH-3960201",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-10T08:41:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-diploma-93CH-3960215",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "JPMorgan inicia cobertura de NeoGenomics con calificación Sobreponderada y objetivo de 25 dólares",
+      "title": "¿Por qué sube hoy la acción de Watches of Switzerland?",
       "source": "Investing.com ES",
-      "published": "2026-12-10T08:31:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/jpmorgan-inicia-cobertura-de-neogenomics-con-calificacion-sobreponderada-y-objetivo-de-25-dolares-93CH-3960193",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "JPM",
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "TD Cowen rebaja Inventiva a \"mantener\" por dudas sobre fiabilidad de datos del ensayo",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T08:31:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/td-cowen-rebaja-inventiva-a-mantener-por-dudas-sobre-fiabilidad-de-datos-del-ensayo-93CH-3960192",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-10T08:41:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-watches-of-switzerland-93CH-3960214",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Director de AudioEye Jamil Tahir vende 152.509 dólares en acciones",
+      "title": "UBS ve un potencial alcista del 20% en distribuidor impulsado por aeroespacial y centros de datos",
       "source": "Investing.com ES",
-      "published": "2026-12-10T08:31:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-audioeye-jamil-tahir-vende-152509-dolares-en-acciones-93CH-3960188",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-10T08:41:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/ubs-ve-un-potencial-alcista-del-20-en-distribuidor-impulsado-por-aeroespacial-y-centros-de-datos-3960218",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Los compradores franceses cambian el champán por prosecco estas Navidades",
+      "title": "La inflación checa se mantiene estable en el 2,4% en noviembre",
       "source": "Investing.com ES",
-      "published": "2026-12-10T08:31:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/los-compradores-franceses-cambian-el-champan-por-prosecco-estas-navidades-93CH-3960185",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-10T08:41:17Z",
+      "link": "https://es.investing.com/news/economic-indicators/la-inflacion-checa-se-mantiene-estable-en-el-24-en-noviembre-93CH-3960213",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
