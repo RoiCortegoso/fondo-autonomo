@@ -1,13 +1,69 @@
 {
-  "last_updated": "2026-12-10T19:11:21Z",
-  "overall_sentiment": -0.01,
+  "last_updated": "2026-12-10T19:21:22Z",
+  "overall_sentiment": -0.024,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "¿Por qué cae hoy el ETF iShares Russell 2000?",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T19:21:22Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-el-etf-ishares-russell-2000-93CH-3961559",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "IWM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción del Invesco QQQ Trust?",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T19:21:22Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-del-invesco-qqq-trust-93CH-3961558",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "QQQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy el SPDR S&P 500 ETF Trust?",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T19:21:22Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-el-spdr-sp-500-etf-trust-93CH-3961557",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Director de Bristow Group Lorin Brass vende acciones por 42.250 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T19:21:22Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-bristow-group-lorin-brass-vende-acciones-por-42250-dolares-93CH-3961556",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Vivani Medical apuesta por el implante de GLP-1 y gana impulso",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T19:21:22Z",
+      "link": "https://es.investing.com/news/transcripts/vivani-medical-apuesta-por-el-implante-de-glp1-y-gana-impulso-93CH-3961555",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Qualcomm en conferencia Barclays: su apuesta por el automóvil va más allá de los chips",
       "source": "Investing.com ES",
-      "published": "2026-12-10T19:11:21Z",
+      "published": "2026-12-10T19:21:22Z",
       "link": "https://es.investing.com/news/transcripts/qualcomm-en-conferencia-barclays-su-apuesta-por-el-automovil-va-mas-alla-de-los-chips-93CH-3961552",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -22,7 +78,7 @@
     {
       "title": "DigitalOcean en la conferencia de Barclays: la IA impulsa las perspectivas de crecimiento",
       "source": "Investing.com ES",
-      "published": "2026-12-10T19:11:21Z",
+      "published": "2026-12-10T19:21:22Z",
       "link": "https://es.investing.com/news/transcripts/digitalocean-en-la-conferencia-de-barclays-la-ia-impulsa-las-perspectivas-de-crecimiento-93CH-3961551",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -32,7 +88,7 @@
     {
       "title": "TScan Therapeutics pivota hacia la terapia celular in vivo",
       "source": "Investing.com ES",
-      "published": "2026-12-10T19:11:21Z",
+      "published": "2026-12-10T19:21:22Z",
       "link": "https://es.investing.com/news/transcripts/tscan-therapeutics-pivota-hacia-la-terapia-celular-in-vivo-93CH-3961549",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -42,7 +98,7 @@
     {
       "title": "La directora ejecutiva de CorVel vende acciones por valor de 285.236 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-10T19:11:21Z",
+      "published": "2026-12-10T19:21:22Z",
       "link": "https://es.investing.com/news/insider-trading-news/la-directora-ejecutiva-de-corvel-vende-acciones-por-valor-de-285236-dolares-93CH-3961548",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -52,7 +108,7 @@
     {
       "title": "The RealReal en la conferencia de KeyBanc: crecimiento y márgenes",
       "source": "Investing.com ES",
-      "published": "2026-12-10T19:11:21Z",
+      "published": "2026-12-10T19:21:22Z",
       "link": "https://es.investing.com/news/transcripts/the-realreal-en-la-conferencia-de-keybanc-crecimiento-y-margenes-93CH-3961547",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -60,54 +116,30 @@
       "summary": ""
     },
     {
-      "title": "La acción de AMR toca mínimos de 52 semanas en 127,75 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T19:11:21Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-amr-toca-minimos-de-52-semanas-en-12775-dolares-93CH-3961546",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de HB Fuller toca mínimos de 52 semanas en 46,09 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T19:11:21Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-hb-fuller-toca-minimos-de-52-semanas-en-4609-dolares-93CH-3961545",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Figma toca mínimos de 52 semanas en 15,71 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T19:11:21Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-figma-toca-minimos-de-52-semanas-en-1571-dolares-93CH-3961544",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Palvella mantiene la calificación de Compra Fuerte en Raymond James por expansión de su pipeline",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T19:11:21Z",
-      "link": "https://es.investing.com/news/analyst-ratings/palvella-mantiene-la-calificacion-de-compra-fuerte-en-raymond-james-por-expansion-de-su-pipeline-93CH-3961543",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "CrowdStrike en conferencia tecnológica de Barclays: la IA impulsa el crecimiento",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T19:11:21Z",
-      "link": "https://es.investing.com/news/transcripts/crowdstrike-en-conferencia-tecnologica-de-barclays-la-ia-impulsa-el-crecimiento-93CH-3961542",
+      "title": "Sweetgreen Crushed the S&P 500 in 2026. Is It a Buy Before the End of the Year?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T19:04:02Z",
+      "link": "https://www.fool.com/investing/2026/12/10/sweetgreen-crushed-the-s-and-p-500-in-2026-is-it-a-buy-before-the-end-of-the-year/?.tsrc=rss",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "SPY",
+        "DIA"
+      ],
+      "summary": "Sweetgreen is crushing the market this year, but the stock is still down 71% from its 2024 peak. Is this a real turnaround or just a temporary bounce?"
+    },
+    {
+      "title": "Anthropic Stock Is Up 46% From Its IPO and Near an All-Time High. Is It Still Worth Buying?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T19:04:02Z",
+      "link": "https://www.fool.com/investing/2026/12/10/anthropic-stock-is-up-46-from-its-ipo-and-near-an-all-time-high-is-it-still-worth-buying/?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "The AI lab has massive growth potential, but how much is it worth paying for?"
     },
     {
       "title": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
@@ -124,6 +156,20 @@
       "summary": "Weakening bank stocks may flashing a red light ahead of a potential yield-curve inversion"
     },
     {
+      "title": "Bloom Energy Stocks Fall 3.42% While Trading Triple GuruFocus Fair Value",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T18:57:21Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-stocks-fall-3-185721506.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLE",
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "The fuel-cell maker carries a 116 times earnings multiple and a valuation rank of 1 out of 10 as data-centre financing comes under scrutiny."
+    },
+    {
       "title": "Nvidia CEO Huang lays out new export controls in opening statement to House Intelligence Committee",
       "source": "Yahoo Finance",
       "published": "2026-12-10T18:55:06Z",
@@ -137,6 +183,24 @@
         "PLTR"
       ],
       "summary": "Jensen Huang has laid out new business model for Nvidia to prevent chip smuggling."
+    },
+    {
+      "title": "NXP Semiconductors Stocks Fall 3.9% on Export Fears Despite Minimal AI Exposure",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T18:54:49Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-stocks-fall-3-185449916.html?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "DIA",
+        "XLK",
+        "SMH",
+        "AVGO",
+        "TXN",
+        "PLTR",
+        "SIE.DE"
+      ],
+      "summary": "The Dutch chipmaker sells into cars and industrial equipment, yet trades down with the AI complex at 19.8 times earnings."
     },
     {
       "title": "Musk Says Tesla Plans a Driverless Model Y for Six or Seven, With No Steering Wheel. Cybercab Seats Two",
@@ -233,20 +297,6 @@
       "summary": "Key TakeawaysTesla’s Robotaxi account says Cybercab rides start in Miami at 11 a. m."
     },
     {
-      "title": "The Fed Just Raised Rates for the Second Time This Year. History Says the S&P 500 Will Do This in 2027.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T18:38:02Z",
-      "link": "https://www.fool.com/investing/2026/12/10/the-fed-just-raised-rates-for-the-second-time-this-year-history-says-the-s-and-p-500-will-do-this-in-2027/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Rate hikes make for scary headlines, but the stock market's record after them is better than you might think."
-    },
-    {
       "title": "Forget Exxon and Chevron. This Group of Energy Stocks is Crushing Them.",
       "source": "Yahoo Finance",
       "published": "2026-12-10T18:35:02Z",
@@ -260,19 +310,6 @@
         "TTE.PA"
       ],
       "summary": "Refiner stocks have far outperformed the oil majors this year due to a lack of refining capacity."
-    },
-    {
-      "title": "Ares Capital Has Declared 48 Cents a Quarter for 17 Straight Quarters. Can It Keep Paying Its Dividend After Earning 46 Cents?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T18:35:02Z",
-      "link": "https://www.fool.com/investing/2026/12/10/ares-capital-has-declared-48-cents-a-quarter-for-17-straight-quarters-can-it-keep-paying-its-dividend-after-earning-46-cents/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Investors should take a closer look at its massive dividend."
     },
     {
       "title": "Nvidia Stock (NVDA) Gains a New Bull in Canaccord as “Risk/Reward Skews Positively” After Recent Selloff",
@@ -294,18 +331,6 @@
       "summary": "Canaccord Genuity extended its artificial intelligence (AI) coverage to include chip stocks Nvidia (NVDA), Astera Labs (ALAB), and Cerebras (CBRS), neoclouds that rent these chips, including CoreWeave (CRWV) and Nebiu..."
     },
     {
-      "title": "Sector Update: Tech Stocks Fall Thursday Afternoon",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T18:27:34Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-thursday-182734855.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK"
-      ],
-      "summary": "Tech stocks were lower Thursday afternoon, with the State Street Technology Select Sector SPDR ETF ("
-    },
-    {
       "title": "Could you stomach a bitcoin-funded retirement right now?",
       "source": "MarketWatch",
       "published": "2026-12-10T18:21:00Z",
@@ -321,20 +346,6 @@
         "LINK-EUR"
       ],
       "summary": "What crypto investors can teach us about whether to “sell or stay” as prices fall off a cliff."
-    },
-    {
-      "title": "Kash Patel Purchased Chip Stock Fund, Including Nvidia, the Same Day President Trump Paused Tariffs",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T18:20:32Z",
-      "link": "https://firstformoney.com/kash-patel-purchased-chip-stock-fund-including-nvidia-the-same-day-president-trump-paused-tariffs/?.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Kash Patel invested in a risky chip fund in 2025, and his timing is raising questions. On Wednesday, December 9, CBS News reported that on the same day President Donald Trump paused his sweeping tariffs on April 9, 20..."
     },
     {
       "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
