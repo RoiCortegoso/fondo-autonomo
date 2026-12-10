@@ -1,13 +1,55 @@
 {
-  "last_updated": "2026-12-10T02:11:15Z",
-  "overall_sentiment": 0.033,
+  "last_updated": "2026-12-10T02:21:11Z",
+  "overall_sentiment": 0.048,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "El director de negocio de Remitly Global vende 125.000 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T02:21:11Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-negocio-de-remitly-global-vende-125000-dolares-en-acciones-93CH-3960049",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El director ejecutivo de Venu Holding compra acciones por 10.900 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T02:21:11Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-venu-holding-compra-acciones-por-10900-dolares-93CH-3960048",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de Remitly Ryno Blignaut vende 25.000 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T02:21:11Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-remitly-ryno-blignaut-vende-25000-dolares-en-acciones-93CH-3960047",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "TD Cowen elige una acción de metales como mejor idea para 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T02:21:11Z",
+      "link": "https://es.investing.com/news/stock-market-news/td-cowen-elige-una-accion-de-metales-como-mejor-idea-para-2027-3960046",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "META"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Director de Klaviyo Ed Hallen vende acciones por 2,29 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-10T02:11:15Z",
+      "published": "2026-12-10T02:21:11Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-klaviyo-ed-hallen-vende-acciones-por-229-millones-de-dolares-93CH-3960044",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +59,7 @@
     {
       "title": "Saba Capital compra 372.371 dólares en BNY Mellon Strategic Municipals",
       "source": "Investing.com ES",
-      "published": "2026-12-10T02:11:15Z",
+      "published": "2026-12-10T02:21:11Z",
       "link": "https://es.investing.com/news/insider-trading-news/saba-capital-compra-372371-dolares-en-bny-mellon-strategic-municipals-93CH-3960043",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +69,7 @@
     {
       "title": "Ejecutivo de Nexstar Media vende acciones por 583.490 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-10T02:11:15Z",
+      "published": "2026-12-10T02:21:11Z",
       "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-nexstar-media-vende-acciones-por-583490-dolares-93CH-3960042",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +79,7 @@
     {
       "title": "Director ejecutiva de Metagenomi vende acciones por 30.747 dólares para cubrir obligaciones fiscales",
       "source": "Investing.com ES",
-      "published": "2026-12-10T02:11:15Z",
+      "published": "2026-12-10T02:21:11Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-ejecutiva-de-metagenomi-vende-acciones-por-30747-dolares-para-cubrir-obligaciones-fiscales-93CH-3960041",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -49,7 +91,7 @@
     {
       "title": "La directora de Quanterix Karen Flynn compra acciones por 272.899 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-10T02:11:15Z",
+      "published": "2026-12-10T02:21:11Z",
       "link": "https://es.investing.com/news/insider-trading-news/la-directora-de-quanterix-karen-flynn-compra-acciones-por-272899-dolares-93CH-3960040",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -59,7 +101,7 @@
     {
       "title": "El oro cotiza mixto mientras la Fed señala más subidas de tipos y los inversores esperan el IPC",
       "source": "Investing.com ES",
-      "published": "2026-12-10T02:11:15Z",
+      "published": "2026-12-10T02:21:11Z",
       "link": "https://es.investing.com/news/stock-market-news/el-oro-cotiza-mixto-mientras-la-fed-senala-mas-subidas-de-tipos-y-los-inversores-esperan-el-ipc-3960039",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -70,51 +112,19 @@
       "summary": ""
     },
     {
-      "title": "ARK de Cathie Wood vende acciones de Shopify y compra Kratos Defense",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T02:11:15Z",
-      "link": "https://es.investing.com/news/company-news/ark-de-cathie-wood-vende-acciones-de-shopify-y-compra-kratos-defense-93CH-3960037",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T02:05:00Z",
+      "link": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall%3B.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
-        "CAT",
-        "SHOP"
+        "SPY",
+        "DIA",
+        "NVDA",
+        "AVGO"
       ],
-      "summary": ""
-    },
-    {
-      "title": "La CFO de Metagenomi vende acciones por valor de 16.617 dólares para cubrir impuestos",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T02:11:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/la-cfo-de-metagenomi-vende-acciones-por-valor-de-16617-dolares-para-cubrir-impuestos-93CH-3960035",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "META"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Metagenomi vende 10.262 dólares en acciones para cubrir impuestos",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T02:11:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-metagenomi-vende-10262-dolares-en-acciones-para-cubrir-impuestos-93CH-3960034",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "META"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "El director ejecutivo de Privia Health vende acciones por valor de 484.546 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T02:11:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-privia-health-vende-acciones-por-valor-de-484546-dolares-93CH-3960032",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "The Fed signaled more rate hikes but stocks erased losses. Nvidia filed its 10-Q late and Broadcom reported earnings."
     },
     {
       "title": "Investors are bailing on Marvell, but its CEO isn't",
@@ -141,21 +151,6 @@
         "RMS.PA"
       ],
       "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”"
-    },
-    {
-      "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T01:51:12Z",
-      "link": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall%3B.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "NVDA",
-        "AVGO"
-      ],
-      "summary": "The Fed signaled more rate hikes but stocks erased losses. Nvidia filed its 10-Q late and Broadcom reported earnings."
     },
     {
       "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
@@ -359,6 +354,18 @@
       "summary": "Es una de las reinas de Wall Street y destaca por su visión positiva. Recientemente ha hecho cambios en su cartera, con apuestas importantes en la tecnológica AMD, dedicada al diseño y fabricación de semiconductores,..."
     },
     {
+      "title": "Review & Preview: Hawkish Hike",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T00:55:00Z",
+      "link": "https://finance.yahoo.com/m/650c0912-ef0e-3f66-b2be-d4066b29cd53/review-%26-preview%3A-hawkish-hike.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY"
+      ],
+      "summary": "Stocks closed roughly flat on Wednesday thanks to a reversal in the final hour of trading. Plus, the Fed’s outlier."
+    },
+    {
       "title": "Últimos días para cobrar los dividendos de dos empresas españolas con gancho",
       "source": "Expansión Mercados",
       "published": "2026-12-10T00:50:05Z",
@@ -441,20 +448,6 @@
         "ORCL"
       ],
       "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles."
-    },
-    {
-      "title": "Nvidia cuts Jensen Huang’s salary to $1 and files delayed financial statement with SEC",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T00:34:37Z",
-      "link": "https://www.cnn.com/2026/12/09/business/nvidia-sec-filing-jensen-huang?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Nvidia said Wednesday that it reduced CEO Jensen Huang’s annual salary to $1 and filed its latest quarterly financial statement, which was delayed five days."
     },
     {
       "title": "Amazon, Alphabet y Oracle: los gigantes tecnológicos más sensibles a la Fed",
