@@ -1,13 +1,120 @@
 {
-  "last_updated": "2026-12-10T17:51:16Z",
-  "overall_sentiment": 0.002,
+  "last_updated": "2026-12-10T18:01:23Z",
+  "overall_sentiment": -0.041,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Phio Pharmaceuticals en foro de inversores: la atención se centra en la fase II-B",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T18:01:23Z",
+      "link": "https://es.investing.com/news/transcripts/phio-pharmaceuticals-en-foro-de-inversores-la-atencion-se-centra-en-la-fase-iib-93CH-3961501",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV",
+        "GLD",
+        "JNJ",
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Jefferies rebaja el precio objetivo de Birkenstock a 38 dólares desde 50 por la desaceleración en EE.UU.",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T18:01:23Z",
+      "link": "https://es.investing.com/news/analyst-ratings/jefferies-rebaja-el-precio-objetivo-de-birkenstock-a-38-dolares-desde-50-por-la-desaceleracion-en-eeuu-93CH-3961500",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Raymond James recorta el precio objetivo de Ciena a 399 dólares desde 600 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T18:01:23Z",
+      "link": "https://es.investing.com/news/analyst-ratings/raymond-james-recorta-el-precio-objetivo-de-ciena-a-399-dolares-desde-600-dolares-93CH-3961498",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Siemens y Healthineers firman acuerdo de separación antes del spin-off de abril de 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T18:01:23Z",
+      "link": "https://es.investing.com/news/stock-market-news/siemens-y-healthineers-firman-acuerdo-de-separacion-antes-del-spinoff-de-abril-de-2027-3961496",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SIE.DE"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Las 5 mejores selecciones de Wells Fargo en retail y moda para 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T18:01:23Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-5-mejores-selecciones-de-wells-fargo-en-retail-y-moda-para-2027-3961491",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "COST",
+        "HD"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Grand Canyon Education caen a mínimos de 52 semanas en 107,82 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T18:01:23Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-grand-canyon-education-caen-a-minimos-de-52-semanas-en-10782-dolares-93CH-3961489",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "CAT"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Acción de Mdu Res Group Inc toca mínimos de 52 semanas en 18,13 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T18:01:23Z",
+      "link": "https://es.investing.com/news/company-news/accion-de-mdu-res-group-inc-toca-minimos-de-52-semanas-en-1813-dolares-93CH-3961490",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Symbotic?",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T18:01:23Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-symbotic-93CH-3961488",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "VEON y ruya firman un acuerdo para explorar la banca islámica en Emiratos Árabes Unidos",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T18:01:23Z",
+      "link": "https://es.investing.com/news/company-news/veon-y-ruya-firman-un-acuerdo-para-explorar-la-banca-islamica-en-emiratos-arabes-unidos-93CH-3961487",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SAN.MC",
+        "BBVA.MC"
+      ],
+      "summary": ""
+    },
+    {
       "title": "MaxLinear en conferencia de Barclays: el crecimiento óptico impulsa las perspectivas",
       "source": "Investing.com ES",
-      "published": "2026-12-10T17:51:16Z",
+      "published": "2026-12-10T18:01:23Z",
       "link": "https://es.investing.com/news/transcripts/maxlinear-en-conferencia-de-barclays-el-crecimiento-optico-impulsa-las-perspectivas-93CH-3961484",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -15,101 +122,49 @@
       "summary": ""
     },
     {
-      "title": "Qnity en la conferencia tecnológica de Barclays: los chips avanzados impulsan el crecimiento",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T17:51:16Z",
-      "link": "https://es.investing.com/news/transcripts/qnity-en-la-conferencia-tecnologica-de-barclays-los-chips-avanzados-impulsan-el-crecimiento-93CH-3961482",
+      "title": "Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T17:52:29Z",
+      "link": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-1-trillion-off-wall-street-as-nvidia-slides-and-anthropic-jumps-175229173.html?.tsrc=rss",
+      "sentiment_score": -0.333,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLE",
+        "NVDA",
+        "XOM",
+        "CVX",
+        "TTE.PA"
+      ],
+      "summary": "Nearly every S&P 500 stock is falling as inflation and turmoil at Nvidia weigh on Wall Street."
+    },
+    {
+      "title": "Update: Equities Fall Intraday Amid Nvidia Drop as Markets Evaluate CPI Report",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T17:51:17Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/equities-fall-intraday-amid-nvidia-175117250.html?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "NVDA",
+        "ADA-EUR"
+      ],
+      "summary": "(Updates with latest market prices and developments.) US benchmark equity indexes were lower intr"
+    },
+    {
+      "title": "Tesla, Matthews International End Dispute Over Dry Battery Electrode Technology – MATW Stock Jumps 20%",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T17:48:10Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/tesla-matthews-international-end-dispute-over-dry-battery-electrode-technology-tsla-matw-stock/cN5NBzFR9Ud?.tsrc=rss",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
-        "SMH",
-        "QCOM",
-        "INTC",
-        "TSM"
+        "EEM",
+        "TSLA",
+        "INTC"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Workday en la conferencia tecnológica de Barclays: la IA remodela su modelo de crecimiento",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T17:51:16Z",
-      "link": "https://es.investing.com/news/transcripts/workday-en-la-conferencia-tecnologica-de-barclays-la-ia-remodela-su-modelo-de-crecimiento-93CH-3961480",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Symbotic caen tras venta de participación por 284 millones",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T17:51:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-symbotic-caen-tras-venta-de-participacion-por-284-millones-3961481",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El 10-Q de Nvidia: lo malo, lo feo y lo que el mercado puede estar malinterpretando",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T17:51:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/el-10q-de-nvidia-lo-malo-lo-feo-y-lo-que-el-mercado-puede-estar-malinterpretando-3961479",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Hims alcanzan mínimos de 52 semanas en 13,46 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T17:51:16Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-hims-alcanzan-minimos-de-52-semanas-en-1346-dolares-93CH-3961477",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Flex LNG alcanzan mínimos de 52 semanas en 22,46 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T17:51:16Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-flex-lng-alcanzan-minimos-de-52-semanas-en-2246-dolares-93CH-3961476",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué caen hoy las acciones de Badger Meter?",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T17:51:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-badger-meter-93CH-3961474",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué se desploma hoy la acción de ImageneBio?",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T17:51:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-imagenebio-93CH-3961475",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué caen hoy las acciones de Cummins?",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T17:51:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-cummins-93CH-3961473",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "The companies entered into an intellectual property transfer, licensing and settlement agreement to dismiss their litigation, without either party admitting liability."
     },
     {
       "title": "Why the bull market is likely to survive the Fed’s latest interest-rate hike",
@@ -122,6 +177,35 @@
         "SPY"
       ],
       "summary": "You may be surprised by the stock market’s average return in the wake of past rate hikes"
+    },
+    {
+      "title": "Intel’s 45% Drop Over 3 Months: Why One Analyst Still Sees 145% Gains Within a Year After Its Recent Troubles",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T17:45:39Z",
+      "link": "https://247wallst.com/investing/2026/12/10/intels-45-drop-over-3-months-why-one-analyst-still-sees-145-gains-within-a-year-after-its-recent-troubles/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "INTC",
+        "PLTR",
+        "BAC"
+      ],
+      "summary": "Intel's data center business is booming and its newest chip node is in production, yet the stock cratered in a single quarter. One bullish analyst sees a path back, but it only works if a few fragile pieces fall into..."
+    },
+    {
+      "title": "Microsoft Quadrupled Its Anthropic Stake—Now Its Own Cash Cow Is in the Crosshairs",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T17:45:33Z",
+      "link": "https://247wallst.com/investing/2026/12/10/microsoft-quadrupled-its-anthropic-stake-now-its-own-cash-cow-is-in-the-crosshairs/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "PLTR"
+      ],
+      "summary": "Microsoft bankrolls Anthropic and rents it the servers, yet Claude's agents are learning to do the work that Microsoft's lucrative per-seat software depends on. Which side of this partnership comes out ahead when the..."
     },
     {
       "title": "Técnicas Reunidas sustituirá a Acciona Energía en el Ibex",
@@ -143,21 +227,19 @@
       "summary": "El Comité Asesor Técnico del IBEX 35 ha decidido esta tarde que Acciona Energía deje de pertenecer al índice y entre en su lugar Técnicas Reunidas a partir del lunes 21 de diciembre. Leer"
     },
     {
-      "title": "Lisa Su Puts “Godmother Of AI” Fei-Fei Li In Charge Of AMD Research, As Cathie Wood Adds $10.83 Million More AMD Stock",
+      "title": "Nebius Sinks 7% as Nvidia Flags Neocloud Financing Delays: Cramer Says “The Winnowing Out Is Beginning”",
       "source": "Yahoo Finance",
-      "published": "2026-12-10T17:35:13Z",
-      "link": "https://247wallst.com/investing/2026/12/10/lisa-su-puts-godmother-of-ai-fei-fei-li-in-charge-of-amd-research-as-cathie-wood-adds-10-83-million-more-amd-stock/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-10T17:40:32Z",
+      "link": "https://www.tikr.com/blog/nebius-sinks-7-as-nvidia-flags-neocloud-financing-delays-cramer-says-the-winnowing-out-is-beginning?ref=yahoofinance&tlnk=yf-261210-w6fr7w9q&.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
-        "QQQ",
         "XLK",
-        "AMD",
-        "INTC",
-        "PLTR",
-        "CAT"
+        "NVDA",
+        "ORCL",
+        "PLTR"
       ],
-      "summary": "Advanced Micro Devices (NASDAQ:AMD) used a year-end leadership shake-up to put one of the best-known names in artificial intelligence in charge of its research. In a release issued after the close on Dec. 8, 2026, AMD..."
+      "summary": "Key TakeawaysNebius shares fell 7% today after Nvidia warned that neoclouds have run into delays in raising capital, and CoreWeave fell too. Nvidia’s help goes to neoclouds that can already raise money, like Nebius, s..."
     },
     {
       "title": "Stock Market Midday, Dec. 10: Markets Slide on Inflation Data and Caterpillar Falls 6%",
@@ -174,6 +256,21 @@
         "LINK-EUR"
       ],
       "summary": "Today, Dec. 10, 2026, major indexes are sliding as a hawkish Federal Reserve outlook weighs on sentiment, with AI-linked names facing fresh scrutiny."
+    },
+    {
+      "title": "Why Nvidia Stock’s Jensen Huang Rally Has Faded",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T17:34:00Z",
+      "link": "https://finance.yahoo.com/m/9a09b129-f4ba-3028-8341-20cabe6244bb/why-nvidia-stock%E2%80%99s-jensen.html?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR",
+        "LLY"
+      ],
+      "summary": "The chip maker has now nearly wiped out all of its gains since Jensen Huang returned as CEO last month."
     },
     {
       "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
@@ -236,109 +333,6 @@
         "ORCL"
       ],
       "summary": "One megacap just posted a record year and sits near its high, while the other is down for 2026 despite a cloud business that doubled. A five-year model puts the same $10,000 on very different paths, and the confidence..."
-    },
-    {
-      "title": "Tesla buys 1,345 acres in Fort Bend County for proposed solar factory",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T17:17:07Z",
-      "link": "https://finance.yahoo.com/real-estate/articles/tesla-buys-1-345-acres-171707578.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "VNQ",
-        "GOOGL",
-        "TSLA",
-        "SOL-EUR"
-      ],
-      "summary": "Elon Musk and the potential site of for the factory near FM 1994 and FM 762 (Getty, Google Maps)Elon Musk’s Tesla is adding to its massive year in real estate by acquiring 1,345 acres in the Greater Houston area’s For..."
-    },
-    {
-      "title": "Nvidia CFO Colette Kress gets eye-popping payout for 11-day stint filling in for CEO Jensen Huang",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T17:17:05Z",
-      "link": "https://nypost.com/2026/12/10/business/nvidia-cfo-colette-kress-eye-popping-payout-filling-in-for-ceo-jensen-huang/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Nvidia's financial chief got an eye-popping payout for her 11-day stint as interim CEO to fill in for her briefly ousted boss Jensen Huang, according to securities filings."
-    },
-    {
-      "title": "Mintlify Announces Enhanced Autopilot Product, Saving Customers Millions of Dollars Annually by Transforming Self-Updating Docs into Critical Business Infrastructure",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T17:17:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/mintlify-announces-enhanced-autopilot-product-171700124.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "AMZN",
-        "PLTR",
-        "LLY",
-        "CAT"
-      ],
-      "summary": "SAN FRANCISCO, December 10, 2026--Mintlify, the knowledge platform powering documentation for 20,000 companies including Anthropic, Microsoft, and Amazon, today announced the general availability of its proactive agen..."
-    },
-    {
-      "title": "Nvidia Hearing Puts Marvell Stock And Defense AI Chips In Focus",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T17:15:19Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-hearing-puts-marvell-stock-171519268.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": "The Nvidia hearing on Capitol Hill pushed AI chips out of the tech pages and straight into the national security spotlight, and that kind of attention can reshape how capital flows. When regulators start asking toughe..."
-    },
-    {
-      "title": "Elon Musk’s 2021 $11 Billion Tax Bill Was More Than 15 States Collected. Being Rich Had Little to Do With It",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T17:13:24Z",
-      "link": "https://247wallst.com/investing/2026/12/10/elon-musks-2021-11-billion-tax-bill-was-more-than-15-states-collected-being-rich-had-little-to-do-with-it/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "PLTR"
-      ],
-      "summary": "Billionaires can go years paying almost nothing, then owe a record sum in one stroke. The trigger was not Musk's net worth, and the same quirk can quietly add hundreds of thousands to an ordinary investor's retirement."
-    },
-    {
-      "title": "‘The Single Best Buy Here Is Apple,’ Dan Ives Says. He Calls It a $450 to $500 Stock. Here’s What That Would Mean for a 67-Year-Old With 500 Apple Shares",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T17:13:15Z",
-      "link": "https://247wallst.com/investing/2026/12/10/the-single-best-buy-here-is-apple-dan-ives-says-he-calls-it-a-450-to-500-stock-heres-what-that-would-mean-for-a-67-year-old-with-500-apple-shares/?.tsrc=rss",
-      "sentiment_score": -0.333,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "AAPL"
-      ],
-      "summary": "If Dan Ives is right about Apple, a retiree with 500 shares wins big, and that win quietly creates a bigger problem. One question about a 20% drop shows why her best case may be the real risk."
-    },
-    {
-      "title": "Tesla’s FSD Has a “Good Chance” at EU Approval Within Days, Says Germany’s Transport Minister. Time to Buy?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T17:12:11Z",
-      "link": "https://www.tikr.com/blog/teslas-fsd-has-a-good-chance-at-eu-approval-within-days-says-germanys-transport-minister-time-to-buy?ref=yahoofinance&tlnk=yf-261210-hf39mc49&.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "EXS1.DE",
-        "XLK",
-        "TSLA",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysGermany’s transport minister said on Dec. 9 there’s a “good chance” of a European consensus on Tesla’s Full Self-Driving software, ahead of an EU vote expected on Dec."
     },
     {
       "title": "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
@@ -429,6 +423,22 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "What’s causing the months-long holdups, and what’s in store for the future"
+    },
+    {
+      "title": "Nvidia, Broadcom, Anthropic, Micron, CoreWeave, Ciena, and More Stocks That Explain Today’s Market",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T14:58:00Z",
+      "link": "https://finance.yahoo.com/m/e827d167-42d3-3bfd-b671-dd0fa6a8ae01/nvidia%2C-broadcom%2C-anthropic%2C.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "NVDA",
+        "AVGO",
+        "PLTR"
+      ],
+      "summary": "Broadcom rises as AI chip sales soar 270% from a year ago."
     },
     {
       "title": "Euríbor hoy, 10 de diciembre: cae a su nivel más bajo en 30 días",
