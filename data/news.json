@@ -1,119 +1,208 @@
 {
-  "last_updated": "2026-12-10T10:51:12Z",
-  "overall_sentiment": -0.005,
+  "last_updated": "2026-12-10T11:01:17Z",
+  "overall_sentiment": -0.014,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "BofA rebaja la calificación de Maersk por las perspectivas de fletes",
+      "title": "HSBC mejora su recomendación sobre Pfizer por el potencial de su cartera oncológica",
       "source": "Investing.com ES",
-      "published": "2026-12-10T10:51:12Z",
-      "link": "https://es.investing.com/news/analyst-ratings/bofa-rebaja-la-calificacion-de-maersk-por-las-perspectivas-de-fletes-93CH-3960504",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-10T11:01:17Z",
+      "link": "https://es.investing.com/news/analyst-ratings/hsbc-mejora-su-recomendacion-sobre-pfizer-por-el-potencial-de-su-cartera-oncologica-93CH-3960532",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "HSBC sube la recomendación de GlaxoSmithKline por valor de cartera y potencial en VIH",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T11:01:17Z",
+      "link": "https://es.investing.com/news/analyst-ratings/hsbc-sube-la-recomendacion-de-glaxosmithkline-por-valor-de-cartera-y-potencial-en-vih-93CH-3960531",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La subida de tipos del RBNZ al 3% cambia las perspectivas del NZD/AUD",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T11:01:17Z",
+      "link": "https://es.investing.com/news/forex-news/la-subida-de-tipos-del-rbnz-al-3-cambia-las-perspectivas-del-nzdaud-93CH-3960530",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Citi eleva el precio objetivo de Airbus por la caída del euro",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T11:01:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/citi-eleva-el-precio-objetivo-de-airbus-por-la-caida-del-euro-93CH-3960529",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "AIR.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Air France-KLM recibe una doble mejora de BofA: las razones",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T11:01:17Z",
+      "link": "https://es.investing.com/news/analyst-ratings/air-franceklm-recibe-una-doble-mejora-de-bofa-las-razones-3960533",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
         "BAC"
       ],
       "summary": ""
     },
     {
-      "title": "Las acciones de Maersk caen tras la rebaja de BofA por presión en tarifas",
+      "title": "El vicepresidente ejecutivo de Strategy Thomas Chow vende 57.717 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-10T10:51:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-maersk-caen-tras-la-rebaja-de-bofa-por-presion-en-tarifas-3960503",
-      "sentiment_score": -0.5,
+      "published": "2026-12-10T11:01:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-vicepresidente-ejecutivo-de-strategy-thomas-chow-vende-57717-dolares-en-acciones-93CH-3960527",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La directiva de Concentra Danielle Kendall vende acciones por 133.754 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T11:01:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/la-directiva-de-concentra-danielle-kendall-vende-acciones-por-133754-dolares-93CH-3960526",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El director de Talen Energy Gizman I. Abbas vende 100.176 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T11:01:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-talen-energy-gizman-i-abbas-vende-100176-dolares-en-acciones-93CH-3960525",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "JPMorgan rebaja la calificación de UPS por presiones laborales y de volumen",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T11:01:17Z",
+      "link": "https://es.investing.com/news/analyst-ratings/jpmorgan-rebaja-la-calificacion-de-ups-por-presiones-laborales-y-de-volumen-93CH-3960520",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "JPM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Precios de chips Nvidia se disparan en mercado negro chino por restricciones de exportación de EE.UU. - Bloomberg",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T11:01:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/precios-de-chips-nvidia-se-disparan-en-mercado-negro-chino-por-restricciones-de-exportacion-de-eeuu--bloomberg-3960523",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "TSM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Why the Fed may be 'fighting the wrong battle' with higher rates",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T11:00:00Z",
+      "link": "https://finance.yahoo.com/economy/article/why-the-fed-may-be-fighting-the-wrong-battle-with-higher-rates-110000544.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "Higher rates \"have slowed rate-sensitive sectors but not AI-driven investment,\" Apollo chief economist Torsten Sløk says."
+    },
+    {
+      "title": "Renta 4 confía en que el Ibex alcance los 22.000 puntos en 2027",
+      "source": "Expansión Mercados",
+      "published": "2026-12-10T10:50:06Z",
+      "link": "https://www.expansion.com/inversion/2026/12/10/renta-4-confia-ibex-alcance-22-000-puntos-2027.html",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ITX.MC",
+        "IBE.MC",
+        "SAN.MC",
+        "BBVA.MC",
+        "CABK.MC",
+        "AMS.MC",
+        "TEF.MC",
+        "FER.MC"
+      ],
+      "summary": "Renta 4 ha presentado esta mañana su estrategia de inversión para 2027. La firma cree que el Ibex puede alcanzar los 22.000 puntos en 2027. Santander, Bankinter, Enagás, Indra y Acerinox son los cinco valores favorito..."
+    },
+    {
+      "title": "Stock Futures Fall After Fed Decision — AAPL, ADBE, AVGO In Focus",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T10:45:27Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/stock-futures-fall-after-fed-decision-apple-adobe-broadcom-in-focus/cN5ZCoTR9xE?.tsrc=rss",
+      "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
       "matched_tickers": [
-        "BAC"
+        "SPY",
+        "XLE",
+        "AAPL",
+        "AVGO",
+        "ADBE",
+        "XOM",
+        "CVX",
+        "TTE.PA"
       ],
-      "summary": ""
+      "summary": "Oil prices extended losses as a stronger dollar and signs of ample U.S. supply weighed on crude."
     },
     {
-      "title": "Renault y Geely amplían su acuerdo de distribución en 3 mercados",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T10:51:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/renault-y-geely-amplian-su-acuerdo-de-distribucion-en-3-mercados-93CH-3960500",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Acción de EQT iniciada con Hold por TD Cowen por valoración premium",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T10:51:12Z",
-      "link": "https://es.investing.com/news/analyst-ratings/accion-de-eqt-iniciada-con-hold-por-td-cowen-por-valoracion-premium-93CH-3960497",
+      "title": "US Fed, Nvidia Outcomes Lift Asian Stock Markets",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T10:44:20Z",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/us-fed-nvidia-outcomes-lift-104420011.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "ADA-EUR"
+        "SPY",
+        "NVDA"
       ],
-      "summary": ""
+      "summary": "Asian stock markets tracked moderately higher Thursday, as markets parsed US-based chip colossus Nvi"
     },
     {
-      "title": "¿Por qué la acción de Ocado se dispara hoy?",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T10:51:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-la-accion-de-ocado-se-dispara-hoy-93CH-3960494",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Five Below?",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T10:51:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-five-below-93CH-3960493",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Pinterest?",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T10:51:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-pinterest-93CH-3960492",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Upwork vende acciones por 161.788 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T10:51:12Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-upwork-vende-acciones-por-161788-dolares-93CH-3960488",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Telsey reitera su calificación de Mejor Rendimiento para Lowe’s tras el día del inversor",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T10:51:12Z",
-      "link": "https://es.investing.com/news/analyst-ratings/telsey-reitera-su-calificacion-de-mejor-rendimiento-para-lowes-tras-el-dia-del-inversor-93CH-3960486",
+      "title": "Broadcom Scores Big on Both AI Chips and Software",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T10:44:00Z",
+      "link": "https://finance.yahoo.com/m/04658eda-d738-36b0-8727-41d5b77cc32d/broadcom-scores-big-on-both.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "VNQ"
+        "DIA",
+        "XLK",
+        "SMH",
+        "AVGO",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Goldman Sachs rebaja Target a venta por preocupaciones sobre costes",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T10:51:12Z",
-      "link": "https://es.investing.com/news/analyst-ratings/goldman-sachs-rebaja-target-a-venta-por-preocupaciones-sobre-costes-93CH-3960485",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "GLD",
-        "GS"
-      ],
-      "summary": ""
+      "summary": "The chip maker narrowly bested analysts’ estimates but continues to be weighed down by the broader sector’s travails."
     },
     {
       "title": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
@@ -126,6 +215,54 @@
         "GLD"
       ],
       "summary": "Central bank buying, cleaner positioning and government debt concerns all favor gold, say Morgan Stanley commodity strategists."
+    },
+    {
+      "title": "Is Salesforce's Sell-Off a Buying Opportunity Ahead of an Agentic AI Boom?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T10:40:01Z",
+      "link": "https://www.fool.com/investing/2026/12/10/is-salesforce-sell-off-buying-opportunity-ahead-agentic-ai-boom/?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "CRM",
+        "PLTR"
+      ],
+      "summary": "Salesforce stock has struggled, but the company has been making the right long-term moves."
+    },
+    {
+      "title": "After Plummeting 27%, Is IonQ Stock a Buy Heading Into 2027?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T10:40:01Z",
+      "link": "https://www.fool.com/investing/2026/12/10/after-plummeting-27-is-ionq-stock-a-buy-heading-into-2027/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": "Despite a steep sell-off, IonQ's cash burn and premium valuation make the quantum computing stock difficult to justify heading into 2027."
+    },
+    {
+      "title": "Pfizer, UPS, and Realty Income Yield Over 5.5%: Which High-Yield Dividend Is Safest in 2027?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T10:40:01Z",
+      "link": "https://www.fool.com/investing/2026/12/10/pfizer-ups-and-realty-income-yield-over-5-5-which-high-yield-dividend-is-safest-in-2027/?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": "A big yield only helps if the cash flow behind it holds up. Here is how three of the market's most popular 5.5%+ payouts stack up on dividend safety heading into next year."
+    },
+    {
+      "title": "Nvidia Cuts Jensen Huang's Pay to $1, Warns of Possible 'Material' Fines Over Taiwan Deliveries",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T10:39:26Z",
+      "link": "https://decrypt.co/384927/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-fines-over-taiwan-deliveries?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Nvidia's delayed quarterly filing reveals a grand jury subpoena over Megaspeed and a review of chip deliveries to a Taiwanese customer."
     },
     {
       "title": "Warren Buffett Died at Age 96. Here Are His 5 Greatest Lessons for Everyday Investors.",
@@ -263,24 +400,6 @@
       "summary": "El Consejo de la UE y el Parlamento Europeo llegan a un acuerdo por una legislación que hace que el euro digital sea universal, de obligada aceptación por los comercios que ya acepten algún tipo de pago digital y con..."
     },
     {
-      "title": "Nvidia flags \"material\" fines; Warsh comments; CPI ahead - what’s moving markets",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T09:34:58Z",
-      "link": "https://finance.yahoo.com/news/nvidia-flags-material-fines-warsh-093458104.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLE",
-        "NVDA",
-        "XOM",
-        "CVX",
-        "TTE.PA"
-      ],
-      "summary": "Investing.com - U.S. equity futures fall, dragged down by technology stocks, as investors parse a Federal Reserve interest rate hike and ongoing turmoil at Nvidia. The chip titan’s CEO Jensen Huang is due to make yet..."
-    },
-    {
       "title": "Broadcom’s stock rises as the chip maker expects revenue to double — as analyst says SpaceX is mystery client",
       "source": "MarketWatch",
       "published": "2026-12-10T09:28:00Z",
@@ -306,97 +425,6 @@
         "BTC-EUR"
       ],
       "summary": "Desciende el precio del bitcoin hoy 10 de diciembre y se queda en 48.489,77 dólares. Leer"
-    },
-    {
-      "title": "Buy the Nvidia Dip: Jensen Huang Congressional Hearing Noise and Delayed Filing Doesn't Change the AI Bull Case",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T09:15:02Z",
-      "link": "https://www.fool.com/investing/2026/12/10/buy-nvidia-dip-jensen-huang-congressional-hearing-noise-delayed-filing-change-ai-bull-case/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Nvidia shares sank after CEO Jensen Huang testified before Congress and reports the company may delay its 10-Q filing."
-    },
-    {
-      "title": "BearingPoint strengthens Microsoft capabilities with acquisition of UK consultancy Crimson",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T09:00:00Z",
-      "link": "https://finance.yahoo.com/technology/articles/bearingpoint-strengthens-microsoft-capabilities-acquisition-090000204.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "MSFT"
-      ],
-      "summary": "AMSTERDAM, December 10, 2026--Management and technology consultancy BearingPoint has acquired Crimson, a UK-based specialist Microsoft consultancy headquartered in Birmingham, from Nash Squared. The acquisition signif..."
-    },
-    {
-      "title": "Are Tesla, Rivian, and Lucid Chasing an Opportunity Detroit Was Smart to Abandon?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T08:53:01Z",
-      "link": "https://www.fool.com/investing/2026/12/10/are-tesla-rivian-and-lucid-chasing-an-opportunity-detroit-was-smart-to-abandon/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TSLA",
-        "UBER"
-      ],
-      "summary": "Investors might wonder \"what if\" GM hadn't walked away from robotaxis, but here's some evidence it was the right decision."
-    },
-    {
-      "title": "London’s FTSE 100 treads water near record highs ahead domestic data deluge",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T08:50:28Z",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/london-ftse-100-treads-water-085028586.html?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY"
-      ],
-      "summary": "Investing.com - London’s benchmark FTSE 100 traded flat on Thursday, pausing just below record territory as investors weighed the fallout from another U.S. Federal Reserve interest rate hike and kept their powder dry..."
-    },
-    {
-      "title": "European shares slip as hawkish Fed and Nvidia risk sour mood",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T08:49:44Z",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slip-hawkish-fed-084944151.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "NVDA"
-      ],
-      "summary": "Investing.com - European equities retreated on Thursday, swiftly surrendering the prior session’s hard-won rebound as a hawkish interest rate roadmap from the U.S. Federal Reserve and fresh governance disclosures from..."
-    },
-    {
-      "title": "Apple And GTA 6 Maker Take-Two Are Among This Analyst’s December Stocks To Sell — Here’s Why",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T08:34:25Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/apple-and-gta-6-maker-take-two-analyst-december-stocks-to-sell/cN5ZD4YR9xb?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "AAPL"
-      ],
-      "summary": "Apple's stock price has risen faster than its earnings, while investors may have already factored GTA 6's expected success into Take-Two's share price."
-    },
-    {
-      "title": "Asian stocks lifted by Fed rate optimism after latest hike",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T08:31:18Z",
-      "link": "https://finance.yahoo.com/economy/policy/articles/asian-stocks-lifted-fed-rate-023304729.html?.tsrc=rss",
-      "sentiment_score": 0.333,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Asian markets rose Thursday after the Federal Reserve lifted interest rates and signalled more to come, which investors took as a sign the bank would be able to bring down stubborn inflation. - AI optimism - Traders w..."
     },
     {
       "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
@@ -434,26 +462,6 @@
         "LLY"
       ],
       "summary": "Nvidia was able to get the much-anticipated filing out by its extended deadline."
-    },
-    {
-      "title": "Los bajistas elevan la presión sobre los valores del Ibex",
-      "source": "Expansión Mercados",
-      "published": "2026-12-10T01:00:26Z",
-      "link": "https://www.expansion.com/mercados/2026/12/10/bajistas-elevan-presion-sobre-valores-ibex.html",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "EWJ",
-        "LLY",
-        "ITX.MC",
-        "IBE.MC",
-        "BBVA.MC",
-        "CABK.MC",
-        "AMS.MC",
-        "TEF.MC",
-        "FER.MC"
-      ],
-      "summary": "Las fechas propias del tradicional rally bursátil de fin de año incluyen un aumento de la presión de las firmas bajistas sobre los integrantes del Ibex. Leer"
     }
   ]
 }
