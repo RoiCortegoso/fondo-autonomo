@@ -1,13 +1,99 @@
 {
-  "last_updated": "2026-12-10T20:11:17Z",
-  "overall_sentiment": -0.014,
+  "last_updated": "2026-12-10T20:21:15Z",
+  "overall_sentiment": -0.057,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Barings Corporate Investors declara un dividendo trimestral de 0,40 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T20:21:15Z",
+      "link": "https://es.investing.com/news/company-news/barings-corporate-investors-declara-un-dividendo-trimestral-de-040-dolares-93CH-3961604",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de RH toca mínimos de 52 semanas en 83,04 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T20:21:15Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-rh-toca-minimos-de-52-semanas-en-8304-dolares-93CH-3961603",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Freedom Broker eleva el precio objetivo de Perma-Pipe a 42 dólares por crecimiento de ingresos",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T20:21:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/freedom-broker-eleva-el-precio-objetivo-de-permapipe-a-42-dolares-por-crecimiento-de-ingresos-93CH-3961602",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de Urban One vende acciones por valor de 3.694 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T20:21:15Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-urban-one-vende-acciones-por-valor-de-3694-dolares-93CH-3961601",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Freedom Broker recorta el precio objetivo de Broadcom a 465 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T20:21:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/freedom-broker-recorta-el-precio-objetivo-de-broadcom-a-465-dolares-93CH-3961597",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "AVGO"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Affirm mantiene el precio objetivo de BMO tras aprobación del FDIC",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T20:21:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/affirm-mantiene-el-precio-objetivo-de-bmo-tras-aprobacion-del-fdic-93CH-3961594",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "BAC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Alphatec Holdings toca mínimos de 52 semanas en 6,63 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T20:21:15Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-alphatec-holdings-toca-minimos-de-52-semanas-en-663-dolares-93CH-3961593",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La respuesta de Dan Loeb al plan ’Gravar a los ricos’ de Mamdani",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T20:21:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/la-respuesta-de-dan-loeb-al-plan-gravar-a-los-ricos-de-mamdani-3961592",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "AMD"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Canadian Gold cierra colocación privada de 350.000 dólares y planea emisión flow-through",
       "source": "Investing.com ES",
-      "published": "2026-12-10T20:11:17Z",
+      "published": "2026-12-10T20:21:15Z",
       "link": "https://es.investing.com/news/company-news/canadian-gold-cierra-colocacion-privada-de-350000-dolares-y-planea-emision-flowthrough-93CH-3961590",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -20,7 +106,7 @@
     {
       "title": "Envoy Medical en foro de ciencias de la vida: implante total se acerca a prueba de la FDA",
       "source": "Investing.com ES",
-      "published": "2026-12-10T20:11:17Z",
+      "published": "2026-12-10T20:21:15Z",
       "link": "https://es.investing.com/news/transcripts/envoy-medical-en-foro-de-ciencias-de-la-vida-implante-total-se-acerca-a-prueba-de-la-fda-93CH-3961587",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -31,86 +117,77 @@
       "summary": ""
     },
     {
-      "title": "MongoDB en la conferencia tecnológica de Barclays: el crecimiento de Atlas se mantiene sólido",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T20:11:17Z",
-      "link": "https://es.investing.com/news/transcripts/mongodb-en-la-conferencia-tecnologica-de-barclays-el-crecimiento-de-atlas-se-mantiene-solido-93CH-3961586",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de Burke & Herbert compra 67.500 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T20:11:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-burke--herbert-compra-67500-dolares-en-acciones-93CH-3961585",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Everpure en la conferencia tecnológica de Barclays: ganancias de cuota y mejora de márgenes",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T20:11:17Z",
-      "link": "https://es.investing.com/news/transcripts/everpure-en-la-conferencia-tecnologica-de-barclays-ganancias-de-cuota-y-mejora-de-margenes-93CH-3961584",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "ZoomInfo en la conferencia tecnológica de Barclays: GTM One, protagonista",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T20:11:17Z",
-      "link": "https://es.investing.com/news/transcripts/zoominfo-en-la-conferencia-tecnologica-de-barclays-gtm-one-protagonista-93CH-3961583",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Nscale estudia vender su principal centro de datos tras retrasar su OPV",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T20:11:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/nscale-estudia-vender-su-principal-centro-de-datos-tras-retrasar-su-opv-3961588",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "De la planificación a los imprevistos: así afronta Valenciana De Mudanzas los retos del sector",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T20:11:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/de-la-planificacion-a-los-imprevistos-asi-afronta-valenciana-de-mudanzas-los-retos-del-sector-3961580",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Decidir cuando falta información: cómo los sesgos mentales condicionan las decisiones empresariales",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T20:11:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/decidir-cuando-falta-informacion-como-los-sesgos-mentales-condicionan-las-decisiones-empresariales-3961581",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "GAMG incorpora al veterano inmobiliario Greenstein a su consejo asesor",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T20:11:17Z",
-      "link": "https://es.investing.com/news/company-news/gamg-incorpora-al-veterano-inmobiliario-greenstein-a-su-consejo-asesor-93CH-3961579",
+      "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
+      "source": "MarketWatch",
+      "published": "2026-12-10T20:19:00Z",
+      "link": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "VNQ"
+        "XLK",
+        "NVDA",
+        "PLTR"
       ],
-      "summary": ""
+      "summary": "Huang’s prepared remarks for House appearance reveal plans for a system that “would have addressed the diversion concerns raised about Megaspeed” had they been in place earlier."
+    },
+    {
+      "title": "Nvidia To Tighten Grip On AI Hardware, Retaining Ownership To Curb China Chip Smuggling: NVDA Stock Erases Gains From Huang’s Return",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T20:10:02Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-to-tighten-grip-on-ai-hardware-retaining-ownership-to-curb-china-chip-smuggling-nvda-stock-erases-gains-from-huang-s-return/cN5NgsPR9UI?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "INTC",
+        "PLTR"
+      ],
+      "summary": "Jensen Huang outlined the stricter safeguards on Thursday in prepared remarks ahead of a closed-door hearing before a U.S. House intelligence committee."
+    },
+    {
+      "title": "Update: Market Chatter: Nvidia to Retain Ownership of Computers Supplied to Regional Cloud Service Providers",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T20:05:53Z",
+      "link": "https://finance.yahoo.com/technology/articles/market-chatter-nvidia-retain-ownership-200553850.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "ORCL",
+        "PLTR"
+      ],
+      "summary": "(Updates with additional information in the second and third paragraphs.) Nvidia (NVDA) will reta"
+    },
+    {
+      "title": "Intel Stock Keeps Falling. Weak PC Demand Are Taking a Toll",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T19:59:28Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/intel-stock-keeps-falling-weak-195928349.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "INTC",
+        "PLTR"
+      ],
+      "summary": "Intel Stock Takes Another Hit as Nvidia's AI Push Raises New Concerns"
+    },
+    {
+      "title": "Musk Says Tesla Is Building Optimus “in Our Image.” To the Robots, “We Are the Gods”",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T19:50:48Z",
+      "link": "https://www.tikr.com/blog/musk-says-tesla-is-building-optimus-in-our-image-to-the-robots-we-are-the-gods?ref=yahoofinance&tlnk=yf-261210-54v3m82g&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "TSLA",
+        "PLTR"
+      ],
+      "summary": "Key TakeawaysElon Musk said Tesla is building its Optimus robot “in our image,” and pointed to the human hand as the thing that sets people apart from every other animal. In October, Tesla said the robot’s hand is sti..."
     },
     {
       "title": "A Government Shutdown Could Start Friday Night. Here’s What It Means for Your Stocks",
@@ -170,23 +247,6 @@
       "summary": "While Nvidia, Amazon and other tech giants joined Aramark on Fortune's AIQ 75, top funds feasted on the food services giant."
     },
     {
-      "title": "Stock Market Today: Dow Drops 1,400 Points On Inflation, AI Woes; Caterpillar, Banks Slide (Live Coverage)",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T19:40:39Z",
-      "link": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-drops.html?.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "DIA",
-        "XLK",
-        "NVDA",
-        "AVGO",
-        "PLTR",
-        "CAT"
-      ],
-      "summary": "The Dow Jones index sells off Thursday on the CPI inflation report. Broadcom and Nvidia are key movers."
-    },
-    {
       "title": "I used to avoid returning things. These 3 tips helped me get $135 back this fall.",
       "source": "MarketWatch",
       "published": "2026-12-10T19:40:00Z",
@@ -214,6 +274,26 @@
       "summary": "AQR's rules-based machine spreads money across thousands of stocks, yet five AI-linked giants dominate its book. Behind the growth numbers sit steep valuations, federal investigations, and a snapshot that may already..."
     },
     {
+      "title": "Nvidia Takes New Steps to Keep Chips Out of China",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T19:36:20Z",
+      "link": "https://finance.yahoo.com/video/nvidia-takes-steps-keep-chips-193620383.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "NVDA",
+        "ORCL",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "LLY",
+        "TSM"
+      ],
+      "summary": "Nvidia Corp. is taking new steps to make sure its AI technology does not wind up in China. CEO Jensen Huang says in a statement that the company will now fully control computers supplied to regional cloud service prov..."
+    },
+    {
       "title": "Tesla Stocks Climb 3.15% as StoneX Reiterates Buy After SpaceX Merger Collapse",
       "source": "Yahoo Finance",
       "published": "2026-12-10T19:34:53Z",
@@ -225,6 +305,21 @@
         "TSLA"
       ],
       "summary": "The shares snapped a four-session slide that began when Tesla disclosed on December 7 that merger talks with SpaceX had ended over valuation."
+    },
+    {
+      "title": "Looking For 'Clear Answers' From Lutnick on Export Controls, Says Budd",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T19:28:22Z",
+      "link": "https://finance.yahoo.com/video/looking-clear-answers-lutnick-export-192822533.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIA",
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Republican Senator Ted Budd of North Carolina talked about the Nvidia scandal and congressional measures to prevent a government shutdown. Budd said that he is looking forward to 'clear answers' from Commerce Secretar..."
     },
     {
       "title": "Time’s ‘Person of the Year’ Dario Amodei is now the face of AI",
@@ -241,28 +336,6 @@
       "summary": "Time chose Amodei ‘for pioneering a new form of intelligence’ and ‘giving voice to the promise and the risks of this new age;’ Editor-in-Chief Sam Jacobs wrote in a letter to readers"
     },
     {
-      "title": "I've Been Investing for 35 Years. Here's How I Prepare My Portfolio for a Bear Market.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T19:22:02Z",
-      "link": "https://www.fool.com/investing/2026/12/10/i-ve-been-investing-for-35-years-here-s-how-i-prepare-my-portfolio-for-a-bear-market/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "If there's one thing I've learned over my decades as an investor, it is that you don't deal with a bear market while it is happening."
-    },
-    {
-      "title": "Rocket Lab Is Big Enough for the S&P 500. Here's the 1 Rule Keeping Its Stock Out.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T19:22:02Z",
-      "link": "https://www.fool.com/investing/2026/12/10/rocket-lab-is-big-enough-for-the-s-and-p-500-here-s-the-1-rule-keeping-its-stock-out/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY"
-      ],
-      "summary": "The space company tops the index's size minimum by about $13 billion and still doesn't qualify."
-    },
-    {
       "title": "The Roundhill Memory ETF Just Had Its Longest Losing Streak This Year. Here's the 1 Move I'm Making Right Now.",
       "source": "Yahoo Finance",
       "published": "2026-12-10T19:22:02Z",
@@ -271,21 +344,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "The Roundhill Memory ETF was hot. Then it wasn't, but it shouldn't be ignored."
-    },
-    {
-      "title": "The Dogs of the Dow Are Crushing the S&P 500 This Year. Can They Do It Again in 2027?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T19:22:02Z",
-      "link": "https://www.fool.com/investing/2026/12/10/the-dogs-of-the-dow-are-crushing-the-s-and-p-500-this-year-can-they-do-it-again-in-2027/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "The Dow's top dividend yielders have tripled the return of the S&P 500."
     },
     {
       "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
@@ -298,37 +356,6 @@
         "SPY"
       ],
       "summary": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began."
-    },
-    {
-      "title": "Jensen Huang’s beloved Denny’s sued over algorithmic tool allegedly used to raise menu prices",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T19:16:33Z",
-      "link": "https://nypost.com/2026/12/10/business/jensen-huangs-beloved-dennys-sued-over-algorithmic-tool-allegedly-used-to-raise-menu-prices/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR",
-        "LLY",
-        "MCD"
-      ],
-      "summary": "McDonald’s and Wendy’s have also each been accused of illegally coordinating menu prices across their thousands of franchisees."
-    },
-    {
-      "title": "Nvidia’s 'Kabuki Theater’ Threatens Jensen Huang: What Prediction Markets Say?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T19:15:21Z",
-      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64054041/nvidia-governance-reforms-rohan-goswami?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Semafor business reporter Rohan Goswami has dismissed Nvidia‘s (NASDAQ:NVDA) plan to address its corporate governance failures as “total kabuki theater.” Speaking Thursday on Prof G Markets, Goswami argued that Nvidia..."
     },
     {
       "title": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
@@ -420,18 +447,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”"
-    },
-    {
-      "title": "Why the bull market is likely to survive the Fed’s latest interest-rate hike",
-      "source": "MarketWatch",
-      "published": "2026-12-10T17:46:00Z",
-      "link": "https://www.marketwatch.com/story/why-the-bull-market-is-likely-to-survive-the-feds-latest-interest-rate-hike-38b44967?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY"
-      ],
-      "summary": "You may be surprised by the stock market’s average return in the wake of past rate hikes"
     },
     {
       "title": "Técnicas Reunidas sustituirá a Acciona Energía en el Ibex",
