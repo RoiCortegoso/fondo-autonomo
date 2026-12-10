@@ -1,13 +1,110 @@
 {
-  "last_updated": "2026-12-10T21:11:14Z",
-  "overall_sentiment": -0.119,
-  "overall_sentiment_label": "Neutral",
+  "last_updated": "2026-12-10T21:21:16Z",
+  "overall_sentiment": -0.219,
+  "overall_sentiment_label": "Negativo",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Jefferies reafirma su calificación de Williams-Sonoma en medio de cambios de precios",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T21:21:16Z",
+      "link": "https://es.investing.com/news/analyst-ratings/jefferies-reafirma-su-calificacion-de-williamssonoma-en-medio-de-cambios-de-precios-93CH-3961647",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Palo Alto Networks en conferencia de Barclays: auge de amenazas con IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T21:21:16Z",
+      "link": "https://es.investing.com/news/transcripts/palo-alto-networks-en-conferencia-de-barclays-auge-de-amenazas-con-ia-93CH-3961646",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "PANW"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Goodyear nombra nuevo director técnico tras la jubilación de Helsel",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T21:21:16Z",
+      "link": "https://es.investing.com/news/company-news/goodyear-nombra-nuevo-director-tecnico-tras-la-jubilacion-de-helsel-93CH-3961645",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Disney nombra a Jennifer Prince como primera directora de Alianzas Comerciales",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T21:21:16Z",
+      "link": "https://es.investing.com/news/company-news/disney-nombra-a-jennifer-prince-como-primera-directora-de-alianzas-comerciales-93CH-3961644",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "AMZN",
+        "DIS"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Director de Comfort Systems USA vende acciones por 1,7 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T21:21:16Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-comfort-systems-usa-vende-acciones-por-17-millones-de-dolares-93CH-3961641",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Hilltop Holdings alcanzan mínimos de 52 semanas en 33,41 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T21:21:16Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-hilltop-holdings-alcanzan-minimos-de-52-semanas-en-3341-dolares-93CH-3961639",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Adient marca un mínimos de 52 semanas en 14,09 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T21:21:16Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-adient-marca-un-minimos-de-52-semanas-en-1409-dolares-93CH-3961638",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Stifel recorta el precio objetivo de Birkenstock a 33 dólares desde 51",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T21:21:16Z",
+      "link": "https://es.investing.com/news/analyst-ratings/stifel-recorta-el-precio-objetivo-de-birkenstock-a-33-dolares-desde-51-93CH-3961637",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "GLJ Research reitera su recomendación de compra en Cleveland-Cliffs con objetivo de 17,18 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T21:21:16Z",
+      "link": "https://es.investing.com/news/analyst-ratings/glj-research-reitera-su-recomendacion-de-compra-en-clevelandcliffs-con-objetivo-de-1718-dolares-93CH-3961636",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Kansas City Capital recorta el precio objetivo de Mitcham Industries a 8 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-10T21:11:14Z",
+      "published": "2026-12-10T21:21:16Z",
       "link": "https://es.investing.com/news/analyst-ratings/kansas-city-capital-recorta-el-precio-objetivo-de-mitcham-industries-a-8-dolares-93CH-3961631",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -15,101 +112,26 @@
       "summary": ""
     },
     {
-      "title": "Go To Market Agency convierte LinkedIn en el principal canal de captación de clientes para empresas B2B",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T21:11:14Z",
-      "link": "https://es.investing.com/news/stock-market-news/go-to-market-agency-convierte-linkedin-en-el-principal-canal-de-captacion-de-clientes-para-empresas-b2b-3961627",
+      "title": "‘I work full time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
+      "source": "MarketWatch",
+      "published": "2026-12-10T21:15:00Z",
+      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”"
+    },
+    {
+      "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+      "source": "MarketWatch",
+      "published": "2026-12-10T21:15:00Z",
+      "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "LINK-EUR"
+        "ALV.DE"
       ],
-      "summary": ""
-    },
-    {
-      "title": "William Blair rebaja la calificación de Birkenstock por preocupaciones en América",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T21:11:14Z",
-      "link": "https://es.investing.com/news/analyst-ratings/william-blair-rebaja-la-calificacion-de-birkenstock-por-preocupaciones-en-america-93CH-3961626",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Procore en la conferencia tecnológica de Barclays: IA y expansión internacional",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T21:11:14Z",
-      "link": "https://es.investing.com/news/transcripts/procore-en-la-conferencia-tecnologica-de-barclays-ia-y-expansion-internacional-93CH-3961625",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Broadcom en la conferencia de Barclays: la atención se centra en los gigantes de la IA",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T21:11:14Z",
-      "link": "https://es.investing.com/news/transcripts/broadcom-en-la-conferencia-de-barclays-la-atencion-se-centra-en-los-gigantes-de-la-ia-93CH-3961622",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "AVGO"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Yeti alcanzan mínimos de 52 semanas en 34,90 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T21:11:14Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-yeti-alcanzan-minimos-de-52-semanas-en-3490-dolares-93CH-3961621",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de BankUnited cae a su mínimos de 52 semanas en 39,18 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T21:11:14Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-bankunited-cae-a-su-minimos-de-52-semanas-en-3918-dolares-93CH-3961619",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Acción de Live Oak Bancshares toca mínimos de 52 semanas en 28,96 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T21:11:14Z",
-      "link": "https://es.investing.com/news/company-news/accion-de-live-oak-bancshares-toca-minimos-de-52-semanas-en-2896-dolares-93CH-3961618",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Hancock Whitney Corp toca mínimos de 52 semanas en 54,0 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T21:11:14Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-hancock-whitney-corp-toca-minimos-de-52-semanas-en-540-dolares-93CH-3961617",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Blue Bird alcanza un mínimos de 52 semanas en 40,25 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T21:11:14Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-blue-bird-alcanza-un-minimos-de-52-semanas-en-4025-dolares-93CH-3961616",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "“We have been under a rate lock with a major car-insurance company for a couple of years.”"
     },
     {
       "title": "Trump Media’s shareholders are about to vote on its fusion merger. Democrats are gearing up to scrutinize the deal.",
@@ -135,6 +157,52 @@
       "summary": "A massive earnings beat and a $150 million long-term revenue target sent shares soaring today. As it turns out, AI systems are hungry for ultra-precise timing tools."
     },
     {
+      "title": "Stock Market Today: Dow Tanks By 1,500 Points On Inflation, AI Woes; Caterpillar, Banks Drop (Live Coverage)",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T20:49:03Z",
+      "link": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-tanks.html?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "DIA",
+        "XLK",
+        "NVDA",
+        "AVGO",
+        "PLTR",
+        "CAT"
+      ],
+      "summary": "The Dow Jones index sells off Thursday on the CPI inflation report. Broadcom and Nvidia are key movers."
+    },
+    {
+      "title": "Riot Platforms Falls 5%, MARA Down 7% as Bitcoin Slips Below $50,000 After Hawkish Fed",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T20:46:33Z",
+      "link": "https://www.tikr.com/blog/riot-platforms-falls-5-mara-down-7-as-bitcoin-slips-below-50000-after-hawkish-fed?ref=yahoofinance&tlnk=yf-261210-vqhf9qj6&.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLK",
+        "PLTR",
+        "BTC-EUR"
+      ],
+      "summary": "Key TakeawaysRiot Platforms fell 5% with MARA, Coinbase and Strategy as bitcoin dropped below $50,000 after a Fed rate hike. Riot’s AI leases helped it outrun the bitcoin stocks this year, but today it fell with them..."
+    },
+    {
+      "title": "Nvidia Slips as Delayed Filing Reveals Risk of Material Fines",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T20:45:06Z",
+      "link": "https://finance.yahoo.com/technology/articles/nvidia-slips-delayed-filing-reveals-204506696.html?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "NVDA",
+        "LLY"
+      ],
+      "summary": "Nvidia warns of potentially material fines over export-control breaches."
+    },
+    {
       "title": "Sector Update: Tech Stocks Drop Late Afternoon",
       "source": "Yahoo Finance",
       "published": "2026-12-10T20:40:39Z",
@@ -147,6 +215,22 @@
       "summary": "Tech stocks slumped late Thursday afternoon with the State Street Technology Select Sector SPDR ETF"
     },
     {
+      "title": "Super Micro Falls 4%, Dell Down 6% as Rate-Hike Sell-Off Hits AI Server Stocks",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T20:40:39Z",
+      "link": "https://www.tikr.com/blog/super-micro-falls-4-dell-down-6-as-rate-hike-sell-off-hits-ai-server-stocks?ref=yahoofinance&tlnk=yf-261210-7qmjpjr9&.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "QQQ",
+        "DIA",
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "Key TakeawaysSuper Micro Computer fell 4% today, along with Dell, Hewlett Packard Enterprise and Vertiv, as a Fed rate hike and a paused data center hit AI stocks. Analysts still expect Super Micro’s normalized EPS to..."
+    },
+    {
       "title": "Prediction: These Will Be Nvidia's and Anthropic's Stock Prices by the End of 2027 (Hint: Only One Is a Buy)",
       "source": "Yahoo Finance",
       "published": "2026-12-10T20:37:01Z",
@@ -157,6 +241,19 @@
         "NVDA"
       ],
       "summary": "Both companies are growing fast, but when considering future value relative to future share count, only one stock comes out ahead of where it trades now."
+    },
+    {
+      "title": "Open-Source Models Went “From 10% of Tokens to 80% of Tokens,” per a Top Investor. Bad News for Anthropic",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T20:35:42Z",
+      "link": "https://www.tikr.com/blog/open-source-models-went-from-10-of-tokens-to-80-of-tokens-per-a-top-investor-bad-news-for-anthropic?ref=yahoofinance&tlnk=yf-261210-f9c43qq4&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "Key TakeawaysGeneral Atlantic’s Martín Escobari said open-source models went from 10% to 80% of the tokens used across his firm’s portfolio over the last 12 months, at 90% lower prices. That pressures Anthropic’s pric..."
     },
     {
       "title": "CoreWeave, Nebius and Iren Shares Fall as Nvidia Flags Neocloud Risks",
@@ -223,45 +320,6 @@
       "summary": "Jensen Huang, the Nvidia boss, has pledged to tackle Chinese chip smuggling by exerting tighter control of the company’s technology."
     },
     {
-      "title": "Amazon Takes Aim at Apple's Turf With Major AI Push",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T20:23:24Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/amazon-takes-aim-apples-turf-202324971.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "AAPL",
-        "AMZN",
-        "PLTR"
-      ],
-      "summary": "A familiar technology battle is entering a new phase."
-    },
-    {
-      "title": "Is J.M Smucker the Best Dividend Stock to Own for 2027?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T20:20:01Z",
-      "link": "https://www.fool.com/investing/2026/12/10/is-j-m-smucker-the-best-dividend-stock-to-own-for-2027/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": "The food company can't keep up with the demand for its Uncrustables sandwiches."
-    },
-    {
-      "title": "DeepSeek's Massive IPO Plan Raises Fresh Questions for Nvidia",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T20:19:58Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/deepseeks-massive-ipo-plan-raises-201958337.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "A familiar AI threat is entering a new phase."
-    },
-    {
       "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
       "source": "MarketWatch",
       "published": "2026-12-10T20:19:00Z",
@@ -274,38 +332,6 @@
         "PLTR"
       ],
       "summary": "Huang’s prepared remarks for House appearance reveal plans for a system that “would have addressed the diversion concerns raised about Megaspeed” had they been in place earlier."
-    },
-    {
-      "title": "Huang Vows to Tighten Control of Chips to Fight Smuggling",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T20:17:45Z",
-      "link": "https://finance.yahoo.com/video/huang-vows-tighten-control-chips-201745469.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": "Bloomberg's Ed Ludlow said that Nvidia's announcement that it will retain ownership of complete computers that it sells to regional service providers is a 'massive shift' in how the chip giant does business. This move..."
-    },
-    {
-      "title": "I’m 58, Took Microsoft’s Buyout and Retire Dec. 31 With $400,000 of Company Stock in My 401(k). Should I Roll It Into an IRA?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T20:17:00Z",
-      "link": "https://247wallst.com/investing/2026/12/10/im-58-took-microsofts-buyout-and-retire-dec-31-with-400000-of-company-stock-in-my-401k-should-i-roll-it-into-an-ira/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "PLTR"
-      ],
-      "summary": "A 58-year-old who took Microsoft's buyout has $400,000 of company stock in her 401(k) that cost $80,000. Taken out as shares, the $320,000 gain is taxed at 15%. Rolled into an IRA with everything else, it is taxed lat..."
     },
     {
       "title": "Las astutas prácticas de las aseguradoras ponen en alerta a los organismos de supervisión estadounidenses",
@@ -398,45 +424,6 @@
         "CAT"
       ],
       "summary": "Latest stumble hits “already uneasy” investors, with Caterpillar’s stock down 50% from its June high."
-    },
-    {
-      "title": "Could you stomach a bitcoin-funded retirement right now?",
-      "source": "MarketWatch",
-      "published": "2026-12-10T18:21:00Z",
-      "link": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "BTC-EUR",
-        "ETH-EUR",
-        "SOL-EUR",
-        "XRP-EUR",
-        "ADA-EUR",
-        "LINK-EUR"
-      ],
-      "summary": "What crypto investors can teach us about whether to “sell or stay” as prices fall off a cliff."
-    },
-    {
-      "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
-      "source": "MarketWatch",
-      "published": "2026-12-10T18:20:00Z",
-      "link": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "GLD",
-        "PLTR",
-        "BRK-B",
-        "LLY",
-        "BTC-EUR",
-        "ETH-EUR",
-        "SOL-EUR",
-        "XRP-EUR",
-        "ADA-EUR",
-        "LINK-EUR"
-      ],
-      "summary": "Many 401(k) already offer hedge funds, gold and crypto. Few take the option to buy them — usually for good reason."
     },
     {
       "title": "Técnicas Reunidas sustituirá a Acciona Energía en el Ibex",
