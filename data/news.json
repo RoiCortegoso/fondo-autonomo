@@ -1,13 +1,36 @@
 {
-  "last_updated": "2026-12-10T04:51:16Z",
-  "overall_sentiment": 0.033,
+  "last_updated": "2026-12-10T05:01:14Z",
+  "overall_sentiment": 0.048,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Anticipando la era cuántica: las selecciones de IA suben un 457% y un 119%",
+      "title": "Directivo de Veralto vende 765.589 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-10T04:51:16Z",
+      "published": "2026-12-10T05:01:14Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-veralto-vende-765589-dolares-en-acciones-93CH-3960098",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de SK Hynix y Samsung suben al calor del rally de Micron y Broadcom",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T05:01:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-sk-hynix-y-samsung-suben-al-calor-del-rally-de-micron-y-broadcom-3960097",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "AVGO",
+        "LLY"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Anticipándose a la era cuántica: las selecciones de seguridad de la IA suben un 457% y un 119%",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T05:01:14Z",
       "link": "https://es.investing.com/news/stock-market-news/anticipando-la-era-cuantica-las-selecciones-de-ia-suben-un-457-y-un-119-3960095",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -17,7 +40,7 @@
     {
       "title": "LandBridge Holdings vende 120 millones de dólares en acciones de LandBridge",
       "source": "Investing.com ES",
-      "published": "2026-12-10T04:51:16Z",
+      "published": "2026-12-10T05:01:14Z",
       "link": "https://es.investing.com/news/insider-trading-news/landbridge-holdings-vende-120-millones-de-dolares-en-acciones-de-landbridge-93CH-3960094",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +50,7 @@
     {
       "title": "Director de LandBridge vende acciones por 120 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-10T04:51:16Z",
+      "published": "2026-12-10T05:01:14Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-landbridge-vende-acciones-por-120-millones-de-dolares-93CH-3960093",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +60,7 @@
     {
       "title": "Director de DexCom Kyle Malady vende 83.534 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-10T04:51:16Z",
+      "published": "2026-12-10T05:01:14Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-dexcom-kyle-malady-vende-83534-dolares-en-acciones-93CH-3960092",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,7 +70,7 @@
     {
       "title": "¿Por qué sube hoy la acción de SK Hynix?",
       "source": "Investing.com ES",
-      "published": "2026-12-10T04:51:16Z",
+      "published": "2026-12-10T05:01:14Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-sk-hynix-93CH-3960091",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -57,7 +80,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Samsung Electronics?",
       "source": "Investing.com ES",
-      "published": "2026-12-10T04:51:16Z",
+      "published": "2026-12-10T05:01:14Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-samsung-electronics-93CH-3960090",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -67,7 +90,7 @@
     {
       "title": "Divisas asiáticas: el yen ronda la zona de intervención tras subida de la Fed",
       "source": "Investing.com ES",
-      "published": "2026-12-10T04:51:16Z",
+      "published": "2026-12-10T05:01:14Z",
       "link": "https://es.investing.com/news/forex-news/divisas-asiaticas-el-yen-ronda-la-zona-de-intervencion-tras-subida-de-la-fed-3960089",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -81,7 +104,7 @@
     {
       "title": "Co-CEO de Amneal Pharmaceuticals vende acciones por 35,90 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-10T04:51:16Z",
+      "published": "2026-12-10T05:01:14Z",
       "link": "https://es.investing.com/news/insider-trading-news/coceo-de-amneal-pharmaceuticals-vende-acciones-por-3590-millones-de-dolares-93CH-3960087",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -90,29 +113,6 @@
         "JNJ",
         "SAN.PA"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones asiáticas suben impulsadas por el sector tecnológico; la atención se centra en la Fed",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T04:51:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-asiaticas-suben-impulsadas-por-el-sector-tecnologico-la-atencion-se-centra-en-la-fed-3960086",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Director de IES Holdings compra 468.474 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T04:51:16Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-ies-holdings-compra-468474-dolares-en-acciones-93CH-3960084",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
       "summary": ""
     },
     {
