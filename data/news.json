@@ -1,113 +1,111 @@
 {
-  "last_updated": "2026-12-10T18:51:17Z",
-  "overall_sentiment": -0.081,
+  "last_updated": "2026-12-10T19:01:16Z",
+  "overall_sentiment": -0.038,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Esta es la única acción del IPC BMV que sube hoy: hay quienes ganan +41% con ella",
+      "title": "Qualcomm en conferencia Barclays: su apuesta por el automóvil va más allá de los chips",
       "source": "Investing.com ES",
-      "published": "2026-12-10T18:51:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/esta-es-la-unica-accion-del-ipc-bmv-que-sube-hoy-hay-quienes-ganan-41-con-ella-3961531",
+      "published": "2026-12-10T19:01:16Z",
+      "link": "https://es.investing.com/news/transcripts/qualcomm-en-conferencia-barclays-su-apuesta-por-el-automovil-va-mas-alla-de-los-chips-93CH-3961552",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SMH",
+        "QCOM",
+        "INTC",
+        "TSM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "DigitalOcean en la conferencia de Barclays: la IA impulsa las perspectivas de crecimiento",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T19:01:16Z",
+      "link": "https://es.investing.com/news/transcripts/digitalocean-en-la-conferencia-de-barclays-la-ia-impulsa-las-perspectivas-de-crecimiento-93CH-3961551",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "La reforma de capital de la Fed: los bancos pequeños podrían recibir más alivio",
+      "title": "TScan Therapeutics pivota hacia la terapia celular in vivo",
       "source": "Investing.com ES",
-      "published": "2026-12-10T18:51:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/la-reforma-de-capital-de-la-fed-los-bancos-pequenos-podrian-recibir-mas-alivio-3961534",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Glaukos obtiene cobertura Medicare para iDose TR de cinco contratistas",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T18:51:17Z",
-      "link": "https://es.investing.com/news/sec-filings/glaukos-obtiene-cobertura-medicare-para-idose-tr-de-cinco-contratistas-93CH-3961527",
+      "published": "2026-12-10T19:01:16Z",
+      "link": "https://es.investing.com/news/transcripts/tscan-therapeutics-pivota-hacia-la-terapia-celular-in-vivo-93CH-3961549",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Wells Fargo rebaja Pinterest por la creciente competencia publicitaria de ChatGPT",
+      "title": "La directora ejecutiva de CorVel vende acciones por valor de 285.236 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-10T18:51:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/wells-fargo-rebaja-pinterest-por-la-creciente-competencia-publicitaria-de-chatgpt-3961528",
+      "published": "2026-12-10T19:01:16Z",
+      "link": "https://es.investing.com/news/insider-trading-news/la-directora-ejecutiva-de-corvel-vende-acciones-por-valor-de-285236-dolares-93CH-3961548",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "XTI Aerospace en la conferencia Sidoti: el giro hacia los drones se afianza",
+      "title": "The RealReal en la conferencia de KeyBanc: crecimiento y márgenes",
       "source": "Investing.com ES",
-      "published": "2026-12-10T18:51:17Z",
-      "link": "https://es.investing.com/news/transcripts/xti-aerospace-en-la-conferencia-sidoti-el-giro-hacia-los-drones-se-afianza-93CH-3961525",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "BA",
-        "AIR.PA"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Director financiero de BV Financial vende 69.554 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T18:51:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-financiero-de-bv-financial-vende-69554-dolares-en-acciones-93CH-3961522",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de F&G Annuities & Life caen a mínimos de 52 semanas",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T18:51:17Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-fg-annuities--life-caen-a-minimos-de-52-semanas-93CH-3961521",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Regulador de Chile presenta cargos de seguridad contra Codelco tras accidente fatal",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T18:51:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/regulador-de-chile-presenta-cargos-de-seguridad-contra-codelco-tras-accidente-fatal-3961523",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "4DMedical en el Life Sciences Virtual Investor Forum: crecimiento y catalizadores",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T18:51:17Z",
-      "link": "https://es.investing.com/news/transcripts/4dmedical-en-el-life-sciences-virtual-investor-forum-crecimiento-y-catalizadores-93CH-3961520",
+      "published": "2026-12-10T19:01:16Z",
+      "link": "https://es.investing.com/news/transcripts/the-realreal-en-la-conferencia-de-keybanc-crecimiento-y-margenes-93CH-3961547",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "CAT"
-      ],
+      "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "La acción de FNB alcanza un mínimos de 52 semanas en 15,61 dólares",
+      "title": "La acción de AMR toca mínimos de 52 semanas en 127,75 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-10T18:51:17Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-fnb-alcanza-un-minimos-de-52-semanas-en-1561-dolares-93CH-3961518",
+      "published": "2026-12-10T19:01:16Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-amr-toca-minimos-de-52-semanas-en-12775-dolares-93CH-3961546",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de HB Fuller toca mínimos de 52 semanas en 46,09 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T19:01:16Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-hb-fuller-toca-minimos-de-52-semanas-en-4609-dolares-93CH-3961545",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Figma toca mínimos de 52 semanas en 15,71 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T19:01:16Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-figma-toca-minimos-de-52-semanas-en-1571-dolares-93CH-3961544",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Palvella mantiene la calificación de Compra Fuerte en Raymond James por expansión de su pipeline",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T19:01:16Z",
+      "link": "https://es.investing.com/news/analyst-ratings/palvella-mantiene-la-calificacion-de-compra-fuerte-en-raymond-james-por-expansion-de-su-pipeline-93CH-3961543",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "CrowdStrike en conferencia tecnológica de Barclays: la IA impulsa el crecimiento",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T19:01:16Z",
+      "link": "https://es.investing.com/news/transcripts/crowdstrike-en-conferencia-tecnologica-de-barclays-la-ia-impulsa-el-crecimiento-93CH-3961542",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
@@ -135,7 +133,7 @@
       "summary": "The Shiller CAPE ratio measures how expensively valued the entire U.S. stock market is — and yes, it is expensive."
     },
     {
-      "title": "Caterpillar’s stock weighs down the Dow and shows that AI pressures now extend far beyond tech",
+      "title": "Caterpillar’s stock weighs down the Dow and shows that AI pressures extend far beyond tech",
       "source": "MarketWatch",
       "published": "2026-12-10T18:41:00Z",
       "link": "https://www.marketwatch.com/story/caterpillars-stock-weighs-down-the-dow-and-shows-that-ai-pressures-now-extend-far-beyond-tech-64977bc6?mod=mw_rss_topstories",
