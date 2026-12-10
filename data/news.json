@@ -1,13 +1,105 @@
 {
-  "last_updated": "2026-12-10T05:51:21Z",
-  "overall_sentiment": 0.019,
+  "last_updated": "2026-12-10T06:01:22Z",
+  "overall_sentiment": -0.024,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "El director ejecutivo de Legacy Education vende 43.365 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T06:01:22Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-legacy-education-vende-43365-dolares-en-acciones-93CH-3960118",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "CAT"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Director de Avantor, Sanjeev K. Mehra, compra acciones por 2,82 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T06:01:22Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-avantor-sanjeev-k-mehra-compra-acciones-por-282-millones-de-dolares-93CH-3960117",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de Intuitive Machines vende acciones por 141.190 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T06:01:22Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-intuitive-machines-vende-acciones-por-141190-dolares-93CH-3960116",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Neocloud caen tras el retraso de Nscale en proyecto de 45.000 millones con Anthropic",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T06:01:22Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-neocloud-caen-tras-el-retraso-de-nscale-en-proyecto-de-45000-millones-con-anthropic-3960115",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "ORCL"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Las ventas de bonos samurái alcanzan su nivel más alto en 7 años en 2026",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T06:01:22Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-ventas-de-bonos-samurai-alcanzan-su-nivel-mas-alto-en-7-anos-en-2026-93CH-3960113",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "TLT"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "China enfrenta la mayor caída de demanda de petróleo ante guerra con Irán",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T06:01:22Z",
+      "link": "https://es.investing.com/news/stock-market-news/china-enfrenta-la-mayor-caida-de-demanda-de-petroleo-ante-guerra-con-iran-93CH-3960112",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLE",
+        "USO",
+        "XOM",
+        "CVX",
+        "TTE.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El COO de Biostem Technologies vende acciones por 46.914 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T06:01:22Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-coo-de-biostem-technologies-vende-acciones-por-46914-dolares-93CH-3960111",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El presidente de Matador Resources compra acciones por 23.720 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T06:01:22Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-presidente-de-matador-resources-compra-acciones-por-23720-dolares-93CH-3960110",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "El director ejecutivo de Thermo Fisher vende acciones por 6.880 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-10T05:51:21Z",
+      "published": "2026-12-10T06:01:22Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-thermo-fisher-vende-acciones-por-6880-millones-de-dolares-93CH-3960107",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,94 +109,11 @@
     {
       "title": "Gran accionista compra 14.747 dólares en acciones de CV Sciences",
       "source": "Investing.com ES",
-      "published": "2026-12-10T05:51:21Z",
+      "published": "2026-12-10T06:01:22Z",
       "link": "https://es.investing.com/news/insider-trading-news/gran-accionista-compra-14747-dolares-en-acciones-de-cv-sciences-93CH-3960106",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de Avantor Gregory Lucier compra 142.500 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T05:51:21Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-avantor-gregory-lucier-compra-142500-dolares-en-acciones-93CH-3960105",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El SVP de Veralto Mattias Bystrom vende 1,08 millones en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T05:51:21Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-svp-de-veralto-mattias-bystrom-vende-108-millones-en-acciones-93CH-3960104",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de CME Group vende acciones por 1,13 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T05:51:21Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-cme-group-vende-acciones-por-113-millones-de-dolares-93CH-3960103",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El co-director ejecutivo de Amneal vende acciones por 30.940 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T05:51:21Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-codirector-ejecutivo-de-amneal-vende-acciones-por-30940-millones-de-dolares-93CH-3960102",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué caen hoy las acciones de Steel Authority of India?",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T05:51:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-steel-authority-of-india-93CH-3960100",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué se dispara hoy la acción de Kolon TissueGene?",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T05:51:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-kolon-tissuegene-93CH-3960099",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Veralto vende 765.589 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T05:51:21Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-veralto-vende-765589-dolares-en-acciones-93CH-3960098",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de SK Hynix y Samsung suben al calor del rally de Micron y Broadcom",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T05:51:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-sk-hynix-y-samsung-suben-al-calor-del-rally-de-micron-y-broadcom-3960097",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "AVGO",
-        "LLY"
-      ],
       "summary": ""
     },
     {
