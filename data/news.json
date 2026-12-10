@@ -1,134 +1,172 @@
 {
-  "last_updated": "2026-12-10T11:31:26Z",
+  "last_updated": "2026-12-10T11:41:14Z",
   "overall_sentiment": 0.029,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Rocket Cos recibe calificación de Mejor Rendimiento de William Blair por eficiencia con IA",
+      "title": "Citi promociona esta acción de chips como su mejor opción de cómputo para 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-10T11:31:26Z",
-      "link": "https://es.investing.com/news/analyst-ratings/rocket-cos-recibe-calificacion-de-mejor-rendimiento-de-william-blair-por-eficiencia-con-ia-93CH-3960565",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Citi ve los semiconductores en ciclo tardío y apuesta por AVGO, TXN y KLAC",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T11:31:26Z",
-      "link": "https://es.investing.com/news/stock-market-news/citi-ve-los-semiconductores-en-ciclo-tardio-y-apuesta-por-avgo-txn-y-klac-93CH-3960563",
+      "published": "2026-12-10T11:41:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/citi-promociona-esta-accion-de-chips-como-su-mejor-opcion-de-computo-para-2027-3960633",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "SMH",
-        "AVGO",
-        "TXN",
-        "ASML.AS"
+        "QCOM",
+        "INTC",
+        "TSM"
       ],
       "summary": ""
     },
     {
-      "title": "Las reservas de Eldorado Gold suben 1% a 12,7 millones de oz; recursos crecen 11%",
+      "title": "La inflación en Irlanda baja al 4,2% en noviembre",
       "source": "Investing.com ES",
-      "published": "2026-12-10T11:31:26Z",
-      "link": "https://es.investing.com/news/company-news/las-reservas-de-eldorado-gold-suben-1-a-127-millones-de-oz-recursos-crecen-11-93CH-3960562",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "GLD"
-      ],
+      "published": "2026-12-10T11:41:14Z",
+      "link": "https://es.investing.com/news/economic-indicators/la-inflacion-en-irlanda-baja-al-42-en-noviembre-93CH-3960629",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Eldorado Gold reporta un recurso de 42,5 millones de toneladas en Saskatchewan",
+      "title": "Rosenblatt recorta el precio objetivo de Broadcom a 550 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-10T11:31:26Z",
-      "link": "https://es.investing.com/news/company-news/eldorado-gold-reporta-un-recurso-de-425-millones-de-toneladas-en-saskatchewan-93CH-3960561",
+      "published": "2026-12-10T11:41:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/rosenblatt-recorta-el-precio-objetivo-de-broadcom-a-550-dolares-93CH-3960627",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "GLD",
+        "AVGO"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Morgan Stanley sube calificación de Freeport-McMoRan y recorta precio objetivo a 70 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T11:41:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/morgan-stanley-sube-calificacion-de-freeportmcmoran-y-recorta-precio-objetivo-a-70-dolares-93CH-3960628",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Calificación de Spotify reiterada por Citizens por ventaja en IA, objetivo de 720 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T11:41:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/calificacion-de-spotify-reiterada-por-citizens-por-ventaja-en-ia-objetivo-de-720-dolares-93CH-3960626",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ",
         "ADA-EUR"
       ],
       "summary": ""
     },
     {
-      "title": "BMS adquirirá Halia Therapeutics por 1.800 millones de dólares en efectivo",
+      "title": "Melius sube el precio objetivo de Broadcom a 420 dólares por la demanda de IA",
       "source": "Investing.com ES",
-      "published": "2026-12-10T11:31:26Z",
-      "link": "https://es.investing.com/news/company-news/bms-adquirira-halia-therapeutics-por-1800-millones-de-dolares-en-efectivo-93CH-3960560",
+      "published": "2026-12-10T11:41:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/melius-sube-el-precio-objetivo-de-broadcom-a-420-dolares-por-la-demanda-de-ia-93CH-3960624",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "AVGO",
+        "MELI"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Needham inicia cobertura de Claritev con recomendación de compra y precio objetivo de 35 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T11:41:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/needham-inicia-cobertura-de-claritev-con-recomendacion-de-compra-y-precio-objetivo-de-35-dolares-93CH-3960625",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "MindWave firma un acuerdo para desarrollar la plataforma farmacéutica MEDSChain",
+      "title": "Melius reitera su calificación de compra en NVIDIA pese a riesgos regulatorios",
       "source": "Investing.com ES",
-      "published": "2026-12-10T11:31:26Z",
-      "link": "https://es.investing.com/news/company-news/mindwave-firma-un-acuerdo-para-desarrollar-la-plataforma-farmaceutica-medschain-93CH-3960559",
+      "published": "2026-12-10T11:41:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/melius-reitera-su-calificacion-de-compra-en-nvidia-pese-a-riesgos-regulatorios-93CH-3960623",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "XLK",
-        "SLV",
-        "PLTR"
+        "VNQ",
+        "NVDA",
+        "MELI"
       ],
       "summary": ""
     },
     {
-      "title": "Diginex aprueba una consolidación de acciones 10 por 1 efectiva el 14 de diciembre",
+      "title": "Susquehanna reitera su precio objetivo de 325 dólares para Amazon por la demanda de nube e IA",
       "source": "Investing.com ES",
-      "published": "2026-12-10T11:31:26Z",
-      "link": "https://es.investing.com/news/company-news/diginex-aprueba-una-consolidacion-de-acciones-10-por-1-efectiva-el-14-de-diciembre-93CH-3960558",
+      "published": "2026-12-10T11:41:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/susquehanna-reitera-su-precio-objetivo-de-325-dolares-para-amazon-por-la-demanda-de-nube-e-ia-93CH-3960622",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "SOL-EUR"
+        "VNQ",
+        "AMZN"
       ],
       "summary": ""
     },
     {
-      "title": "Beam Global planea despliegues de carga para VE en Cuba a través de acuerdos con embajadas",
+      "title": "Citizens reitera su calificación de Adobe tras resultados mixtos del cuarto trimestre fiscal de 2026",
       "source": "Investing.com ES",
-      "published": "2026-12-10T11:31:26Z",
-      "link": "https://es.investing.com/news/company-news/beam-global-planea-despliegues-de-carga-para-ve-en-cuba-a-traves-de-acuerdos-con-embajadas-93CH-3960557",
+      "published": "2026-12-10T11:41:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/citizens-reitera-su-calificacion-de-adobe-tras-resultados-mixtos-del-cuarto-trimestre-fiscal-de-2026-93CH-3960620",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "ADA-EUR"
+        "VNQ",
+        "ADBE"
       ],
       "summary": ""
     },
     {
-      "title": "TransUnion amplía la protección contra llamadas falsificadas en Canadá con Bell",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T11:31:26Z",
-      "link": "https://es.investing.com/news/company-news/transunion-amplia-la-proteccion-contra-llamadas-falsificadas-en-canada-con-bell-93CH-3960556",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T11:24:40Z",
+      "link": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall%3B.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
-        "ADA-EUR"
+        "SPY",
+        "DIA",
+        "NVDA",
+        "AVGO"
       ],
-      "summary": ""
+      "summary": "The Fed signaled more rate hikes but stocks erased losses. Nvidia filed its 10-Q late and Broadcom reported earnings."
     },
     {
-      "title": "N-able añade copia de seguridad de Google Workspace a la plataforma Cove",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T11:31:26Z",
-      "link": "https://es.investing.com/news/company-news/nable-anade-copia-de-seguridad-de-google-workspace-a-la-plataforma-cove-93CH-3960555",
+      "title": "Microsoft Shares Fall as Copilot, Azure and Microsoft 365 Concerns Mount",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T11:18:40Z",
+      "link": "https://finance.yahoo.com/technology/articles/microsoft-shares-fall-copilot-azure-111840528.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "MSFT"
+      ],
+      "summary": "Wall Street Spots Trouble for Microsoft 365"
+    },
+    {
+      "title": "Nvidia Shares in Spotlight as Jensen Huang Agrees to $1 Annual Salary",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T11:16:28Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-spotlight-jensen-huang-111628131.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "SLV",
-        "GOOGL"
+        "NVDA"
       ],
-      "summary": ""
+      "summary": "Nvidia CEO Jensen Huang Forfeits $189 Million in Stock Awards in Stunning Pay Move"
     },
     {
       "title": "Nvidia chip prices surge in China black market amid U.S. export curbs - Bloomberg",
@@ -146,6 +184,22 @@
         "TSM"
       ],
       "summary": "Investing.com - A fresh drive by the Trump administration to crack down on China’s access to advanced artificial intelligence chips has sent black-market costs for these processors surging, according to Bloomberg News."
+    },
+    {
+      "title": "TSMC Sales Jump Nearly 64% as Nvidia and Apple Supplier Rides AI Boom",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T11:10:47Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/tsmc-sales-jump-nearly-64-111047840.html?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "AAPL",
+        "NVDA",
+        "PLTR",
+        "TSM"
+      ],
+      "summary": "TSMC plans about 20 new factories in an unprecedented expansion push"
     },
     {
       "title": "The AI Boom Depends On Nvidia For More Than Just Chips. Apollo's CEO Warns Of Risks If The Company Steps Back.",
@@ -167,6 +221,19 @@
         "TSM"
       ],
       "summary": "Apollo CEO Marc Rowan warned that rival chipmakers could eventually provide alternative computing capacity, but replacing Nvidia's role as a major financier of AI infrastructure could prove more difficult."
+    },
+    {
+      "title": "Elon Musk Issues Grave Warning About Financing After Nscale Pauses A Crucial West Virginia Data Center For Anthropic",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T11:08:12Z",
+      "link": "https://247wallst.com/investing/2026/12/10/elon-musk-issues-grave-warning-about-financing-after-nscale-pauses-a-crucial-west-virginia-data-center-for-anthropic/?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "TSLA",
+        "ORCL"
+      ],
+      "summary": "When a company with Niagara Falls levels of cash flow struggles to borrow, what happens to everyone else? One neocloud just hit the brakes on a project, and Musk's blunt reply exposes who may be left standing."
     },
     {
       "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
@@ -235,20 +302,6 @@
       "summary": "VANCOUVER, British Columbia, Dec. 10, 2026 (GLOBE NEWSWIRE) -- Eldorado Gold Corporation (TSX:ELD) (NYSE:EGO) (“Eldorado” or “the Company”) today releases its updated Mineral Reserve and Mineral Resource (“MRMR”) esti..."
     },
     {
-      "title": "Why the Fed may be 'fighting the wrong battle' with higher rates",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T11:00:00Z",
-      "link": "https://finance.yahoo.com/economy/article/why-the-fed-may-be-fighting-the-wrong-battle-with-higher-rates-110000544.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Higher rates \"have slowed rate-sensitive sectors but not AI-driven investment,\" Apollo chief economist Torsten Sløk says."
-    },
-    {
       "title": "Nvidia Reduces Jensen Huang’s Salary to $1 as Regulatory Filings Detail Export-Control, Governance and AI Financing Risks",
       "source": "Yahoo Finance",
       "published": "2026-12-10T10:53:09Z",
@@ -283,48 +336,6 @@
       "summary": "Renta 4 ha presentado esta mañana su estrategia de inversión para 2027. La firma cree que el Ibex puede alcanzar los 22.000 puntos en 2027. Santander, Bankinter, Enagás, Indra y Acerinox son los cinco valores favorito..."
     },
     {
-      "title": "Nvidia Shares Trade Near Flat as Delayed Quarterly Filing Discloses Potential Export-Control Fines and Financing Risks",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T10:47:08Z",
-      "link": "https://investorshub.advfn.com/market-news/article/41608/nvidia-shares-trade-near-flat-as-delayed-quarterly-filing-discloses-potential-export-control-fines-and-financing-risks?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "SMH",
-        "NVDA",
-        "AVGO",
-        "TXN"
-      ],
-      "summary": "Nvidia (NASDAQ:NVDA) shares traded near unchanged levels in premarket trading on Thursday after the semiconductor manufacturer released its delayed quarterly Form 10-Q filing, disclosing potential regulatory penalties..."
-    },
-    {
-      "title": "US Fed, Nvidia Outcomes Lift Asian Stock Markets",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T10:44:20Z",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/us-fed-nvidia-outcomes-lift-104420011.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "NVDA"
-      ],
-      "summary": "Asian stock markets tracked moderately higher Thursday, as markets parsed US-based chip colossus Nvi"
-    },
-    {
-      "title": "Nvidia Says Jensen Huang Resigned Last Month Over Code of Conduct Violations. He’s Back at a $1 Salary",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T10:43:00Z",
-      "link": "https://247wallst.com/investing/2026/12/10/nvidia-says-jensen-huang-resigned-last-month-over-code-of-conduct-violations-hes-back-at-a-1-salary/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA",
-        "BAC"
-      ],
-      "summary": "Nvidia's Dec. 9 filing says Jensen Huang resigned over conduct violations, forfeited about $189 million of stock awards and now works for a $1 salary. Here is what that means for a holder of 2,500 shares."
-    },
-    {
       "title": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
       "source": "MarketWatch",
       "published": "2026-12-10T10:42:00Z",
@@ -335,20 +346,6 @@
         "GLD"
       ],
       "summary": "Central bank buying, cleaner positioning and government debt concerns all favor gold, say Morgan Stanley commodity strategists."
-    },
-    {
-      "title": "Nvidia Cuts Jensen Huang's Pay to $1, Warns of Possible 'Material' Fines Over Taiwan Deliveries",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T10:39:26Z",
-      "link": "https://decrypt.co/384927/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-fines-over-taiwan-deliveries?.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Nvidia's delayed quarterly filing reveals a grand jury subpoena over Megaspeed and a review of chip deliveries to a Taiwanese customer."
     },
     {
       "title": "‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
