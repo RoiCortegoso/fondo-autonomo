@@ -1,13 +1,76 @@
 {
-  "last_updated": "2026-12-10T01:11:14Z",
+  "last_updated": "2026-12-10T01:21:15Z",
   "overall_sentiment": 0.01,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "ARK de Cathie Wood vende acciones de Shopify y compra Kratos Defense",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T01:21:15Z",
+      "link": "https://es.investing.com/news/company-news/ark-de-cathie-wood-vende-acciones-de-shopify-y-compra-kratos-defense-93CH-3960037",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "CAT",
+        "SHOP"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La CFO de Metagenomi vende acciones por valor de 16.617 dólares para cubrir impuestos",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T01:21:15Z",
+      "link": "https://es.investing.com/news/insider-trading-news/la-cfo-de-metagenomi-vende-acciones-por-valor-de-16617-dolares-para-cubrir-impuestos-93CH-3960035",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "META"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Directivo de Metagenomi vende 10.262 dólares en acciones para cubrir impuestos",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T01:21:15Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-metagenomi-vende-10262-dolares-en-acciones-para-cubrir-impuestos-93CH-3960034",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "META"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El director ejecutivo de Privia Health vende acciones por valor de 484.546 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T01:21:15Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-privia-health-vende-acciones-por-valor-de-484546-dolares-93CH-3960032",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Los precios del petróleo se estabilizan ante el aumento de reservas en EE.UU.",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T01:21:15Z",
+      "link": "https://es.investing.com/news/commodities-news/los-precios-del-petroleo-se-estabilizan-ante-el-aumento-de-reservas-en-eeuu-3960033",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLE",
+        "USO",
+        "XOM",
+        "CVX",
+        "TTE.PA"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Ejecutiva de HP Anneliese Olson vende acciones por 972.187 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-10T01:11:14Z",
+      "published": "2026-12-10T01:21:15Z",
       "link": "https://es.investing.com/news/insider-trading-news/ejecutiva-de-hp-anneliese-olson-vende-acciones-por-972187-dolares-93CH-3960030",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +80,7 @@
     {
       "title": "El CFO de Ring Energy compra 142.240 dólares en acciones de la empresa",
       "source": "Investing.com ES",
-      "published": "2026-12-10T01:11:14Z",
+      "published": "2026-12-10T01:21:15Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-ring-energy-compra-142240-dolares-en-acciones-de-la-empresa-93CH-3960029",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +90,7 @@
     {
       "title": "OCO Capital compra acciones de UWM Holdings por 6,1 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-10T01:11:14Z",
+      "published": "2026-12-10T01:21:15Z",
       "link": "https://es.investing.com/news/insider-trading-news/oco-capital-compra-acciones-de-uwm-holdings-por-61-millones-de-dolares-93CH-3960028",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +100,7 @@
     {
       "title": "Suzhou Ribo firma un acuerdo de siRNA con Sobi de hasta 4.400 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-10T01:11:14Z",
+      "published": "2026-12-10T01:21:15Z",
       "link": "https://es.investing.com/news/stock-market-news/suzhou-ribo-firma-un-acuerdo-de-sirna-con-sobi-de-hasta-4400-millones-de-dolares-3960027",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,7 +110,7 @@
     {
       "title": "El director de Tecnología de Amplitude vende acciones por 2,03 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-10T01:11:14Z",
+      "published": "2026-12-10T01:21:15Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-de-tecnologia-de-amplitude-vende-acciones-por-203-millones-de-dolares-93CH-3960025",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -55,56 +118,17 @@
       "summary": ""
     },
     {
-      "title": "Director ejecutivo de Quest Diagnostics vende acciones por 29,5 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T01:11:14Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-quest-diagnostics-vende-acciones-por-295-millones-de-dolares-93CH-3960024",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El CMO de Neonc Technologies Thomas Chen compra acciones por 14.820 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T01:11:14Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-cmo-de-neonc-technologies-thomas-chen-compra-acciones-por-14820-dolares-93CH-3960023",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Quest Diagnostics vende acciones por 1,18 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T01:11:14Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-quest-diagnostics-vende-acciones-por-118-millones-de-dolares-93CH-3960022",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Chime en la conferencia tecnológica de Barclays: crecimiento, márgenes y expansión Prime",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T01:11:14Z",
-      "link": "https://es.investing.com/news/transcripts/chime-en-la-conferencia-tecnologica-de-barclays-crecimiento-margenes-y-expansion-prime-93CH-3960021",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
+      "title": "Tesla Falls 4% as Morgan Stanley Says SpaceX Merger Revival May Need a “$1T Market Cap Gap”",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T01:05:39Z",
+      "link": "https://www.tikr.com/blog/tesla-falls-4-as-morgan-stanley-says-spacex-merger-revival-may-need-a-1t-market-cap-gap?ref=yahoofinance&tlnk=yf-261209-hxcpc5fp&.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
-        "AMZN"
+        "TSLA",
+        "ADA-EUR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Fabrinet en conferencia tecnológica de Barclays: crecimiento acelerado y expansión de capacidad",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T01:11:14Z",
-      "link": "https://es.investing.com/news/transcripts/fabrinet-en-conferencia-tecnologica-de-barclays-crecimiento-acelerado-y-expansion-de-capacidad-93CH-3960020",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "Key TakeawaysTesla fell 4% today after Morgan Stanley’s Adam Jonas wrote that SpaceX may need to be worth as much as $1 trillion more than Tesla before merger talks restart. That gap was about $400 billion at the Dec."
     },
     {
       "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
@@ -146,6 +170,62 @@
         "ADBE"
       ],
       "summary": "Software maker’s revenue projections, growth rate are red flags for investors."
+    },
+    {
+      "title": "3 AI Stocks to Buy With $1,000 Right Now Before 2027 Arrives",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T01:02:02Z",
+      "link": "https://www.fool.com/investing/2026/12/09/3-ai-stocks-to-buy-with-usd1-000-right-now-before-2027-arrives/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "These AI-related stocks trade at deep discounts."
+    },
+    {
+      "title": "Is Amazon Stock a Buy After AWS re:Invent?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T01:02:02Z",
+      "link": "https://www.fool.com/investing/2026/12/09/is-amazon-stock-a-buy-after-aws-re-invent/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "AMZN",
+        "PLTR"
+      ],
+      "summary": "The same week the tech giant showed off its next AI chip, it borrowed another $13 billion."
+    },
+    {
+      "title": "1 Reason Cloudflare Stock Could Outperform in 2027",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T01:02:02Z",
+      "link": "https://www.fool.com/investing/2026/12/09/1-reason-cloudflare-stock-could-outperform-in-2027/?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "ORCL"
+      ],
+      "summary": "The government just told companies to upgrade their security, and one stock is already ahead of the curve."
+    },
+    {
+      "title": "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T01:01:36Z",
+      "link": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures%3A-nvidia.html?.tsrc=rss",
+      "sentiment_score": -0.333,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "NVDA",
+        "AVGO"
+      ],
+      "summary": "The Fed signaled more rate hikes but stocks erased losses. Nvidia filed its 10-Q late and Broadcom reported earnings."
     },
     {
       "title": "Los bajistas elevan la presión sobre los valores del Ibex",
@@ -218,21 +298,6 @@
       "summary": "Mañana viernes es el último día para comprar acciones de una empresa del Ibex y otra del mercado continuo que ofrecen una rentabilidad por dividendo cercana al 5,4% y el 6,5%, respectivamente. Leer"
     },
     {
-      "title": "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T00:49:58Z",
-      "link": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures%3A-nvidia.html?.tsrc=rss",
-      "sentiment_score": -0.333,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "NVDA",
-        "AVGO"
-      ],
-      "summary": "The Fed signaled more rate hikes but stocks erased losses. Nvidia filed its 10-Q late and Broadcom reported earnings."
-    },
-    {
       "title": "Cómo reaccionará Wall Street tras la mayor caída del PER de su historia",
       "source": "Expansión Mercados",
       "published": "2026-12-10T00:49:49Z",
@@ -297,18 +362,6 @@
         "ORCL"
       ],
       "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles."
-    },
-    {
-      "title": "Bitdeer (BTDR) Skyrockets 22%. Here’s What Boosted Investor Confidence",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T00:37:06Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/bitdeer-btdr-skyrockets-22-boosted-003706964.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ"
-      ],
-      "summary": "Bitdeer Technologies Inc. (NASDAQ:BTDR) is one of the 10 Stocks Shining in a Lackluster Market. Bitdeer Technologies grew its share price by 22.04 percent on Wednesday to close at $3.71 apiece, as investors appeared t..."
     },
     {
       "title": "Here's What $5,000 in SpaceX and $5,000 in Tesla Could Be Worth by 2035",
@@ -380,47 +433,6 @@
         "PLTR"
       ],
       "summary": "Nvidia faces possible export control penalties tied to Taiwan chip deliveries to a single customer."
-    },
-    {
-      "title": "Jensen Huang to be paid $1 a year, Nvidia says in delayed filing",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T23:38:18Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-paid-1-nvidia-231414073.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Quarterly report reveals new pay structure for CEO and retention bonuses for executives handling the scandal"
-    },
-    {
-      "title": "Nvidia Still Needs to Solve 4 Legal Issues",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T23:37:00Z",
-      "link": "https://finance.yahoo.com/m/6ced6eac-793e-3bdf-8e0d-fa343f7ccfcd/nvidia-still-needs-to-solve-4.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA",
-        "SOL-EUR",
-        "ADA-EUR"
-      ],
-      "summary": "Congressional hearings and an issue-laden 10-Q filing have highlighted the headaches facing the chip maker."
-    },
-    {
-      "title": "Nvidia cuts Jensen Huang’s pay to $1 in wake of ‘spy’ sex scandal",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T23:34:21Z",
-      "link": "https://www.telegraph.co.uk/business/2026/12/09/nvidia-cuts-jensen-huangs-pay-one-dollar-sex-scandal/?.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "NVDA"
-      ],
-      "summary": "Nvidia has cut Jensen Huang’s salary, the chief executive, to $1 in the wake of a crisis triggered by his relationship with an alleged Chinese spy."
     },
     {
       "title": "Amazon, Alphabet y Oracle: los gigantes tecnológicos más sensibles a la Fed",
