@@ -1,120 +1,157 @@
 {
-  "last_updated": "2026-12-10T14:31:15Z",
-  "overall_sentiment": 0.038,
+  "last_updated": "2026-12-10T14:41:18Z",
+  "overall_sentiment": 0.014,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Truist Securities reafirma su valoración de Tyler Tech con objetivo de 500 dólares",
+      "title": "MXN, ARS, COP, CLP: ¿Que mueve los mercados de América Latina hoy 10 de diciembre?",
       "source": "Investing.com ES",
-      "published": "2026-12-10T14:31:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/truist-securities-reafirma-su-valoracion-de-tyler-tech-con-objetivo-de-500-dolares-93CH-3961163",
+      "published": "2026-12-10T14:41:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/mxn-ars-cop-clp-que-mueve-los-mercados-de-america-latina-hoy-10-de-diciembre-3961225",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "CBAK en conferencia Sidoti: el crecimiento supera a la valoración",
+      "title": "Stifel recorta el precio objetivo de Adobe a 200 dólares por débil crecimiento de ARR",
       "source": "Investing.com ES",
-      "published": "2026-12-10T14:31:15Z",
-      "link": "https://es.investing.com/news/transcripts/cbak-en-conferencia-sidoti-el-crecimiento-supera-a-la-valoracion-93CH-3961161",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "CoreWeave planea un centro de datos de IA de 192,5 MW en Florida",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T14:31:15Z",
-      "link": "https://es.investing.com/news/company-news/coreweave-planea-un-centro-de-datos-de-ia-de-1925-mw-en-florida-93CH-3961154",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Sekur firma un acuerdo de distribución con uno de los 50 principales contratistas de defensa de EE.UU.",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T14:31:15Z",
-      "link": "https://es.investing.com/news/company-news/sekur-firma-un-acuerdo-de-distribucion-con-uno-de-los-50-principales-contratistas-de-defensa-de-eeuu-93CH-3961153",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Velo3D lanza actualizaciones de software con IA para impresión 3D en metal",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T14:31:15Z",
-      "link": "https://es.investing.com/news/company-news/velo3d-lanza-actualizaciones-de-software-con-ia-para-impresion-3d-en-metal-93CH-3961152",
+      "published": "2026-12-10T14:41:18Z",
+      "link": "https://es.investing.com/news/analyst-ratings/stifel-recorta-el-precio-objetivo-de-adobe-a-200-dolares-por-debil-crecimiento-de-arr-93CH-3961222",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "META"
+        "ADBE"
       ],
       "summary": ""
     },
     {
-      "title": "Bell Canada vende un 15% de Northwestel a un consorcio indígena",
+      "title": "Piper Sandler recorta el precio objetivo de Adobe a 230 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-10T14:31:15Z",
-      "link": "https://es.investing.com/news/company-news/bell-canada-vende-un-15-de-northwestel-a-un-consorcio-indigena-93CH-3961151",
+      "published": "2026-12-10T14:41:18Z",
+      "link": "https://es.investing.com/news/analyst-ratings/piper-sandler-recorta-el-precio-objetivo-de-adobe-a-230-dolares-93CH-3961220",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "ADA-EUR"
+        "ADBE"
       ],
       "summary": ""
     },
     {
-      "title": "Cineverse elige a un exdirectivo de Apple para su consejo de administración",
+      "title": "Piper Sandler mantiene el precio objetivo de Broadcom en 460 dólares tras sus sólidos resultados",
       "source": "Investing.com ES",
-      "published": "2026-12-10T14:31:15Z",
-      "link": "https://es.investing.com/news/company-news/cineverse-elige-a-un-exdirectivo-de-apple-para-su-consejo-de-administracion-93CH-3961150",
+      "published": "2026-12-10T14:41:18Z",
+      "link": "https://es.investing.com/news/analyst-ratings/piper-sandler-mantiene-el-precio-objetivo-de-broadcom-en-460-dolares-tras-sus-solidos-resultados-93CH-3961221",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "AAPL"
+        "AVGO"
       ],
       "summary": ""
     },
     {
-      "title": "Icon Energy eleva tarifas en el Q4 y realiza su primera inversión en petroleros",
+      "title": "Keefe, Bruyette & Woods recorta el precio objetivo de Toll Bros. por márgenes más débiles",
       "source": "Investing.com ES",
-      "published": "2026-12-10T14:31:15Z",
-      "link": "https://es.investing.com/news/company-news/icon-energy-eleva-tarifas-en-el-q4-y-realiza-su-primera-inversion-en-petroleros-93CH-3961149",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "AMZN"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Securitize adquiere participación minoritaria en Finstreet de Abu Dabi",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T14:31:15Z",
-      "link": "https://es.investing.com/news/company-news/securitize-adquiere-participacion-minoritaria-en-finstreet-de-abu-dabi-93CH-3961148",
+      "published": "2026-12-10T14:41:18Z",
+      "link": "https://es.investing.com/news/analyst-ratings/keefe-bruyette--woods-recorta-el-precio-objetivo-de-toll-bros-por-margenes-mas-debiles-93CH-3961218",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "FuboTV lanza su app de streaming en PlayStation 4 y 5",
+      "title": "KBW reitera calificación de Mejor Rendimiento en Figure Technology",
       "source": "Investing.com ES",
-      "published": "2026-12-10T14:31:15Z",
-      "link": "https://es.investing.com/news/company-news/fubotv-lanza-su-app-de-streaming-en-playstation-4-y-5-93CH-3961147",
+      "published": "2026-12-10T14:41:18Z",
+      "link": "https://es.investing.com/news/analyst-ratings/kbw-reitera-calificacion-de-mejor-rendimiento-en-figure-technology-93CH-3961217",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "NFLX",
-        "DIS",
-        "SONY"
+        "VNQ"
       ],
       "summary": ""
+    },
+    {
+      "title": "Piper Sandler recorta el precio objetivo de Acrivon Therapeutics a 3 dólares tras el fracaso del ensayo",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T14:41:18Z",
+      "link": "https://es.investing.com/news/analyst-ratings/piper-sandler-recorta-el-precio-objetivo-de-acrivon-therapeutics-a-3-dolares-tras-el-fracaso-del-ensayo-93CH-3961216",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Citizens Inc. promociona a Bryon Lewis al cargo de COO y CTO",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T14:41:18Z",
+      "link": "https://es.investing.com/news/company-news/citizens-inc-promociona-a-bryon-lewis-al-cargo-de-coo-y-cto-93CH-3961214",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Co-Diagnostics amplía su capacidad de oferta de acciones en 20 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T14:41:18Z",
+      "link": "https://es.investing.com/news/sec-filings/codiagnostics-amplia-su-capacidad-de-oferta-de-acciones-en-20-millones-de-dolares-93CH-3961210",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Rani Therapeutics firma acuerdo de biológico oral con Innovent",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T14:41:18Z",
+      "link": "https://es.investing.com/news/company-news/rani-therapeutics-firma-acuerdo-de-biologico-oral-con-innovent-93CH-3961209",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Billionaire David Shaw’s D.E. Shaw Reported a $209 Billion 13F Portfolio, Down Less Than 1% From the Prior Quarter",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T14:31:58Z",
+      "link": "https://247wallst.com/investing/2026/12/10/billionaire-david-shaws-d-e-shaw-reported-a-209-billion-13f-portfolio-down-less-than-1-from-the-prior-quarter/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIA",
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "D.E. Shaw's portfolio barely moved on paper, but underneath, the quant giant doubled down on one chipmaker, trimmed two tech titans, and dropped a hot private bet. Here is why that headline number hides the real story."
+    },
+    {
+      "title": "Cathie Wood makes a $10.8 million bet on AMD as she trims Nvidia",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T14:28:44Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-makes-10-8-142844407.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA",
+        "TSLA",
+        "AMD",
+        "CAT"
+      ],
+      "summary": "ARK Invest increases its exposure to AMD, Rocket Lab and Tesla while reducing holdings in Nvidia and other technology companies."
+    },
+    {
+      "title": "Jensen Huang’s $111 Billion Payday",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T14:25:27Z",
+      "link": "https://247wallst.com/investing/2026/12/10/jensen-huangs-111-billion-payday/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "Nvidia's board just docked its CEO's pay to a single dollar, yet the punishment barely scratches his fortune. With his reputation, marriage, and job all in jeopardy, Huang faces a harder question about what he will ac..."
     },
     {
       "title": "Nvidia’s Software Moat Is Eroding, Says AWS CEO, as Amazon’s Chips Beat Blackwell on Cost Efficiency",
@@ -171,15 +208,12 @@
       "source": "Yahoo Finance",
       "published": "2026-12-10T14:17:18Z",
       "link": "https://247wallst.com/investing/2026/12/10/must-be-coreweave-says-michael-burry-of-nvidias-year-long-payment-terms-nvidia-has-tumbled-26-in-a-month-heres-what-it-means-for-a-60-year-old-with-100000-in-nvidia/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "NVDA",
-        "PLTR"
+        "NVDA"
       ],
-      "summary": "Michael Burry has named the customer he believes is getting up to a year to pay for NVIDIA (NASDAQ:NVDA) data center hardware. His claim adds pressure to a stock already shaken by a leadership crisis. NVIDIA stock is..."
+      "summary": "A famed short seller thinks he knows which customer NVIDIA is quietly letting pay late, while a CEO shake-up and subpoenas rattle the stock. For anyone near retirement with a big NVIDIA stake, the stakes just got pers..."
     },
     {
       "title": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
@@ -192,6 +226,19 @@
         "NVDA"
       ],
       "summary": "The Nvidia chief took a massive pay cut when he returned to the company after last month’s upheaval."
+    },
+    {
+      "title": "Nvidia’s Valuation Is In The 'Penalty Box' With 'Multiple Trap' Ahead If 2027 Numbers Get Cut, Says Gene Munster",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T14:16:39Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-valuation-is-in-the-penalty-box-with-multiple-trap-ahead-if-2027-numbers-get-cut-says-gene-munster/cN5NdfnR9xm?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA",
+        "INTC"
+      ],
+      "summary": "Nvidia CEO Jensen Huang is slated to return to Capitol Hill on Thursday for a closed-door hearing before the House Intelligence Committee."
     },
     {
       "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Fed's Interest Rate Hike",
@@ -221,22 +268,6 @@
       "summary": "The Dow Jones index sells off 600 points Thursday on the CPI inflation report. Broadcom and Nvidia are key movers."
     },
     {
-      "title": "A 60-Year-Old Who Bought 1,000 Broadcom Shares at $63 Just Watched Citi Name It Its Top Compute Chip Pick for 2027. Here’s How Much His Gain Has Grown",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T14:10:39Z",
-      "link": "https://247wallst.com/investing/2026/12/10/a-60-year-old-who-bought-1000-broadcom-shares-at-63-just-watched-citi-name-it-its-top-compute-chip-pick-for-2027-heres-how-much-his-gain-has-grown/?.tsrc=rss",
-      "sentiment_score": 0.333,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "DIA",
-        "XLK",
-        "GOOGL",
-        "AVGO",
-        "PLTR"
-      ],
-      "summary": "Citi just crowned Broadcom its top compute chip pick for 2027, yet the stock is still down for the year while rivals soar or sink. Can one Google-driven forecast settle a debate that has analysts split on price targets?"
-    },
-    {
       "title": "Jensen Huang's $1 salary & other details from Nvidia's delayed 10-Q filing",
       "source": "Yahoo Finance",
       "published": "2026-12-10T14:09:24Z",
@@ -261,49 +292,6 @@
         "TSLA"
       ],
       "summary": "Key TakeawaysTesla (TSLA) says more than 75% of its North American deliveries included an FSD subscription sign-up in the third quarter, up from roughly 55% in the second quarter. SpaceX (SPCX) ended merger talks with..."
-    },
-    {
-      "title": "Wipeboard Publishes Guide to Replacing the Daily Standup Meeting with a Shared Board",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T14:00:00Z",
-      "link": "https://finance.yahoo.com/small-business/articles/wipeboard-publishes-guide-replacing-daily-140000408.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "AMZN",
-        "PLTR"
-      ],
-      "summary": "New guide draws on an IEEE Software study of 102 stand-up meetings, Microsoft's 2025 Work Trend Index and Atlassian's State of Teams 2025NEWTON, NJ / ACCESS Newswire / December 10, 2026 / Wipeboard, the project board..."
-    },
-    {
-      "title": "Former Apple Executive Dr. Samrat Ganguly Elected to Cineverse Board of Directors",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T14:00:00Z",
-      "link": "https://finance.yahoo.com/technology/articles/former-apple-executive-dr-samrat-140000071.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "AAPL",
-        "PLTR"
-      ],
-      "summary": "Cineverse Corp. (Nasdaq: CNVS) (\"Cineverse\" or the \"Company\"), an entertainment technology company and studio, announced the election to its Board of Directors of Dr. Samrat Ganguly. At Cineverse's annual meeting of s..."
-    },
-    {
-      "title": "Jensen Huang's House Intelligence hearing: how Nvidia got here, and the security-clearance question lawmakers may ask",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T13:47:08Z",
-      "link": "https://finance.yahoo.com/markets/article/jensen-huangs-house-intelligence-hearing-how-nvidia-got-here-and-the-security-clearance-question-lawmakers-may-ask-134708144.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA",
-        "INTC"
-      ],
-      "summary": "A new line in Nvidia's delayed filing gives House Intelligence a fresh question for Jensen Huang."
     },
     {
       "title": "As Congress grills Nvidia’s CEO, these lawmakers are estimated to be the biggest owners of the company’s stock",
