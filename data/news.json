@@ -1,92 +1,70 @@
 {
-  "last_updated": "2026-12-10T09:31:14Z",
-  "overall_sentiment": 0.0,
+  "last_updated": "2026-12-10T09:41:23Z",
+  "overall_sentiment": 0.014,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Morgan Stanley rebaja Cummins por valoración y dudas en generación eléctrica",
+      "title": "Esta acción elegida por nuestra IA se dispara +456% desde mayo: mira su estrategia",
       "source": "Investing.com ES",
-      "published": "2026-12-10T09:31:14Z",
-      "link": "https://es.investing.com/news/analyst-ratings/morgan-stanley-rebaja-cummins-por-valoracion-y-dudas-en-generacion-electrica-93CH-3960331",
+      "published": "2026-12-10T09:41:23Z",
+      "link": "https://es.investing.com/news/stock-market-news/esta-accion-elegida-por-nuestra-ia-se-dispara-456-desde-mayo-mira-su-estrategia-3960411",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Citizens mejora la calificación de Marriott Vacations a Mejor Rendimiento tras el día del inversor",
+      "title": "¿Por qué las acciones de Metropole Television suben hoy?",
       "source": "Investing.com ES",
-      "published": "2026-12-10T09:31:14Z",
-      "link": "https://es.investing.com/news/analyst-ratings/citizens-mejora-la-calificacion-de-marriott-vacations-a-mejor-rendimiento-tras-el-dia-del-inversor-93CH-3960330",
+      "published": "2026-12-10T09:41:23Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-metropole-television-suben-hoy-93CH-3960409",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "JPMorgan inicia cobertura de Arthur J. Gallagher con calificación Neutral y objetivo de 292 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T09:41:23Z",
+      "link": "https://es.investing.com/news/analyst-ratings/jpmorgan-inicia-cobertura-de-arthur-j-gallagher-con-calificacion-neutral-y-objetivo-de-292-dolares-93CH-3960381",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "JPM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de Broadcom?",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T09:41:23Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-broadcom-93CH-3960356",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
-        "CAT"
+        "AVGO"
       ],
       "summary": ""
     },
     {
-      "title": "Citizens rebaja la calificación de Acrivon tras discontinuar su activo principal",
+      "title": "¿Por qué cae hoy la acción de Adobe?",
       "source": "Investing.com ES",
-      "published": "2026-12-10T09:31:14Z",
-      "link": "https://es.investing.com/news/analyst-ratings/citizens-rebaja-la-calificacion-de-acrivon-tras-discontinuar-su-activo-principal-93CH-3960326",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Experian cae tras la rebaja de Deutsche Bank a ’mantener’ tras un rally del 20%",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T09:31:14Z",
-      "link": "https://es.investing.com/news/stock-market-news/experian-cae-tras-la-rebaja-de-deutsche-bank-a-mantener-tras-un-rally-del-20-3960325",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-10T09:41:23Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-adobe-93CH-3960355",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
-        "LLY"
+        "ADBE"
       ],
       "summary": ""
     },
     {
-      "title": "Navigator Gas y Milaha firman acuerdo para JV de amoníaco",
+      "title": "Director de Angel Oak Mortgage REIT compra acciones por 24.800 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-10T09:31:14Z",
-      "link": "https://es.investing.com/news/company-news/navigator-gas-y-milaha-firman-acuerdo-para-jv-de-amoniaco-93CH-3960321",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Nvidia advierte de multas \"materiales\"; declaraciones de Warsh; IPC a la vista",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T09:31:14Z",
-      "link": "https://es.investing.com/news/economy-news/nvidia-advierte-de-multas-materiales-declaraciones-de-warsh-ipc-a-la-vista-3960324",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "El SNB prevé inflación elevada y crecimiento global moderado",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T09:31:14Z",
-      "link": "https://es.investing.com/news/economic-indicators/el-snb-preve-inflacion-elevada-y-crecimiento-global-moderado-93CH-3960318",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Director de Angel Oak Mortgage REIT compra acciones por 25.250 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-10T09:31:14Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-angel-oak-mortgage-reit-compra-acciones-por-25250-dolares-93CH-3960317",
+      "published": "2026-12-10T09:41:23Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-angel-oak-mortgage-reit-compra-acciones-por-24800-dolares-93CH-3960351",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
@@ -95,23 +73,50 @@
       "summary": ""
     },
     {
-      "title": "Piper Sandler mejora la calificación de WSFS Financial tras caída de precio",
+      "title": "Jefferies rebaja Southwest Gas por revés en tarifas regulatorias",
       "source": "Investing.com ES",
-      "published": "2026-12-10T09:31:14Z",
-      "link": "https://es.investing.com/news/analyst-ratings/piper-sandler-mejora-la-calificacion-de-wsfs-financial-tras-caida-de-precio-93CH-3960316",
+      "published": "2026-12-10T09:41:23Z",
+      "link": "https://es.investing.com/news/analyst-ratings/jefferies-rebaja-southwest-gas-por-reves-en-tarifas-regulatorias-93CH-3960348",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Jefferies rebaja Badger Meter a neutral por valoración",
+      "title": "William Blair rebaja la calificación de ImageneBio por la suspensión clínica de la FDA",
       "source": "Investing.com ES",
-      "published": "2026-12-10T09:31:14Z",
-      "link": "https://es.investing.com/news/analyst-ratings/jefferies-rebaja-badger-meter-a-neutral-por-valoracion-93CH-3960314",
+      "published": "2026-12-10T09:41:23Z",
+      "link": "https://es.investing.com/news/analyst-ratings/william-blair-rebaja-la-calificacion-de-imagenebio-por-la-suspension-clinica-de-la-fda-93CH-3960347",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Los rendimientos globales se mantienen cerca de mínimos de varios meses pese a la subida de la Fed",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T09:41:23Z",
+      "link": "https://es.investing.com/news/forex-news/los-rendimientos-globales-se-mantienen-cerca-de-minimos-de-varios-meses-pese-a-la-subida-de-la-fed-3960349",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "+119%, +76%: Estas pequeñas empresas seleccionadas por IA ya están subiendo",
+      "source": "Investing.com ES",
+      "published": "2026-12-10T09:41:23Z",
+      "link": "https://es.investing.com/news/stock-market-news/119-76-estas-pequenas-empresas-seleccionadas-por-ia-ya-estan-subiendo-3960353",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
       "summary": ""
     },
     {
@@ -140,6 +145,20 @@
         "BTC-EUR"
       ],
       "summary": "Desciende el precio del bitcoin hoy 10 de diciembre y se queda en 48.489,77 dólares. Leer"
+    },
+    {
+      "title": "Buy the Nvidia Dip: Jensen Huang Congressional Hearing Noise and Delayed Filing Doesn't Change the AI Bull Case",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T09:15:02Z",
+      "link": "https://www.fool.com/investing/2026/12/10/buy-nvidia-dip-jensen-huang-congressional-hearing-noise-delayed-filing-change-ai-bull-case/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Nvidia shares sank after CEO Jensen Huang testified before Congress and reports the company may delay its 10-Q filing."
     },
     {
       "title": "BearingPoint strengthens Microsoft capabilities with acquisition of UK consultancy Crimson",
@@ -292,16 +311,6 @@
         "TSM"
       ],
       "summary": "Gene Munster called the filing a “material positive” and cut his estimate of Nvidia sales potentially tied to chips diverted to China from 5%-10% to about 4%."
-    },
-    {
-      "title": "Prediction: SpaceX Stock Will Be Worth This Much by the end of 2027",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T06:51:02Z",
-      "link": "https://www.fool.com/investing/2026/12/10/prediction-spacex-stock-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "All of its segments are just getting started."
     },
     {
       "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
