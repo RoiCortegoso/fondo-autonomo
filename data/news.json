@@ -1,13 +1,48 @@
 {
-  "last_updated": "2026-12-11T05:31:09Z",
-  "overall_sentiment": -0.014,
+  "last_updated": "2026-12-11T05:41:24Z",
+  "overall_sentiment": -0.071,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Las acciones de chips asiáticos caen por temores sobre la IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T05:41:24Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-chips-asiaticos-caen-por-temores-sobre-la-ia-3961952",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SMH",
+        "QCOM",
+        "INTC",
+        "TSM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de SoftBank Group?",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T05:41:24Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-softbank-group-93CH-3961950",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Ejecutivo de Workiva vende acciones ordinarias por 575.083 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T05:41:24Z",
+      "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-workiva-vende-acciones-ordinarias-por-575083-dolares-93CH-3961949",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Goldman Sachs destaca 3 acciones chinas de centros de datos con recomendación de compra",
       "source": "Investing.com ES",
-      "published": "2026-12-11T05:31:09Z",
+      "published": "2026-12-11T05:41:24Z",
       "link": "https://es.investing.com/news/stock-market-news/goldman-sachs-destaca-3-acciones-chinas-de-centros-de-datos-con-recomendacion-de-compra-3961947",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -20,7 +55,7 @@
     {
       "title": "¿Por qué se dispara hoy la acción de Global Lithium Resources?",
       "source": "Investing.com ES",
-      "published": "2026-12-11T05:31:09Z",
+      "published": "2026-12-11T05:41:24Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-global-lithium-resources-93CH-3961944",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -30,7 +65,7 @@
     {
       "title": "+50%, +48%, +46%: Las selecciones sanitarias de la IA aguantan mientras las acciones caen tras el IPC",
       "source": "Investing.com ES",
-      "published": "2026-12-11T05:31:09Z",
+      "published": "2026-12-11T05:41:24Z",
       "link": "https://es.investing.com/news/stock-market-news/50-48-46-las-selecciones-sanitarias-de-la-ia-aguantan-mientras-las-acciones-caen-tras-el-ipc-3961945",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -40,7 +75,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Haier Smart Home?",
       "source": "Investing.com ES",
-      "published": "2026-12-11T05:31:09Z",
+      "published": "2026-12-11T05:41:24Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-haier-smart-home-93CH-3961943",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -53,7 +88,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Geely Automobile?",
       "source": "Investing.com ES",
-      "published": "2026-12-11T05:31:09Z",
+      "published": "2026-12-11T05:41:24Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-geely-automobile-93CH-3961942",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -63,7 +98,7 @@
     {
       "title": "Stellantis revierte la venta de su planta inactiva en Brampton, Canadá",
       "source": "Investing.com ES",
-      "published": "2026-12-11T05:31:09Z",
+      "published": "2026-12-11T05:41:24Z",
       "link": "https://es.investing.com/news/stock-market-news/stellantis-revierte-la-venta-de-su-planta-inactiva-en-brampton-canada-93CH-3961941",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -73,7 +108,7 @@
     {
       "title": "Directivo de Carvana Thomas Taira vende 428.623 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-11T05:31:09Z",
+      "published": "2026-12-11T05:41:24Z",
       "link": "https://es.investing.com/news/insider-trading-news/directivo-de-carvana-thomas-taira-vende-428623-dolares-en-acciones-93CH-3961940",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -84,34 +119,20 @@
       "summary": ""
     },
     {
-      "title": "La directora ejecutiva de Clear Secure vende acciones por 25.240 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T05:31:09Z",
-      "link": "https://es.investing.com/news/insider-trading-news/la-directora-ejecutiva-de-clear-secure-vende-acciones-por-25240-millones-de-dolares-93CH-3961939",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "+50%, +23%, +15%: Las apuestas energéticas de la IA resisten mientras la tecnología lastra a las acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T05:31:09Z",
-      "link": "https://es.investing.com/news/stock-market-news/50-23-15-las-apuestas-energeticas-de-la-ia-resisten-mientras-la-tecnologia-lastra-a-las-acciones-3961938",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Abbott Laboratories vende acciones por 4,1 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T05:31:09Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-abbott-laboratories-vende-acciones-por-41-millones-de-dolares-93CH-3961937",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "Passport Portfolio: US Markets Tumble Amid Tech Selloff, Asian Stocks Trail Wall Street Losses",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T05:24:05Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/spy-qqq-dia-asian-markets-tech-selloff-china-holds/cN5FzBhR9Up?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "U.S. market narratives were dominated by Nvidia’s fallout and the Federal Reserve’s decision to hike interest rates, with all three benchmark indexes on track to close the week lower."
     },
     {
       "title": "Kospi Sidecar Triggers as Index Falls Over 4%: Will Wall Street's Drop Spread?",
@@ -262,19 +283,6 @@
         "LINK-EUR"
       ],
       "summary": "Megaspeed has distanced itself from Chinese businessman Shuwei Shao following his indictment over an alleged scheme to divert Nvidia Corp. (NASDAQ:NVDA)-powered servers to China, but previously unreported corporate re..."
-    },
-    {
-      "title": "Musk Says Tesla Is Worth “1,000 Times” Its IPO Value. With the SpaceX Deal Dead, Here’s What It Must Earn",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T01:47:04Z",
-      "link": "https://www.tikr.com/blog/musk-says-tesla-is-worth-1000-times-its-ipo-value-with-the-spacex-deal-dead-heres-what-it-must-earn?ref=yahoofinance&tlnk=yf-261210-5382fxj9&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "DIA",
-        "TSLA"
-      ],
-      "summary": "Key TakeawaysTesla shares are down about 15% since Tesla and SpaceX ended their merger talks on Dec. 7."
     },
     {
       "title": "Green Arrow Capital, la firma del sur de Europa que opera en todos los mercados privados",
