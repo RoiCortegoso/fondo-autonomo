@@ -1,13 +1,77 @@
 {
-  "last_updated": "2026-12-11T16:31:08Z",
-  "overall_sentiment": -0.095,
+  "last_updated": "2026-12-11T16:41:12Z",
+  "overall_sentiment": -0.038,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Insider de Saker Aviation Services compra acciones por 10.140 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T16:41:12Z",
+      "link": "https://es.investing.com/news/insider-trading-news/insider-de-saker-aviation-services-compra-acciones-por-10140-dolares-93CH-3962997",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "BA",
+        "GE",
+        "AIR.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Nuvation Bio suben un 5% tras el respaldo europeo a su fármaco contra el cáncer de pulmón",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T16:41:12Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-nuvation-bio-suben-un-5-tras-el-respaldo-europeo-a-su-farmaco-contra-el-cancer-de-pulmon-3962994",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Brighthouse Financial toca mínimos de 52 semanas en 8,34 USD",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T16:41:12Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-brighthouse-financial-toca-minimos-de-52-semanas-en-834-usd-93CH-3962993",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de Burke & Herbert, Jose Riojas, compra 67.250 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T16:41:12Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-burke--herbert-jose-riojas-compra-67250-dolares-en-acciones-93CH-3962991",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Donegal Mutual compra 176.935 dólares en acciones de Donegal Group",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T16:41:12Z",
+      "link": "https://es.investing.com/news/insider-trading-news/donegal-mutual-compra-176935-dolares-en-acciones-de-donegal-group-93CH-3962989",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Panel europeo apoya el taletrectinib de Nuvation Bio para el cáncer de pulmón",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T16:41:12Z",
+      "link": "https://es.investing.com/news/company-news/panel-europeo-apoya-el-taletrectinib-de-nuvation-bio-para-el-cancer-de-pulmon-93CH-3962988",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Accionista de Ping An Biomedical planea comprar hasta 1 millón de dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-11T16:31:08Z",
+      "published": "2026-12-11T16:41:12Z",
       "link": "https://es.investing.com/news/company-news/accionista-de-ping-an-biomedical-planea-comprar-hasta-1-millon-de-dolares-en-acciones-93CH-3962987",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +81,7 @@
     {
       "title": "Las acciones de Brighthouse Financial alcanzan un mínimo anual en 11,19 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-11T16:31:08Z",
+      "published": "2026-12-11T16:41:12Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-brighthouse-financial-alcanzan-un-minimo-anual-en-1119-dolares-93CH-3962986",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +91,7 @@
     {
       "title": "TOMS Capital presiona a Voya para iniciar conversaciones de adquisición",
       "source": "Investing.com ES",
-      "published": "2026-12-11T16:31:08Z",
+      "published": "2026-12-11T16:41:12Z",
       "link": "https://es.investing.com/news/company-news/toms-capital-presiona-a-voya-para-iniciar-conversaciones-de-adquisicion-93CH-3962985",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +101,7 @@
     {
       "title": "La acción de Cytokinetics toca mínimos de 52 semanas en 50,24 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-11T16:31:08Z",
+      "published": "2026-12-11T16:41:12Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-cytokinetics-toca-minimos-de-52-semanas-en-5024-dolares-93CH-3962984",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -45,81 +109,88 @@
       "summary": ""
     },
     {
-      "title": "La acción de Brighthouse Financial toca mínimos de 52 semanas en 11,04 USD",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T16:31:08Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-brighthouse-financial-toca-minimos-de-52-semanas-en-1104-usd-93CH-3962983",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Viking?",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T16:31:08Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-viking-93CH-3962982",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Otter Tail Corporation caen a mínimos de 52 semanas en 73,70 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T16:31:08Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-otter-tail-corporation-caen-a-minimos-de-52-semanas-en-7370-dolares-93CH-3962981",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Norwegian Cruise Line?",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T16:31:08Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-norwegian-cruise-line-93CH-3962977",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La SEC aprueba la enmienda de FreeCast para la reventa de acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T16:31:08Z",
-      "link": "https://es.investing.com/news/sec-filings/la-sec-aprueba-la-enmienda-de-freecast-para-la-reventa-de-acciones-93CH-3962975",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Royal Caribbean Cruises?",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T16:31:08Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-royal-caribbean-cruises-93CH-3962974",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Google puts AI on your face with new smart glasses",
+      "title": "Tesla Robotaxis Could Steal 13% of Ride-Hailing Market by 2028",
       "source": "Yahoo Finance",
-      "published": "2026-12-11T16:13:45Z",
-      "link": "https://finance.yahoo.com/technology/article/google-puts-ai-on-your-face-with-new-smart-glasses-161345647.html?.tsrc=rss",
+      "published": "2026-12-11T16:25:10Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-robotaxis-could-steal-13-162510546.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "XLK",
-        "GOOGL",
+        "TSLA",
+        "PLTR",
+        "UBER"
+      ],
+      "summary": "Tesla's Robotaxi Boom Could Trigger a Major Shake-Up for Uber and Lyft"
+    },
+    {
+      "title": "Prediction: This Is How Nvidia Stock Will Finish the Month of December",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T16:20:01Z",
+      "link": "https://www.fool.com/investing/2026/12/11/prediction-this-is-how-nvidia-stock-will-finish-the-month-of-december/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
         "PLTR"
       ],
-      "summary": "Google is hoping AI and sleek designs will turn its smart glasses into a winner."
+      "summary": "Nvidia has given up nearly all of its gains following Jensen Huang's reinstatement as CEO."
+    },
+    {
+      "title": "Oklo, Nvidia, and Los Alamos Are Teaming Up on Nuclear Fuel. Here's What It Means for Oklo Stock.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T16:20:01Z",
+      "link": "https://www.fool.com/investing/2026/12/11/oklo-nvidia-and-los-alamos-are-teaming-up-on-nuclear-fuel-heres-what-it-means-for-oklo-stock/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "Oklo's small modular reactors could change how nuclear energy is deployed, and it is teaming up with Nvidia and Los Alamos National Laboratory to accelerate development."
+    },
+    {
+      "title": "Why Micron Stock Popped Again Today",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T16:19:04Z",
+      "link": "https://www.fool.com/investing/2026/12/11/why-micron-stock-popped-again-today/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "Micron's got a new chip -- 80% better than the old chip."
+    },
+    {
+      "title": "Nvidia-Backed Data Center Player Nscale Pauses Construction Due To Financing Issues",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T16:13:47Z",
+      "link": "https://www.fool.com/investing/2026/12/11/nvidia-backed-data-center-player-nscale-pauses-construction-due-to-financing-issues/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR",
+        "BAC"
+      ],
+      "summary": "Demand for AI computing isn't the question. Paying for it is."
+    },
+    {
+      "title": "Just days left for iPhone users to claim payouts in $250M Apple Siri settlement",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T16:10:40Z",
+      "link": "https://nypost.com/2026/12/11/business/just-days-left-for-iphone-users-to-claim-payouts-in-250m-apple-siri-settlement/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "AAPL",
+        "INTC",
+        "PLTR"
+      ],
+      "summary": "Millions of iPhone users have a few days left to claim payouts of up to $95 from a $250 million settlement after the tech giant allegedly misled customers over Siri's artificial intelligence features."
     },
     {
       "title": "Tesla’s Optimus ambitions are already priced into the stock, Wells Fargo says",
@@ -133,6 +204,43 @@
         "UBER"
       ],
       "summary": "Investing.com -- Wells Fargo initiated coverage of Tesla with an Equal Weight rating and a $345 price target in a note to clients on Friday, telling investors it was bullish on the company’s robotaxi plans but that it..."
+    },
+    {
+      "title": "Opinion: “The Air Is Coming Out” of the Nasdaq’s AI Concentration, per Jeffrey Gundlach. Nvidia and Microsoft Lose the Most",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T16:09:03Z",
+      "link": "https://www.tikr.com/blog/opinion-the-air-is-coming-out-of-the-nasdaqs-ai-concentration-per-jeffrey-gundlach-nvidia-and-microsoft-lose-the-most?ref=yahoofinance&tlnk=yf-261211-gm4fwx8h&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "QQQ",
+        "XLK",
+        "MSFT",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Key TakeawaysDoubleLine CEO Jeffrey Gundlach said on CNBC that the air is coming out of the Nasdaq’s AI concentration, and he now holds stocks only through the equal-weighted S&P 500. Nvidia and Microsoft are two of t..."
+    },
+    {
+      "title": "Super Micro Is Down 22% in a Month as Dell Sinks 8% Today and AI Server Stocks Reel From NVIDIA’s Testimony and a Taiwan Export Probe",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T16:08:19Z",
+      "link": "https://247wallst.com/investing/2026/12/11/super-micro-is-down-22-in-a-month-as-dell-sinks-8-today-and-ai-server-stocks-reel-from-nvidias-testimony-and-a-taiwan-export-probe/?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "QQQ",
+        "DIA",
+        "XLK",
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
+      ],
+      "summary": "AI server stocks are under heavy selling pressure, and Super Micro Computer (NASDAQ:SMCI) is at the center of it as export-control scrutiny spreads from chips to the machines built around them. Super Micro stock is at..."
     },
     {
       "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
@@ -167,18 +275,6 @@
       "summary": "The talks broke down over price, not purpose. Here's why investors in either company should expect a sequel, but own the stocks as if one never comes."
     },
     {
-      "title": "I've Been Investing for 25 Years. These 3 Rules Have Never Let Me Down.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T16:05:02Z",
-      "link": "https://www.fool.com/investing/2026/12/11/i-ve-been-investing-for-25-years-these-3-rules-have-never-let-me-down/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "DIA"
-      ],
-      "summary": "Mastering your psychology as it relates to your investment process is key to succeeding as an investor over the long term."
-    },
-    {
       "title": "Fund Favorite Aramark Joins Nvidia, Amazon On Fortune AIQ 75",
       "source": "Yahoo Finance",
       "published": "2026-12-11T16:00:06Z",
@@ -208,46 +304,6 @@
       "summary": "Yahoo Finance Executive Editor Brian Sozzi shares some of his observations on the market as investors digest earnings results, a weakening AI trade, and the Federal Reserve's latest rate hike."
     },
     {
-      "title": "Physical AI Ecosystem Industry Report 2026-2031 | Total Market Revenue to Reach USD 51.47 Billion as Edge AI and Robotics Scale",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T15:58:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/physical-ai-ecosystem-industry-report-155800456.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Dublin, Dec. 11, 2026 (GLOBE NEWSWIRE) -- \"Physical AI Ecosystem - Market Share Analysis, Industry Trends & Statistics, Growth Forecasts (2026-2031)\" has been added to ResearchAndMarkets.com's offering. The global phy..."
-    },
-    {
-      "title": "Amazon Just Signed a Deal for Over 70 Rocket Launches. What It Means for the Stock",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T15:47:59Z",
-      "link": "https://247wallst.com/investing/2026/12/11/amazon-just-signed-a-deal-for-over-70-rocket-launches-what-it-means-for-the-stock/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "AMZN"
-      ],
-      "summary": "Amazon is betting on Blue Origin to put thousands of satellites into orbit, but the stock keeps sliding while AWS and a massive spending bill fight for attention. Which one will decide where shares go next?"
-    },
-    {
-      "title": "Is The AI Build-Out Breaking After Vertiv's Drop?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T15:47:39Z",
-      "link": "https://www.trefis.com/stock/vrt/articles/634034/is-the-ai-build-out-breaking-after-vertiv-s-drop/2026-12-11?.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "AVGO",
-        "PLTR"
-      ],
-      "summary": "If you own Vertiv, Nvidia or Broadcom as your stake in the AI data center build-out, Thursday showed how fast worries about the money behind it can hit these stocks. On a day the whole market fell, Nscale paused const..."
-    },
-    {
       "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
       "source": "MarketWatch",
       "published": "2026-12-11T15:47:00Z",
@@ -258,55 +314,6 @@
         "DIA"
       ],
       "summary": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump."
-    },
-    {
-      "title": "Broadcom’s Move to Quietly Lock Down 460,000 Pieces of Taiwan Semiconductor’s Most Scarce Resource Keeps Me Buying",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T15:45:45Z",
-      "link": "https://247wallst.com/investing/2026/12/11/broadcoms-move-to-quietly-lock-down-460000-pieces-of-taiwan-semiconductors-most-scarce-resource-keeps-me-buying/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "DIA",
-        "XLK",
-        "SMH",
-        "AVGO",
-        "TXN",
-        "PLTR",
-        "LLY",
-        "TSM"
-      ],
-      "summary": "Every hyperscaler can design its own AI chip, but only one bottleneck decides who actually ships. One investor explains why he buys every dip on the company holding the key, and the single risk that could still turn o..."
-    },
-    {
-      "title": "Sell Tesla Above $350: Why Musk’s Delayed Optimus Timeline Leaves a $20B Spending Gap",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T15:45:27Z",
-      "link": "https://247wallst.com/investing/2026/12/11/sell-tesla-above-350-why-musks-delayed-optimus-timeline-leaves-a-20b-spending-gap/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TSLA",
-        "BAC",
-        "MELI"
-      ],
-      "summary": "The SpaceX merger is off, and Tesla now has to bankroll its robot ambitions alone. Musk keeps pushing Optimus deadlines back while the bills pile up, so who pays when the payoff arrives years late?"
-    },
-    {
-      "title": "Tesla Said Miami “Cybercab Rides Start” Dec. 10. An 18% Weekly Drop Says Investors Want More Than Cybercab Rides",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T15:44:49Z",
-      "link": "https://www.tikr.com/blog/tesla-said-miami-cybercab-rides-start-dec-10-an-18-weekly-drop-says-investors-want-more-than-cybercab-rides?ref=yahoofinance&tlnk=yf-261211-4cp7j3pr&.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "GOOGL",
-        "TSLA",
-        "PLTR",
-        "UBER"
-      ],
-      "summary": "Key TakeawaysTesla started Cybercab rides in Miami on Dec. 10, as promised, at a flat $5 a ride in a city where Uber and Alphabet’s Waymo also give rides, and the stock still fell 16% in a week."
     },
     {
       "title": "Should I start tax-loss harvesting and sell my mutual funds by Dec. 31? My financial adviser says yes.",
