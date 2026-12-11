@@ -1,13 +1,45 @@
 {
-  "last_updated": "2026-12-11T05:51:16Z",
-  "overall_sentiment": -0.086,
+  "last_updated": "2026-12-11T06:01:12Z",
+  "overall_sentiment": -0.1,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "El director legal de Roblox vende acciones por valor de 263.261 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T06:01:12Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-legal-de-roblox-vende-acciones-por-valor-de-263261-dolares-93CH-3961957",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Solus Alternative Asset Management vende 325.297 dólares en acciones de Bristow Group",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T06:01:12Z",
+      "link": "https://es.investing.com/news/insider-trading-news/solus-alternative-asset-management-vende-325297-dolares-en-acciones-de-bristow-group-93CH-3961956",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SOL-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Director de Riskified Erez Shachar vende 538.165 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T06:01:12Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-riskified-erez-shachar-vende-538165-dolares-en-acciones-93CH-3961955",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Las acciones de chips asiáticos caen por temores sobre la IA",
       "source": "Investing.com ES",
-      "published": "2026-12-11T05:51:16Z",
+      "published": "2026-12-11T06:01:12Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-chips-asiaticos-caen-por-temores-sobre-la-ia-3961952",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -22,7 +54,7 @@
     {
       "title": "¿Por qué cae hoy la acción de SoftBank Group?",
       "source": "Investing.com ES",
-      "published": "2026-12-11T05:51:16Z",
+      "published": "2026-12-11T06:01:12Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-softbank-group-93CH-3961950",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -32,7 +64,7 @@
     {
       "title": "Ejecutivo de Workiva vende acciones ordinarias por 575.083 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-11T05:51:16Z",
+      "published": "2026-12-11T06:01:12Z",
       "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-workiva-vende-acciones-ordinarias-por-575083-dolares-93CH-3961949",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -42,7 +74,7 @@
     {
       "title": "Goldman Sachs destaca 3 acciones chinas de centros de datos con recomendación de compra",
       "source": "Investing.com ES",
-      "published": "2026-12-11T05:51:16Z",
+      "published": "2026-12-11T06:01:12Z",
       "link": "https://es.investing.com/news/stock-market-news/goldman-sachs-destaca-3-acciones-chinas-de-centros-de-datos-con-recomendacion-de-compra-3961947",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -55,7 +87,7 @@
     {
       "title": "¿Por qué se dispara hoy la acción de Global Lithium Resources?",
       "source": "Investing.com ES",
-      "published": "2026-12-11T05:51:16Z",
+      "published": "2026-12-11T06:01:12Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-global-lithium-resources-93CH-3961944",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -65,7 +97,7 @@
     {
       "title": "+50%, +48%, +46%: Las selecciones sanitarias de la IA aguantan mientras las acciones caen tras el IPC",
       "source": "Investing.com ES",
-      "published": "2026-12-11T05:51:16Z",
+      "published": "2026-12-11T06:01:12Z",
       "link": "https://es.investing.com/news/stock-market-news/50-48-46-las-selecciones-sanitarias-de-la-ia-aguantan-mientras-las-acciones-caen-tras-el-ipc-3961945",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -75,43 +107,10 @@
     {
       "title": "¿Por qué sube hoy la acción de Haier Smart Home?",
       "source": "Investing.com ES",
-      "published": "2026-12-11T05:51:16Z",
+      "published": "2026-12-11T06:01:12Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-haier-smart-home-93CH-3961943",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Geely Automobile?",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T05:51:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-geely-automobile-93CH-3961942",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Stellantis revierte la venta de su planta inactiva en Brampton, Canadá",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T05:51:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/stellantis-revierte-la-venta-de-su-planta-inactiva-en-brampton-canada-93CH-3961941",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Carvana Thomas Taira vende 428.623 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T05:51:16Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-carvana-thomas-taira-vende-428623-dolares-en-acciones-93CH-3961940",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
       "matched_tickers": [
         "XLK",
         "PLTR"
