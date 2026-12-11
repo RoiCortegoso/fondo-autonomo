@@ -1,13 +1,75 @@
 {
-  "last_updated": "2026-12-11T18:11:12Z",
-  "overall_sentiment": -0.014,
+  "last_updated": "2026-12-11T18:21:18Z",
+  "overall_sentiment": -0.1,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Lloyd’s de Londres recorta empleos tras una reestructuración",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T18:21:18Z",
+      "link": "https://es.investing.com/news/company-news/lloyds-de-londres-recorta-empleos-tras-una-reestructuracion-93CH-3963045",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Tidewater?",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T18:21:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-tidewater-93CH-3963044",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Te conviene invertir en Bitcoin hoy? Responde 5 preguntas y descúbrelo con IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T18:21:18Z",
+      "link": "https://es.investing.com/news/cryptocurrency-news/te-conviene-invertir-en-bitcoin-hoy-responde-5-preguntas-y-descubrelo-con-ia-3963043",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "BTC-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Tidewater cae un 7% tras anuncio de nuevo director ejecutivo",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T18:21:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/la-accion-de-tidewater-cae-un-7-tras-anuncio-de-nuevo-director-ejecutivo-3963041",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Mondelēz declara un dividendo trimestral de 0,52 dólares por acción",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T18:21:18Z",
+      "link": "https://es.investing.com/news/company-news/mondelz-declara-un-dividendo-trimestral-de-052-dolares-por-accion-93CH-3963040",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Acciones de MBX Biosciences caen tras fijar precio de oferta a 76 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T18:21:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/acciones-de-mbx-biosciences-caen-tras-fijar-precio-de-oferta-a-76-dolares-3963039",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Las 5 mejores acciones de software de EE.UU. según Jefferies",
       "source": "Investing.com ES",
-      "published": "2026-12-11T18:11:12Z",
+      "published": "2026-12-11T18:21:18Z",
       "link": "https://es.investing.com/news/stock-market-news/las-5-mejores-acciones-de-software-de-eeuu-segun-jefferies-3963035",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +79,7 @@
     {
       "title": "Truist reitera su recomendación de compra en Affirm tras aprobación bancaria de la FDIC",
       "source": "Investing.com ES",
-      "published": "2026-12-11T18:11:12Z",
+      "published": "2026-12-11T18:21:18Z",
       "link": "https://es.investing.com/news/analyst-ratings/truist-reitera-su-recomendacion-de-compra-en-affirm-tras-aprobacion-bancaria-de-la-fdic-93CH-3963033",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -32,7 +94,7 @@
     {
       "title": "Encuesta de Citi sobre cuotas de mercado en el sector medtech de EP",
       "source": "Investing.com ES",
-      "published": "2026-12-11T18:11:12Z",
+      "published": "2026-12-11T18:21:18Z",
       "link": "https://es.investing.com/news/stock-market-news/encuesta-de-citi-sobre-cuotas-de-mercado-en-el-sector-medtech-de-ep-3963030",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -42,7 +104,7 @@
     {
       "title": "Netflix gana los derechos del Mundial de Fútbol 2030 y 2034",
       "source": "Investing.com ES",
-      "published": "2026-12-11T18:11:12Z",
+      "published": "2026-12-11T18:21:18Z",
       "link": "https://es.investing.com/news/stock-market-news/netflix-gana-los-derechos-del-mundial-de-futbol-2030-y-2034-93CH-3963028",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -52,69 +114,20 @@
       "summary": ""
     },
     {
-      "title": "Yorkville Ives eleva el precio objetivo de IBM a 305 dólares por perspectivas cuánticas",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T18:11:12Z",
-      "link": "https://es.investing.com/news/analyst-ratings/yorkville-ives-eleva-el-precio-objetivo-de-ibm-a-305-dolares-por-perspectivas-cuanticas-93CH-3963026",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directora de Primis Financial compra acciones por 20.680 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T18:11:12Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directora-de-primis-financial-compra-acciones-por-20680-dolares-93CH-3963022",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de XBiotech Thomas Martin Kuendig compra 56.587 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T18:11:12Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-xbiotech-thomas-martin-kuendig-compra-56587-dolares-en-acciones-93CH-3963023",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "Gadi Eisenkot’s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war",
+      "source": "MarketWatch",
+      "published": "2026-12-11T18:15:00Z",
+      "link": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
-        "XLV"
+        "XLE",
+        "USO",
+        "XOM",
+        "CVX",
+        "TTE.PA"
       ],
-      "summary": ""
-    },
-    {
-      "title": "La acción de American States Water alcanza su un máximo de 52 semanas en 91,97 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T18:11:12Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-american-states-water-alcanza-su-un-maximo-de-52-semanas-en-9197-dolares-93CH-3963021",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "BJ’s Wholesale Club cierra una línea de crédito renovable no garantizada de 1.000 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T18:11:12Z",
-      "link": "https://es.investing.com/news/company-news/bjs-wholesale-club-cierra-una-linea-de-credito-renovable-no-garantizada-de-1000-millones-de-dolares-93CH-3963020",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "COST",
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "El Litecoin gana un 10% en un día de negociación alcista",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T18:11:12Z",
-      "link": "https://es.investing.com/news/cryptocurrency-news/el-litecoin-gana-un-10-en-un-dia-de-negociacion-alcista-3963019",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "Brent and West Texas Intermediate crude prices are poised for their biggest one-day percentage drops since early November."
     },
     {
       "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
@@ -404,16 +417,6 @@
         "PLTR"
       ],
       "summary": "Anthropic co-founder Tom Brown said he and his wife would give some of their stock to nearly 20 million American children through the tax-deferred investment accounts."
-    },
-    {
-      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-      "source": "MarketWatch",
-      "published": "2026-12-11T17:15:00Z",
-      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "“My wife loves it and calls it her happy place.”"
     },
     {
       "title": "Los principales consejos de inversión de los lectores de 'Financial Times' para 2027",
