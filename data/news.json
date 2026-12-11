@@ -1,13 +1,48 @@
 {
-  "last_updated": "2026-12-11T17:51:24Z",
-  "overall_sentiment": 0.062,
+  "last_updated": "2026-12-11T18:01:18Z",
+  "overall_sentiment": -0.019,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Las 5 mejores acciones de software de EE.UU. según Jefferies",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T18:01:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-5-mejores-acciones-de-software-de-eeuu-segun-jefferies-3963035",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Truist reitera su recomendación de compra en Affirm tras aprobación bancaria de la FDIC",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T18:01:18Z",
+      "link": "https://es.investing.com/news/analyst-ratings/truist-reitera-su-recomendacion-de-compra-en-affirm-tras-aprobacion-bancaria-de-la-fdic-93CH-3963033",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ",
+        "BAC",
+        "SAN.MC",
+        "BBVA.MC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Encuesta de Citi sobre cuotas de mercado en el sector medtech de EP",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T18:01:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/encuesta-de-citi-sobre-cuotas-de-mercado-en-el-sector-medtech-de-ep-3963030",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Netflix gana los derechos del Mundial de Fútbol 2030 y 2034",
       "source": "Investing.com ES",
-      "published": "2026-12-11T17:51:24Z",
+      "published": "2026-12-11T18:01:18Z",
       "link": "https://es.investing.com/news/stock-market-news/netflix-gana-los-derechos-del-mundial-de-futbol-2030-y-2034-93CH-3963028",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -19,7 +54,7 @@
     {
       "title": "Yorkville Ives eleva el precio objetivo de IBM a 305 dólares por perspectivas cuánticas",
       "source": "Investing.com ES",
-      "published": "2026-12-11T17:51:24Z",
+      "published": "2026-12-11T18:01:18Z",
       "link": "https://es.investing.com/news/analyst-ratings/yorkville-ives-eleva-el-precio-objetivo-de-ibm-a-305-dolares-por-perspectivas-cuanticas-93CH-3963026",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -29,7 +64,7 @@
     {
       "title": "Directora de Primis Financial compra acciones por 20.680 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-11T17:51:24Z",
+      "published": "2026-12-11T18:01:18Z",
       "link": "https://es.investing.com/news/insider-trading-news/directora-de-primis-financial-compra-acciones-por-20680-dolares-93CH-3963022",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,7 +74,7 @@
     {
       "title": "Director de XBiotech Thomas Martin Kuendig compra 56.587 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-11T17:51:24Z",
+      "published": "2026-12-11T18:01:18Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-xbiotech-thomas-martin-kuendig-compra-56587-dolares-en-acciones-93CH-3963023",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -51,7 +86,7 @@
     {
       "title": "La acción de American States Water alcanza su un máximo de 52 semanas en 91,97 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-11T17:51:24Z",
+      "published": "2026-12-11T18:01:18Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-american-states-water-alcanza-su-un-maximo-de-52-semanas-en-9197-dolares-93CH-3963021",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -61,7 +96,7 @@
     {
       "title": "BJ’s Wholesale Club cierra una línea de crédito renovable no garantizada de 1.000 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-11T17:51:24Z",
+      "published": "2026-12-11T18:01:18Z",
       "link": "https://es.investing.com/news/company-news/bjs-wholesale-club-cierra-una-linea-de-credito-renovable-no-garantizada-de-1000-millones-de-dolares-93CH-3963020",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -74,40 +109,10 @@
     {
       "title": "El Litecoin gana un 10% en un día de negociación alcista",
       "source": "Investing.com ES",
-      "published": "2026-12-11T17:51:24Z",
+      "published": "2026-12-11T18:01:18Z",
       "link": "https://es.investing.com/news/cryptocurrency-news/el-litecoin-gana-un-10-en-un-dia-de-negociacion-alcista-3963019",
       "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Moody’s mejora la perspectiva de Wolverine World Wide a positiva por menor apalancamiento",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T17:51:24Z",
-      "link": "https://es.investing.com/news/stock-market-news/moodys-mejora-la-perspectiva-de-wolverine-world-wide-a-positiva-por-menor-apalancamiento-3963011",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El CFO de Team compra acciones por valor de 275.311 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T17:51:24Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-team-compra-acciones-por-valor-de-275311-dolares-93CH-3963006",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de Red River Bancshares compra acciones por 95.310 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T17:51:24Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-red-river-bancshares-compra-acciones-por-95310-dolares-93CH-3963005",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
@@ -150,6 +155,50 @@
       "summary": "Tax-savvy savers can funnel even more into their Roth retirement accounts next year."
     },
     {
+      "title": "SK hynix Stocks Fall 8.12% as Buyback Support Nears Its End",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T17:46:24Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stocks-fall-8-174624997.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "BAC"
+      ],
+      "summary": "The repurchase programme could conclude as early as December 15, removing the last domestic bid under the shares."
+    },
+    {
+      "title": "Burry Holds Lululemon and MercadoLibre—Why Retail Beats $108B Chip Stakes",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T17:45:23Z",
+      "link": "https://247wallst.com/investing/2026/12/11/burry-holds-lululemon-and-mercadolibre-why-retail-beats-108b-chip-stakes/?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "PLTR",
+        "COST",
+        "HD",
+        "MELI"
+      ],
+      "summary": "One retailer is shrinking on purpose while a Latin American giant sacrifices profit to grow faster. Michael Burry's reported consumer picks head in opposite directions, and the AI chip leaders suddenly look like the r..."
+    },
+    {
+      "title": "Nvidia Pays CFO $20.2M for 11-Day Stint—Broadcom Guides Q1 to $38.7B",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T17:45:19Z",
+      "link": "https://247wallst.com/investing/2026/12/11/nvidia-pays-cfo-20-2m-for-11-day-stint-broadcom-guides-q1-to-38-7b/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "AVGO",
+        "PLTR"
+      ],
+      "summary": "Both chip giants posted blowout AI quarters, yet only one is stuck answering questions about a boardroom shake-up and shaky financial controls. Which stock offers the cleaner path to AI profits, and what hidden exposu..."
+    },
+    {
       "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I recover?",
       "source": "MarketWatch",
       "published": "2026-12-11T17:45:00Z",
@@ -158,6 +207,120 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”"
+    },
+    {
+      "title": "Intel Lost 16% in a Week. Citi Just Cut Its Target, but Still Sees 69% Upside",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T17:44:17Z",
+      "link": "https://www.tikr.com/blog/intel-lost-16-in-a-week-citi-just-cut-its-target-but-still-sees-69-upside?ref=yahoofinance&tlnk=yf-261211-fwq26p5v&.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "NVDA",
+        "AMD",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
+      ],
+      "summary": "Key TakeawaysIntel stock fell 16% in the past week as AI-spending worries sank chip stocks, Nvidia and AMD included. Intel’s own problem is supply: it can’t make enough server chips until 2027’s second half."
+    },
+    {
+      "title": "Nvidia Made Chips Available to “a Carve Out That Was Selling to China,” Says Mike Pence. It Warns of Fines",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T17:42:17Z",
+      "link": "https://www.tikr.com/blog/nvidia-made-chips-available-to-a-carve-out-that-was-selling-to-china-says-mike-pence-it-warns-of-fines?ref=yahoofinance&tlnk=yf-261211-p686pp7v&.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
+      ],
+      "summary": "Key TakeawaysA revised indictment unsealed on Dec. 8 alleges that a Chinese executive worked with Super Micro’s co-founder to send servers full of Nvidia chips to China for Megaspeed."
+    },
+    {
+      "title": "Wells Fargo Says Tesla Could Break Uber and Lyft's Duopoly",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T17:41:53Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-says-tesla-could-174153426.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "TSLA",
+        "UBER"
+      ],
+      "summary": "Two established industry giants face an increasingly formidable competitor."
+    },
+    {
+      "title": "Nvidia Stock Is Down for 2026. Is It a Buy Heading Into 2027?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T17:40:01Z",
+      "link": "https://www.fool.com/investing/2026/12/11/nvidia-stock-is-down-for-2026-is-it-a-buy-heading-into-2027/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIA",
+        "NVDA"
+      ],
+      "summary": "The chipmaker's steep sell-off may present a buying opportunity, but investors should not ignore the reasons behind its depressed valuation."
+    },
+    {
+      "title": "TSLA Stock On Track For Worst Week In 4 Months: Wells Fargo Says Tesla Will Make $9 Per Robotaxi Trip In Future",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T17:38:49Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/tsla-stock-on-track-for-worst-week-in-4-months-wells-fargo-says-tesla-will-make-9-per-robotaxi-trip-in-future/cN580v4R9yx?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "TSLA",
+        "UBER"
+      ],
+      "summary": "The analyst sees 137,000 Tesla robotaxis in the U.S. by 2030, helping the company provide 910 million rides with a cost advantage over rivals such as Uber and Lyft."
+    },
+    {
+      "title": "NVIDIA Stocks Fall 5.46% After Delayed Filing Warns of Material Export Fines",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T17:38:01Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stocks-fall-5-46-173801773.html?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "NVDA"
+      ],
+      "summary": "The late quarterly report discloses a grand jury subpoena, three federal investigations and eight shareholder suits tied to export compliance."
+    },
+    {
+      "title": "Docusign vs. SentinelOne: Which Stock Is a Better Buy for 2027?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T17:35:53Z",
+      "link": "https://www.fool.com/coverage/better-buy/2026/12/11/docusign-vs-sentinelone-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "EEM",
+        "XLK",
+        "PLTR",
+        "PANW"
+      ],
+      "summary": "Docusign's eSignature core is branching into agreement management, while SentinelOne's AI-driven Singularity platform is taking share in cybersecurity."
+    },
+    {
+      "title": "Applied Materials Stocks Fall 8.92% as Export-Control Risk Returns to Toolmakers",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T17:33:14Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-stocks-fall-8-173314925.html?.tsrc=rss",
+      "sentiment_score": -0.333,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": "The chip-equipment maker is now 56% below its June 30 peak despite record fiscal 2026 revenue of $34.45 billion."
     },
     {
       "title": "Nvidia Is Overhauling Its Chip Business. Jensen Huang's New Plan Could Reshape Its AI Revenue",
@@ -190,21 +353,6 @@
       "summary": "“I finally decided on two separate brokerage accounts.”"
     },
     {
-      "title": "Billionaire Nat Simons’ Meritage Group Reported a $2.8 Billion 13F Portfolio With Just 13 Stocks, and Microsoft Alone Is Nearly 22% of It",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T17:25:29Z",
-      "link": "https://247wallst.com/investing/2026/12/11/billionaire-nat-simons-meritage-group-reported-a-2-8-billion-13f-portfolio-with-just-13-stocks-and-microsoft-alone-is-nearly-22-of-it/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "ORCL",
-        "PLTR"
-      ],
-      "summary": "Nat Simons bets big on a handful of tech giants, and one of them has surged on cloud growth while its stock slid sharply since the filing. Does Microsoft's spending binge justify that kind of concentration?"
-    },
-    {
       "title": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now",
       "source": "MarketWatch",
       "published": "2026-12-11T17:24:00Z",
@@ -233,53 +381,6 @@
       "summary": "Anthropic co-founder Tom Brown said he and his wife would give some of their stock to nearly 20 million American children through the tax-deferred investment accounts."
     },
     {
-      "title": "31% of Berkshire's Portfolio Is Invested in Apple and Alphabet. Here's the Better Buy for 2027.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T17:20:02Z",
-      "link": "https://www.fool.com/investing/2026/12/11/31-of-berkshire-s-portfolio-is-invested-in-apple-and-alphabet-here-s-the-better-buy-for-2027/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "AAPL",
-        "GOOGL",
-        "BRK-B"
-      ],
-      "summary": "Apple has crushed Alphabet in 2026."
-    },
-    {
-      "title": "Trainium 3 Showed “2x Better Performance Than the GB300,” Says AWS’s CEO. Nvidia’s Pricing Power Takes a Hit",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T17:19:15Z",
-      "link": "https://www.tikr.com/blog/trainium-3-showed-2x-better-performance-than-the-gb300-says-awss-ceo-nvidias-pricing-power-takes-a-hit?ref=yahoofinance&tlnk=yf-261211-qg48pxv2&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "AMZN",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysAWS CEO Matt Garman said Amazon’s Trainium3 showed 2x better performance than Nvidia’s GB300 on SemiAnalysis’s benchmark, a lead measured per dollar. Nearly all of Trainium3’s edge comes from its lower ho..."
-    },
-    {
-      "title": "Nvidia Isn’t the Only AI Chip Stock That Could Make Investors Rich",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T17:17:32Z",
-      "link": "https://247wallst.com/investing/2026/12/11/nvidia-isnt-the-only-ai-chip-stock-that-could-make-investors-rich-2/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLK",
-        "SMH",
-        "NVDA",
-        "AMD",
-        "PLTR"
-      ],
-      "summary": "AMD has already nearly doubled this year, yet Wall Street still sees room to run. What would it take for the chipmaker to push past a price few expected, and what could derail it before 2027 arrives?"
-    },
-    {
       "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
       "source": "MarketWatch",
       "published": "2026-12-11T17:15:00Z",
@@ -288,107 +389,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "“My wife loves it and calls it her happy place.”"
-    },
-    {
-      "title": "Nvidia (NVDA) Stock Fair Value Edges Lower As Analyst Views Split On AI And Risk",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T17:14:15Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-stock-fair-value-171415256.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "DIA",
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Nvidia’s updated fair value estimate has edged down to US$235.63 from US$242.43, signaling a more cautious stance on what investors might be willing to pay. Recent research splits between bullish views anchored on Jen..."
-    },
-    {
-      "title": "Samsung and SK Hynix Shares Tumble After Wall Street’s Tech Selloff on AI Financing Concerns",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T17:13:30Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/samsung-sk-hynix-shares-tumble-171330809.html?.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Shares of South Korean memory giants Samsung (KR:005930) (SSNLF) and SK Hynix (KR:000660) (SKHY) fell about 6% and 8.1%, respectively, in the regular trading session on Friday, December 11. Overall, the tech-heavy Sou..."
-    },
-    {
-      "title": "The Nasdaq’s 2026 Gain Is Almost Gone After a 3% Plunge",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T17:13:28Z",
-      "link": "https://247wallst.com/investing/2026/12/11/the-nasdaqs-2026-gain-is-almost-gone-after-a-3-plunge/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "QQQ",
-        "XLK",
-        "PLTR",
-        "ETH-EUR"
-      ],
-      "summary": "A stalled West Virginia data center, hot inflation, and a surprise Fed hike have rattled the AI trade. Two specific price levels could show whether this selloff is contained or about to spread."
-    },
-    {
-      "title": "Elon Musk Reveals When SpaceX Shares Will Land in Trump Accounts for Kids, How to Access Them",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T17:13:06Z",
-      "link": "https://firstformoney.com/elon-musk-reveals-when-spacex-shares-will-land-in-trump-accounts-for-kids-how-to-access-them/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TSLA"
-      ],
-      "summary": "American children should soon receive stocks from Elon Musk. On December 6, the world’s richest man, 55, posted an update on X as to when SpaceX shares will be deposited into Trump accounts. “Hoping to be able to dist..."
-    },
-    {
-      "title": "Tesla Solar Factory Advances With 1,345-Acre Fort Bend Buy",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T17:10:46Z",
-      "link": "https://www.credaily.com/briefs/tesla-solar-factory-advances-with-1345-acre-fort-bend-buy/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "TSLA",
-        "SOL-EUR"
-      ],
-      "summary": "A 1,345-acre Fort Bend County land buy moves Tesla a step closer to its planned $10 billion solar factory outside Houston."
-    },
-    {
-      "title": "Nvidia Hasn’t Been This Cheap in Over a Decade. Is It the Most Obvious Buy Heading Into 2027?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T17:08:02Z",
-      "link": "https://www.fool.com/investing/2026/12/11/nvidia-hasn-t-been-this-cheap-in-over-a-decade-is-it-the-most-obvious-buy-heading-into-2027/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Nvidia's business is booming, and its valuation is at a multiyear low, but there are a lot of question marks right now."
-    },
-    {
-      "title": "StoneX’s Cody Acree Just Cut His NVIDIA Target to $200 Over a $31 Billion Rental Shift. Here’s What It Means for a 64-Year-Old With $150,000 in NVDA",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T17:05:03Z",
-      "link": "https://247wallst.com/investing/2026/12/11/stonexs-cody-acree-just-cut-his-nvidia-target-to-200-over-a-31-billion-rental-shift-heres-what-it-means-for-a-64-year-old-with-150000-in-nvda/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "SMH",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "TSM"
-      ],
-      "summary": "Jensen Huang wants to rent his newest chips instead of selling them, and one Wall Street bull just slashed his target in response. For retirees holding a big NVIDIA stake, the real risk may be less about cash timing t..."
     },
     {
       "title": "Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders bet on end to Iran war",
