@@ -1,34 +1,86 @@
 {
-  "last_updated": "2026-12-11T13:31:10Z",
-  "overall_sentiment": -0.115,
+  "last_updated": "2026-12-11T13:41:23Z",
+  "overall_sentiment": -0.124,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "¿Por qué caen hoy las acciones de Dell Technologies?",
+      "title": "¿Por qué se dispara hoy la acción de Corcept Therapeutics?",
       "source": "Investing.com ES",
-      "published": "2026-12-11T13:31:10Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-dell-technologies-93CH-3962679",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué se desploma hoy la acción de GameStop?",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T13:31:10Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-gamestop-93CH-3962671",
+      "published": "2026-12-11T13:41:23Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-corcept-therapeutics-93CH-3962706",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "NewGen Global recauda 1,5 millones de dólares en una oferta directa registrada",
+      "title": "Atentos a las 7 Magníficas: outlook 2027 entre capex de IA y retorno",
       "source": "Investing.com ES",
-      "published": "2026-12-11T13:31:10Z",
-      "link": "https://es.investing.com/news/company-news/newgen-global-recauda-15-millones-de-dolares-en-una-oferta-directa-registrada-93CH-3962668",
+      "published": "2026-12-11T13:41:23Z",
+      "link": "https://es.investing.com/news/stock-market-news/atentos-a-las-7-magnificas-outlook-2027-entre-capex-de-ia-y-retorno-3962705",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La interrupción de Principal se agrava y afecta planes 401(k) en AmEx y McCormick",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T13:41:23Z",
+      "link": "https://es.investing.com/news/stock-market-news/la-interrupcion-de-principal-se-agrava-y-afecta-planes-401k-en-amex-y-mccormick-3962704",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "DTE Energy nombra nuevos líderes tras la jubilación del vicepresidente Lauer",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T13:41:23Z",
+      "link": "https://es.investing.com/news/company-news/dte-energy-nombra-nuevos-lideres-tras-la-jubilacion-del-vicepresidente-lauer-93CH-3962696",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Japón aprueba un presupuesto de defensa de 66,3 billones de yenes a cinco años",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T13:41:23Z",
+      "link": "https://es.investing.com/news/economy-news/japon-aprueba-un-presupuesto-de-defensa-de-663-billones-de-yenes-a-cinco-anos-3962699",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "EWJ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "QTREX rechaza los términos de adquisición pero mantiene la colaboración con empresa cuántica",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T13:41:23Z",
+      "link": "https://es.investing.com/news/company-news/qtrex-rechaza-los-terminos-de-adquisicion-pero-mantiene-la-colaboracion-con-empresa-cuantica-93CH-3962694",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El dólar canadiense se mantiene cerca de mínimos de 20 meses",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T13:41:23Z",
+      "link": "https://es.investing.com/news/forex-news/el-dolar-canadiense-se-mantiene-cerca-de-minimos-de-20-meses-3962698",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Citi recomienda comprar USD/CAD tras la postura moderada del BoC",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T13:41:23Z",
+      "link": "https://es.investing.com/news/forex-news/citi-recomienda-comprar-usdcad-tras-la-postura-moderada-del-boc-3962697",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
@@ -37,83 +89,50 @@
       "summary": ""
     },
     {
-      "title": "El panel de la EMA respalda el spray nasal etripamil de Milestone para la TSVP",
+      "title": "DA Davidson reitera calificación Neutral para Costco por valoración",
       "source": "Investing.com ES",
-      "published": "2026-12-11T13:31:10Z",
-      "link": "https://es.investing.com/news/company-news/el-panel-de-la-ema-respalda-el-spray-nasal-etripamil-de-milestone-para-la-tsvp-93CH-3962667",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "TAG Oil suspende las pruebas del pozo T-200 en Egipto por bajo caudal",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T13:31:10Z",
-      "link": "https://es.investing.com/news/company-news/tag-oil-suspende-las-pruebas-del-pozo-t200-en-egipto-por-bajo-caudal-93CH-3962666",
+      "published": "2026-12-11T13:41:23Z",
+      "link": "https://es.investing.com/news/analyst-ratings/da-davidson-reitera-calificacion-neutral-para-costco-por-valoracion-93CH-3962689",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "XLE",
-        "XOM",
-        "CVX",
-        "TTE.PA"
+        "VNQ",
+        "COST"
       ],
       "summary": ""
     },
     {
-      "title": "Amneal lanza bolsa IV de bicarbonato de sodio lista para usar en EE.UU.",
+      "title": "DA Davidson recorta el precio objetivo de Lovesac a 8 dólares tras decepcionar con sus resultados",
       "source": "Investing.com ES",
-      "published": "2026-12-11T13:31:10Z",
-      "link": "https://es.investing.com/news/company-news/amneal-lanza-bolsa-iv-de-bicarbonato-de-sodio-lista-para-usar-en-eeuu-93CH-3962665",
+      "published": "2026-12-11T13:41:23Z",
+      "link": "https://es.investing.com/news/analyst-ratings/da-davidson-recorta-el-precio-objetivo-de-lovesac-a-8-dolares-tras-decepcionar-con-sus-resultados-93CH-3962687",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Serve Robotics y T-Mobile firman un acuerdo 5G de robótica plurianual",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T13:31:10Z",
-      "link": "https://es.investing.com/news/company-news/serve-robotics-y-tmobile-firman-un-acuerdo-5g-de-robotica-plurianual-93CH-3962662",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "GreenPower Motor se asocia con Lance Motor para fabricar vehículos eléctricos",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T13:31:10Z",
-      "link": "https://es.investing.com/news/company-news/greenpower-motor-se-asocia-con-lance-motor-para-fabricar-vehiculos-electricos-93CH-3962663",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "GoodVision AI debuta en el Nasdaq tras cerrar un acuerdo SPAC de 37 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T13:31:10Z",
-      "link": "https://es.investing.com/news/company-news/goodvision-ai-debuta-en-el-nasdaq-tras-cerrar-un-acuerdo-spac-de-37-millones-de-dolares-93CH-3962664",
+      "title": "Inside Texas’ AI data-center boom: 286 projects and zero customers",
+      "source": "MarketWatch",
+      "published": "2026-12-11T13:36:00Z",
+      "link": "https://www.marketwatch.com/story/inside-texas-ai-data-center-boom-286-projects-and-zero-customers-ecbc7855?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "QQQ",
         "XLK",
         "PLTR"
       ],
-      "summary": ""
+      "summary": "The majority of data centers reviewed by the operator of Texas’ power grid have not secured any customers."
     },
     {
-      "title": "Olenox extingue las obligaciones de acciones preferentes Serie C",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T13:31:10Z",
-      "link": "https://es.investing.com/news/company-news/olenox-extingue-las-obligaciones-de-acciones-preferentes-serie-c-93CH-3962661",
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+      "source": "MarketWatch",
+      "published": "2026-12-11T13:30:00Z",
+      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
-      "summary": ""
+      "summary": "“My wife loves it and calls it her happy place.”"
     },
     {
       "title": "Tesla Stock Is Having a Terrible Week But Worth Buying at This Level",
@@ -128,6 +147,39 @@
       "summary": "One investors with a long history in Tesla stock now sees this as an attractive level to buy shares."
     },
     {
+      "title": "Dell falls as Nvidia changes AI server sales model",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T13:22:52Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/dell-falls-nvidia-changes-ai-132252952.html?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Investing.com -- Dell Technologies (NYSE:DELL) shares fell around 5% in premarket trading Friday after The Wall Street Journal reported that Nvidia plans to overhaul how it supplies AI computing systems to regional cl..."
+    },
+    {
+      "title": "Cathie Wood Sells Nvidia and Palantir, Keeps Buying Kratos, a Drone Stock Down 75%",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T13:22:09Z",
+      "link": "https://247wallst.com/investing/2026/12/11/cathie-wood-sells-nvidia-and-palantir-keeps-buying-kratos-a-drone-stock-down-75/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIA",
+        "XLK",
+        "NVDA",
+        "PLTR",
+        "BAC",
+        "CAT"
+      ],
+      "summary": "While ARK dumps AI darlings day after day, one battered defense name keeps landing in its basket. The bet hinges on a backlog, a cash burn that stretches for years, and a funding deadline in Washington."
+    },
+    {
       "title": "Nvidia Stock Has Almost Erased Its Huang Bump. What Happens Next.",
       "source": "Yahoo Finance",
       "published": "2026-12-11T13:21:00Z",
@@ -140,36 +192,16 @@
       "summary": "Nvidia stock is testing new 52-week lows but there's still hope for a turnaround."
     },
     {
-      "title": "Coca-Cola Could Be More Than Just a Dividend Stock, 19% Upside Ahead",
+      "title": "Own Nvidia? Its Profit Is Still Climbing",
       "source": "Yahoo Finance",
-      "published": "2026-12-11T13:17:54Z",
-      "link": "https://247wallst.com/investing/2026/12/11/coca-cola-could-be-more-than-just-a-dividend-stock/?.tsrc=rss",
+      "published": "2026-12-11T13:18:06Z",
+      "link": "https://www.trefis.com/stock/nvda/articles/634050/own-nvidia-its-profit-is-still-climbing/2026-12-11?.tsrc=rss",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
-        "SPY",
-        "DIA",
-        "KO",
-        "CAT"
+        "NVDA"
       ],
-      "summary": "Coca-Cola's stock has already run hard this year, and Wall Street sees little room left. A premium valuation and a heavy divestiture drag stand in the way, yet a few catalysts could still surprise the skeptics in 2027."
-    },
-    {
-      "title": "Stock Market Today: Nasdaq Ticks Higher After Market Sell-Off As Oil Plunges; Anthropic Rallies (Live Coverage)",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T13:12:17Z",
-      "link": "https://finance.yahoo.com/m/a26165e1-cc34-38e9-b6f2-cf2bfe478853/stock-market-today%3A-nasdaq.html?.tsrc=rss",
-      "sentiment_score": -0.2,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "QQQ",
-        "DIA",
-        "XLE",
-        "XOM",
-        "CVX",
-        "TTE.PA"
-      ],
-      "summary": "The Dow Jones index rises Friday as oil prices plunge. Anthropic stock rallies premarket Friday."
+      "summary": "Today's big story: Why Love The Yo-Yo Economy."
     },
     {
       "title": "Dow Jones Futures: What To Do After Nvidia Leads Market Sell-Off; Oil Prices Dive",
@@ -312,16 +344,6 @@
       "summary": "Jensen Huang's new plan to prevent chip smuggling fails to ease concerns among U.S. lawmakers."
     },
     {
-      "title": "5 Bold Predictions for the Stock Market in 2027 -- and How My 2026 Calls Turned Out",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T12:39:01Z",
-      "link": "https://www.fool.com/investing/2026/12/11/5-bold-predictions-for-the-stock-market-in-2027-and-how-my-2026-calls-turned-out/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": "I got some calls right in 2026 and missed others badly. Here are five predictions that run counter to the consensus for 2027."
-    },
-    {
       "title": "El bitcoin cae de nuevo con las \"ventas de liquidez\"",
       "source": "Expansión Mercados",
       "published": "2026-12-11T12:30:20Z",
@@ -426,28 +448,6 @@
         "BTC-EUR"
       ],
       "summary": "Asciende el precio del bitcoin hoy 11 de diciembre y se queda en 46.254,9 dólares. Leer"
-    },
-    {
-      "title": "Chris Pratt and Katherine Schwarzenegger sell Pacific Palisades mansion for $17 million",
-      "source": "MarketWatch",
-      "published": "2026-12-11T10:02:00Z",
-      "link": "https://www.marketwatch.com/story/chris-pratt-and-katherine-schwarzenegger-sell-pacific-palisades-mansion-for-17-million-920d8825?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SOL-EUR"
-      ],
-      "summary": "“Jurassic World” star Chris Pratt and his wife, Katherine Schwarzenegger have sold their sprawling California megamansion for $17 million—nearly $3 million under their initial asking price."
-    },
-    {
-      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-      "source": "MarketWatch",
-      "published": "2026-12-11T10:00:00Z",
-      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "“My wife loves it and calls it her happy place.”"
     }
   ]
 }
