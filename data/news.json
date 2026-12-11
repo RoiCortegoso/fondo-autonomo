@@ -1,13 +1,75 @@
 {
-  "last_updated": "2026-12-11T10:31:17Z",
-  "overall_sentiment": -0.067,
+  "last_updated": "2026-12-11T10:41:14Z",
+  "overall_sentiment": -0.11,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Las acciones de Sunrise caen tras la rebaja de Citi",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T10:41:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-sunrise-caen-tras-la-rebaja-de-citi-93CH-3962237",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Subirá el BoE los tipos la próxima semana? Esto es lo que espera BofA",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T10:41:14Z",
+      "link": "https://es.investing.com/news/economic-indicators/subira-el-boe-los-tipos-la-proxima-semana-esto-es-lo-que-espera-bofa-3962238",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "BAC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Citi prevé que el déficit por cuenta corriente de Turquía se amplíe hasta 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T10:41:14Z",
+      "link": "https://es.investing.com/news/economy-news/citi-preve-que-el-deficit-por-cuenta-corriente-de-turquia-se-amplie-hasta-2027-93CH-3962235",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El director ejecutivo de Rb Global vende acciones por 840.000 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T10:41:14Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-rb-global-vende-acciones-por-840000-dolares-93CH-3962233",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El gas europeo cae hacia su cuarta pérdida semanal consecutiva",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T10:41:14Z",
+      "link": "https://es.investing.com/news/commodities-news/el-gas-europeo-cae-hacia-su-cuarta-perdida-semanal-consecutiva-3962232",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "ÚLTIMAS 24 HORAS: No pierdas el 55% de descuento en InvestingPro",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T10:41:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/ultimas-24-horas-no-pierdas-el-55-de-descuento-en-investingpro-3962234",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "El director de contabilidad de Chewy vende acciones por 19.750 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-11T10:31:17Z",
+      "published": "2026-12-11T10:41:14Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-de-contabilidad-de-chewy-vende-acciones-por-19750-dolares-93CH-3962230",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +79,7 @@
     {
       "title": "Director ejecutivo de Brunswick vende acciones por 2,60 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-11T10:31:17Z",
+      "published": "2026-12-11T10:41:14Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-brunswick-vende-acciones-por-260-millones-de-dolares-93CH-3962229",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +89,7 @@
     {
       "title": "Circio en el Capital Market Day de ProHearings: rica en caja y en fase inicial",
       "source": "Investing.com ES",
-      "published": "2026-12-11T10:31:17Z",
+      "published": "2026-12-11T10:41:14Z",
       "link": "https://es.investing.com/news/transcripts/circio-en-el-capital-market-day-de-prohearings-rica-en-caja-y-en-fase-inicial-93CH-3962227",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +99,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Roblox?",
       "source": "Investing.com ES",
-      "published": "2026-12-11T10:31:17Z",
+      "published": "2026-12-11T10:41:14Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-roblox-93CH-3962226",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -45,67 +107,22 @@
       "summary": ""
     },
     {
-      "title": "El director ejecutivo de Paycom, Chad Richison, vende acciones por 2,94 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T10:31:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-paycom-chad-richison-vende-acciones-por-294-millones-de-dolares-93CH-3962225",
+      "title": "Elon Musk Is Saving Tesla's Best Chip for Optimus. Here's the Supplier That Wins.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T10:26:01Z",
+      "link": "https://www.fool.com/investing/2026/12/11/elon-musk-is-saving-teslas-best-chip-for-optimus-heres-the-supplier-that-wins/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directiva de Labcorp Amy B. Summy vende acciones por 1,45 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T10:31:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directiva-de-labcorp-amy-b-summy-vende-acciones-por-145-millones-de-dolares-93CH-3962224",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El Banco de Inglaterra prevé un crecimiento modesto y una inflación persistente",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T10:31:17Z",
-      "link": "https://es.investing.com/news/economic-indicators/el-banco-de-inglaterra-preve-un-crecimiento-modesto-y-una-inflacion-persistente-93CH-3962223",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Aixtron?",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T10:31:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-aixtron-93CH-3962222",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
       "matched_tickers": [
         "XLK",
-        "PLTR"
+        "SMH",
+        "TSLA",
+        "AVGO",
+        "TXN",
+        "PLTR",
+        "TSM"
       ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de ASM International?",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T10:31:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-asm-international-93CH-3962221",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Infineon Technologies?",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T10:31:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-infineon-technologies-93CH-3962220",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "Taiwan Semiconductor will soon benefit from a burgeoning robotics chip industry."
     },
     {
       "title": "El precio del Bitcoin hoy, 11 de diciembre: el Bitcoin se recupera y asciende de los 47.000 dólares",
@@ -120,20 +137,31 @@
       "summary": "Asciende el precio del bitcoin hoy 11 de diciembre y se queda en 46.254,9 dólares. Leer"
     },
     {
-      "title": "Amazon Wants to Challenge Nvidia With Its AI Chip. Is This a Winning Strategy?",
+      "title": "AI stocks are getting hammered. Data center delays and power grid fears are why",
       "source": "Yahoo Finance",
-      "published": "2026-12-11T10:06:01Z",
-      "link": "https://www.fool.com/investing/2026/12/11/amazon-wants-to-challenge-nvidia-with-its-ai-chip-is-this-a-winning-strategy/?.tsrc=rss",
+      "published": "2026-12-11T10:21:34Z",
+      "link": "https://finance.yahoo.com/technology/article/ai-stocks-are-getting-hammered-data-center-delays-and-power-grid-fears-are-why-102134322.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "A reality check on the AI trade is in full effect."
+    },
+    {
+      "title": "Buying a Car That Can’t Drive Itself Will Feel Like Buying One “Without a Steering Wheel,” Says Rivian’s CEO",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T10:05:23Z",
+      "link": "https://www.tikr.com/blog/buying-a-car-that-cant-drive-itself-will-feel-like-buying-one-without-a-steering-wheel-says-rivians-ceo?ref=yahoofinance&tlnk=yf-261211-frc8x22x&.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "AMZN",
-        "PLTR"
+        "TSLA",
+        "CAT"
       ],
-      "summary": "Amazon's rapidly growing chip business is encouraging, but what ultimately matters to shareholders is the financial value it creates."
+      "summary": "Key TakeawaysRivian CEO RJ Scaringe says a car that can’t drive itself will soon feel like one without a steering wheel. Rivian is right to keep spending on self-driving, but Tesla’s lead means it’s paying to catch up..."
     },
     {
       "title": "Chris Pratt and Katherine Schwarzenegger sell Pacific Palisades mansion for $17 million",
@@ -188,20 +216,6 @@
         "LLY"
       ],
       "summary": "Nvidia Corp. (NASDAQ:NVDA) and Microsoft Corp. (NASDAQ:MSFT) are reportedly coordinating a private lobbying campaign against potential restrictions on open-weight AI models. Nvidia chief lobbyist Bruce Andrews and Mic..."
-    },
-    {
-      "title": "Rivian and Tesla Are Gaining Ground. Lucid Is Going in the Wrong Direction.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T09:50:01Z",
-      "link": "https://www.fool.com/investing/2026/12/11/rivian-tesla-gaining-ground-lucid-going-in-wrong-direction/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "PLTR"
-      ],
-      "summary": "Glancing at November sales estimates, Lucid appears stuck in reverse, and the data might even be worse than it looks."
     },
     {
       "title": "These 9 crowded ’quality havens’ are exposed to a bond rotation: BofA’s Hartnett",
@@ -331,19 +345,6 @@
         "ADA-EUR"
       ],
       "summary": "Los índices de Wall Street retroceden después de que el banco central elevara los costes de endeudamiento y los datos confirmaran una elevada inflación en EEUU. Leer"
-    },
-    {
-      "title": "Nvidia Stock Is Down 47% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T07:31:01Z",
-      "link": "https://www.fool.com/investing/2026/12/11/nvidia-stock-is-down-40-from-its-high-history-suggests-a-5000-investment-now-will-be-worth-this-much-by-2028/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "DIA",
-        "NVDA"
-      ],
-      "summary": "Are strong financial results enough to pull the chipmaker's stock out of its nosedive?"
     },
     {
       "title": "¿Con qué valores puedo dar la campanada el próximo año?",
