@@ -1,13 +1,65 @@
 {
-  "last_updated": "2026-12-11T07:11:18Z",
-  "overall_sentiment": -0.014,
+  "last_updated": "2026-12-11T07:21:22Z",
+  "overall_sentiment": 0.014,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Jefferies eleva el precio objetivo de Sodexo a 74 euros por perspectivas de crecimiento",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T07:21:22Z",
+      "link": "https://es.investing.com/news/analyst-ratings/jefferies-eleva-el-precio-objetivo-de-sodexo-a-74-euros-por-perspectivas-de-crecimiento-93CH-3962030",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Mizuho rebaja la calificación de Safehold y recorta el precio objetivo a 8 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T07:21:22Z",
+      "link": "https://es.investing.com/news/analyst-ratings/mizuho-rebaja-la-calificacion-de-safehold-y-recorta-el-precio-objetivo-a-8-dolares-93CH-3962007",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Jefferies inicia cobertura de HB Fuller con compra y precio objetivo de 56 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T07:21:22Z",
+      "link": "https://es.investing.com/news/analyst-ratings/jefferies-inicia-cobertura-de-hb-fuller-con-compra-y-precio-objetivo-de-56-dolares-93CH-3962001",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Jefferies eleva el precio objetivo de Palo Alto Networks a 550 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T07:21:22Z",
+      "link": "https://es.investing.com/news/analyst-ratings/jefferies-eleva-el-precio-objetivo-de-palo-alto-networks-a-550-dolares-93CH-3962000",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "PANW"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Barclays ve poco potencial alcista en ISS pese al crecimiento de beneficios",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T07:21:22Z",
+      "link": "https://es.investing.com/news/stock-market-news/barclays-ve-poco-potencial-alcista-en-iss-pese-al-crecimiento-de-beneficios-3961999",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Directivo de Aflac Charles D. Lake II vende acciones por 2,28 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-11T07:11:18Z",
+      "published": "2026-12-11T07:21:22Z",
       "link": "https://es.investing.com/news/insider-trading-news/directivo-de-aflac-charles-d-lake-ii-vende-acciones-por-228-millones-de-dolares-93CH-3961996",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +69,7 @@
     {
       "title": "Morgan Stanley retoma cobertura de IQVIA con calificación Sobreponderada y objetivo de 320 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-11T07:11:18Z",
+      "published": "2026-12-11T07:21:22Z",
       "link": "https://es.investing.com/news/analyst-ratings/morgan-stanley-retoma-cobertura-de-iqvia-con-calificacion-sobreponderada-y-objetivo-de-320-dolares-93CH-3961995",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -29,7 +81,7 @@
     {
       "title": "Jefferies sube Cloudflare a compra y eleva el precio objetivo a 500 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-11T07:11:18Z",
+      "published": "2026-12-11T07:21:22Z",
       "link": "https://es.investing.com/news/analyst-ratings/jefferies-sube-cloudflare-a-compra-y-eleva-el-precio-objetivo-a-500-dolares-93CH-3961991",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -41,7 +93,7 @@
     {
       "title": "Morgan Stanley rebaja Ardent Health a infraponderar por valoración",
       "source": "Investing.com ES",
-      "published": "2026-12-11T07:11:18Z",
+      "published": "2026-12-11T07:21:22Z",
       "link": "https://es.investing.com/news/analyst-ratings/morgan-stanley-rebaja-ardent-health-a-infraponderar-por-valoracion-93CH-3961988",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -51,7 +103,7 @@
     {
       "title": "Morgan Stanley inicia cobertura de Alignment Healthcare con precio objetivo de 8 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-11T07:11:18Z",
+      "published": "2026-12-11T07:21:22Z",
       "link": "https://es.investing.com/news/analyst-ratings/morgan-stanley-inicia-cobertura-de-alignment-healthcare-con-precio-objetivo-de-8-dolares-93CH-3961987",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -59,61 +111,6 @@
         "XLV",
         "UNH"
       ],
-      "summary": ""
-    },
-    {
-      "title": "El CFO de Blue Bird vende acciones por valor de 169.160 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T07:11:18Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-blue-bird-vende-acciones-por-valor-de-169160-dolares-93CH-3961982",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de Magnolia Oil & Gas compra acciones por 205.380 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T07:11:18Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-magnolia-oil--gas-compra-acciones-por-205380-dolares-93CH-3961981",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLE",
-        "XOM",
-        "CVX",
-        "TTE.PA"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Director ejecutivo de Anthropic alerta sobre riesgos de la IA y critica a líderes tecnológicos",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T07:11:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/director-ejecutivo-de-anthropic-alerta-sobre-riesgos-de-la-ia-y-critica-a-lideres-tecnologicos-3961980",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director ejecutivo de Riskified vende más de 2,6 millones de dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T07:11:18Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-riskified-vende-mas-de-26-millones-de-dolares-en-acciones-93CH-3961977",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director ejecutivo de Ooma vende acciones por 1,48 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T07:11:18Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-ooma-vende-acciones-por-148-millones-de-dolares-93CH-3961976",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
       "summary": ""
     },
     {
@@ -127,6 +124,35 @@
         "ADA-EUR"
       ],
       "summary": "¿Qué valores españoles y europeos me aconseja vender? ¿Es un buen momento para comprar renta variable española? ¿Qué cotizadas me recomienda tener en mi cartera? Jorge del Canto, responsable de inversiones en delcanto..."
+    },
+    {
+      "title": "Anthropic CEO flags mounting AI risks, bashes tech CEOs for misunderstanding AI",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T06:56:26Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-flags-mounting-ai-065626320.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "META",
+        "INTC",
+        "PLTR"
+      ],
+      "summary": "Investing.com-- Anthropic CEO Dario Amodei on Thursday took aim at major tech leaders, including Meta’s Mark Zuckerberg and Nvidia’s Jensen Huang, for allegedly failing to understand artificial intelligence systems."
+    },
+    {
+      "title": "Your ETF Is Shutting Down -- What Happens to Your Shares and Your Money?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T06:50:02Z",
+      "link": "https://www.fool.com/retirement/2026/12/11/your-etf-is-shutting-down-what-happens-to-your-shares-and-your-money/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIA",
+        "CAT"
+      ],
+      "summary": "Notification that an ETF in your portfolio is shuttering can be a shock. However, it shouldn't be scary."
     },
     {
       "title": "Could Investing $10,000 in Nvidia Stock in December Make You $100,000 Over the Next Decade?",
@@ -276,30 +302,6 @@
         "PLTR"
       ],
       "summary": "Key TakeawaysSchwab’s Kevin Gordon said tech’s blended 12-month forward earnings estimates had risen more than 90% year over year at one point, a pace he had never seen before. Analysts expect Nvidia (NVDA) to roughly..."
-    },
-    {
-      "title": "As the Tesla-SpaceX Merger Talks End, Only One of the Stocks Is a Buy",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T03:21:02Z",
-      "link": "https://www.fool.com/investing/2026/12/10/as-tesla-spacex-merger-talks-end-only-one-of-the-stocks-is-a-buy/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "TSLA"
-      ],
-      "summary": "SpaceX stock looks like the much better buy right now."
-    },
-    {
-      "title": "Tesla Stock Dropped After the SpaceX Merger Was Called Off. It's Still Overvalued.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T03:20:02Z",
-      "link": "https://www.fool.com/investing/2026/12/10/tesla-stock-dropped-after-the-spacex-merger-was-called-off-it-s-still-overvalued/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TSLA"
-      ],
-      "summary": "Tesla dropped 10% after merger talks were halted, but that may be just the beginning."
     },
     {
       "title": "Green Arrow Capital, la firma del sur de Europa que opera en todos los mercados privados",
