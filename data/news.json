@@ -1,125 +1,164 @@
 {
-  "last_updated": "2026-12-11T12:51:17Z",
-  "overall_sentiment": -0.033,
+  "last_updated": "2026-12-11T13:01:11Z",
+  "overall_sentiment": -0.067,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "El director ejecutivo de General Electric vende acciones por 3,52 millones de dólares",
+      "title": "ARK de Cathie Wood compra acciones de X-Energy y reduce posición en Schrodinger",
       "source": "Investing.com ES",
-      "published": "2026-12-11T12:51:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-general-electric-vende-acciones-por-352-millones-de-dolares-93CH-3962621",
+      "published": "2026-12-11T13:01:11Z",
+      "link": "https://es.investing.com/news/company-news/ark-de-cathie-wood-compra-acciones-de-xenergy-y-reduce-posicion-en-schrodinger-93CH-3962635",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "GE"
+        "CAT"
       ],
       "summary": ""
     },
     {
-      "title": "El director de Perma-Fix, Larry Shelton, compra 11.870 dólares en acciones",
+      "title": "El valor justo de InvestingPro anticipó la caída del 35% de Lam Research meses antes",
       "source": "Investing.com ES",
-      "published": "2026-12-11T12:51:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-permafix-larry-shelton-compra-11870-dolares-en-acciones-93CH-3962620",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-11T13:01:11Z",
+      "link": "https://es.investing.com/news/investment-ideas/el-valor-justo-de-investingpro-anticipo-la-caida-del-35-de-lam-research-meses-antes-93CH-3962634",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Nissan invierte 1.400 millones de dólares en plantas de EE.UU. para SUVs e híbridos",
+      "title": "Mizuho reitera su calificación Neutral sobre Stitch Fix tras superar previsiones en el primer trimestre",
       "source": "Investing.com ES",
-      "published": "2026-12-11T12:51:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/nissan-invierte-1400-millones-de-dolares-en-plantas-de-eeuu-para-suvs-e-hibridos-3962612",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Aerolíneas suben mientras el petróleo cae por tensiones en Oriente Medio",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T12:51:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-aerolineas-suben-mientras-el-petroleo-cae-por-tensiones-en-oriente-medio-3962579",
+      "published": "2026-12-11T13:01:11Z",
+      "link": "https://es.investing.com/news/analyst-ratings/mizuho-reitera-su-calificacion-neutral-sobre-stitch-fix-tras-superar-previsiones-en-el-primer-trimestre-93CH-3962631",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
+        "VNQ",
+        "AMZN"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La inflación IPCA de Brasil sube un 0,36% en noviembre, por encima de las previsiones",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T13:01:11Z",
+      "link": "https://es.investing.com/news/economic-indicators/la-inflacion-ipca-de-brasil-sube-un-036-en-noviembre-por-encima-de-las-previsiones-93CH-3962629",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Citi dice que el negocio de F1 podría venderse y rebaja su valoración",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T13:01:11Z",
+      "link": "https://es.investing.com/news/stock-market-news/citi-dice-que-el-negocio-de-f1-podria-venderse-y-rebaja-su-valoracion-3962633",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La actividad económica de Brasil sube un 0,1% en octubre, por debajo de lo previsto",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T13:01:11Z",
+      "link": "https://es.investing.com/news/economic-indicators/la-actividad-economica-de-brasil-sube-un-01-en-octubre-por-debajo-de-lo-previsto-93CH-3962628",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de Delta Air Lines?",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T13:01:11Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-delta-air-lines-93CH-3962627",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué las acciones de United Airlines se disparan hoy?",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T13:01:11Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-united-airlines-se-disparan-hoy-93CH-3962626",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué se dispara hoy la acción de United Airlines?",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T13:01:11Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-united-airlines-93CH-3962625",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "ATEX Resources nombra a ex ejecutivo de BHP como nuevo director ejecutivo",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T13:01:11Z",
+      "link": "https://es.investing.com/news/company-news/atex-resources-nombra-a-ex-ejecutivo-de-bhp-como-nuevo-director-ejecutivo-93CH-3962623",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I recover?",
+      "source": "MarketWatch",
+      "published": "2026-12-11T13:00:00Z",
+      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”"
+    },
+    {
+      "title": "Dow Jones Futures Rise, Oil Prices Dive After Market Sells Off, Nvidia Nears Lows",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T12:53:09Z",
+      "link": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures-rise%2C-oil.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
         "XLE",
-        "USO",
+        "NVDA",
         "XOM",
         "CVX",
         "TTE.PA"
       ],
-      "summary": ""
+      "summary": "The stock market dived, flashing bearish signals in a day two Fed reaction. Nvidia neared lows while recent buys faltered."
     },
     {
-      "title": "Legacy Gold obtiene una prórroga de 30 días para su colocación privada",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T12:51:17Z",
-      "link": "https://es.investing.com/news/company-news/legacy-gold-obtiene-una-prorroga-de-30-dias-para-su-colocacion-privada-93CH-3962577",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "A ‘buyers strike’ has gripped Wall Street. Only 29 S&P 500 stocks rose in Thursday’s selloff.",
+      "source": "MarketWatch",
+      "published": "2026-12-11T12:52:00Z",
+      "link": "https://www.marketwatch.com/story/a-buyers-strike-has-gripped-wall-street-only-29-s-p-500-stocks-rose-in-thursdays-selloff-938b7a5f?mod=mw_rss_topstories",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
-        "GLD",
-        "ADA-EUR"
+        "SPY",
+        "DIA",
+        "NVDA"
       ],
-      "summary": ""
-    },
-    {
-      "title": "CDW anuncia la salida de su director de servicios y soluciones Mukesh Kumar",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T12:51:17Z",
-      "link": "https://es.investing.com/news/sec-filings/cdw-anuncia-la-salida-de-su-director-de-servicios-y-soluciones-mukesh-kumar-93CH-3962574",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SOL-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Las mejores apuestas de JPMorgan en internet para 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T12:51:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-mejores-apuestas-de-jpmorgan-en-internet-para-2027-3962566",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "JPM"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Canaccord recorta el precio objetivo de Lovesac a 12 dólares tras débiles resultados del tercer trimestre",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T12:51:17Z",
-      "link": "https://es.investing.com/news/analyst-ratings/canaccord-recorta-el-precio-objetivo-de-lovesac-a-12-dolares-tras-debiles-resultados-del-tercer-trimestre-93CH-3962563",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Cantor Fitzgerald eleva el precio objetivo de Humana a 500 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T12:51:17Z",
-      "link": "https://es.investing.com/news/analyst-ratings/cantor-fitzgerald-eleva-el-precio-objetivo-de-humana-a-500-dolares-93CH-3962562",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Cantor Fitzgerald inicia cobertura de Quantum Space con calificación Sobreponderada y objetivo de 11 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T12:51:17Z",
-      "link": "https://es.investing.com/news/analyst-ratings/cantor-fitzgerald-inicia-cobertura-de-quantum-space-con-calificacion-sobreponderada-y-objetivo-de-11-dolares-93CH-3962560",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ADA-EUR"
-      ],
-      "summary": ""
+      "summary": "Plus, how Nvidia now plans to fight chip smuggling and when selling a losing stock can cut your tax bill."
     },
     {
       "title": "Investors hiding in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
@@ -137,6 +176,44 @@
         "COST"
       ],
       "summary": "Recession risks are still underpriced by the market — and a simple collection of nine stocks that has thrived as the broader stock market has tumbled since its October peak are ripe for faltering, said a team of Wall..."
+    },
+    {
+      "title": "Palantir CEO Alex Karp on Nvidia’s Jensen Huang: “The Titan of This Industry for Decades”",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T12:43:17Z",
+      "link": "https://247wallst.com/investing/2026/12/11/palantir-ceo-alex-karp-on-nvidias-jensen-huang-the-titan-of-this-industry-for-decades/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Nvidia's stock sank to within a hair of its 52-week low while a rival CEO publicly declared nobody could take its place. Why does the market see a discount where Washington sees a target, and who has more to lose?"
+    },
+    {
+      "title": "Nvidia Faces Fresh Pressure Over Chip Exports",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T12:40:37Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-faces-fresh-pressure-over-124037795.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Jensen Huang's new plan to prevent chip smuggling fails to ease concerns among U.S. lawmakers."
+    },
+    {
+      "title": "5 Bold Predictions for the Stock Market in 2027 -- and How My 2026 Calls Turned Out",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T12:39:01Z",
+      "link": "https://www.fool.com/investing/2026/12/11/5-bold-predictions-for-the-stock-market-in-2027-and-how-my-2026-calls-turned-out/?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": "I got some calls right in 2026 and missed others badly. Here are five predictions that run counter to the consensus for 2027."
     },
     {
       "title": "El bitcoin cae de nuevo con las \"ventas de liquidez\"",
@@ -181,22 +258,18 @@
       "summary": "Investing.com - U.S. stock futures edged higher on Friday as a rebound in Nvidia shares helped technology stocks regain some ground, lifting semiconductor peers despite lingering concerns over the financing of artific..."
     },
     {
-      "title": "Dow Jones Futures Rise, Oil Prices Dive After Market Sells Off, Nvidia Nears Lows",
+      "title": "Blame “the Computer Software Line Item” for the Fed’s Hike, per Bloomberg Economics. AI Is Now Inflationary",
       "source": "Yahoo Finance",
-      "published": "2026-12-11T12:27:01Z",
-      "link": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures-rise%2C-oil.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
+      "published": "2026-12-11T12:21:47Z",
+      "link": "https://www.tikr.com/blog/blame-the-computer-software-line-item-for-the-feds-hike-per-bloomberg-economics-ai-is-now-inflationary?ref=yahoofinance&tlnk=yf-261211-qrqgcc2r&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [
         "SPY",
-        "DIA",
-        "XLE",
-        "NVDA",
-        "XOM",
-        "CVX",
-        "TTE.PA"
+        "XLK",
+        "PLTR"
       ],
-      "summary": "The stock market dived, flashing bearish signals in a day two Fed reaction. Nvidia neared lows while recent buys faltered."
+      "summary": "Key TakeawaysThe Fed raised rates a quarter point on Dec. 9, and Bloomberg Economics’ Anna Wong blames AI-driven price increases in computer software."
     },
     {
       "title": "‘There will be something happening every week’: Bill Gates warns of relentless wave of cyberattacks in 2027",
@@ -290,19 +363,6 @@
       "summary": "For questions about this article or underlying research, email help@trefis.com."
     },
     {
-      "title": "Prediction: Nvidia Stock Will Do This in the First Half of 2027",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T12:05:01Z",
-      "link": "https://www.fool.com/investing/2026/12/11/prediction-nvidia-stock-will-do-this-in-the-first-half-of-2027/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "NVDA",
-        "LLY"
-      ],
-      "summary": "Nvidia is trading at less than 8 times next year's projected earnings. Even a modest valuation recovery could fuel a meaningful rally during the first half of 2027."
-    },
-    {
       "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
       "source": "MarketWatch",
       "published": "2026-12-11T12:04:00Z",
@@ -318,32 +378,6 @@
       "summary": "The chip maker’s stock has basically erased all of the gains it racked up following its CEO’s reinstatement."
     },
     {
-      "title": "Jim Cramer 'feels like a dupe,' turns on Jensen Huang",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T12:03:00Z",
-      "link": "https://www.thestreet.com/investing/jim-cramer-criticizes-nvidia-jensen-huang-feels-like-a-dupe?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Cramer named his dog after Nvidia. Now he’s demanding an apology from its CEO on live TV."
-    },
-    {
-      "title": "AI Sell-Off Snuffs Out Stock Market's Bullish Spark",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T12:00:37Z",
-      "link": "https://finance.yahoo.com/m/49928d56-cf9f-32e7-ac98-83d4d7ea7742/ai-sell-off-snuffs-out-stock.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "The unraveling of the AI trade and troubles at leading chipmaker Nvidia were too much for U.S. mutual funds to overcome."
-    },
-    {
       "title": "Euríbor hoy, 11 de diciembre: rompe la racha bajista y se acerca de nuevo al 3,3%",
       "source": "Expansión Mercados",
       "published": "2026-12-11T11:58:51Z",
@@ -354,20 +388,6 @@
         "SOL-EUR"
       ],
       "summary": "El Euríbor a 12 meses cierra la segunda semana de diciembre con una subida de 17 milésimas, hasta el 3,298%, y rompe la tendencia bajista de los últimos días. La media provisional del mes se sitúa en el 3,317%, solo t..."
-    },
-    {
-      "title": "Nvidia At 10x PE?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T11:56:57Z",
-      "link": "https://www.trefis.com/stock/nvda/articles/633819/nvidia-at-10x-pe/2026-12-11?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "For questions about this article or underlying research, email help@trefis.com."
     },
     {
       "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
@@ -444,32 +464,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "“My wife loves it and calls it her happy place.”"
-    },
-    {
-      "title": "Las acciones caen y el dólar se dispara después de la subida de tipos de la Reserva Federal",
-      "source": "Expansión Mercados",
-      "published": "2026-12-11T08:45:09Z",
-      "link": "https://www.expansion.com/economia/financial-times/2026/12/11/acciones-caen-dolar-dispara-despues-subida-tipos-reserva-federal.html",
-      "sentiment_score": -0.333,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "ADA-EUR"
-      ],
-      "summary": "Los índices de Wall Street retroceden después de que el banco central elevara los costes de endeudamiento y los datos confirmaran una elevada inflación en EEUU. Leer"
-    },
-    {
-      "title": "¿Con qué valores puedo dar la campanada el próximo año?",
-      "source": "Expansión Mercados",
-      "published": "2026-12-11T07:06:08Z",
-      "link": "https://www.expansion.com/mercados/2026/12/11/valores-dar-campanada-proximo-ano.html",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ADA-EUR"
-      ],
-      "summary": "¿Qué valores españoles y europeos me aconseja vender? ¿Es un buen momento para comprar renta variable española? ¿Qué cotizadas me recomienda tener en mi cartera? Jorge del Canto, responsable de inversiones en delcanto..."
     }
   ]
 }
