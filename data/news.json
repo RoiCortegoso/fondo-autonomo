@@ -1,13 +1,47 @@
 {
-  "last_updated": "2026-12-11T01:11:10Z",
+  "last_updated": "2026-12-11T01:21:16Z",
   "overall_sentiment": -0.071,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Los futuros de las acciones de EE.UU. caen por temores sobre la IA y los tipos de interés",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T01:21:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/los-futuros-de-las-acciones-de-eeuu-caen-por-temores-sobre-la-ia-y-los-tipos-de-interes-3961879",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "TLT"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El director Gerald J. Cardinale compra 9,84 millones de dólares en acciones de Skydance",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T01:21:16Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-gerald-j-cardinale-compra-984-millones-de-dolares-en-acciones-de-skydance-93CH-3961878",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El oro extiende pérdidas mientras la inflación en EE.UU. refuerza las apuestas de subidas de tipos",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T01:21:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/el-oro-extiende-perdidas-mientras-la-inflacion-en-eeuu-refuerza-las-apuestas-de-subidas-de-tipos-3961875",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "GLD"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Coliseum Capital compra 32,5 millones de dólares en acciones de Universal Technical Institute",
       "source": "Investing.com ES",
-      "published": "2026-12-11T01:11:10Z",
+      "published": "2026-12-11T01:21:16Z",
       "link": "https://es.investing.com/news/insider-trading-news/coliseum-capital-compra-325-millones-de-dolares-en-acciones-de-universal-technical-institute-93CH-3961874",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +51,7 @@
     {
       "title": "NordX Metals cierra una colocación privada de 1.200.000 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-11T01:11:10Z",
+      "published": "2026-12-11T01:21:16Z",
       "link": "https://es.investing.com/news/company-news/nordx-metals-cierra-una-colocacion-privada-de-1200000-dolares-93CH-3961873",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -30,7 +64,7 @@
     {
       "title": "El director ejecutivo de BKV compra 501.108 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-11T01:11:10Z",
+      "published": "2026-12-11T01:21:16Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-bkv-compra-501108-dolares-en-acciones-93CH-3961872",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -40,7 +74,7 @@
     {
       "title": "Entidades de Lightspeed venden 176.027 dólares en acciones de Netskope",
       "source": "Investing.com ES",
-      "published": "2026-12-11T01:11:10Z",
+      "published": "2026-12-11T01:21:16Z",
       "link": "https://es.investing.com/news/insider-trading-news/entidades-de-lightspeed-venden-176027-dolares-en-acciones-de-netskope-93CH-3961871",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -50,7 +84,7 @@
     {
       "title": "Lightspeed vende 176.027 dólares en acciones de Netskope tras distribuciones",
       "source": "Investing.com ES",
-      "published": "2026-12-11T01:11:10Z",
+      "published": "2026-12-11T01:21:16Z",
       "link": "https://es.investing.com/news/insider-trading-news/lightspeed-vende-176027-dolares-en-acciones-de-netskope-tras-distribuciones-93CH-3961870",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -60,7 +94,7 @@
     {
       "title": "El director de BKV, Charles C. Miller III, compra acciones por 582.215 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-11T01:11:10Z",
+      "published": "2026-12-11T01:21:16Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-de-bkv-charles-c-miller-iii-compra-acciones-por-582215-dolares-93CH-3961869",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -70,7 +104,7 @@
     {
       "title": "El director de contabilidad de Omada Health vende acciones por 8.144 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-11T01:11:10Z",
+      "published": "2026-12-11T01:21:16Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-de-contabilidad-de-omada-health-vende-acciones-por-8144-dolares-93CH-3961868",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -80,39 +114,9 @@
       "summary": ""
     },
     {
-      "title": "Franklin Electric cierra la adquisición de Challenge Pumps por 170 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T01:11:10Z",
-      "link": "https://es.investing.com/news/company-news/franklin-electric-cierra-la-adquisicion-de-challenge-pumps-por-170-millones-de-dolares-93CH-3961867",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Ejecutivo de ADP Brian Michaud vende 386.052 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T01:11:10Z",
-      "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-adp-brian-michaud-vende-386052-dolares-en-acciones-93CH-3961865",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de Cognex Anthony Sun vende 1,25 millones de dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T01:11:10Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-cognex-anthony-sun-vende-125-millones-de-dolares-en-acciones-93CH-3961864",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
       "title": "Dow Jones Futures: Market Dives In Ugly Day Two Fed Reaction; Nvidia Nears Lows As Recent Buys Buckle",
       "source": "Yahoo Finance",
-      "published": "2026-12-11T00:55:12Z",
+      "published": "2026-12-11T01:01:38Z",
       "link": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures%3A-market.html?.tsrc=rss",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -122,6 +126,33 @@
         "NVDA"
       ],
       "summary": "The stock market dived, flashing bearish signals in a day two Fed reaction. Nvidia neared lows while recent buys faltered."
+    },
+    {
+      "title": "Invesco QQQ Is Set to Add Anthropic on Dec. 21. I Don't Think That's a Reason to Buy the Fund.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T00:58:02Z",
+      "link": "https://www.fool.com/investing/2026/12/10/invesco-qqq-is-set-to-add-anthropic-on-dec-21-i-don-t-think-that-s-a-reason-to-buy-the-fund/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "QQQ"
+      ],
+      "summary": "Billions of dollars of forced buying could still leave the Claude maker under 2% of the fund."
+    },
+    {
+      "title": "Constellation Energy vs. GE Vernova: Which Energy Stock Comes Out Ahead?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T00:54:32Z",
+      "link": "https://www.fool.com/coverage/better-buy/2026/12/10/constellation-energy-vs-ge-vernova-which-energy-stock-comes-out-ahead/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "META",
+        "PLTR"
+      ],
+      "summary": "Constellation's nuclear deals with Microsoft and Meta stand against GE Vernova's turbines and grid gear, which help generate about 25% of the world's electricity."
     },
     {
       "title": "Green Arrow Capital, la firma del sur de Europa que opera en todos los mercados privados",
@@ -175,18 +206,6 @@
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": "GameStop says the proceeds of a massive stock offering could go toward matters like financing a bid for eBay."
-    },
-    {
-      "title": "A 67-Year-Old Moved $100,000 of Her IRA Into Gold the Day It Hit a Record. It’s Worth $71,125 Now, and Selling Would Lock In the Loss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T00:13:00Z",
-      "link": "https://247wallst.com/personal-finance/2026/12/10/a-67-year-old-moved-100000-of-her-ira-into-gold-the-day-it-hit-a-record-its-worth-71125-now-and-selling-would-lock-in-the-loss/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "GLD"
-      ],
-      "summary": "She moved $100,000 of her IRA into the biggest gold fund at its Jan. 29 record. GLD has since fallen 29%, leaving $71,125. Why selling now would make the loss permanent, and when it would not."
     },
     {
       "title": "S&P 500, Nasdaq Futures Dip As Risks Around AI Funding Emerge Amid Bets For More Rate Hikes — NVDA, AFRM, HIMS, CAT In Focus",
@@ -290,22 +309,6 @@
         "NVDA"
       ],
       "summary": "CEO Jensen Huang recently participated in multiple Congressional hearings, one of which was public and one behind closed doors."
-    },
-    {
-      "title": "AMD Lost 17% in a Week on AI Spending Fears. Citi Still Sees $720",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T23:16:47Z",
-      "link": "https://www.tikr.com/blog/amd-lost-17-in-a-week-on-ai-spending-fears-citi-still-sees-720?ref=yahoofinance&tlnk=yf-261210-cp6c7v9j&.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "NVDA",
-        "AMD",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysAMD shares fell 17% in a week, along with Nvidia, after a report on OpenAI’s slowing revenue, Nvidia’s delayed filing and worries about how AI build-outs get financed. AMD put out no bad news of its own a..."
     },
     {
       "title": "Creand prevé un impulso para la renta variable europea en 2027",
