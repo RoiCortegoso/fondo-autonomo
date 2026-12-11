@@ -1,13 +1,80 @@
 {
-  "last_updated": "2026-12-11T21:31:23Z",
-  "overall_sentiment": 0.057,
+  "last_updated": "2026-12-11T21:41:14Z",
+  "overall_sentiment": 0.019,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Los accionistas de Napco Security aprueban elecciones de directores",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T21:41:14Z",
+      "link": "https://es.investing.com/news/sec-filings/los-accionistas-de-napco-security-aprueban-elecciones-de-directores-93CH-3963122",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Silver Bow Mining modifica el acuerdo de compra de activos con Montana Goldfields",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T21:41:14Z",
+      "link": "https://es.investing.com/news/sec-filings/silver-bow-mining-modifica-el-acuerdo-de-compra-de-activos-con-montana-goldfields-93CH-3963118",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GLD",
+        "SLV"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Sanmina aprueba plan de bonos fiscal 2027 vinculado a ingresos y márgenes",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T21:41:14Z",
+      "link": "https://es.investing.com/news/sec-filings/sanmina-aprueba-plan-de-bonos-fiscal-2027-vinculado-a-ingresos-y-margenes-93CH-3963117",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "TLT"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Caleres declara un dividendo trimestral de 0,07 dólares por acción",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T21:41:14Z",
+      "link": "https://es.investing.com/news/company-news/caleres-declara-un-dividendo-trimestral-de-007-dolares-por-accion-93CH-3963116",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El CFO de Kewaunee Scientific dimite y Summer Raub asume el cargo interino",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T21:41:14Z",
+      "link": "https://es.investing.com/news/sec-filings/el-cfo-de-kewaunee-scientific-dimite-y-summer-raub-asume-el-cargo-interino-93CH-3963113",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Cyabra recibe aviso adicional de exclusión de Nasdaq pero recupera el precio un mínimo de oferta",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T21:41:14Z",
+      "link": "https://es.investing.com/news/sec-filings/cyabra-recibe-aviso-adicional-de-exclusion-de-nasdaq-pero-recupera-el-precio-un-minimo-de-oferta-93CH-3963112",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ"
+      ],
+      "summary": ""
+    },
+    {
       "title": "California American Water obtiene permiso de descarga para planta desalinizadora",
       "source": "Investing.com ES",
-      "published": "2026-12-11T21:31:23Z",
+      "published": "2026-12-11T21:41:14Z",
       "link": "https://es.investing.com/news/company-news/california-american-water-obtiene-permiso-de-descarga-para-planta-desalinizadora-93CH-3963111",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +84,7 @@
     {
       "title": "Evaxion retrasa el ensayo EVX-04 tras revisar nuevos datos",
       "source": "Investing.com ES",
-      "published": "2026-12-11T21:31:23Z",
+      "published": "2026-12-11T21:41:14Z",
       "link": "https://es.investing.com/news/company-news/evaxion-retrasa-el-ensayo-evx04-tras-revisar-nuevos-datos-93CH-3963110",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -29,7 +96,7 @@
     {
       "title": "Ingredion declara un dividendo trimestral de 0,83 dólares por acción",
       "source": "Investing.com ES",
-      "published": "2026-12-11T21:31:23Z",
+      "published": "2026-12-11T21:41:14Z",
       "link": "https://es.investing.com/news/company-news/ingredion-declara-un-dividendo-trimestral-de-083-dolares-por-accion-93CH-3963109",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,7 +106,7 @@
     {
       "title": "Kaixin adquiere el 83% de una empresa china de gas natural por 25 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-11T21:31:23Z",
+      "published": "2026-12-11T21:41:14Z",
       "link": "https://es.investing.com/news/company-news/kaixin-adquiere-el-83-de-una-empresa-china-de-gas-natural-por-25-millones-de-dolares-93CH-3963108",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,69 +114,6 @@
         "XLK",
         "PLTR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "ICZOOM Group nombra a Haiping Zhou como director independiente",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T21:31:23Z",
-      "link": "https://es.investing.com/news/company-news/iczoom-group-nombra-a-haiping-zhou-como-director-independiente-93CH-3963107",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Albany International eleva su dividendo trimestral un 3,5% hasta 0,29 dólares por acción",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T21:31:23Z",
-      "link": "https://es.investing.com/news/company-news/albany-international-eleva-su-dividendo-trimestral-un-35-hasta-029-dolares-por-accion-93CH-3963106",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Ralph Lauren declara un dividendo trimestral de 1,00 dólar pagadero el 8 de enero",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T21:31:23Z",
-      "link": "https://es.investing.com/news/company-news/ralph-lauren-declara-un-dividendo-trimestral-de-100-dolar-pagadero-el-8-de-enero-93CH-3963105",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Mega Fortune alcanza máximos históricos en 170,61 USD",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T21:31:23Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-mega-fortune-alcanza-maximos-historicos-en-17061-usd-93CH-3963104",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de PNC toca mínimos de 52 semanas en 197,52 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T21:31:23Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-pnc-toca-minimos-de-52-semanas-en-19752-dolares-93CH-3963103",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de First Merchants Corp ADR toca mínimos de 52 semanas en 24,61 USD",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T21:31:23Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-first-merchants-corp-adr-toca-minimos-de-52-semanas-en-2461-usd-93CH-3963102",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
       "summary": ""
     },
     {
@@ -123,6 +127,58 @@
         "AMZN"
       ],
       "summary": "COVID, flu and RSV cases are all increasing right as the holiday season begins"
+    },
+    {
+      "title": "US shouldn't have to choose between AI safety & competition: Fmr. assistant AG",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T21:25:55Z",
+      "link": "https://finance.yahoo.com/video/us-shouldnt-have-to-choose-between-ai-safety--competition-fmr-assistant-ag-212555152.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIA",
+        "XLK",
+        "SMH",
+        "PLTR"
+      ],
+      "summary": "Former US Assistant Attorney General Jonathan Kanter sits down with Deirdre Bosa to discuss the careful balance that AI chip regulation must maintain in maintaining US security guardrails and allowing for healthy glob..."
+    },
+    {
+      "title": "Bitcoin Has Bottomed, Says Morgan Creek CEO Mark Yusko",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T21:18:00Z",
+      "link": "https://www.coinage.media/2026/has-bitcoin-finally-bottomed-three-market-signals-to-watch?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "BTC-EUR"
+      ],
+      "summary": "Bitcoin’s historical market cycles suggest a bottom may be near, but is the worst truly over?"
+    },
+    {
+      "title": "Analog Devices (ADI) Dropped, What Is Behind The Move?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T21:13:18Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/analog-devices-adi-dropped-behind-211318492.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "NVDA",
+        "BAC"
+      ],
+      "summary": "Analog Devices (ADI) has been caught in a sector-wide pullback after Nvidia’s delayed filing and talk of tighter China export rules, even though management recently reported strong quarterly results across key industr..."
+    },
+    {
+      "title": "Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T21:12:00Z",
+      "link": "https://finance.yahoo.com/technology/articles/qualcomm-qcom-facing-headwinds-bigger-211200054.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QCOM"
+      ],
+      "summary": "Qualcomm Incorporated (QCOM) is facing significant headwinds, but I see a bigger opportunity emerging, which I will discuss in this article. Over the past five years, the chipmaker’s stock has fallen roughly 17%, star..."
     },
     {
       "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
@@ -145,6 +201,20 @@
         "DIA"
       ],
       "summary": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump."
+    },
+    {
+      "title": "Weekly market drivers: Fed hikes and AI funding doubts drag indexes 3% lower",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T20:58:24Z",
+      "link": "https://finance.yahoo.com/markets/articles/weekly-market-drivers-fed-hikes-205824326.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "Investing.com -- A hawkish Fed collided with AI-funding doubts. The result was a roughly 3% weekly drop for all three major US indexes."
     },
     {
       "title": "Is the money in my 401(k) safe? What to know as Principal Financial locks people out of their retirement accounts.",
@@ -267,6 +337,24 @@
       "summary": "Commerce Secretary Howard Lutnick also faces pressure and is due to appear on Capitol Hill next week."
     },
     {
+      "title": "Jensen Huang Takes Just $1 Salary, But Nvidia CFO Colette Kress Gets $20 Million Stock Award for 11-Day Interim CEO Stint",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T20:30:06Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-takes-just-1-203006197.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLE",
+        "XLK",
+        "NVDA",
+        "PLTR",
+        "XOM",
+        "CVX",
+        "TTE.PA"
+      ],
+      "summary": "Quick Read Nvidia CFO Colette Kress will receive a $250,000 cash payment and a stock award targeted at $20 million after serving as interim CEO for 11 days during a period of leadership turmoil. The company said the a..."
+    },
+    {
       "title": "Why Estée Lauder is building a unified data hub",
       "source": "Yahoo Finance",
       "published": "2026-12-11T20:20:29Z",
@@ -275,95 +363,6 @@
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": "The global beauty company wants to increase connectivity across its data foundation as it implements a growth turnaround strategy."
-    },
-    {
-      "title": "Nvidia Stock in 2027: The Best Case, Base Case, and Worst Case",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T20:20:00Z",
-      "link": "https://www.fool.com/investing/2026/12/11/nvidia-stock-in-2027-the-best-case-base-case-and-worst-case/?.tsrc=rss",
-      "sentiment_score": 0.333,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "NVDA",
-        "ETH-EUR"
-      ],
-      "summary": "Nvidia's stock could soar to $300 or plunge below $100 in 2027, depending on whether explosive earnings growth can overcome lingering regulatory and reputational concerns."
-    },
-    {
-      "title": "Why Broadcom Stock Is Jumping Again",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T20:20:00Z",
-      "link": "https://www.fool.com/investing/2026/12/11/why-broadcom-stock-is-jumping-again/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "EEM",
-        "XLK",
-        "AVGO",
-        "PLTR"
-      ],
-      "summary": "Broadcom stock is outpacing a broad chip rebound as investors seem to take a second look at its strong earnings. A one-day bounce doesn't settle the AI financing and Fed worries, though."
-    },
-    {
-      "title": "ServiceNow vs. Okta: Which Enterprise Software Stock Is a Better Buy for 2027?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T20:20:00Z",
-      "link": "https://www.fool.com/coverage/better-buy/2026/12/11/servicenow-vs-okta-which-enterprise-software-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "NOW",
-        "SAP.DE"
-      ],
-      "summary": "ServiceNow's AI platform serves about 8,700 enterprise customers, while Okta's identity platform counts more than 20,000 customers, but valuation gaps and risk profiles tell very different stories."
-    },
-    {
-      "title": "Microsoft (MSFT) Has Pulled Back from Its High, and I Think It’s a Buying Opportunity",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T20:17:30Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-pulled-back-high-201730425.html?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "MSFT",
-        "BAC"
-      ],
-      "summary": "Microsoft (MSFT) has pulled back sharply from its early November high, when the stock traded near $556, according to TipRanks data. As of the December 10 close, MSFT trades about 21% below its 52-week high. While that..."
-    },
-    {
-      "title": "Why Johnson Outdoors Plunged Today",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T20:15:46Z",
-      "link": "https://www.fool.com/investing/2026/12/11/why-johnson-outdoors-plunged-today/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": "Johnson reported a dismal quarter, as inflationary pressures crimped margins and affected consumer buying appetite."
-    },
-    {
-      "title": "AMD Is Down 19% in a Month as NVIDIA’s Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T20:09:04Z",
-      "link": "https://247wallst.com/investing/2026/12/11/amd-is-down-19-in-a-month-as-nvidias-turmoil-hits-ai-chip-stocks-what-will-it-take-to-get-amd-stock-back-to-500/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "DIA",
-        "XLE",
-        "XLK",
-        "SMH",
-        "NVDA",
-        "AMD",
-        "PLTR",
-        "BAC",
-        "XOM",
-        "CVX",
-        "TTE.PA"
-      ],
-      "summary": "NVIDIA's political and legal troubles are dragging AI chip stocks down, and AMD is caught in the downdraft. Bulls see a supply-constrained winner in waiting, but bears have their own list of warnings, and one insider..."
     },
     {
       "title": "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
