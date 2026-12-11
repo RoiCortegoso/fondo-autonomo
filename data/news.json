@@ -1,118 +1,289 @@
 {
-  "last_updated": "2026-12-11T15:11:17Z",
-  "overall_sentiment": -0.098,
+  "last_updated": "2026-12-11T15:21:16Z",
+  "overall_sentiment": -0.081,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Stifel recorta el precio objetivo de RH a 65 dólares desde 120 por débiles resultados",
+      "title": "William Blair advierte que una pausa prolongada de la Fed podría presionar las bolsas y el crédito",
       "source": "Investing.com ES",
-      "published": "2026-12-11T15:11:17Z",
-      "link": "https://es.investing.com/news/analyst-ratings/stifel-recorta-el-precio-objetivo-de-rh-a-65-dolares-desde-120-por-debiles-resultados-93CH-3962837",
+      "published": "2026-12-11T15:21:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/william-blair-advierte-que-una-pausa-prolongada-de-la-fed-podria-presionar-las-bolsas-y-el-credito-3962949",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "XLK",
+        "PLTR",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La acción BPYPP alcanza un mínimos de 52 semanas en 13,99 USD",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T15:21:16Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-bpypp-alcanza-un-minimos-de-52-semanas-en-1399-usd-93CH-3962948",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las opciones de Carnival Corp. anticipan un movimiento del 5,2% en los resultados del 18 de diciembre",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T15:21:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-opciones-de-carnival-corp-anticipan-un-movimiento-del-52-en-los-resultados-del-18-de-diciembre-93CH-3962946",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Stifel reitera su recomendación de mantener Intuit y ve argumentos para dividir la empresa",
+      "title": "¿Por qué sube hoy la acción de Xpeng?",
       "source": "Investing.com ES",
-      "published": "2026-12-11T15:11:17Z",
-      "link": "https://es.investing.com/news/analyst-ratings/stifel-reitera-su-recomendacion-de-mantener-intuit-y-ve-argumentos-para-dividir-la-empresa-93CH-3962836",
+      "published": "2026-12-11T15:21:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-xpeng-93CH-3962945",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Blackstone Secured Lending Fund toca mínimos de 52 semanas en 21,81 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T15:21:16Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-blackstone-secured-lending-fund-toca-minimos-de-52-semanas-en-2181-dolares-93CH-3962944",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué las acciones de Baidu se disparan hoy?",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T15:21:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-baidu-se-disparan-hoy-93CH-3962943",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "VNQ"
+        "XLK",
+        "PLTR"
       ],
       "summary": ""
     },
     {
-      "title": "Stifel reitera su recomendación de compra en Datadog y mantiene el objetivo de 245 dólares",
+      "title": "La acción de Rapport Therapeutics toca mínimos de 52 semanas en 22,06 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-11T15:11:17Z",
-      "link": "https://es.investing.com/news/analyst-ratings/stifel-reitera-su-recomendacion-de-compra-en-datadog-y-mantiene-el-objetivo-de-245-dolares-93CH-3962835",
+      "published": "2026-12-11T15:21:16Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-rapport-therapeutics-toca-minimos-de-52-semanas-en-2206-dolares-93CH-3962942",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué las acciones de Allegiant Travel se disparan hoy?",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T15:21:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-allegiant-travel-se-disparan-hoy-93CH-3962941",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "VNQ"
+        "AMS.MC"
       ],
       "summary": ""
     },
     {
-      "title": "MXN, ARS, COP, CLP: ¿Que mueve los mercados de América Latina hoy 11 de diciembre?",
+      "title": "Las acciones de Gulfport Energy alcanzan mínimos de 52 semanas en 149,13 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-11T15:11:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/mxn-ars-cop-clp-que-mueve-los-mercados-de-america-latina-hoy-11-de-diciembre-3962832",
+      "published": "2026-12-11T15:21:16Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-gulfport-energy-alcanzan-minimos-de-52-semanas-en-14913-dolares-93CH-3962939",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué las acciones de Frontier se disparan hoy?",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T15:21:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-frontier-se-disparan-hoy-93CH-3962938",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "EnerSyn Global completa la adquisición de Hearty Nova Limited por 1 dólar",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T15:11:17Z",
-      "link": "https://es.investing.com/news/sec-filings/enersyn-global-completa-la-adquisicion-de-hearty-nova-limited-por-1-dolar-93CH-3962831",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Piper Sandler eleva el precio objetivo de Boston Beer a 222 dólares por el potencial de Lytt",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T15:11:17Z",
-      "link": "https://es.investing.com/news/analyst-ratings/piper-sandler-eleva-el-precio-objetivo-de-boston-beer-a-222-dolares-por-el-potencial-de-lytt-93CH-3962824",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Piper Sandler reitera su valoración de ULTA Beauty con objetivo de 720 dólares tras reuniones con el director ejecutivo",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T15:11:17Z",
-      "link": "https://es.investing.com/news/analyst-ratings/piper-sandler-reitera-su-valoracion-de-ulta-beauty-con-objetivo-de-720-dolares-tras-reuniones-con-el-director-ejecutivo-93CH-3962823",
+      "title": "Nvidia stock tests a 13-year floor at a valuation not seen since 2008",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T15:15:22Z",
+      "link": "https://finance.yahoo.com/markets/article/nvidia-stock-tests-a-13-year-floor-at-a-valuation-not-seen-since-2008-151522826.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "VNQ"
+        "DIA",
+        "NVDA"
       ],
-      "summary": ""
+      "summary": "History offers both hope and a warning for Nvidia investors with the stock down nearly half from its record."
     },
     {
-      "title": "KeyBanc eleva el precio objetivo de Humana a 525 dólares por recuperación del BPA",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T15:11:17Z",
-      "link": "https://es.investing.com/news/analyst-ratings/keybanc-eleva-el-precio-objetivo-de-humana-a-525-dolares-por-recuperacion-del-bpa-93CH-3962822",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "Global AI Supercomputer Market Outlook to 2035: Trends, Growth Opportunities, and Competitive Analysis Featuring Meta, IBM, NVIDIA, HP, Fujitsu, Dell, Hitachi",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T15:10:00Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/global-ai-supercomputer-market-outlook-151000959.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "META",
+        "PLTR"
+      ],
+      "summary": "Dublin, Dec. 11, 2026 (GLOBE NEWSWIRE) -- \"AI Supercomputer Market Report: Trends, Forecast and Competitive Analysis to 2035\" has been added to ResearchAndMarkets.com's offering. The global AI supercomputer market is..."
     },
     {
-      "title": "Truist eleva el precio objetivo de Costco a 1.048 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T15:11:17Z",
-      "link": "https://es.investing.com/news/analyst-ratings/truist-eleva-el-precio-objetivo-de-costco-a-1048-dolares-93CH-3962821",
+      "title": "Microsoft Races to Fix Second Major Security Flaw in Days",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T15:09:21Z",
+      "link": "https://finance.yahoo.com/technology/articles/microsoft-races-fix-second-major-150921356.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "COST"
+        "MSFT"
       ],
-      "summary": ""
+      "summary": "The technology giant faces another test of customer trust."
     },
     {
-      "title": "Piper Sandler recorta el precio objetivo de Alphabet a 342 dólares por la disrupción de la IA en las búsquedas",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T15:11:17Z",
-      "link": "https://es.investing.com/news/analyst-ratings/piper-sandler-recorta-el-precio-objetivo-de-alphabet-a-342-dolares-por-la-disrupcion-de-la-ia-en-las-busquedas-93CH-3962820",
+      "title": "Nvidia vs. SK Hynix: Which AI Stock Is a Better Buy for 2027?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T15:06:22Z",
+      "link": "https://www.fool.com/coverage/better-buy/2026/12/11/nvidia-vs-sk-hynix-which-ai-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Nvidia's data center business has made it a closely watched name, while SK Hynix's revenue jumped about 220.3% as it leaned into AI memory."
+    },
+    {
+      "title": "Is It Too Late to Buy the Invesco QQQ? Here's What History Actually Shows.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T15:05:02Z",
+      "link": "https://www.fool.com/investing/2026/12/11/is-it-too-late-to-buy-the-invesco-qqq-heres-what-history-actually-shows/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "QQQ",
+        "LLY"
+      ],
+      "summary": "Has the QQQ already bottomed out from its peak?"
+    },
+    {
+      "title": "Nvidia Stock Is Down Near $130. Here's Why I'm Not Buying More Yet.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T15:05:02Z",
+      "link": "https://www.fool.com/investing/2026/12/11/nvidia-stock-is-down-near-usd130-here-s-why-i-m-not-buying-more-yet/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "GOOGL"
+        "DIA",
+        "NVDA"
       ],
-      "summary": ""
+      "summary": "Nvidia's stock has plunged despite exceptional earnings growth. Its newly filed quarterly report highlights both the company's enormous opportunities and some troubling risks. Here's why I'm holding my shares but not..."
+    },
+    {
+      "title": "AI for Customer Service Market Forecast to Grow from $14.8 Billion (2025) to $73.9 Billion by 2032, Profiling IBM, Microsoft, Oracle, NICE, Kore.ai & Other Key Players",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T15:05:00Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/ai-customer-market-forecast-grow-150500945.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "ORCL",
+        "PLTR"
+      ],
+      "summary": "Rising digital interaction volumes and enterprise investment in conversational and generative AI are driving adoption, with generative AI forecast to reach $55.7 billion by 2032 and China growing at a 24.4% CAGR.Dubli..."
+    },
+    {
+      "title": "‘Massive Call Options,’ Says Wells Fargo’s Ken Gawrelski of Tesla’s Robotaxi and Humanoid Robot Bets. Tesla Stock Is Down 23% This Year After the SpaceX Merger Fell Apart",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T15:04:26Z",
+      "link": "https://247wallst.com/investing/2026/12/11/massive-call-options-says-wells-fargos-ken-gawrelski-of-teslas-robotaxi-and-humanoid-robot-bets-tesla-stock-is-down-23-this-year-after-the-spacex-merger-fell-apart/?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLK",
+        "TSLA",
+        "PLTR",
+        "UBER"
+      ],
+      "summary": "With the SpaceX deal dead, Tesla must stand on its own again. One Wall Street firm sees hidden bets in robotaxis and humanoid robots, while a bearish rival warns of trouble ahead. Who has the stronger case?"
+    },
+    {
+      "title": "Nvidia Faces $31B Revenue Shift Under Vera Rubin Rental Plan, StoneX Says As It Cuts Price Target",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T15:02:15Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-faces-31-b-revenue-shift-under-vera-rubin-rental-plan-stone-x-says-as-it-cuts-price-target/cN58XY6R9yF?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "StoneX analyst expects about 4.2% of Nvidia's fiscal 2028 revenue to move to rentals under StoneX's base case."
+    },
+    {
+      "title": "Nvidia vs. Broadcom: Which chip stock do you want in your portfolio?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T15:02:00Z",
+      "link": "https://finance.yahoo.com/video/nvidia-vs-broadcom-which-chip-stock-do-you-want-in-your-portfolio-150200383.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "NVDA",
+        "AVGO",
+        "PLTR"
+      ],
+      "summary": "It's Broadcom (AVGO) versus Nvidia (NVDA) as Yahoo Finance Executive Editor Brian Sozzi provides his patented analysis of these two titans in the AI chip space."
+    },
+    {
+      "title": "“Nationalizing 41 American Companies,” Including a Cut of Nvidia’s Profits, Worries Mike Pence. Nvidia Holders Should Too",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T14:59:41Z",
+      "link": "https://www.tikr.com/blog/nationalizing-41-american-companies-including-a-cut-of-nvidias-profits-worries-mike-pence-nvidia-holders-should-too?ref=yahoofinance&tlnk=yf-261211-737mq7xr&.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "NVDA",
+        "INTC"
+      ],
+      "summary": "Key TakeawaysMike Pence called out “nationalizing 41 American companies” as Trump weighs a stake in Nvidia. Intel was losing money when Washington bought in."
+    },
+    {
+      "title": "AI in Oncology Market to Witness 26.9% CAGR and Reach $23.7 Billion by 2032 - Benchmark NVIDIA, GE HealthCare, Siemens Healthineers, ConcertAI and Other Key Players",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T14:57:00Z",
+      "link": "https://finance.yahoo.com/healthcare/articles/ai-oncology-market-witness-26-145700388.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "XLV",
+        "NVDA",
+        "INTC",
+        "PLTR",
+        "UNH",
+        "SIE.DE"
+      ],
+      "summary": "Dublin, Dec. 11, 2026 (GLOBE NEWSWIRE) -- \"AI in Oncology - Global Strategic Business Report\" has been added to ResearchAndMarkets.com's offering. The global artificial intelligence in oncology market was valued at an..."
     },
     {
       "title": "I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?",
@@ -125,51 +296,6 @@
       "summary": "There are a few things to watch for when you are the beneficiary of a Roth."
     },
     {
-      "title": "Stock Market Today: Nasdaq Flat After Market Sell-Off As Oil Prices Plunge; Anthropic Moves Up (Live Coverage)",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T14:51:11Z",
-      "link": "https://finance.yahoo.com/m/a26165e1-cc34-38e9-b6f2-cf2bfe478853/stock-market-today%3A-nasdaq.html?.tsrc=rss",
-      "sentiment_score": -0.6,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "QQQ",
-        "XLE",
-        "XOM",
-        "CVX",
-        "TTE.PA"
-      ],
-      "summary": "The tech-heavy Nasdaq composite falls Friday as oil prices plunge. Anthropic stock rallies Friday."
-    },
-    {
-      "title": "AI in Mental Health Presents a $6.9 Billion Global Market Opportunity by 2032 - Microsoft, Lyra Health, Limbic and Woebot Health Battle for Share",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T14:50:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/ai-mental-health-presents-6-145000832.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "INTC",
-        "PLTR"
-      ],
-      "summary": "Dublin, Dec. 11, 2026 (GLOBE NEWSWIRE) -- \"AI in Mental Health - Global Strategic Business Report\" has been added to ResearchAndMarkets.com's offering. The global artificial intelligence (AI) in mental health market w..."
-    },
-    {
-      "title": "The Worst CEO Of 2026: Nvidia’s Jensen Huang",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T14:47:36Z",
-      "link": "https://247wallst.com/investing/2026/12/11/the-worst-ceo-of-2026-nvidias-jensen-huang/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "It would have been nice to have a horse race for the worst CEO for 2026. Jensen Huang has won by miles, and the list of reasons is too long to mention. He has certainly turned the world’s most valuable and probably ad..."
-    },
-    {
       "title": "Trump Media’s shareholders are about to vote on its fusion merger. Democrats are gearing up to scrutinize the deal.",
       "source": "MarketWatch",
       "published": "2026-12-11T14:46:00Z",
@@ -178,54 +304,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "Truth Social’s parent company on Monday will hold a shareholder vote on a merger with a nuclear-fusion company."
-    },
-    {
-      "title": "AI-Based Medical Imaging Algorithm Validation Test Platforms Market Forecast to Grow from $130 Million (2026) to $220 Million by 2030, Profiling Microsoft, Aidoc, CARPL.ai, Enlitic & 9 Other Key Players",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T14:44:00Z",
-      "link": "https://finance.yahoo.com/healthcare/articles/ai-based-medical-imaging-algorithm-144400080.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "PLTR",
-        "LLY"
-      ],
-      "summary": "Demand for clinically validated imaging AI, continuous performance monitoring and regulatory-ready workflows is driving adoption, with North America dominant in 2025 and Asia-Pacific forecast to grow fastest through 2..."
-    },
-    {
-      "title": "Dell Sinks 9% as Nvidia Rents Rather Than Sells AI Systems in “Stunning Change”",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T14:41:42Z",
-      "link": "https://www.tikr.com/blog/dell-sinks-9-as-nvidia-rents-rather-than-sells-ai-systems-in-stunning-change?ref=yahoofinance&tlnk=yf-261211-pxh6m643&.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "ORCL",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysDell shares fell 9% after Nvidia said it would stop selling its advanced AI systems outright to “regional cloud providers. ”Nvidia hasn’t said which clouds count as regional, so the hit to Dell’s $132."
-    },
-    {
-      "title": "Nvidia Warns of “Possible Material Fines” Over Taiwan Deliveries. Its Discount Isn’t Going Away",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T14:39:28Z",
-      "link": "https://www.tikr.com/blog/nvidia-warns-of-possible-material-fines-over-taiwan-deliveries-its-discount-isnt-going-away?ref=yahoofinance&tlnk=yf-261211-gqx577qf&.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": "Key TakeawaysNvidia’s delayed 10-Q, filed Dec. 9, says fines over certain Taiwan deliveries of export-controlled chips to one customer could be material, and Nvidia can’t estimate them yet."
     },
     {
       "title": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
@@ -241,34 +319,6 @@
       "summary": "Nicky Hilton Rothschild has apologized for complaining about her nanny’s order in ‘lobster salad gate.’ It still raises the question: how should you handle lunch with your boss?"
     },
     {
-      "title": "FHIR Integration Services Market Forecast to Grow from $1.85 Billion (2026) to $3.91 Billion by 2030, Profiling Microsoft, Google, Epic Systems, InterSystems & 20 Other Key Players",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T14:38:00Z",
-      "link": "https://finance.yahoo.com/healthcare/articles/fhir-integration-services-market-forecast-143800098.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "MSFT",
-        "GOOGL",
-        "ORCL"
-      ],
-      "summary": "Interoperability mandates, near-universal EHR adoption and cloud-native, API-based data exchange are driving demand, with North America the largest region in 2025 and Asia-Pacific forecast to grow fastest through 2030..."
-    },
-    {
-      "title": "Billionaire Paul Marshall’s Marshall Wace Reported a $114 Billion 13F Portfolio, and Nvidia Is Its Largest Individual Stock",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T14:31:07Z",
-      "link": "https://247wallst.com/investing/2026/12/11/billionaire-paul-marshalls-marshall-wace-reported-a-114-billion-13f-portfolio-and-nvidia-is-its-largest-individual-stock/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Marshall Wace's latest 13F shows a hedge fund betting big on AI, yet the biggest rows are not tech stocks at all. Here is what the filing reveals, what it hides, and why the missing short side matters."
-    },
-    {
       "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
       "source": "MarketWatch",
       "published": "2026-12-11T14:30:00Z",
@@ -280,61 +330,6 @@
         "PLTR"
       ],
       "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”"
-    },
-    {
-      "title": "AI-Powered Speech Synthesis Market Forecast to Grow from $4.84 Billion (2026) to $15.37 Billion by 2032, Profiling Amazon Web Services, Microsoft, IBM, Baidu, ElevenLabs & 20 Other Key Players",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T14:23:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/ai-powered-speech-synthesis-market-142300389.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "AMZN",
-        "PLTR"
-      ],
-      "summary": "Demand for natural, multilingual and low-latency synthetic voices across customer service, media localization, accessibility and automotive interfaces is driving adoption, alongside rising focus on consent, provenance..."
-    },
-    {
-      "title": "Jensen Huang Told Congress His Affair With a Suspected Chinese Spy Was ‘a Serious Personal Mistake.’ Nvidia Has Tumbled 16% This Week as Lawmakers Question His Future",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T14:21:04Z",
-      "link": "https://247wallst.com/investing/2026/12/11/jensen-huang-told-congress-his-affair-with-a-suspected-chinese-spy-was-a-serious-personal-mistake-nvidia-has-tumbled-16-this-week-as-lawmakers-question-his-future/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Jensen Huang apologized to a classified House hearing, but the lawmakers in the room left unconvinced, and one analyst just slashed the odds he keeps his job. A December 17 Senate interview could decide what happens n..."
-    },
-    {
-      "title": "Lawmakers slam Jensen Huang after closed hearing",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T14:20:39Z",
-      "link": "https://finance.yahoo.com/video/lawmakers-slam-jensen-huang-after-closed-hearing-142039517.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA",
-        "INTC"
-      ],
-      "summary": "The 8:30 hosts, Julie Hyman, Pras Subramanian, and Jake Conley, discuss Nvidia (NVDA) CEO Jensen Huang's closed House Intelligence Committee hearing, his third Capitol Hill appearance in 10 days, with lawmakers voicin..."
-    },
-    {
-      "title": "Nvidia stock slips as chip sector attempts to stabilize",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T14:15:57Z",
-      "link": "https://finance.yahoo.com/markets/article/nvidia-stock-slips-as-chip-sector-attempts-to-stabalize-144106651.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Chip stocks attempted to rebound on Friday as Nvidia shares showed signs of stabilization."
     },
     {
       "title": "Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders bet on end to Iran war",
