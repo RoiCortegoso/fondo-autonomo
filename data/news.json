@@ -1,13 +1,50 @@
 {
-  "last_updated": "2026-12-11T19:11:14Z",
+  "last_updated": "2026-12-11T19:21:15Z",
   "overall_sentiment": -0.025,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "OpenAI lanza GPT-6.3 Astra con modo persistente",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T19:21:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/openai-lanza-gpt63-astra-con-modo-persistente-3963063",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Axiom Solutions International se escindirá de Flex y cotizará en Nasdaq en enero",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T19:21:15Z",
+      "link": "https://es.investing.com/news/sec-filings/axiom-solutions-international-se-escindira-de-flex-y-cotizara-en-nasdaq-en-enero-93CH-3963061",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "SOL-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Apollo y CVC estudian posibles ofertas por parte de Melrose Industries",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T19:21:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/apollo-y-cvc-estudian-posibles-ofertas-por-parte-de-melrose-industries-3963059",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Dine Brands en la conferencia de KeyBanc: apuesta por el formato de doble marca",
       "source": "Investing.com ES",
-      "published": "2026-12-11T19:11:14Z",
+      "published": "2026-12-11T19:21:15Z",
       "link": "https://es.investing.com/news/transcripts/dine-brands-en-la-conferencia-de-keybanc-apuesta-por-el-formato-de-doble-marca-93CH-3963058",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +54,7 @@
     {
       "title": "Living Bilbao integra inmobiliaria, interiorismo y segregación de pisos grandes en un mismo servicio",
       "source": "Investing.com ES",
-      "published": "2026-12-11T19:11:14Z",
+      "published": "2026-12-11T19:21:15Z",
       "link": "https://es.investing.com/news/stock-market-news/living-bilbao-integra-inmobiliaria-interiorismo-y-segregacion-de-pisos-grandes-en-un-mismo-servicio-3963057",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +64,7 @@
     {
       "title": "Yandiola refuerza su propuesta en La Alhóndiga de Bilbao con restaurante, roof top y eventos de empresa",
       "source": "Investing.com ES",
-      "published": "2026-12-11T19:11:14Z",
+      "published": "2026-12-11T19:21:15Z",
       "link": "https://es.investing.com/news/stock-market-news/yandiola-refuerza-su-propuesta-en-la-alhondiga-de-bilbao-con-restaurante-roof-top-y-eventos-de-empresa-3963056",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +74,7 @@
     {
       "title": "GE Aerospace declara un dividendo de 0,47 dólares pagadero en enero de 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-11T19:11:14Z",
+      "published": "2026-12-11T19:21:15Z",
       "link": "https://es.investing.com/news/company-news/ge-aerospace-declara-un-dividendo-de-047-dolares-pagadero-en-enero-de-2027-93CH-3963054",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -51,7 +88,7 @@
     {
       "title": "La acción de Genworth Financial toca mínimos de 52 semanas en 7,04 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-11T19:11:14Z",
+      "published": "2026-12-11T19:21:15Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-genworth-financial-toca-minimos-de-52-semanas-en-704-dolares-93CH-3963053",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -61,7 +98,7 @@
     {
       "title": "Depapelpintado, la tienda online que acerca el papel pintado de diseño a los hogares españoles",
       "source": "Investing.com ES",
-      "published": "2026-12-11T19:11:14Z",
+      "published": "2026-12-11T19:21:15Z",
       "link": "https://es.investing.com/news/stock-market-news/depapelpintado-la-tienda-online-que-acerca-el-papel-pintado-de-diseno-a-los-hogares-espanoles-3963050",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -71,7 +108,7 @@
     {
       "title": "LoDigitalizo, agencia de marketing digital de Bilbao, refuerza su línea de posicionamiento en IA",
       "source": "Investing.com ES",
-      "published": "2026-12-11T19:11:14Z",
+      "published": "2026-12-11T19:21:15Z",
       "link": "https://es.investing.com/news/stock-market-news/lodigitalizo-agencia-de-marketing-digital-de-bilbao-refuerza-su-linea-de-posicionamiento-en-ia-3963051",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -79,42 +116,22 @@
       "summary": ""
     },
     {
-      "title": "Los márgenes de gasolina en el noroeste de Europa suben mientras el petróleo cae un 5%",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T19:11:14Z",
-      "link": "https://es.investing.com/news/commodities-news/los-margenes-de-gasolina-en-el-noroeste-de-europa-suben-mientras-el-petroleo-cae-un-5-93CH-3963049",
+      "title": "Move over, humans: Waymo robotaxis have 95% fewer injury claims than human drivers, Swiss Re finds",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T18:59:55Z",
+      "link": "https://finance.yahoo.com/markets/stocks/article/move-over-humans-waymo-robotaxis-have-95-fewer-injury-claims-than-human-drivers-swiss-re-finds-185955505.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "XLE",
-        "GLD",
-        "USO",
-        "XOM",
-        "CVX",
-        "TTE.PA",
-        "SOL-EUR"
+        "XLK",
+        "GOOGL",
+        "TSLA",
+        "PLTR",
+        "UBER",
+        "LLY",
+        "ALV.DE"
       ],
-      "summary": ""
-    },
-    {
-      "title": "El acuerdo presupuestario de la UE debe alcanzarse antes de marzo, dice Macron",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T19:11:14Z",
-      "link": "https://es.investing.com/news/economy-news/el-acuerdo-presupuestario-de-la-ue-debe-alcanzarse-antes-de-marzo-dice-macron-93CH-3963048",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Lloyd’s de Londres recorta empleos tras una reestructuración",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T19:11:14Z",
-      "link": "https://es.investing.com/news/company-news/lloyds-de-londres-recorta-empleos-tras-una-reestructuracion-93CH-3963045",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "According to a new study from reinsurance giant Swiss Re, Alphabet's Waymo robotaxis are dramatically safer than human drivers on the road."
     },
     {
       "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
@@ -167,7 +184,7 @@
       "summary": "Tech stocks were higher Friday afternoon, with the State Street Technology Select Sector SPDR ETF (X"
     },
     {
-      "title": "TikTok’s Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
+      "title": "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
       "source": "MarketWatch",
       "published": "2026-12-11T18:35:00Z",
       "link": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories",
@@ -191,6 +208,19 @@
         "BTC-EUR"
       ],
       "summary": "Also in Weekend Reads: A possible bottom for bitcoin, year-end tax moves and advice from the Moneyist."
+    },
+    {
+      "title": "Jim Cramer Calls Intel His “Biggest Investing Mistake of 2026”",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T18:33:10Z",
+      "link": "https://247wallst.com/investing/2026/12/11/jim-cramer-calls-intel-his-biggest-investing-mistake-of-2026/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "INTC",
+        "SOL-EUR"
+      ],
+      "summary": "Cramer sold a stock he once trusted and moved the money to its fiercest rival, citing promises that kept slipping. Intel's data center business is booming, so why did a veteran picker still decide the turnaround story..."
     },
     {
       "title": "Nvidia Is Down 48% From Its Peak. 3% More Could Trigger Polymarket’s ‘AI Bubble Burst’ Bet",
@@ -290,33 +320,6 @@
         "PLTR"
       ],
       "summary": "Microsoft (NASDAQ:MSFT) helped bankroll OpenAI‘s rise. Now it is taking on its longtime partner in one of AI’s biggest businesses: writing software. Microsoft has developed an AI model that matches OpenAI’s flagship m..."
-    },
-    {
-      "title": "Who has more influence: The 'Bank of Nvidia' or the Fed?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T18:18:27Z",
-      "link": "https://finance.yahoo.com/video/who-has-more-influence-the-bank-of-nvidia-or-the-fed-181827150.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Host Turney Duff and his panel of experts weigh in on the Federal Reserve's latest rate hike, Nvidia's (NVDA) role in financing the AI boom, and why markets are swinging on every headline. Today's panel includes David..."
-    },
-    {
-      "title": "2 Threats That Are Dragging Dell Stock Down",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T18:18:00Z",
-      "link": "https://finance.yahoo.com/m/05798b2a-b4c7-37c9-9682-35289a7f289e/2-threats-that-are-dragging.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "DIA"
-      ],
-      "summary": "The stock is sliding to end the week. Here's what's worrying investors."
     },
     {
       "title": "Gadi Eisenkot’s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war",
