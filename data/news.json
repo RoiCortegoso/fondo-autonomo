@@ -1,24 +1,120 @@
 {
-  "last_updated": "2026-12-11T10:51:15Z",
-  "overall_sentiment": -0.095,
+  "last_updated": "2026-12-11T11:01:17Z",
+  "overall_sentiment": 0.019,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Las acciones de Sunrise caen tras la rebaja de Citi",
+      "title": "Roblox sube de calificación en JPMorgan por perspectivas de crecimiento para 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-11T10:51:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-sunrise-caen-tras-la-rebaja-de-citi-93CH-3962237",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
+      "published": "2026-12-11T11:01:17Z",
+      "link": "https://es.investing.com/news/analyst-ratings/roblox-sube-de-calificacion-en-jpmorgan-por-perspectivas-de-crecimiento-para-2027-93CH-3962292",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "JPM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "JPMorgan mejora su valoración de AppLovin por el despliegue del modelo AXON",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T11:01:17Z",
+      "link": "https://es.investing.com/news/analyst-ratings/jpmorgan-mejora-su-valoracion-de-applovin-por-el-despliegue-del-modelo-axon-93CH-3962291",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "JPM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "BofA recorta el precio objetivo de Dover a 230 dólares por desaceleración del crecimiento",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T11:01:17Z",
+      "link": "https://es.investing.com/news/analyst-ratings/bofa-recorta-el-precio-objetivo-de-dover-a-230-dolares-por-desaceleracion-del-crecimiento-93CH-3962289",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "BAC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "JPMorgan mejora la calificación de Duolingo por crecimiento de DAU y sube el precio objetivo a 200 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T11:01:17Z",
+      "link": "https://es.investing.com/news/analyst-ratings/jpmorgan-mejora-la-calificacion-de-duolingo-por-crecimiento-de-dau-y-sube-el-precio-objetivo-a-200-dolares-93CH-3962288",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "JPM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Mizuho reitera su calificación sobre Neurocrine Bio tras la pausa de un competidor",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T11:01:17Z",
+      "link": "https://es.investing.com/news/analyst-ratings/mizuho-reitera-su-calificacion-sobre-neurocrine-bio-tras-la-pausa-de-un-competidor-93CH-3962287",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Stifel reitera su recomendación de compra en Costco ante el sólido crecimiento de socios en el primer trimestre",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T11:01:17Z",
+      "link": "https://es.investing.com/news/analyst-ratings/stifel-reitera-su-recomendacion-de-compra-en-costco-ante-el-solido-crecimiento-de-socios-en-el-primer-trimestre-93CH-3962286",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "VNQ",
+        "AMZN",
+        "COST"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "BMO Capital reitera su calificación de bajo rendimiento en Lululemon tras el plan de reestructuración de su nueva directora ejecutiva",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T11:01:17Z",
+      "link": "https://es.investing.com/news/analyst-ratings/bmo-capital-reitera-su-calificacion-de-bajo-rendimiento-en-lululemon-tras-el-plan-de-reestructuracion-de-su-nueva-directora-ejecutiva-93CH-3962284",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Raymond James eleva el precio objetivo de AFLAC a 130 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T11:01:17Z",
+      "link": "https://es.investing.com/news/analyst-ratings/raymond-james-eleva-el-precio-objetivo-de-aflac-a-130-dolares-93CH-3962282",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "¿Subirá el BoE los tipos la próxima semana? Esto es lo que espera BofA",
+      "title": "Consigue un 55% de descuento en InvestingPro antes de que acabe nuestra oferta extendida del Cyber Monday",
       "source": "Investing.com ES",
-      "published": "2026-12-11T10:51:15Z",
-      "link": "https://es.investing.com/news/economic-indicators/subira-el-boe-los-tipos-la-proxima-semana-esto-es-lo-que-espera-bofa-3962238",
+      "published": "2026-12-11T11:01:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/consigue-un-55-de-descuento-en-investingpro-antes-de-que-acabe-nuestra-oferta-extendida-del-cyber-monday-3962293",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "BofA recorta el precio objetivo de Axon Enterprise a 630 dólares tras resultados mixtos del tercer trimestre",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T11:01:17Z",
+      "link": "https://es.investing.com/news/analyst-ratings/bofa-recorta-el-precio-objetivo-de-axon-enterprise-a-630-dolares-tras-resultados-mixtos-del-tercer-trimestre-93CH-3962272",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
@@ -27,84 +123,45 @@
       "summary": ""
     },
     {
-      "title": "Citi prevé que el déficit por cuenta corriente de Turquía se amplíe hasta 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T10:51:15Z",
-      "link": "https://es.investing.com/news/economy-news/citi-preve-que-el-deficit-por-cuenta-corriente-de-turquia-se-amplie-hasta-2027-93CH-3962235",
+      "title": "Fed rate hike lands at the worst possible moment for the anxious AI trade",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T11:00:00Z",
+      "link": "https://finance.yahoo.com/technology/article/fed-rate-hike-lands-at-the-worst-possible-moment-for-the-anxious-ai-trade-110000670.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "SPY",
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "Investors were questioning the debt financing and circular relationships of the AI ecosystem prior to the Fed's more hawkish turn."
     },
     {
-      "title": "El director ejecutivo de Rb Global vende acciones por 840.000 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T10:51:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-rb-global-vende-acciones-por-840000-dolares-93CH-3962233",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El gas europeo cae hacia su cuarta pérdida semanal consecutiva",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T10:51:15Z",
-      "link": "https://es.investing.com/news/commodities-news/el-gas-europeo-cae-hacia-su-cuarta-perdida-semanal-consecutiva-3962232",
-      "sentiment_score": -1.0,
+      "title": "MSFT Stock Alert: Microsoft Scrambles to Fix Actively Exploited Server Vulnerability",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T10:54:11Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/msft-stock-alert-microsoft-scrambles-105411692.html?.tsrc=rss",
+      "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "MSFT"
+      ],
+      "summary": "Microsoft Warns Businesses to Patch Internet-Facing Servers Immediately"
     },
     {
-      "title": "ÚLTIMAS 24 HORAS: No pierdas el 55% de descuento en InvestingPro",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T10:51:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/ultimas-24-horas-no-pierdas-el-55-de-descuento-en-investingpro-3962234",
+      "title": "What Happens to Nvidia Stock if Jensen Huang Leaves for Good?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T10:50:02Z",
+      "link": "https://www.fool.com/investing/2026/12/11/what-happens-to-nvidia-stock-if-jensen-huang-leaves-for-good/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director de contabilidad de Chewy vende acciones por 19.750 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T10:51:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-contabilidad-de-chewy-vende-acciones-por-19750-dolares-93CH-3962230",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director ejecutivo de Brunswick vende acciones por 2,60 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T10:51:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-brunswick-vende-acciones-por-260-millones-de-dolares-93CH-3962229",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Circio en el Capital Market Day de ProHearings: rica en caja y en fase inicial",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T10:51:15Z",
-      "link": "https://es.investing.com/news/transcripts/circio-en-el-capital-market-day-de-prohearings-rica-en-caja-y-en-fase-inicial-93CH-3962227",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Roblox?",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T10:51:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-roblox-93CH-3962226",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR",
+        "BAC"
+      ],
+      "summary": "Nvidia lost its CEO and got him back within 11 days. Here is how to think about the shares if the board loses him again."
     },
     {
       "title": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
@@ -300,51 +357,6 @@
         "TSLA"
       ],
       "summary": "About 52% of Europeans surveyed support allowing Tesla's (TSLA) full self-driving software across Eu"
-    },
-    {
-      "title": "SpaceX and Tesla Call Off Merger. This is the Stock I'd Want to Own Now (the Answer Might Surprise You)",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T09:26:01Z",
-      "link": "https://www.fool.com/investing/2026/12/11/spacex-tesla-call-off-merger-stock-want-own-now-answer-might-surprise/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TSLA"
-      ],
-      "summary": "In a securities filing, Tesla reported that the special committees of both Tesla and SpaceX were unable to come to terms."
-    },
-    {
-      "title": "Nvidia’s 10-Q Filing With No Retrospective Change, Strong Broadcom Report Soothed AI Investors This Week",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T09:24:30Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-10-q-filing-with-no-retrospective-change-strong-broadcom-report-soothed-ai-investors-this-week/cN5858CR9yb?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "AVGO",
-        "PLTR"
-      ],
-      "summary": "Nvidia kept its previously reported figures intact, according to the 10-Q filed after a delay on Wednesday, providing some relief to investors."
-    },
-    {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall as investors go risk-off amid AI, Fed worries",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T09:18:20Z",
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "QQQ",
-        "DIA",
-        "XLK",
-        "ORCL",
-        "PLTR",
-        "BAC"
-      ],
-      "summary": "Stocks were under pressure as central bank tightening, setbacks in the AI build-out, and worries about neocloud companies spooked markets."
     },
     {
       "title": "Las acciones caen y el dólar se dispara después de la subida de tipos de la Reserva Federal",
