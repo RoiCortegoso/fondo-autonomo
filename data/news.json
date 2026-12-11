@@ -1,13 +1,59 @@
 {
-  "last_updated": "2026-12-11T15:31:17Z",
-  "overall_sentiment": -0.09,
+  "last_updated": "2026-12-11T15:41:21Z",
+  "overall_sentiment": -0.076,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Exclusiva: El director ejecutivo de J&J Snack Foods prevé un retorno al crecimiento tras un año de transición",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T15:41:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/exclusiva-el-director-ejecutivo-de-jj-snack-foods-preve-un-retorno-al-crecimiento-tras-un-ano-de-transicion-3962955",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "BJ’s Wholesale Club obtiene una línea de crédito renovable no garantizada de 1.000 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T15:41:21Z",
+      "link": "https://es.investing.com/news/sec-filings/bjs-wholesale-club-obtiene-una-linea-de-credito-renovable-no-garantizada-de-1000-millones-de-dolares-93CH-3962954",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "COST",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de HubSpot caen a mínimos de 52 semanas en 169,47 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T15:41:21Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-hubspot-caen-a-minimos-de-52-semanas-en-16947-dolares-93CH-3962952",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La RTA de Dubái firma un MoU con la filial Robo.ai sobre sistemas visuales",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T15:41:21Z",
+      "link": "https://es.investing.com/news/company-news/la-rta-de-dubai-firma-un-mou-con-la-filial-roboai-sobre-sistemas-visuales-93CH-3962951",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
       "title": "William Blair advierte que una pausa prolongada de la Fed podría presionar las bolsas y el crédito",
       "source": "Investing.com ES",
-      "published": "2026-12-11T15:31:17Z",
+      "published": "2026-12-11T15:41:21Z",
       "link": "https://es.investing.com/news/stock-market-news/william-blair-advierte-que-una-pausa-prolongada-de-la-fed-podria-presionar-las-bolsas-y-el-credito-3962949",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -22,7 +68,7 @@
     {
       "title": "La acción BPYPP alcanza un mínimos de 52 semanas en 13,99 USD",
       "source": "Investing.com ES",
-      "published": "2026-12-11T15:31:17Z",
+      "published": "2026-12-11T15:41:21Z",
       "link": "https://es.investing.com/news/company-news/la-accion-bpypp-alcanza-un-minimos-de-52-semanas-en-1399-usd-93CH-3962948",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -32,7 +78,7 @@
     {
       "title": "Las opciones de Carnival Corp. anticipan un movimiento del 5,2% en los resultados del 18 de diciembre",
       "source": "Investing.com ES",
-      "published": "2026-12-11T15:31:17Z",
+      "published": "2026-12-11T15:41:21Z",
       "link": "https://es.investing.com/news/stock-market-news/las-opciones-de-carnival-corp-anticipan-un-movimiento-del-52-en-los-resultados-del-18-de-diciembre-93CH-3962946",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -42,7 +88,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Xpeng?",
       "source": "Investing.com ES",
-      "published": "2026-12-11T15:31:17Z",
+      "published": "2026-12-11T15:41:21Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-xpeng-93CH-3962945",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -52,7 +98,7 @@
     {
       "title": "La acción de Blackstone Secured Lending Fund toca mínimos de 52 semanas en 21,81 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-11T15:31:17Z",
+      "published": "2026-12-11T15:41:21Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-blackstone-secured-lending-fund-toca-minimos-de-52-semanas-en-2181-dolares-93CH-3962944",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -62,7 +108,7 @@
     {
       "title": "¿Por qué las acciones de Baidu se disparan hoy?",
       "source": "Investing.com ES",
-      "published": "2026-12-11T15:31:17Z",
+      "published": "2026-12-11T15:41:21Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-baidu-se-disparan-hoy-93CH-3962943",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -70,48 +116,6 @@
         "XLK",
         "PLTR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Rapport Therapeutics toca mínimos de 52 semanas en 22,06 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T15:31:17Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-rapport-therapeutics-toca-minimos-de-52-semanas-en-2206-dolares-93CH-3962942",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué las acciones de Allegiant Travel se disparan hoy?",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T15:31:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-allegiant-travel-se-disparan-hoy-93CH-3962941",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "AMS.MC"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Gulfport Energy alcanzan mínimos de 52 semanas en 149,13 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T15:31:17Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-gulfport-energy-alcanzan-minimos-de-52-semanas-en-14913-dolares-93CH-3962939",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué las acciones de Frontier se disparan hoy?",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T15:31:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-frontier-se-disparan-hoy-93CH-3962938",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
       "summary": ""
     },
     {
