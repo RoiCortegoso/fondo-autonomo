@@ -1,13 +1,59 @@
 {
-  "last_updated": "2026-12-11T01:31:17Z",
-  "overall_sentiment": -0.057,
+  "last_updated": "2026-12-11T01:41:15Z",
+  "overall_sentiment": -0.129,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Las acciones de Ingenia caen a mínimos de seis años tras rechazar oferta de Discovery Parks",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T01:41:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-ingenia-caen-a-minimos-de-seis-anos-tras-rechazar-oferta-de-discovery-parks-3961885",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El petróleo se encamina a pérdidas semanales pese a riesgos en Oriente Próximo",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T01:41:15Z",
+      "link": "https://es.investing.com/news/commodities-news/el-petroleo-se-encamina-a-perdidas-semanales-pese-a-riesgos-en-oriente-proximo-3961884",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLE",
+        "USO",
+        "XOM",
+        "CVX",
+        "TTE.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Vercel explora una posible salida a bolsa tan pronto como en 2026",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T01:41:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/vercel-explora-una-posible-salida-a-bolsa-tan-pronto-como-en-2026-93CH-3961882",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué se desploma hoy la acción de Ingenia Communities?",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T01:41:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-ingenia-communities-93CH-3961881",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Los futuros de las acciones de EE.UU. caen por temores sobre la IA y los tipos de interés",
       "source": "Investing.com ES",
-      "published": "2026-12-11T01:31:17Z",
+      "published": "2026-12-11T01:41:15Z",
       "link": "https://es.investing.com/news/stock-market-news/los-futuros-de-las-acciones-de-eeuu-caen-por-temores-sobre-la-ia-y-los-tipos-de-interes-3961879",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -19,7 +65,7 @@
     {
       "title": "El director Gerald J. Cardinale compra 9,84 millones de dólares en acciones de Skydance",
       "source": "Investing.com ES",
-      "published": "2026-12-11T01:31:17Z",
+      "published": "2026-12-11T01:41:15Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-gerald-j-cardinale-compra-984-millones-de-dolares-en-acciones-de-skydance-93CH-3961878",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -29,7 +75,7 @@
     {
       "title": "El oro extiende pérdidas mientras la inflación en EE.UU. refuerza las apuestas de subidas de tipos",
       "source": "Investing.com ES",
-      "published": "2026-12-11T01:31:17Z",
+      "published": "2026-12-11T01:41:15Z",
       "link": "https://es.investing.com/news/stock-market-news/el-oro-extiende-perdidas-mientras-la-inflacion-en-eeuu-refuerza-las-apuestas-de-subidas-de-tipos-3961875",
       "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
@@ -41,7 +87,7 @@
     {
       "title": "Coliseum Capital compra 32,5 millones de dólares en acciones de Universal Technical Institute",
       "source": "Investing.com ES",
-      "published": "2026-12-11T01:31:17Z",
+      "published": "2026-12-11T01:41:15Z",
       "link": "https://es.investing.com/news/insider-trading-news/coliseum-capital-compra-325-millones-de-dolares-en-acciones-de-universal-technical-institute-93CH-3961874",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -51,7 +97,7 @@
     {
       "title": "NordX Metals cierra una colocación privada de 1.200.000 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-11T01:31:17Z",
+      "published": "2026-12-11T01:41:15Z",
       "link": "https://es.investing.com/news/company-news/nordx-metals-cierra-una-colocacion-privada-de-1200000-dolares-93CH-3961873",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -64,7 +110,7 @@
     {
       "title": "El director ejecutivo de BKV compra 501.108 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-11T01:31:17Z",
+      "published": "2026-12-11T01:41:15Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-bkv-compra-501108-dolares-en-acciones-93CH-3961872",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -72,53 +118,35 @@
       "summary": ""
     },
     {
-      "title": "Entidades de Lightspeed venden 176.027 dólares en acciones de Netskope",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T01:31:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/entidades-de-lightspeed-venden-176027-dolares-en-acciones-de-netskope-93CH-3961871",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Lightspeed vende 176.027 dólares en acciones de Netskope tras distribuciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T01:31:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/lightspeed-vende-176027-dolares-en-acciones-de-netskope-tras-distribuciones-93CH-3961870",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director de BKV, Charles C. Miller III, compra acciones por 582.215 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T01:31:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-bkv-charles-c-miller-iii-compra-acciones-por-582215-dolares-93CH-3961869",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director de contabilidad de Omada Health vende acciones por 8.144 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T01:31:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-contabilidad-de-omada-health-vende-acciones-por-8144-dolares-93CH-3961868",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Dow Jones Futures: Market Dives In Ugly Day Two Fed Reaction; Nvidia Nears Lows As Recent Buys Buckle",
+      "title": "If You'd Invested $10,000 in QQQ 10 Years Ago, Here's How Much You'd Have Today",
       "source": "Yahoo Finance",
-      "published": "2026-12-11T01:01:38Z",
-      "link": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures%3A-market.html?.tsrc=rss",
-      "sentiment_score": -0.5,
+      "published": "2026-12-11T01:35:16Z",
+      "link": "https://www.fool.com/investing/2026/12/10/if-you-d-invested-10000-in-qqq-10-years-ago-heres-how-much-you-d-have-today/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "A decade of tech-fueled gains crushed the broader market, but a repeat performance is unlikely."
+    },
+    {
+      "title": "Millions of Retirees Will See a $1,570 Trump Bump-Driven Increase to Their Social Security Benefits in 2027",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T01:35:02Z",
+      "link": "https://www.fool.com/retirement/2026/12/10/millions-of-retirees-will-see-a-usd1-570-trump-bump-driven-increase-to-their-social-security-benefits-in-2027/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": "Social Security retirees will see benefits increase, and there's a bonus tax deduction that could also help many people."
+    },
+    {
+      "title": "Dow Jones Futures Fall After Market Sell-Off; Nvidia Nears Lows As Recent Buys Buckle",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T01:27:15Z",
+      "link": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures-fall-after.html?.tsrc=rss",
+      "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
       "matched_tickers": [
         "SPY",
@@ -126,6 +154,20 @@
         "NVDA"
       ],
       "summary": "The stock market dived, flashing bearish signals in a day two Fed reaction. Nvidia neared lows while recent buys faltered."
+    },
+    {
+      "title": "Fund manager picks 5 stocks for 2027: Nvidia isn't one of them",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T01:24:29Z",
+      "link": "https://www.thestreet.com/investing/fund-manager-picks-5-stocks-for-2027-and-nvidia-isnt-one-of-them?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "The tech sell-off has created some intriguing bargains, and one investment manager’s favorite AI plays may surprise investors."
     },
     {
       "title": "Invesco QQQ Is Set to Add Anthropic on Dec. 21. I Don't Think That's a Reason to Buy the Fund.",
@@ -189,6 +231,16 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "El sorprendente ascenso del 'Milei francés' da esperanzas a los inversores de cara a evitar un enfrentamiento Le Pen-Mélenchon en las presidenciales galas de 2027. Leer"
+    },
+    {
+      "title": "Why Daktronics Stock Plummeted by Almost 13% Today",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T00:30:01Z",
+      "link": "https://www.fool.com/investing/2026/12/10/why-daktronics-stock-plummeted-by-almost-13-today/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": "Investors didn't like what they saw with the large-scale display specialist's second-quarter results."
     },
     {
       "title": "Warren Buffett's Favorite Tech Stock Was Apple. Here's What Berkshire's $76 Billion Stake Says Heading Into 2027.",
@@ -278,45 +330,6 @@
       "summary": "Quick Read Investor Gary Black says the Tesla-SpaceX merger fell apart because Tesla’s special committee sought a higher premium than SpaceX was willing to pay, arguing that Tesla remains overpriced relative to its in..."
     },
     {
-      "title": "Can Elon Musk Still Earn His $1 Trillion Tesla Payday? Here's What Prediction Markets Say",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T23:30:09Z",
-      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64063555/musk-tesla-payday-spacex-merger?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "TSLA"
-      ],
-      "summary": "With Tesla (NASDAQ:TSLA) and SpaceX (NASDAQ:SPCX) calling off merger talks, Elon Musk’s path to a $1 trillion Tesla payday looks considerably harder. Tesla shareholders approved a compensation package last year that r..."
-    },
-    {
-      "title": "Nvidia Lost $1 Trillion Without Jensen Huang. Dave Ramsey Says Having No Succession Plan Is 'Doing Damage'",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T23:30:06Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-lost-1-trillion-without-233006938.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Quick Read Dave Ramsey began planning his own succession 16 years ago and says his show’s ratings now increase when he’s not hosting. Nvidia lost more than $1 trillion in market value during Jensen Huang’s absence, ye..."
-    },
-    {
-      "title": "The Road Ahead for CEO Jensen Huang Will Likely Be a \"Roller-Coaster Ride.\" Here's What a $7,000 Investment in Nvidia Stock Could Be Worth in 1 Year, According to Wall Street.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T23:20:01Z",
-      "link": "https://www.fool.com/investing/2026/12/10/the-road-ahead-for-ceo-jensen-huang-will-likely-be-a-roller-coaster-ride-here-s-what-a-usd7-000-investment-in-nvidia-stock-could-be-worth-in-1-year-according-to-wall-street/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "NVDA"
-      ],
-      "summary": "CEO Jensen Huang recently participated in multiple Congressional hearings, one of which was public and one behind closed doors."
-    },
-    {
       "title": "Creand prevé un impulso para la renta variable europea en 2027",
       "source": "Expansión Mercados",
       "published": "2026-12-10T23:14:02Z",
@@ -357,18 +370,6 @@
         "FER.MC"
       ],
       "summary": "La firma de inversión fija el precio objetivo del ibex en 22.000 puntos, lo que da un potencial alcista a la Bolsa española del 14%. Renta 4 propone cuatro carteras de inversión de valores españoles con un recorrido a..."
-    },
-    {
-      "title": "Rivian's $50 monthly bet sends a strong message to Tesla",
-      "source": "Yahoo Finance",
-      "published": "2026-12-10T23:07:00Z",
-      "link": "https://www.thestreet.com/automotive/rivians-50-monthly-bet-sends-a-strong-message-to-tesla?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "TSLA"
-      ],
-      "summary": "The electric vehicle maker is challenging one of Elon Musk’s biggest technological ambitions."
     },
     {
       "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
