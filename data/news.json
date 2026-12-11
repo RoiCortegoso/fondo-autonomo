@@ -1,13 +1,85 @@
 {
-  "last_updated": "2026-12-11T20:51:10Z",
-  "overall_sentiment": -0.038,
+  "last_updated": "2026-12-11T21:01:12Z",
+  "overall_sentiment": -0.081,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Director de American Vanguard compra 51.120 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T21:01:12Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-american-vanguard-compra-51120-dolares-en-acciones-93CH-3963098",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El secretario de Athena Gold compra 3.649 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T21:01:12Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-secretario-de-athena-gold-compra-3649-dolares-en-acciones-93CH-3963097",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GLD"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Ejecutivo de Uranium Energy compra acciones por 75.000 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T21:01:12Z",
+      "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-uranium-energy-compra-acciones-por-75000-dolares-93CH-3963096",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de Tredegar Gregory A. Pratt compra acciones por 108.800 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T21:01:12Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-tredegar-gregory-a-pratt-compra-acciones-por-108800-dolares-93CH-3963095",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Alvotech SA alcanzan mínimos de 52 semanas en 2,94 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T21:01:12Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-alvotech-sa-alcanzan-minimos-de-52-semanas-en-294-dolares-93CH-3963094",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Hormel Foods alcanzan mínimos de 52 semanas en 18,69 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T21:01:12Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-hormel-foods-alcanzan-minimos-de-52-semanas-en-1869-dolares-93CH-3963093",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Firstsun Capital Bancorp toca mínimos de 52 semanas en 33,11 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T21:01:12Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-firstsun-capital-bancorp-toca-minimos-de-52-semanas-en-3311-dolares-93CH-3963092",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "La acción de MNR toca su mínimos de 52 semanas en 7,47 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-11T20:51:10Z",
+      "published": "2026-12-11T21:01:12Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-mnr-toca-su-minimos-de-52-semanas-en-747-dolares-93CH-3963090",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -17,7 +89,7 @@
     {
       "title": "Director ejecutivo de L.B. Foster vende 193.724 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-11T20:51:10Z",
+      "published": "2026-12-11T21:01:12Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-lb-foster-vende-193724-dolares-en-acciones-93CH-3963089",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +99,7 @@
     {
       "title": "Director de TFS Financial vende 124.355 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-11T20:51:10Z",
+      "published": "2026-12-11T21:01:12Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-tfs-financial-vende-124355-dolares-en-acciones-93CH-3963088",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -35,83 +107,26 @@
       "summary": ""
     },
     {
-      "title": "FNB Corporation elige a Mari Oishi para su consejo de administración",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T20:51:10Z",
-      "link": "https://es.investing.com/news/company-news/fnb-corporation-elige-a-mari-oishi-para-su-consejo-de-administracion-93CH-3963087",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Los semiconductores podrían repuntar si el riesgo de guerra entre EE.UU. e Irán se desvanece",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T20:51:10Z",
-      "link": "https://es.investing.com/news/stock-market-news/los-semiconductores-podrian-repuntar-si-el-riesgo-de-guerra-entre-eeuu-e-iran-se-desvanece-3963085",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SMH",
-        "AVGO",
-        "TXN",
-        "ASML.AS"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Director de Donegal Group vende 21.996 dólares en acciones ordinarias",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T20:51:10Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-donegal-group-vende-21996-dolares-en-acciones-ordinarias-93CH-3963083",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de Donegal Group vende acciones por 76.556 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T20:51:10Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-donegal-group-vende-acciones-por-76556-dolares-93CH-3963082",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Revolve en la conferencia de consumo de KeyBanc Mercados de capitales: el crecimiento da paso a la rentabilidad",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T20:51:10Z",
-      "link": "https://es.investing.com/news/transcripts/revolve-en-la-conferencia-de-consumo-de-keybanc-mercados-de-capitales-el-crecimiento-da-paso-a-la-rentabilidad-93CH-3963080",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La gobernadora de la Fed, Cook, afirma que el sistema financiero es resistente",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T20:51:10Z",
-      "link": "https://es.investing.com/news/economy-news/la-gobernadora-de-la-fed-cook-afirma-que-el-sistema-financiero-es-resistente-3963078",
+      "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
+      "source": "MarketWatch",
+      "published": "2026-12-11T20:59:00Z",
+      "link": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "SPY"
+        "DIA"
       ],
-      "summary": ""
+      "summary": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump."
     },
     {
-      "title": "Objetivo de precio de Netflix mantenido en 125 dólares por BMO Capital tras acuerdo con la Copa Mundial de la FIFA",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T20:51:10Z",
-      "link": "https://es.investing.com/news/analyst-ratings/objetivo-de-precio-de-netflix-mantenido-en-125-dolares-por-bmo-capital-tras-acuerdo-con-la-copa-mundial-de-la-fifa-93CH-3963076",
+      "title": "Is the money in my 401(k) safe? What to know as Principal Financial locks people out of their retirement accounts.",
+      "source": "MarketWatch",
+      "published": "2026-12-11T20:56:00Z",
+      "link": "https://www.marketwatch.com/story/is-the-money-in-my-401-k-safe-what-to-know-as-principal-financial-locks-people-out-of-their-retirement-accounts-2af5770d?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NFLX"
-      ],
-      "summary": ""
+      "matched_tickers": [],
+      "summary": "Here are five questions you may be asking about this 401(k) disruption and what financial planners say to do."
     },
     {
       "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
@@ -327,18 +342,6 @@
       "summary": "Key TakeawaysGil Luria says Nvidia argues 1% of sales are at risk; he says up to 20%. China-headquartered customers brought in close to 10% of Nvidia’s October-quarter revenue, the more realistic exposure."
     },
     {
-      "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
-      "source": "MarketWatch",
-      "published": "2026-12-11T18:56:00Z",
-      "link": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "DIA"
-      ],
-      "summary": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump."
-    },
-    {
       "title": "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
       "source": "MarketWatch",
       "published": "2026-12-11T18:35:00Z",
@@ -405,18 +408,6 @@
         "ALV.DE"
       ],
       "summary": "“We have been under a rate lock with a major car-insurance company for a couple of years.”"
-    },
-    {
-      "title": "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
-      "source": "MarketWatch",
-      "published": "2026-12-11T17:49:00Z",
-      "link": "https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "INTC"
-      ],
-      "summary": "As the year ends, stock investors are taking a tougher look at the artificial-intelligence buildout, bracing for higher interest rates — and hoping income-tax rules can soften 2026’s rocky finish."
     },
     {
       "title": "Los principales consejos de inversión de los lectores de 'Financial Times' para 2027",
