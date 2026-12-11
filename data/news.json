@@ -1,13 +1,93 @@
 {
-  "last_updated": "2026-12-11T08:51:15Z",
-  "overall_sentiment": -0.033,
+  "last_updated": "2026-12-11T09:01:17Z",
+  "overall_sentiment": -0.095,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "RBC Capital inicia cobertura de First Citizens BancShares con objetivo de 2.300 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T09:01:17Z",
+      "link": "https://es.investing.com/news/analyst-ratings/rbc-capital-inicia-cobertura-de-first-citizens-bancshares-con-objetivo-de-2300-dolares-93CH-3962119",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "WSFS Financial recibe cobertura de RBC Capital con precio objetivo de 82 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T09:01:17Z",
+      "link": "https://es.investing.com/news/analyst-ratings/wsfs-financial-recibe-cobertura-de-rbc-capital-con-precio-objetivo-de-82-dolares-93CH-3962120",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Reino Unido estudia reducir los reembolsos al NHS para atraer inversión farmacéutica",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T09:01:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/reino-unido-estudia-reducir-los-reembolsos-al-nhs-para-atraer-inversion-farmaceutica-93CH-3962117",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "EEM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Los rendimientos de los gilts británicos a 30 años caen al nivel más bajo desde el 6 de julio",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T09:01:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/los-rendimientos-de-los-gilts-britanicos-a-30-anos-caen-al-nivel-mas-bajo-desde-el-6-de-julio-93CH-3962099",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones europeas de chips caen por temores a la Fed y la IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T09:01:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-europeas-de-chips-caen-por-temores-a-la-fed-y-la-ia-3962097",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "SMH",
+        "QCOM",
+        "INTC",
+        "TSM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La Fundación Novo Nordisk nombra nuevo presidente de su consejo",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T09:01:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/la-fundacion-novo-nordisk-nombra-nuevo-presidente-de-su-consejo-93CH-3962096",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVO"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Sealsq?",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T09:01:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-sealsq-93CH-3962095",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "El FTSE 100 de Londres cae a mínimos de casi dos semanas",
       "source": "Investing.com ES",
-      "published": "2026-12-11T08:51:15Z",
+      "published": "2026-12-11T09:01:17Z",
       "link": "https://es.investing.com/news/stock-market-news/el-ftse-100-de-londres-cae-a-minimos-de-casi-dos-semanas-3962094",
       "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
@@ -17,7 +97,7 @@
     {
       "title": "¿Por qué se dispara hoy la acción de MiniMax?",
       "source": "Investing.com ES",
-      "published": "2026-12-11T08:51:15Z",
+      "published": "2026-12-11T09:01:17Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-minimax-93CH-3962092",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +107,7 @@
     {
       "title": "NBC adquirirá Absa Bank Tanzania en una fusión del grupo",
       "source": "Investing.com ES",
-      "published": "2026-12-11T08:51:15Z",
+      "published": "2026-12-11T09:01:17Z",
       "link": "https://es.investing.com/news/stock-market-news/nbc-adquirira-absa-bank-tanzania-en-una-fusion-del-grupo-93CH-3962091",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -35,80 +115,17 @@
       "summary": ""
     },
     {
-      "title": "Las acciones de Avio suben tras aprobación de Leonardo para ampliar participación",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T08:51:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-avio-suben-tras-aprobacion-de-leonardo-para-ampliar-participacion-93CH-3962090",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "BAC"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Ejecutivo de Perma-Fix Richard Grondin vende 91.797 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T08:51:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-permafix-richard-grondin-vende-91797-dolares-en-acciones-93CH-3962089",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones europeas caen a mínimos de 2 semanas por el desplome de la IA",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T08:51:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-europeas-caen-a-minimos-de-2-semanas-por-el-desplome-de-la-ia-3962088",
+      "title": "Tech leads fresh rout across Asian markets as AI fears grow",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T08:52:58Z",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/tech-leads-fresh-rout-across-024052927.html?.tsrc=rss",
       "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Cogent Communications vende acciones por 14.447 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T08:51:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-cogent-communications-vende-acciones-por-14447-dolares-93CH-3962084",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
       "matched_tickers": [
-        "CAT"
+        "XLK",
+        "PLTR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Sin rally de Navidad: Barclays advierte de más caídas en acciones y ve oportunidad en defensa",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T08:51:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/sin-rally-de-navidad-barclays-advierte-de-mas-caidas-en-acciones-y-ve-oportunidad-en-defensa-3962086",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "LLY"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "UBS rebaja Birkenstock a Neutral y recorta el precio objetivo a 27 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T08:51:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/ubs-rebaja-birkenstock-a-neutral-y-recorta-el-precio-objetivo-a-27-dolares-93CH-3962083",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La inflación de Francia en noviembre cae un 0,7% mensual y sube un 2,8% anual",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T08:51:15Z",
-      "link": "https://es.investing.com/news/economic-indicators/la-inflacion-de-francia-en-noviembre-cae-un-07-mensual-y-sube-un-28-anual-93CH-3962077",
-      "sentiment_score": -0.333,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "Technology led sharp losses across Asian markets on Friday as investors once again questioned the outlook for the AI buildout, while contemplating more US interest rate hikes in the new year.Investors were also contem..."
     },
     {
       "title": "Las acciones caen y el dólar se dispara después de la subida de tipos de la Reserva Federal",
@@ -135,19 +152,6 @@
         "CAT"
       ],
       "summary": "While that's a big number, it wasn't exactly a surprise."
-    },
-    {
-      "title": "Tech leads fresh rout across Asian markets as AI fears grow",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T07:41:55Z",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/tech-leads-fresh-rout-across-024052927.html?.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Technology led sharp losses across Asian markets Friday as investors once again questioned the outlook for the AI buildout, while contemplating more US interest rate hikes in the new year.Investors were also contempla..."
     },
     {
       "title": "Nvidia Stock Is Down 47% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028.",
@@ -290,18 +294,19 @@
       "summary": "U.S. market narratives were dominated by Nvidia’s fallout and the Federal Reserve’s decision to hike interest rates, with all three benchmark indexes on track to close the week lower."
     },
     {
-      "title": "Could Planet Labs PBC (PL) Change Its Edge In Satellite Imaging With New AI?",
+      "title": "Kospi Sidecar Triggers as Index Falls Over 4%: Will Wall Street's Drop Spread?",
       "source": "Yahoo Finance",
-      "published": "2026-12-11T04:30:52Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/could-planet-labs-pbc-pl-043052355.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-11T04:31:55Z",
+      "link": "https://beincrypto.com/kospi-sidecar-ai-funding-fed-fears/?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
+        "SPY",
+        "DIA",
         "XLK",
-        "NVDA",
         "PLTR"
       ],
-      "summary": "Planet Labs PBC (NYSE:PL) has adopted NVIDIA's GeoNeMo AI toolkit for advanced satellite image processing and analysis. The GeoNeMo platform will be used for both on-orbit and ground-based workflows across Planet Labs..."
+      "summary": "Kospi fell over 4% by midday and tripped a sidecar curb as Wall Street's drop, AI funding fears and a Fed hike hit Seoul."
     },
     {
       "title": "Green Arrow Capital, la firma del sur de Europa que opera en todos los mercados privados",
