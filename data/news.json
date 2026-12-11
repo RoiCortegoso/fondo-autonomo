@@ -1,121 +1,114 @@
 {
-  "last_updated": "2026-12-11T15:51:12Z",
-  "overall_sentiment": -0.19,
+  "last_updated": "2026-12-11T16:01:13Z",
+  "overall_sentiment": -0.162,
   "overall_sentiment_label": "Negativo",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Exclusiva: El director ejecutivo de J&J Snack Foods prevé un retorno al crecimiento tras un año de transición",
+      "title": "Lennox declara un dividendo trimestral de 1,36 dólares y fija su junta anual de 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-11T15:51:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/exclusiva-el-director-ejecutivo-de-jj-snack-foods-preve-un-retorno-al-crecimiento-tras-un-ano-de-transicion-3962955",
+      "published": "2026-12-11T16:01:13Z",
+      "link": "https://es.investing.com/news/company-news/lennox-declara-un-dividendo-trimestral-de-136-dolares-y-fija-su-junta-anual-de-2027-93CH-3962973",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de Carnival?",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T16:01:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-carnival-93CH-3962972",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "BJ’s Wholesale Club obtiene una línea de crédito renovable no garantizada de 1.000 millones de dólares",
+      "title": "Nvidia cambia el juego a servidores IA y Dell se desploma: ¿pánico u oportunidad?",
       "source": "Investing.com ES",
-      "published": "2026-12-11T15:51:12Z",
-      "link": "https://es.investing.com/news/sec-filings/bjs-wholesale-club-obtiene-una-linea-de-credito-renovable-no-garantizada-de-1000-millones-de-dolares-93CH-3962954",
+      "published": "2026-12-11T16:01:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/nvidia-cambia-el-juego-a-servidores-ia-y-dell-se-desploma-panico-u-oportunidad-3962962",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "COST",
+        "NVDA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La vacuna de Moderna contra la gripe recibe opinión positiva de la UE para mayores de 50 años",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T16:01:13Z",
+      "link": "https://es.investing.com/news/company-news/la-vacuna-de-moderna-contra-la-gripe-recibe-opinion-positiva-de-la-ue-para-mayores-de-50-anos-93CH-3962970",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las ambiciones de Optimus de Tesla ya están reflejadas en el precio de la acción, según Wells Fargo",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T16:01:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-ambiciones-de-optimus-de-tesla-ya-estan-reflejadas-en-el-precio-de-la-accion-segun-wells-fargo-3962969",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "TSLA",
         "ADA-EUR"
       ],
       "summary": ""
     },
     {
-      "title": "Las acciones de HubSpot caen a mínimos de 52 semanas en 169,47 dólares",
+      "title": "Las acciones de Brighthouse Financial caen a mínimos de 52 semanas en 9,11 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-11T15:51:12Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-hubspot-caen-a-minimos-de-52-semanas-en-16947-dolares-93CH-3962952",
+      "published": "2026-12-11T16:01:13Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-brighthouse-financial-caen-a-minimos-de-52-semanas-en-911-dolares-93CH-3962964",
       "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "La RTA de Dubái firma un MoU con la filial Robo.ai sobre sistemas visuales",
+      "title": "Anthropic se une hoy a los índices Russell, generando nueva demanda pasiva",
       "source": "Investing.com ES",
-      "published": "2026-12-11T15:51:12Z",
-      "link": "https://es.investing.com/news/company-news/la-rta-de-dubai-firma-un-mou-con-la-filial-roboai-sobre-sistemas-visuales-93CH-3962951",
+      "published": "2026-12-11T16:01:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/anthropic-se-une-hoy-a-los-indices-russell-generando-nueva-demanda-pasiva-3962965",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
+      "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "William Blair advierte que una pausa prolongada de la Fed podría presionar las bolsas y el crédito",
+      "title": "Goolsbee, de la Fed de Chicago, apoya las subidas de tipos y advierte del sobrecalentamiento de la inflación",
       "source": "Investing.com ES",
-      "published": "2026-12-11T15:51:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/william-blair-advierte-que-una-pausa-prolongada-de-la-fed-podria-presionar-las-bolsas-y-el-credito-3962949",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "XLK",
-        "PLTR",
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "La acción BPYPP alcanza un mínimos de 52 semanas en 13,99 USD",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T15:51:12Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-bpypp-alcanza-un-minimos-de-52-semanas-en-1399-usd-93CH-3962948",
+      "published": "2026-12-11T16:01:13Z",
+      "link": "https://es.investing.com/news/economy-news/goolsbee-de-la-fed-de-chicago-apoya-las-subidas-de-tipos-y-advierte-del-sobrecalentamiento-de-la-inflacion-3962963",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
-      "matched_tickers": [],
+      "matched_tickers": [
+        "SPY"
+      ],
       "summary": ""
     },
     {
-      "title": "Las opciones de Carnival Corp. anticipan un movimiento del 5,2% en los resultados del 18 de diciembre",
+      "title": "Sonos en la conferencia de consumo de KeyBanc: el crecimiento regresa",
       "source": "Investing.com ES",
-      "published": "2026-12-11T15:51:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-opciones-de-carnival-corp-anticipan-un-movimiento-del-52-en-los-resultados-del-18-de-diciembre-93CH-3962946",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Xpeng?",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T15:51:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-xpeng-93CH-3962945",
+      "published": "2026-12-11T16:01:13Z",
+      "link": "https://es.investing.com/news/transcripts/sonos-en-la-conferencia-de-consumo-de-keybanc-el-crecimiento-regresa-93CH-3962960",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "La acción de Blackstone Secured Lending Fund toca mínimos de 52 semanas en 21,81 dólares",
+      "title": "MXN, ARS, COP, CLP: ¿Que mueve los mercados de América Latina hoy 11 de diciembre?",
       "source": "Investing.com ES",
-      "published": "2026-12-11T15:51:12Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-blackstone-secured-lending-fund-toca-minimos-de-52-semanas-en-2181-dolares-93CH-3962944",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué las acciones de Baidu se disparan hoy?",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T15:51:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-baidu-se-disparan-hoy-93CH-3962943",
+      "published": "2026-12-11T16:01:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/mxn-ars-cop-clp-que-mueve-los-mercados-de-america-latina-hoy-11-de-diciembre-3962832",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
+      "matched_tickers": [],
       "summary": ""
     },
     {
