@@ -1,13 +1,61 @@
 {
-  "last_updated": "2026-12-11T18:31:15Z",
-  "overall_sentiment": -0.133,
+  "last_updated": "2026-12-11T18:41:17Z",
+  "overall_sentiment": -0.019,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Depapelpintado, la tienda online que acerca el papel pintado de diseño a los hogares españoles",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T18:41:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/depapelpintado-la-tienda-online-que-acerca-el-papel-pintado-de-diseno-a-los-hogares-espanoles-3963050",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "LoDigitalizo, agencia de marketing digital de Bilbao, refuerza su línea de posicionamiento en IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T18:41:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/lodigitalizo-agencia-de-marketing-digital-de-bilbao-refuerza-su-linea-de-posicionamiento-en-ia-3963051",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Los márgenes de gasolina en el noroeste de Europa suben mientras el petróleo cae un 5%",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T18:41:17Z",
+      "link": "https://es.investing.com/news/commodities-news/los-margenes-de-gasolina-en-el-noroeste-de-europa-suben-mientras-el-petroleo-cae-un-5-93CH-3963049",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLE",
+        "GLD",
+        "USO",
+        "XOM",
+        "CVX",
+        "TTE.PA",
+        "SOL-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El acuerdo presupuestario de la UE debe alcanzarse antes de marzo, dice Macron",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T18:41:17Z",
+      "link": "https://es.investing.com/news/economy-news/el-acuerdo-presupuestario-de-la-ue-debe-alcanzarse-antes-de-marzo-dice-macron-93CH-3963048",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Lloyd’s de Londres recorta empleos tras una reestructuración",
       "source": "Investing.com ES",
-      "published": "2026-12-11T18:31:15Z",
+      "published": "2026-12-11T18:41:17Z",
       "link": "https://es.investing.com/news/company-news/lloyds-de-londres-recorta-empleos-tras-una-reestructuracion-93CH-3963045",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +65,7 @@
     {
       "title": "¿Por qué cae hoy la acción de Tidewater?",
       "source": "Investing.com ES",
-      "published": "2026-12-11T18:31:15Z",
+      "published": "2026-12-11T18:41:17Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-tidewater-93CH-3963044",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -27,7 +75,7 @@
     {
       "title": "¿Te conviene invertir en Bitcoin hoy? Responde 5 preguntas y descúbrelo con IA",
       "source": "Investing.com ES",
-      "published": "2026-12-11T18:31:15Z",
+      "published": "2026-12-11T18:41:17Z",
       "link": "https://es.investing.com/news/cryptocurrency-news/te-conviene-invertir-en-bitcoin-hoy-responde-5-preguntas-y-descubrelo-con-ia-3963043",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,7 +87,7 @@
     {
       "title": "La acción de Tidewater cae un 7% tras anuncio de nuevo director ejecutivo",
       "source": "Investing.com ES",
-      "published": "2026-12-11T18:31:15Z",
+      "published": "2026-12-11T18:41:17Z",
       "link": "https://es.investing.com/news/stock-market-news/la-accion-de-tidewater-cae-un-7-tras-anuncio-de-nuevo-director-ejecutivo-3963041",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -49,7 +97,7 @@
     {
       "title": "Mondelēz declara un dividendo trimestral de 0,52 dólares por acción",
       "source": "Investing.com ES",
-      "published": "2026-12-11T18:31:15Z",
+      "published": "2026-12-11T18:41:17Z",
       "link": "https://es.investing.com/news/company-news/mondelz-declara-un-dividendo-trimestral-de-052-dolares-por-accion-93CH-3963040",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -59,7 +107,7 @@
     {
       "title": "Acciones de MBX Biosciences caen tras fijar precio de oferta a 76 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-11T18:31:15Z",
+      "published": "2026-12-11T18:41:17Z",
       "link": "https://es.investing.com/news/stock-market-news/acciones-de-mbx-biosciences-caen-tras-fijar-precio-de-oferta-a-76-dolares-3963039",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -67,51 +115,88 @@
       "summary": ""
     },
     {
-      "title": "Las 5 mejores acciones de software de EE.UU. según Jefferies",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T18:31:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-5-mejores-acciones-de-software-de-eeuu-segun-jefferies-3963035",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Truist reitera su recomendación de compra en Affirm tras aprobación bancaria de la FDIC",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T18:31:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/truist-reitera-su-recomendacion-de-compra-en-affirm-tras-aprobacion-bancaria-de-la-fdic-93CH-3963033",
+      "title": "TikTok’s Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
+      "source": "MarketWatch",
+      "published": "2026-12-11T18:35:00Z",
+      "link": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "VNQ",
-        "BAC",
-        "SAN.MC",
-        "BBVA.MC"
+        "LLY"
       ],
-      "summary": ""
+      "summary": "You can tiptoe into investing with just a few dollars — but eventually you need a strategy for “real wealth.”"
     },
     {
-      "title": "Encuesta de Citi sobre cuotas de mercado en el sector medtech de EP",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T18:31:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/encuesta-de-citi-sobre-cuotas-de-mercado-en-el-sector-medtech-de-ep-3963030",
+      "title": "Is it time to take Buffett’s advice to ‘be greedy’ while tech and AI fears run high?",
+      "source": "MarketWatch",
+      "published": "2026-12-11T18:34:00Z",
+      "link": "https://www.marketwatch.com/story/is-it-time-to-take-buffetts-advice-to-be-greedy-while-tech-and-ai-fears-run-high-2c37e412?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "BTC-EUR"
+      ],
+      "summary": "Also in Weekend Reads: A possible bottom for bitcoin, year-end tax moves and advice from the Moneyist."
     },
     {
-      "title": "Netflix gana los derechos del Mundial de Fútbol 2030 y 2034",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T18:31:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/netflix-gana-los-derechos-del-mundial-de-futbol-2030-y-2034-93CH-3963028",
-      "sentiment_score": 0.5,
+      "title": "Apple Market Cap Hits $5 Trillion, Could Hold Top Spot For Years",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T18:22:52Z",
+      "link": "https://247wallst.com/investing/2026/12/11/apple-market-cap-hits-5-trillion-could-hold-top-spot-for-years/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "AAPL",
+        "PLTR"
+      ],
+      "summary": "Apple wrote off its own AI ambitions and quietly rented a rival's brain for a fraction of what others are burning. Now the company everyone called a laggard is pulling away from the pack, and the reason may unsettle S..."
+    },
+    {
+      "title": "SpaceX vs. Tesla: If I Could Only Buy 1 Elon Musk Artificial Intelligence (AI) Stock in 2027, It Would Be This One",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T18:20:01Z",
+      "link": "https://www.fool.com/investing/2026/12/11/spacex-vs-tesla-if-i-could-only-buy-1-elon-musk-artificial-intelligence-ai-stock-in-2027-it-would-be-this-one/?.tsrc=rss",
+      "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
       "matched_tickers": [
-        "NFLX"
+        "SPY",
+        "DIA",
+        "XLK",
+        "TSLA",
+        "INTC",
+        "PLTR"
       ],
-      "summary": ""
+      "summary": "With Wall Street projecting significantly faster revenue growth for SpaceX than Tesla in 2027, one of Elon Musk's companies looks like a more compelling AI stock."
+    },
+    {
+      "title": "The Federal Reserve Just Crushed the Stock Market. Here's Why I'm Not Worried About 2027",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T18:20:01Z",
+      "link": "https://www.fool.com/investing/2026/12/11/the-federal-reserve-just-crushed-the-stock-market-here-s-why-i-m-not-worried-abotu-2027/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY"
+      ],
+      "summary": "The Fed predicted more rate hikes in 2027, but there are limits to its forecasting abilities."
+    },
+    {
+      "title": "Microsoft Takes on OpenAI With AI That Costs 90% Less — Who Will Win the Coding Race?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T18:19:24Z",
+      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64088625/microsoft-openai-ai-coding-price-war?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "MSFT",
+        "PLTR"
+      ],
+      "summary": "Microsoft (NASDAQ:MSFT) helped bankroll OpenAI‘s rise. Now it is taking on its longtime partner in one of AI’s biggest businesses: writing software. Microsoft has developed an AI model that matches OpenAI’s flagship m..."
     },
     {
       "title": "Who has more influence: The 'Bank of Nvidia' or the Fed?",
@@ -158,32 +243,33 @@
       "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV rose. Actively traded I"
     },
     {
+      "title": "Rivian Rises 6% as Stifel Stands by Its $22 Target, Days After the Stock Fell on Its Robotaxi Reveal With Uber",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T18:11:38Z",
+      "link": "https://247wallst.com/investing/2026/12/11/rivian-rises-6-as-stifel-stands-by-its-22-target-days-after-the-stock-fell-on-its-robotaxi-reveal-with-uber/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "TSLA",
+        "UBER",
+        "ETH-EUR"
+      ],
+      "summary": "Wall Street analysts are cheering Rivian's driverless ambitions while the balance sheet tells a harsher story. With Uber doubling down and rivals Tesla and Lucid slipping, one question decides whether the rebound last..."
+    },
+    {
       "title": "Broadcom Climbs 8% as Citi Says ‘Google Demand Is Increasing,’ Weeks After Reports That Google Cut Its Chip Orders Sank the Stock",
       "source": "Yahoo Finance",
       "published": "2026-12-11T18:08:37Z",
       "link": "https://247wallst.com/investing/2026/12/11/broadcom-climbs-8-as-citi-says-google-demand-is-increasing-weeks-after-reports-that-google-cut-its-chip-orders-sank-the-stock/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "QQQ",
         "GOOGL",
         "AVGO"
       ],
-      "summary": "Fresh analyst confidence in a key custom-chip customer is lifting Broadcom (NASDAQ:AVGO), a month after a report on that customer's order cuts sent the chipmaker to a 52-week low. Broadcom stock is at $348.66 in midda..."
-    },
-    {
-      "title": "Nebius Sinks 6% as Wells Fargo Warns Neocloud “Credit Risk Is Beginning to Translate Into Project Delays”",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T18:05:12Z",
-      "link": "https://www.tikr.com/blog/nebius-sinks-6-as-wells-fargo-warns-neocloud-credit-risk-is-beginning-to-translate-into-project-delays?ref=yahoofinance&tlnk=yf-261211-wjwp3vrx&.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "ORCL",
-        "V",
-        "MA"
-      ],
-      "summary": "Key TakeawaysNebius fell 6% this morning as Wells Fargo warned neocloud credit risk is delaying projects, after Nscale paused a campus for Anthropic. Customer prepayments cover more than 100% of Nebius’s new capacity,..."
+      "summary": "A November scare over Google's chip orders pushed Broadcom to a 52-week low, yet a blowout quarter and one bullish analyst call are changing the story. Will Google's 2027 demand match the optimism, or will the doubter..."
     },
     {
       "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
@@ -229,23 +315,6 @@
         "SOL-EUR"
       ],
       "summary": "Apple just posted its biggest revenue year ever, yet the people running it sold stock and bought none. Siri's stumbles, a rented Google brain, and a privacy promise now point to a problem Wall Street keeps shrugging off."
-    },
-    {
-      "title": "Goldman Sachs' Latest AI Move Could Reshape Wall Street",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T17:49:58Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-latest-ai-move-174958746.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLK",
-        "GLD",
-        "PLTR",
-        "GS"
-      ],
-      "summary": "Wall Street's expensive workforce model faces a growing challenge."
     },
     {
       "title": "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
@@ -340,56 +409,6 @@
       "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”"
     },
     {
-      "title": "Intel Lost 16% in a Week. Citi Just Cut Its Target, but Still Sees 69% Upside",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T17:44:17Z",
-      "link": "https://www.tikr.com/blog/intel-lost-16-in-a-week-citi-just-cut-its-target-but-still-sees-69-upside?ref=yahoofinance&tlnk=yf-261211-fwq26p5v&.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "AMD",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": "Key TakeawaysIntel stock fell 16% in the past week as AI-spending worries sank chip stocks, Nvidia and AMD included. Intel’s own problem is supply: it can’t make enough server chips until 2027’s second half."
-    },
-    {
-      "title": "Nvidia Made Chips Available to “a Carve Out That Was Selling to China,” Says Mike Pence. It Warns of Fines",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T17:42:17Z",
-      "link": "https://www.tikr.com/blog/nvidia-made-chips-available-to-a-carve-out-that-was-selling-to-china-says-mike-pence-it-warns-of-fines?ref=yahoofinance&tlnk=yf-261211-p686pp7v&.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": "Key TakeawaysA revised indictment unsealed on Dec. 8 alleges that a Chinese executive worked with Super Micro’s co-founder to send servers full of Nvidia chips to China for Megaspeed."
-    },
-    {
-      "title": "Wells Fargo Says Tesla Could Break Uber and Lyft's Duopoly",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T17:41:53Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-says-tesla-could-174153426.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TSLA",
-        "UBER"
-      ],
-      "summary": "Two established industry giants face an increasingly formidable competitor."
-    },
-    {
       "title": "I’m 68 and giving my grandkids money when they turn 25 — and the rest when I die. Here’s why.",
       "source": "MarketWatch",
       "published": "2026-12-11T17:30:00Z",
@@ -400,34 +419,6 @@
         "LLY"
       ],
       "summary": "“I finally decided on two separate brokerage accounts.”"
-    },
-    {
-      "title": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now",
-      "source": "MarketWatch",
-      "published": "2026-12-11T17:24:00Z",
-      "link": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "CAT",
-        "ALV.DE"
-      ],
-      "summary": "At least 29 states and the District of Columbia will delay work requirements for Medicaid coverage, getting more time to sort through administrative burdens and educate the public about the new rules."
-    },
-    {
-      "title": "Millions of Anthropic shares are set to land in ‘Trump accounts,’ following SpaceX’s lead",
-      "source": "MarketWatch",
-      "published": "2026-12-11T17:24:00Z",
-      "link": "https://www.marketwatch.com/story/millions-of-anthropic-shares-are-set-to-land-in-trump-accounts-following-spacexs-lead-d9a58258?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Anthropic co-founder Tom Brown said he and his wife would give some of their stock to nearly 20 million American children through the tax-deferred investment accounts."
     },
     {
       "title": "Los principales consejos de inversión de los lectores de 'Financial Times' para 2027",
