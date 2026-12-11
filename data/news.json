@@ -1,121 +1,143 @@
 {
-  "last_updated": "2026-12-11T06:11:15Z",
-  "overall_sentiment": -0.1,
+  "last_updated": "2026-12-11T06:21:20Z",
+  "overall_sentiment": -0.057,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "El director legal de Roblox vende acciones por valor de 263.261 dólares",
+      "title": "Los bonos globales se disparan mientras el desplome de la IA ahuyenta a los inversores de la tecnología",
       "source": "Investing.com ES",
-      "published": "2026-12-11T06:11:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-legal-de-roblox-vende-acciones-por-valor-de-263261-dolares-93CH-3961957",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Solus Alternative Asset Management vende 325.297 dólares en acciones de Bristow Group",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T06:11:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/solus-alternative-asset-management-vende-325297-dolares-en-acciones-de-bristow-group-93CH-3961956",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-11T06:21:20Z",
+      "link": "https://es.investing.com/news/forex-news/los-bonos-globales-se-disparan-mientras-el-desplome-de-la-ia-ahuyenta-a-los-inversores-de-la-tecnologia-3961975",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
-        "SOL-EUR"
+        "EWJ",
+        "TLT"
       ],
       "summary": ""
     },
     {
-      "title": "Director de Riskified Erez Shachar vende 538.165 dólares en acciones",
+      "title": "La bolsa hoy: IBEX 35, Euro Dólar, IA, Nvidia y Fed",
       "source": "Investing.com ES",
-      "published": "2026-12-11T06:11:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-riskified-erez-shachar-vende-538165-dolares-en-acciones-93CH-3961955",
+      "published": "2026-12-11T06:21:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/la-bolsa-hoy-ibex-35-euro-dolar-ia-nvidia-y-fed-3961971",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "NVDA",
+        "ITX.MC",
+        "IBE.MC",
+        "BBVA.MC",
+        "CABK.MC",
+        "AMS.MC",
+        "TEF.MC",
+        "FER.MC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Citi señala sus mejores opciones en medtech de EE.UU. ante mejora del sector",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T06:21:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/citi-senala-sus-mejores-opciones-en-medtech-de-eeuu-ante-mejora-del-sector-3961972",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de Riskified Eyal Kishon vende 3,52 millones de dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T06:21:20Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-riskified-eyal-kishon-vende-352-millones-de-dolares-en-acciones-93CH-3961970",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Las acciones de chips asiáticos caen por temores sobre la IA",
+      "title": "El CFO de Ooma vende acciones comunes por 82.991 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-11T06:11:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-chips-asiaticos-caen-por-temores-sobre-la-ia-3961952",
+      "published": "2026-12-11T06:21:20Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-ooma-vende-acciones-comunes-por-82991-dolares-93CH-3961968",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Taiwan Semiconductor Manufacturing?",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T06:21:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-taiwan-semiconductor-manufacturing-93CH-3961967",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [
+        "XLK",
         "SMH",
-        "QCOM",
-        "INTC",
+        "AVGO",
+        "TXN",
+        "PLTR",
         "TSM"
       ],
       "summary": ""
     },
     {
-      "title": "¿Por qué cae hoy la acción de SoftBank Group?",
+      "title": "¿Por qué cae hoy la acción de Atturra?",
       "source": "Investing.com ES",
-      "published": "2026-12-11T06:11:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-softbank-group-93CH-3961950",
+      "published": "2026-12-11T06:21:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-atturra-93CH-3961965",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Ejecutivo de Workiva vende acciones ordinarias por 575.083 dólares",
+      "title": "¿Por qué sube hoy la acción de Sattrix Information Security?",
       "source": "Investing.com ES",
-      "published": "2026-12-11T06:11:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-workiva-vende-acciones-ordinarias-por-575083-dolares-93CH-3961949",
+      "published": "2026-12-11T06:21:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-sattrix-information-security-93CH-3961964",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Albemarle estudia la venta de sus refinerías de litio en China",
+      "source": "Investing.com ES",
+      "published": "2026-12-11T06:21:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/albemarle-estudia-la-venta-de-sus-refinerias-de-litio-en-china-3961966",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Goldman Sachs destaca 3 acciones chinas de centros de datos con recomendación de compra",
+      "title": "¿Por qué caen hoy las acciones de Centuria Capital?",
       "source": "Investing.com ES",
-      "published": "2026-12-11T06:11:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/goldman-sachs-destaca-3-acciones-chinas-de-centros-de-datos-con-recomendacion-de-compra-3961947",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "GLD",
-        "GS"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué se dispara hoy la acción de Global Lithium Resources?",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T06:11:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-global-lithium-resources-93CH-3961944",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "+50%, +48%, +46%: Las selecciones sanitarias de la IA aguantan mientras las acciones caen tras el IPC",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T06:11:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/50-48-46-las-selecciones-sanitarias-de-la-ia-aguantan-mientras-las-acciones-caen-tras-el-ipc-3961945",
+      "published": "2026-12-11T06:21:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-centuria-capital-93CH-3961962",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "¿Por qué sube hoy la acción de Haier Smart Home?",
-      "source": "Investing.com ES",
-      "published": "2026-12-11T06:11:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-haier-smart-home-93CH-3961943",
+      "title": "If Silver Gets Back to Its January High, Here's What a $5,000 Investment Today Would Be Worth",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T06:01:02Z",
+      "link": "https://www.fool.com/investing/2026/12/11/if-silver-gets-back-to-its-january-high-here-s-what-a-usd5-000-investment-today-would-be-worth/?.tsrc=rss",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
-        "XLK",
-        "PLTR"
+        "SLV",
+        "META",
+        "BAC",
+        "SIE.DE"
       ],
-      "summary": ""
+      "summary": "The precious and industrial metal faces near-term headwinds."
     },
     {
       "title": "Passport Portfolio: US Markets Tumble Amid Tech Selloff, Asian Stocks Trail Wall Street Losses",
@@ -270,19 +292,6 @@
         "TSM"
       ],
       "summary": "Gary Black sees merger talks resuming in late December or early January. By his math, SpaceX could offer Tesla holders a 25% premium at the previous week’s exchange ratio."
-    },
-    {
-      "title": "Tech leads fresh rout across Asian markets as AI fears grow",
-      "source": "Yahoo Finance",
-      "published": "2026-12-11T02:40:52Z",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/tech-leads-fresh-rout-across-024052927.html?.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Technology led sharp losses across Asian markets Friday as investors once again questioned the outlook for the AI buildout, while contemplating more US interest rate hikes in the new year.Investors were also contempla..."
     },
     {
       "title": "Green Arrow Capital, la firma del sur de Europa que opera en todos los mercados privados",
