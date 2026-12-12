@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 1,
   "eur_usd_rate": 1.0762,
-  "last_updated": "2026-12-12T14:51:16Z",
+  "last_updated": "2026-12-12T15:01:12Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.04).",
   "positions": [
@@ -621,18 +621,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "SOL-EUR",
-      "name": "Solana (EUR)",
-      "category": "Cripto",
-      "price_eur": 54.0,
-      "change_1d_pct": 1.71,
-      "rsi_14": 34.52,
-      "momentum_5d": -0.91,
-      "sentiment": 0.761,
-      "score": -0.116,
-      "above_sma20": false
-    },
-    {
       "ticker": "SPY",
       "name": "SPDR S&P 500 ETF",
       "category": "ETF Global",
@@ -642,6 +630,18 @@
       "momentum_5d": -2.74,
       "sentiment": 0.161,
       "score": -0.122,
+      "above_sma20": false
+    },
+    {
+      "ticker": "SOL-EUR",
+      "name": "Solana (EUR)",
+      "category": "Cripto",
+      "price_eur": 53.8,
+      "change_1d_pct": 1.33,
+      "rsi_14": 34.05,
+      "momentum_5d": -1.28,
+      "sentiment": 0.761,
+      "score": -0.128,
       "above_sma20": false
     },
     {
@@ -657,30 +657,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "ETH-EUR",
-      "name": "Ethereum (EUR)",
-      "category": "Cripto",
-      "price_eur": 1367.7,
-      "change_1d_pct": 1.85,
-      "rsi_14": 37.73,
-      "momentum_5d": 3.11,
-      "sentiment": 0.011,
-      "score": -0.132,
-      "above_sma20": false
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Amazon.com Inc.",
-      "category": "Tech EEUU",
-      "price_eur": 235.27,
-      "change_1d_pct": 1.32,
-      "rsi_14": 47.28,
-      "momentum_5d": -0.52,
-      "sentiment": 0.043,
-      "score": -0.134,
-      "above_sma20": false
-    },
-    {
       "ticker": "EXS1.DE",
       "name": "iShares Core DAX",
       "category": "ETF Global",
@@ -693,6 +669,30 @@
       "above_sma20": false
     },
     {
+      "ticker": "ETH-EUR",
+      "name": "Ethereum (EUR)",
+      "category": "Cripto",
+      "price_eur": 1365.1,
+      "change_1d_pct": 1.66,
+      "rsi_14": 37.43,
+      "momentum_5d": 2.91,
+      "sentiment": 0.011,
+      "score": -0.138,
+      "above_sma20": false
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon.com Inc.",
+      "category": "Tech EEUU",
+      "price_eur": 235.27,
+      "change_1d_pct": 1.32,
+      "rsi_14": 47.28,
+      "momentum_5d": -0.52,
+      "sentiment": 0.011,
+      "score": -0.14,
+      "above_sma20": false
+    },
+    {
       "ticker": "EWJ",
       "name": "MSCI Japan ETF",
       "category": "ETF Global",
@@ -702,18 +702,6 @@
       "momentum_5d": -2.71,
       "sentiment": 0.043,
       "score": -0.144,
-      "above_sma20": false
-    },
-    {
-      "ticker": "BTC-EUR",
-      "name": "Bitcoin (EUR)",
-      "category": "Cripto",
-      "price_eur": 44625.8,
-      "change_1d_pct": 2.58,
-      "rsi_14": 34.6,
-      "momentum_5d": 2.35,
-      "sentiment": 0.043,
-      "score": -0.151,
       "above_sma20": false
     },
     {
@@ -748,6 +736,18 @@
       "change_1d_pct": 0.53,
       "rsi_14": 42.87,
       "momentum_5d": -3.09,
+      "sentiment": 0.043,
+      "score": -0.157,
+      "above_sma20": false
+    },
+    {
+      "ticker": "BTC-EUR",
+      "name": "Bitcoin (EUR)",
+      "category": "Cripto",
+      "price_eur": 44538.6,
+      "change_1d_pct": 2.38,
+      "rsi_14": 34.34,
+      "momentum_5d": 2.15,
       "sentiment": 0.043,
       "score": -0.157,
       "above_sma20": false
@@ -801,15 +801,15 @@
       "above_sma20": false
     },
     {
-      "ticker": "XRP-EUR",
-      "name": "XRP (EUR)",
+      "ticker": "LINK-EUR",
+      "name": "Chainlink (EUR)",
       "category": "Cripto",
-      "price_eur": 0.73,
-      "change_1d_pct": 1.66,
-      "rsi_14": 34.74,
-      "momentum_5d": 0.74,
+      "price_eur": 6.69,
+      "change_1d_pct": -0.18,
+      "rsi_14": 31.87,
+      "momentum_5d": -2.04,
       "sentiment": 0.043,
-      "score": -0.204,
+      "score": -0.197,
       "above_sma20": false
     },
     {
@@ -846,6 +846,18 @@
       "momentum_5d": -2.88,
       "sentiment": 0.043,
       "score": -0.212,
+      "above_sma20": false
+    },
+    {
+      "ticker": "XRP-EUR",
+      "name": "XRP (EUR)",
+      "category": "Cripto",
+      "price_eur": 0.73,
+      "change_1d_pct": 1.28,
+      "rsi_14": 34.13,
+      "momentum_5d": 0.36,
+      "sentiment": 0.043,
+      "score": -0.217,
       "above_sma20": false
     },
     {
@@ -981,18 +993,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "LINK-EUR",
-      "name": "Chainlink (EUR)",
-      "category": "Cripto",
-      "price_eur": 6.71,
-      "change_1d_pct": 0.05,
-      "rsi_14": 32.07,
-      "momentum_5d": -1.81,
-      "sentiment": 0.043,
-      "score": -0.289,
-      "above_sma20": false
-    },
-    {
       "ticker": "AAPL",
       "name": "Apple Inc.",
       "category": "Tech EEUU",
@@ -1089,18 +1089,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "ADA-EUR",
-      "name": "Cardano (EUR)",
-      "category": "Cripto",
-      "price_eur": 0.12,
-      "change_1d_pct": 0.87,
-      "rsi_14": 34.93,
-      "momentum_5d": -1.57,
-      "sentiment": -0.177,
-      "score": -0.325,
-      "above_sma20": false
-    },
-    {
       "ticker": "CRM",
       "name": "Salesforce Inc.",
       "category": "Tech EEUU",
@@ -1134,6 +1122,18 @@
       "momentum_5d": -6.3,
       "sentiment": 0.043,
       "score": -0.329,
+      "above_sma20": false
+    },
+    {
+      "ticker": "ADA-EUR",
+      "name": "Cardano (EUR)",
+      "category": "Cripto",
+      "price_eur": 0.12,
+      "change_1d_pct": 0.66,
+      "rsi_14": 34.58,
+      "momentum_5d": -1.78,
+      "sentiment": -0.177,
+      "score": -0.332,
       "above_sma20": false
     },
     {
