@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-12T10:21:14Z",
-  "overall_sentiment": 0.071,
+  "last_updated": "2026-12-12T10:31:17Z",
+  "overall_sentiment": 0.057,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
       "title": "El consejero general de Health Catalyst vende acciones por 35.899 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-12T10:21:14Z",
+      "published": "2026-12-12T10:31:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-consejero-general-de-health-catalyst-vende-acciones-por-35899-dolares-93CH-3963330",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -19,7 +19,7 @@
     {
       "title": "El reloj demográfico de Europa marca cada vez más fuerte",
       "source": "Investing.com ES",
-      "published": "2026-12-12T10:21:14Z",
+      "published": "2026-12-12T10:31:17Z",
       "link": "https://es.investing.com/news/economy-news/el-reloj-demografico-de-europa-marca-cada-vez-mas-fuerte-3963329",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -31,7 +31,7 @@
     {
       "title": "Director de Grove Collaborative compra 54.072 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-12T10:21:14Z",
+      "published": "2026-12-12T10:31:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-grove-collaborative-compra-54072-dolares-en-acciones-93CH-3963328",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -41,7 +41,7 @@
     {
       "title": "Stellantis podría fabricar vehículos eléctricos europeos en Canadá",
       "source": "Investing.com ES",
-      "published": "2026-12-12T10:21:14Z",
+      "published": "2026-12-12T10:31:17Z",
       "link": "https://es.investing.com/news/company-news/stellantis-podria-fabricar-vehiculos-electricos-europeos-en-canada-3963326",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -51,7 +51,7 @@
     {
       "title": "Filial de KKR vende 194,4 millones de dólares en acciones de BrightView",
       "source": "Investing.com ES",
-      "published": "2026-12-12T10:21:14Z",
+      "published": "2026-12-12T10:31:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/filial-de-kkr-vende-1944-millones-de-dolares-en-acciones-de-brightview-93CH-3963324",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -61,7 +61,7 @@
     {
       "title": "Burnham presenta su plan decenal para Reino Unido bajo presión económica",
       "source": "Investing.com ES",
-      "published": "2026-12-12T10:21:14Z",
+      "published": "2026-12-12T10:31:17Z",
       "link": "https://es.investing.com/news/economy-news/burnham-enfrenta-crecientes-presiones-economicas-antes-de-su-plan-decenal-para-reino-unido-3963322",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -71,7 +71,7 @@
     {
       "title": "Global GP compra 99.225 dólares en acciones de Global Partners",
       "source": "Investing.com ES",
-      "published": "2026-12-12T10:21:14Z",
+      "published": "2026-12-12T10:31:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/global-gp-compra-99225-dolares-en-acciones-de-global-partners-93CH-3963321",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -81,7 +81,7 @@
     {
       "title": "Director de Nuveen Churchill Direct Lending compra 8.504 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-12T10:21:14Z",
+      "published": "2026-12-12T10:31:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-nuveen-churchill-direct-lending-compra-8504-dolares-en-acciones-93CH-3963318",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -91,7 +91,7 @@
     {
       "title": "El director de Skydance, Gerald Cardinale, compra 11 millones de dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-12T10:21:14Z",
+      "published": "2026-12-12T10:31:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-de-skydance-gerald-cardinale-compra-11-millones-de-dolares-en-acciones-93CH-3963315",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -101,12 +101,27 @@
     {
       "title": "La guerra de Irán amenaza el transporte marítimo en el Golfo",
       "source": "Investing.com ES",
-      "published": "2026-12-12T10:21:14Z",
+      "published": "2026-12-12T10:31:17Z",
       "link": "https://es.investing.com/news/economy-news/la-guerra-de-iran-amenaza-el-transporte-maritimo-en-el-golfo-3963313",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
+    },
+    {
+      "title": "There’s No Derailing the AI Revolution - Here’s Why",
+      "source": "Yahoo Finance",
+      "published": "2026-12-12T10:14:40Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/no-derailing-ai-revolution-why-101440486.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR",
+        "SOL-EUR"
+      ],
+      "summary": "The stock market sold off hard in November amid fears that the Blue Wave in Congress would halt the AI and data center revolution.Following the midterm elections, the scandal at NVIDIA Corporation (NVDA), the death of..."
     },
     {
       "title": "Here's How Much You Need to Save to Max Out Your IRA and 401(k) in 2027",
@@ -267,20 +282,6 @@
         "PLTR"
       ],
       "summary": "One rare governance edge separates the real winners."
-    },
-    {
-      "title": "Ross Gerber Praises Rivian’s Anthropic Claude Integration, Takes a Swipe at Tesla: ‘Love the Direction’",
-      "source": "Yahoo Finance",
-      "published": "2026-12-12T04:30:05Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/ross-gerber-praises-rivian-anthropic-043005349.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "PLTR"
-      ],
-      "summary": "Quick Read Investor Ross Gerber praised Rivian’s partnership with Anthropic to bring Claude into its vehicles, saying he likes the direction the EV maker is taking as Tesla shifts more attention toward autonomy and ro..."
     },
     {
       "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
