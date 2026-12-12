@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 1,
   "eur_usd_rate": 1.0762,
-  "last_updated": "2026-12-12T10:31:17Z",
+  "last_updated": "2026-12-12T10:41:16Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.06).",
   "positions": [
@@ -273,18 +273,6 @@
       "above_sma20": true
     },
     {
-      "ticker": "NVO",
-      "name": "Novo Nordisk",
-      "category": "Europa",
-      "price_eur": 37.83,
-      "change_1d_pct": 0.35,
-      "rsi_14": 50.92,
-      "momentum_5d": -1.26,
-      "sentiment": 0.057,
-      "score": 0.369,
-      "above_sma20": true
-    },
-    {
       "ticker": "PG",
       "name": "Procter & Gamble",
       "category": "EEUU Blue Chip",
@@ -294,6 +282,18 @@
       "momentum_5d": -1.44,
       "sentiment": 0.057,
       "score": 0.363,
+      "above_sma20": true
+    },
+    {
+      "ticker": "NVO",
+      "name": "Novo Nordisk",
+      "category": "Europa",
+      "price_eur": 37.83,
+      "change_1d_pct": 0.35,
+      "rsi_14": 50.92,
+      "momentum_5d": -1.26,
+      "sentiment": 0.014,
+      "score": 0.361,
       "above_sma20": true
     },
     {
@@ -672,12 +672,12 @@
       "ticker": "ETH-EUR",
       "name": "Ethereum (EUR)",
       "category": "Cripto",
-      "price_eur": 1358.35,
-      "change_1d_pct": 1.15,
-      "rsi_14": 36.65,
-      "momentum_5d": 2.4,
+      "price_eur": 1357.09,
+      "change_1d_pct": 1.06,
+      "rsi_14": 36.5,
+      "momentum_5d": 2.31,
       "sentiment": 0.014,
-      "score": -0.155,
+      "score": -0.158,
       "above_sma20": false
     },
     {
@@ -753,6 +753,18 @@
       "above_sma20": false
     },
     {
+      "ticker": "LINK-EUR",
+      "name": "Chainlink (EUR)",
+      "category": "Cripto",
+      "price_eur": 6.69,
+      "change_1d_pct": -0.12,
+      "rsi_14": 31.92,
+      "momentum_5d": -1.98,
+      "sentiment": 0.014,
+      "score": -0.201,
+      "above_sma20": false
+    },
+    {
       "ticker": "VOW3.DE",
       "name": "Volkswagen AG",
       "category": "Europa",
@@ -792,12 +804,12 @@
       "ticker": "BTC-EUR",
       "name": "Bitcoin (EUR)",
       "category": "Cripto",
-      "price_eur": 44278.7,
-      "change_1d_pct": 1.78,
-      "rsi_14": 33.55,
-      "momentum_5d": 1.55,
+      "price_eur": 44240.2,
+      "change_1d_pct": 1.69,
+      "rsi_14": 33.43,
+      "momentum_5d": 1.46,
       "sentiment": -0.173,
-      "score": -0.22,
+      "score": -0.223,
       "above_sma20": false
     },
     {
@@ -829,9 +841,9 @@
       "name": "XRP (EUR)",
       "category": "Cripto",
       "price_eur": 0.72,
-      "change_1d_pct": 0.93,
-      "rsi_14": 33.57,
-      "momentum_5d": 0.02,
+      "change_1d_pct": 0.92,
+      "rsi_14": 33.55,
+      "momentum_5d": 0.01,
       "sentiment": 0.014,
       "score": -0.234,
       "above_sma20": false
@@ -937,11 +949,11 @@
       "name": "Cardano (EUR)",
       "category": "Cripto",
       "price_eur": 0.12,
-      "change_1d_pct": 0.34,
-      "rsi_14": 34.06,
-      "momentum_5d": -2.09,
-      "sentiment": 0.089,
-      "score": -0.289,
+      "change_1d_pct": 0.33,
+      "rsi_14": 34.04,
+      "momentum_5d": -2.1,
+      "sentiment": 0.077,
+      "score": -0.292,
       "above_sma20": false
     },
     {
@@ -963,18 +975,6 @@
       "price_eur": 315.43,
       "change_1d_pct": -0.58,
       "rsi_14": 41.36,
-      "momentum_5d": -1.85,
-      "sentiment": 0.014,
-      "score": -0.296,
-      "above_sma20": false
-    },
-    {
-      "ticker": "LINK-EUR",
-      "name": "Chainlink (EUR)",
-      "category": "Cripto",
-      "price_eur": 6.7,
-      "change_1d_pct": 0.02,
-      "rsi_14": 32.02,
       "momentum_5d": -1.85,
       "sentiment": 0.014,
       "score": -0.296,
@@ -1032,12 +1032,12 @@
       "ticker": "SOL-EUR",
       "name": "Solana (EUR)",
       "category": "Cripto",
-      "price_eur": 53.83,
-      "change_1d_pct": 1.39,
-      "rsi_14": 34.12,
-      "momentum_5d": -1.22,
+      "price_eur": 53.84,
+      "change_1d_pct": 1.41,
+      "rsi_14": 34.14,
+      "momentum_5d": -1.21,
       "sentiment": -0.173,
-      "score": -0.313,
+      "score": -0.312,
       "above_sma20": false
     },
     {
