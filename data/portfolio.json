@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 1,
   "eur_usd_rate": 1.0762,
-  "last_updated": "2026-12-12T09:41:16Z",
+  "last_updated": "2026-12-12T09:51:14Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.01).",
   "positions": [
@@ -585,18 +585,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "EXS1.DE",
-      "name": "iShares Core DAX",
-      "category": "ETF Global",
-      "price_eur": 208.45,
-      "change_1d_pct": -2.64,
-      "rsi_14": 44.3,
-      "momentum_5d": -2.02,
-      "sentiment": 0.014,
-      "score": -0.127,
-      "above_sma20": false
-    },
-    {
       "ticker": "SPY",
       "name": "SPDR S&P 500 ETF",
       "category": "ETF Global",
@@ -621,6 +609,18 @@
       "above_sma20": false
     },
     {
+      "ticker": "EXS1.DE",
+      "name": "iShares Core DAX",
+      "category": "ETF Global",
+      "price_eur": 208.45,
+      "change_1d_pct": -1.14,
+      "rsi_14": 44.03,
+      "momentum_5d": -2.43,
+      "sentiment": 0.014,
+      "score": -0.141,
+      "above_sma20": false
+    },
+    {
       "ticker": "EWJ",
       "name": "MSCI Japan ETF",
       "category": "ETF Global",
@@ -633,18 +633,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "ETH-EUR",
-      "name": "Ethereum (EUR)",
-      "category": "Cripto",
-      "price_eur": 1358.11,
-      "change_1d_pct": 1.14,
-      "rsi_14": 36.62,
-      "momentum_5d": 2.39,
-      "sentiment": 0.004,
-      "score": -0.157,
-      "above_sma20": false
-    },
-    {
       "ticker": "CVX",
       "name": "Chevron Corp.",
       "category": "EEUU Blue Chip",
@@ -653,6 +641,18 @@
       "rsi_14": 31.0,
       "momentum_5d": -6.14,
       "sentiment": 0.014,
+      "score": -0.16,
+      "above_sma20": false
+    },
+    {
+      "ticker": "ETH-EUR",
+      "name": "Ethereum (EUR)",
+      "category": "Cripto",
+      "price_eur": 1357.1,
+      "change_1d_pct": 1.06,
+      "rsi_14": 36.5,
+      "momentum_5d": 2.31,
+      "sentiment": 0.004,
       "score": -0.16,
       "above_sma20": false
     },
@@ -714,6 +714,18 @@
       "momentum_5d": -2.18,
       "sentiment": 0.014,
       "score": -0.195,
+      "above_sma20": false
+    },
+    {
+      "ticker": "VWCE.DE",
+      "name": "Vanguard FTSE All-World",
+      "category": "ETF Global",
+      "price_eur": 165.0,
+      "change_1d_pct": -0.13,
+      "rsi_14": 45.69,
+      "momentum_5d": -2.34,
+      "sentiment": 0.014,
+      "score": -0.2,
       "above_sma20": false
     },
     {
@@ -780,12 +792,12 @@
       "ticker": "BTC-EUR",
       "name": "Bitcoin (EUR)",
       "category": "Cripto",
-      "price_eur": 44229.9,
-      "change_1d_pct": 1.67,
-      "rsi_14": 33.4,
-      "momentum_5d": 1.44,
+      "price_eur": 44211.0,
+      "change_1d_pct": 1.63,
+      "rsi_14": 33.34,
+      "momentum_5d": 1.4,
       "sentiment": -0.184,
-      "score": -0.226,
+      "score": -0.228,
       "above_sma20": false
     },
     {
@@ -798,30 +810,6 @@
       "momentum_5d": -5.13,
       "sentiment": 0.004,
       "score": -0.233,
-      "above_sma20": false
-    },
-    {
-      "ticker": "VWCE.DE",
-      "name": "Vanguard FTSE All-World",
-      "category": "ETF Global",
-      "price_eur": 165.0,
-      "change_1d_pct": -1.3,
-      "rsi_14": 45.72,
-      "momentum_5d": -3.38,
-      "sentiment": 0.014,
-      "score": -0.235,
-      "above_sma20": false
-    },
-    {
-      "ticker": "XRP-EUR",
-      "name": "XRP (EUR)",
-      "category": "Cripto",
-      "price_eur": 0.72,
-      "change_1d_pct": 0.8,
-      "rsi_14": 33.34,
-      "momentum_5d": -0.12,
-      "sentiment": 0.004,
-      "score": -0.241,
       "above_sma20": false
     },
     {
@@ -858,6 +846,18 @@
       "momentum_5d": -2.48,
       "sentiment": 0.379,
       "score": -0.244,
+      "above_sma20": false
+    },
+    {
+      "ticker": "XRP-EUR",
+      "name": "XRP (EUR)",
+      "category": "Cripto",
+      "price_eur": 0.72,
+      "change_1d_pct": 0.54,
+      "rsi_14": 32.92,
+      "momentum_5d": -0.37,
+      "sentiment": 0.004,
+      "score": -0.249,
       "above_sma20": false
     },
     {
@@ -981,18 +981,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "ADA-EUR",
-      "name": "Cardano (EUR)",
-      "category": "Cripto",
-      "price_eur": 0.12,
-      "change_1d_pct": 0.1,
-      "rsi_14": 33.65,
-      "momentum_5d": -2.33,
-      "sentiment": 0.004,
-      "score": -0.314,
-      "above_sma20": false
-    },
-    {
       "ticker": "PEP",
       "name": "PepsiCo Inc.",
       "category": "EEUU Blue Chip",
@@ -1001,6 +989,18 @@
       "rsi_14": 40.99,
       "momentum_5d": -2.48,
       "sentiment": 0.014,
+      "score": -0.317,
+      "above_sma20": false
+    },
+    {
+      "ticker": "ADA-EUR",
+      "name": "Cardano (EUR)",
+      "category": "Cripto",
+      "price_eur": 0.12,
+      "change_1d_pct": 0.01,
+      "rsi_14": 33.5,
+      "momentum_5d": -2.42,
+      "sentiment": 0.004,
       "score": -0.317,
       "above_sma20": false
     },
@@ -1057,11 +1057,11 @@
       "name": "Chainlink (EUR)",
       "category": "Cripto",
       "price_eur": 6.71,
-      "change_1d_pct": 0.15,
-      "rsi_14": 32.22,
-      "momentum_5d": -1.72,
+      "change_1d_pct": 0.11,
+      "rsi_14": 32.16,
+      "momentum_5d": -1.76,
       "sentiment": -0.184,
-      "score": -0.332,
+      "score": -0.333,
       "above_sma20": false
     },
     {
