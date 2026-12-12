@@ -13,9 +13,9 @@
   "winning_trades": 0,
   "losing_trades": 1,
   "eur_usd_rate": 1.0762,
-  "last_updated": "2026-12-12T13:21:10Z",
+  "last_updated": "2026-12-12T13:31:16Z",
   "last_run_status": "OK",
-  "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.06).",
+  "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.01).",
   "positions": [
     {
       "ticker": "IBE.MC",
@@ -32,7 +32,7 @@
       "unrealized_pnl_pct": -3.36,
       "weight_pct": 18.22,
       "opened_at": "2026-12-04T17:26:44Z",
-      "last_signal_score": 0.011
+      "last_signal_score": 0.009
     },
     {
       "ticker": "ITX.MC",
@@ -49,7 +49,7 @@
       "unrealized_pnl_pct": -1.71,
       "weight_pct": 18.51,
       "opened_at": "2026-12-04T17:26:44Z",
-      "last_signal_score": 0.066
+      "last_signal_score": 0.064
     },
     {
       "ticker": "V",
@@ -66,7 +66,7 @@
       "unrealized_pnl_pct": 0.15,
       "weight_pct": 26.07,
       "opened_at": "2026-12-04T17:38:46Z",
-      "last_signal_score": 0.398
+      "last_signal_score": 0.389
     },
     {
       "ticker": "MA",
@@ -83,7 +83,7 @@
       "unrealized_pnl_pct": -0.23,
       "weight_pct": 14.17,
       "opened_at": "2026-12-04T17:56:05Z",
-      "last_signal_score": 0.381
+      "last_signal_score": 0.372
     },
     {
       "ticker": "MC.PA",
@@ -100,7 +100,7 @@
       "unrealized_pnl_pct": -2.46,
       "weight_pct": 17.88,
       "opened_at": "2026-12-07T13:01:16Z",
-      "last_signal_score": -0.186
+      "last_signal_score": -0.195
     }
   ],
   "market_snapshot": [
@@ -112,8 +112,8 @@
       "change_1d_pct": 9.09,
       "rsi_14": 57.73,
       "momentum_5d": 10.98,
-      "sentiment": 0.202,
-      "score": 0.64,
+      "sentiment": 0.191,
+      "score": 0.638,
       "above_sma20": true
     },
     {
@@ -124,8 +124,8 @@
       "change_1d_pct": 10.88,
       "rsi_14": 61.54,
       "momentum_5d": 14.43,
-      "sentiment": 0.057,
-      "score": 0.611,
+      "sentiment": 0.014,
+      "score": 0.603,
       "above_sma20": true
     },
     {
@@ -136,8 +136,8 @@
       "change_1d_pct": 3.52,
       "rsi_14": 60.49,
       "momentum_5d": 2.96,
-      "sentiment": 0.057,
-      "score": 0.51,
+      "sentiment": 0.014,
+      "score": 0.501,
       "above_sma20": true
     },
     {
@@ -148,8 +148,8 @@
       "change_1d_pct": 5.09,
       "rsi_14": 64.88,
       "momentum_5d": 9.49,
-      "sentiment": 0.057,
-      "score": 0.499,
+      "sentiment": 0.014,
+      "score": 0.49,
       "above_sma20": true
     },
     {
@@ -160,8 +160,8 @@
       "change_1d_pct": 6.18,
       "rsi_14": 63.02,
       "momentum_5d": 10.2,
-      "sentiment": 0.014,
-      "score": 0.49,
+      "sentiment": 0.004,
+      "score": 0.488,
       "above_sma20": true
     },
     {
@@ -172,8 +172,8 @@
       "change_1d_pct": 1.58,
       "rsi_14": 55.63,
       "momentum_5d": 2.03,
-      "sentiment": 0.014,
-      "score": 0.47,
+      "sentiment": 0.004,
+      "score": 0.468,
       "above_sma20": true
     },
     {
@@ -184,8 +184,8 @@
       "change_1d_pct": 2.36,
       "rsi_14": 57.71,
       "momentum_5d": 1.29,
-      "sentiment": 0.057,
-      "score": 0.454,
+      "sentiment": 0.014,
+      "score": 0.446,
       "above_sma20": true
     },
     {
@@ -196,8 +196,8 @@
       "change_1d_pct": 0.72,
       "rsi_14": 55.46,
       "momentum_5d": 0.87,
-      "sentiment": 0.057,
-      "score": 0.44,
+      "sentiment": 0.014,
+      "score": 0.432,
       "above_sma20": true
     },
     {
@@ -208,8 +208,8 @@
       "change_1d_pct": 0.85,
       "rsi_14": 61.98,
       "momentum_5d": 0.04,
-      "sentiment": 0.014,
-      "score": 0.404,
+      "sentiment": 0.004,
+      "score": 0.402,
       "above_sma20": true
     },
     {
@@ -220,8 +220,8 @@
       "change_1d_pct": 2.83,
       "rsi_14": 52.13,
       "momentum_5d": 0.0,
-      "sentiment": 0.014,
-      "score": 0.403,
+      "sentiment": 0.004,
+      "score": 0.401,
       "above_sma20": true
     },
     {
@@ -232,20 +232,8 @@
       "change_1d_pct": -0.3,
       "rsi_14": 55.61,
       "momentum_5d": -0.41,
-      "sentiment": 0.057,
-      "score": 0.398,
-      "above_sma20": true
-    },
-    {
-      "ticker": "ENEL.MI",
-      "name": "Enel S.p.A.",
-      "category": "Europa",
-      "price_eur": 9.89,
-      "change_1d_pct": -0.98,
-      "rsi_14": 58.39,
-      "momentum_5d": -0.64,
-      "sentiment": 0.057,
-      "score": 0.39,
+      "sentiment": 0.014,
+      "score": 0.389,
       "above_sma20": true
     },
     {
@@ -256,8 +244,20 @@
       "change_1d_pct": 0.36,
       "rsi_14": 60.91,
       "momentum_5d": 1.65,
-      "sentiment": -0.361,
-      "score": 0.383,
+      "sentiment": -0.371,
+      "score": 0.381,
+      "above_sma20": true
+    },
+    {
+      "ticker": "ENEL.MI",
+      "name": "Enel S.p.A.",
+      "category": "Europa",
+      "price_eur": 9.89,
+      "change_1d_pct": -0.98,
+      "rsi_14": 58.39,
+      "momentum_5d": -0.64,
+      "sentiment": 0.014,
+      "score": 0.381,
       "above_sma20": true
     },
     {
@@ -268,20 +268,8 @@
       "change_1d_pct": -0.2,
       "rsi_14": 54.52,
       "momentum_5d": -0.91,
-      "sentiment": 0.057,
-      "score": 0.381,
-      "above_sma20": true
-    },
-    {
-      "ticker": "PG",
-      "name": "Procter & Gamble",
-      "category": "EEUU Blue Chip",
-      "price_eur": 161.07,
-      "change_1d_pct": -0.22,
-      "rsi_14": 57.98,
-      "momentum_5d": -1.44,
-      "sentiment": 0.057,
-      "score": 0.363,
+      "sentiment": 0.014,
+      "score": 0.372,
       "above_sma20": true
     },
     {
@@ -292,8 +280,8 @@
       "change_1d_pct": 0.35,
       "rsi_14": 50.92,
       "momentum_5d": -1.26,
-      "sentiment": 0.014,
-      "score": 0.361,
+      "sentiment": 0.004,
+      "score": 0.359,
       "above_sma20": true
     },
     {
@@ -304,20 +292,20 @@
       "change_1d_pct": 3.63,
       "rsi_14": 53.77,
       "momentum_5d": 7.23,
-      "sentiment": 0.014,
-      "score": 0.358,
+      "sentiment": 0.004,
+      "score": 0.356,
       "above_sma20": true
     },
     {
-      "ticker": "NU",
-      "name": "Nu Holdings (Nubank)",
-      "category": "LatAm / Global",
-      "price_eur": 11.72,
-      "change_1d_pct": 3.11,
-      "rsi_14": 51.18,
-      "momentum_5d": 5.17,
-      "sentiment": 0.057,
-      "score": 0.339,
+      "ticker": "PG",
+      "name": "Procter & Gamble",
+      "category": "EEUU Blue Chip",
+      "price_eur": 161.07,
+      "change_1d_pct": -0.22,
+      "rsi_14": 57.98,
+      "momentum_5d": -1.44,
+      "sentiment": 0.014,
+      "score": 0.355,
       "above_sma20": true
     },
     {
@@ -328,8 +316,20 @@
       "change_1d_pct": -0.63,
       "rsi_14": 68.98,
       "momentum_5d": 1.18,
-      "sentiment": 0.057,
-      "score": 0.338,
+      "sentiment": 0.014,
+      "score": 0.33,
+      "above_sma20": true
+    },
+    {
+      "ticker": "NU",
+      "name": "Nu Holdings (Nubank)",
+      "category": "LatAm / Global",
+      "price_eur": 11.72,
+      "change_1d_pct": 3.11,
+      "rsi_14": 51.18,
+      "momentum_5d": 5.17,
+      "sentiment": 0.014,
+      "score": 0.33,
       "above_sma20": true
     },
     {
@@ -340,8 +340,8 @@
       "change_1d_pct": 2.78,
       "rsi_14": 43.1,
       "momentum_5d": 2.67,
-      "sentiment": 0.057,
-      "score": 0.318,
+      "sentiment": 0.014,
+      "score": 0.309,
       "above_sma20": true
     },
     {
@@ -352,8 +352,8 @@
       "change_1d_pct": 0.34,
       "rsi_14": 64.22,
       "momentum_5d": -0.13,
-      "sentiment": 0.057,
-      "score": 0.295,
+      "sentiment": 0.014,
+      "score": 0.286,
       "above_sma20": true
     },
     {
@@ -364,8 +364,8 @@
       "change_1d_pct": 0.76,
       "rsi_14": 65.27,
       "momentum_5d": -0.57,
-      "sentiment": 0.057,
-      "score": 0.28,
+      "sentiment": 0.014,
+      "score": 0.271,
       "above_sma20": true
     },
     {
@@ -376,8 +376,8 @@
       "change_1d_pct": 1.06,
       "rsi_14": 68.0,
       "momentum_5d": -1.3,
-      "sentiment": 0.057,
-      "score": 0.256,
+      "sentiment": 0.014,
+      "score": 0.247,
       "above_sma20": true
     },
     {
@@ -388,8 +388,8 @@
       "change_1d_pct": -0.51,
       "rsi_14": 53.54,
       "momentum_5d": 1.14,
-      "sentiment": 0.181,
-      "score": 0.229,
+      "sentiment": 0.111,
+      "score": 0.215,
       "above_sma20": true
     },
     {
@@ -400,8 +400,8 @@
       "change_1d_pct": 3.15,
       "rsi_14": 43.61,
       "momentum_5d": -1.0,
-      "sentiment": 0.057,
-      "score": 0.196,
+      "sentiment": 0.014,
+      "score": 0.187,
       "above_sma20": true
     },
     {
@@ -412,8 +412,8 @@
       "change_1d_pct": 0.6,
       "rsi_14": 62.19,
       "momentum_5d": -5.33,
-      "sentiment": 0.057,
-      "score": 0.121,
+      "sentiment": 0.014,
+      "score": 0.113,
       "above_sma20": true
     },
     {
@@ -424,8 +424,8 @@
       "change_1d_pct": 1.03,
       "rsi_14": 45.8,
       "momentum_5d": -1.52,
-      "sentiment": 0.057,
-      "score": 0.116,
+      "sentiment": 0.014,
+      "score": 0.107,
       "above_sma20": true
     },
     {
@@ -436,8 +436,8 @@
       "change_1d_pct": -2.27,
       "rsi_14": 43.82,
       "momentum_5d": -3.34,
-      "sentiment": 0.057,
-      "score": 0.083,
+      "sentiment": 0.014,
+      "score": 0.074,
       "above_sma20": false
     },
     {
@@ -448,8 +448,8 @@
       "change_1d_pct": 0.6,
       "rsi_14": 49.62,
       "momentum_5d": -1.7,
-      "sentiment": 0.057,
-      "score": 0.075,
+      "sentiment": 0.014,
+      "score": 0.066,
       "above_sma20": false
     },
     {
@@ -460,8 +460,8 @@
       "change_1d_pct": -0.17,
       "rsi_14": 50.77,
       "momentum_5d": -1.71,
-      "sentiment": 0.014,
-      "score": 0.066,
+      "sentiment": 0.004,
+      "score": 0.064,
       "above_sma20": false
     },
     {
@@ -472,20 +472,8 @@
       "change_1d_pct": -0.19,
       "rsi_14": 53.23,
       "momentum_5d": -1.9,
-      "sentiment": 0.014,
-      "score": 0.059,
-      "above_sma20": false
-    },
-    {
-      "ticker": "HD",
-      "name": "Home Depot Inc.",
-      "category": "EEUU Blue Chip",
-      "price_eur": 321.52,
-      "change_1d_pct": 0.25,
-      "rsi_14": 51.89,
-      "momentum_5d": -3.02,
-      "sentiment": 0.057,
-      "score": 0.031,
+      "sentiment": 0.004,
+      "score": 0.057,
       "above_sma20": false
     },
     {
@@ -496,8 +484,20 @@
       "change_1d_pct": 1.56,
       "rsi_14": 43.72,
       "momentum_5d": -1.83,
-      "sentiment": 0.764,
-      "score": 0.029,
+      "sentiment": 0.753,
+      "score": 0.027,
+      "above_sma20": false
+    },
+    {
+      "ticker": "HD",
+      "name": "Home Depot Inc.",
+      "category": "EEUU Blue Chip",
+      "price_eur": 321.52,
+      "change_1d_pct": 0.25,
+      "rsi_14": 51.89,
+      "momentum_5d": -3.02,
+      "sentiment": 0.014,
+      "score": 0.022,
       "above_sma20": false
     },
     {
@@ -508,8 +508,8 @@
       "change_1d_pct": -0.43,
       "rsi_14": 49.99,
       "momentum_5d": -3.36,
-      "sentiment": 0.014,
-      "score": 0.011,
+      "sentiment": 0.004,
+      "score": 0.009,
       "above_sma20": false
     },
     {
@@ -532,8 +532,8 @@
       "change_1d_pct": -1.97,
       "rsi_14": 40.59,
       "momentum_5d": -2.84,
-      "sentiment": 0.764,
-      "score": -0.004,
+      "sentiment": 0.753,
+      "score": -0.007,
       "above_sma20": false
     },
     {
@@ -544,8 +544,8 @@
       "change_1d_pct": -1.59,
       "rsi_14": 46.47,
       "momentum_5d": -5.04,
-      "sentiment": 0.057,
-      "score": -0.037,
+      "sentiment": 0.014,
+      "score": -0.045,
       "above_sma20": false
     },
     {
@@ -556,8 +556,8 @@
       "change_1d_pct": 0.66,
       "rsi_14": 38.47,
       "momentum_5d": -2.74,
-      "sentiment": 0.514,
-      "score": -0.051,
+      "sentiment": 0.503,
+      "score": -0.053,
       "above_sma20": false
     },
     {
@@ -568,8 +568,8 @@
       "change_1d_pct": -0.92,
       "rsi_14": 45.69,
       "momentum_5d": -1.48,
-      "sentiment": 0.057,
-      "score": -0.093,
+      "sentiment": 0.014,
+      "score": -0.102,
       "above_sma20": false
     },
     {
@@ -580,8 +580,8 @@
       "change_1d_pct": -0.39,
       "rsi_14": 42.72,
       "momentum_5d": -3.54,
-      "sentiment": 0.057,
-      "score": -0.099,
+      "sentiment": 0.014,
+      "score": -0.108,
       "above_sma20": false
     },
     {
@@ -592,20 +592,8 @@
       "change_1d_pct": -0.07,
       "rsi_14": 45.75,
       "momentum_5d": -1.76,
-      "sentiment": 0.057,
-      "score": -0.102,
-      "above_sma20": false
-    },
-    {
-      "ticker": "XLK",
-      "name": "Technology Select Sector ETF",
-      "category": "ETF Sectorial",
-      "price_eur": 145.76,
-      "change_1d_pct": 1.73,
-      "rsi_14": 42.1,
-      "momentum_5d": -2.45,
-      "sentiment": 0.181,
-      "score": -0.108,
+      "sentiment": 0.014,
+      "score": -0.111,
       "above_sma20": false
     },
     {
@@ -616,8 +604,20 @@
       "change_1d_pct": 0.03,
       "rsi_14": 37.27,
       "momentum_5d": -3.12,
-      "sentiment": 0.202,
-      "score": -0.126,
+      "sentiment": 0.254,
+      "score": -0.116,
+      "above_sma20": false
+    },
+    {
+      "ticker": "XLK",
+      "name": "Technology Select Sector ETF",
+      "category": "ETF Sectorial",
+      "price_eur": 145.76,
+      "change_1d_pct": 1.73,
+      "rsi_14": 42.1,
+      "momentum_5d": -2.45,
+      "sentiment": 0.111,
+      "score": -0.122,
       "above_sma20": false
     },
     {
@@ -628,20 +628,8 @@
       "change_1d_pct": -1.12,
       "rsi_14": 43.31,
       "momentum_5d": -2.29,
-      "sentiment": 0.057,
-      "score": -0.127,
-      "above_sma20": false
-    },
-    {
-      "ticker": "EXS1.DE",
-      "name": "iShares Core DAX",
-      "category": "ETF Global",
-      "price_eur": 208.45,
-      "change_1d_pct": -1.14,
-      "rsi_14": 44.03,
-      "momentum_5d": -2.43,
-      "sentiment": 0.057,
-      "score": -0.132,
+      "sentiment": 0.014,
+      "score": -0.136,
       "above_sma20": false
     },
     {
@@ -657,6 +645,30 @@
       "above_sma20": false
     },
     {
+      "ticker": "ETH-EUR",
+      "name": "Ethereum (EUR)",
+      "category": "Cripto",
+      "price_eur": 1364.79,
+      "change_1d_pct": 1.63,
+      "rsi_14": 37.4,
+      "momentum_5d": 2.89,
+      "sentiment": 0.004,
+      "score": -0.14,
+      "above_sma20": false
+    },
+    {
+      "ticker": "EXS1.DE",
+      "name": "iShares Core DAX",
+      "category": "ETF Global",
+      "price_eur": 208.45,
+      "change_1d_pct": -1.14,
+      "rsi_14": 44.03,
+      "momentum_5d": -2.43,
+      "sentiment": 0.014,
+      "score": -0.141,
+      "above_sma20": false
+    },
+    {
       "ticker": "EWJ",
       "name": "MSCI Japan ETF",
       "category": "ETF Global",
@@ -664,56 +676,8 @@
       "change_1d_pct": 1.37,
       "rsi_14": 44.27,
       "momentum_5d": -2.71,
-      "sentiment": 0.057,
-      "score": -0.141,
-      "above_sma20": false
-    },
-    {
-      "ticker": "ETH-EUR",
-      "name": "Ethereum (EUR)",
-      "category": "Cripto",
-      "price_eur": 1361.27,
-      "change_1d_pct": 1.37,
-      "rsi_14": 36.99,
-      "momentum_5d": 2.62,
       "sentiment": 0.014,
-      "score": -0.147,
-      "above_sma20": false
-    },
-    {
-      "ticker": "EEM",
-      "name": "MSCI Emerging Markets",
-      "category": "ETF Global",
-      "price_eur": 53.24,
-      "change_1d_pct": 0.53,
-      "rsi_14": 42.87,
-      "momentum_5d": -3.09,
-      "sentiment": 0.057,
-      "score": -0.154,
-      "above_sma20": false
-    },
-    {
-      "ticker": "CVX",
-      "name": "Chevron Corp.",
-      "category": "EEUU Blue Chip",
-      "price_eur": 185.17,
-      "change_1d_pct": -5.14,
-      "rsi_14": 31.0,
-      "momentum_5d": -6.14,
-      "sentiment": 0.014,
-      "score": -0.16,
-      "above_sma20": false
-    },
-    {
-      "ticker": "TM",
-      "name": "Toyota Motor Corp.",
-      "category": "Asia / Global",
-      "price_eur": 194.61,
-      "change_1d_pct": 1.38,
-      "rsi_14": 50.06,
-      "momentum_5d": -3.58,
-      "sentiment": 0.014,
-      "score": -0.172,
+      "score": -0.15,
       "above_sma20": false
     },
     {
@@ -724,8 +688,44 @@
       "change_1d_pct": 0.44,
       "rsi_14": 28.57,
       "momentum_5d": -2.74,
-      "sentiment": 0.264,
-      "score": -0.176,
+      "sentiment": 0.379,
+      "score": -0.153,
+      "above_sma20": false
+    },
+    {
+      "ticker": "CVX",
+      "name": "Chevron Corp.",
+      "category": "EEUU Blue Chip",
+      "price_eur": 185.17,
+      "change_1d_pct": -5.14,
+      "rsi_14": 31.0,
+      "momentum_5d": -6.14,
+      "sentiment": 0.004,
+      "score": -0.162,
+      "above_sma20": false
+    },
+    {
+      "ticker": "EEM",
+      "name": "MSCI Emerging Markets",
+      "category": "ETF Global",
+      "price_eur": 53.24,
+      "change_1d_pct": 0.53,
+      "rsi_14": 42.87,
+      "momentum_5d": -3.09,
+      "sentiment": 0.014,
+      "score": -0.163,
+      "above_sma20": false
+    },
+    {
+      "ticker": "TM",
+      "name": "Toyota Motor Corp.",
+      "category": "Asia / Global",
+      "price_eur": 194.61,
+      "change_1d_pct": 1.38,
+      "rsi_14": 50.06,
+      "momentum_5d": -3.58,
+      "sentiment": 0.004,
+      "score": -0.174,
       "above_sma20": false
     },
     {
@@ -736,8 +736,8 @@
       "change_1d_pct": 0.34,
       "rsi_14": 45.77,
       "momentum_5d": -2.18,
-      "sentiment": 0.057,
-      "score": -0.186,
+      "sentiment": 0.014,
+      "score": -0.195,
       "above_sma20": false
     },
     {
@@ -745,11 +745,11 @@
       "name": "Chainlink (EUR)",
       "category": "Cripto",
       "price_eur": 6.7,
-      "change_1d_pct": -0.02,
-      "rsi_14": 31.99,
-      "momentum_5d": -1.88,
-      "sentiment": 0.057,
-      "score": -0.189,
+      "change_1d_pct": -0.03,
+      "rsi_14": 31.98,
+      "momentum_5d": -1.89,
+      "sentiment": 0.014,
+      "score": -0.198,
       "above_sma20": false
     },
     {
@@ -760,8 +760,8 @@
       "change_1d_pct": -0.13,
       "rsi_14": 45.69,
       "momentum_5d": -2.34,
-      "sentiment": 0.057,
-      "score": -0.192,
+      "sentiment": 0.014,
+      "score": -0.2,
       "above_sma20": false
     },
     {
@@ -772,8 +772,8 @@
       "change_1d_pct": -0.02,
       "rsi_14": 39.15,
       "momentum_5d": -4.25,
-      "sentiment": 0.057,
-      "score": -0.193,
+      "sentiment": 0.014,
+      "score": -0.201,
       "above_sma20": false
     },
     {
@@ -784,20 +784,20 @@
       "change_1d_pct": 1.83,
       "rsi_14": 43.87,
       "momentum_5d": 0.66,
-      "sentiment": 0.057,
-      "score": -0.204,
+      "sentiment": 0.014,
+      "score": -0.213,
       "above_sma20": false
     },
     {
-      "ticker": "ORCL",
-      "name": "Oracle Corp.",
-      "category": "Tech EEUU",
-      "price_eur": 91.39,
-      "change_1d_pct": 1.65,
-      "rsi_14": 38.78,
-      "momentum_5d": 0.86,
+      "ticker": "XRP-EUR",
+      "name": "XRP (EUR)",
+      "category": "Cripto",
+      "price_eur": 0.73,
+      "change_1d_pct": 1.44,
+      "rsi_14": 34.39,
+      "momentum_5d": 0.52,
       "sentiment": 0.014,
-      "score": -0.206,
+      "score": -0.217,
       "above_sma20": false
     },
     {
@@ -808,20 +808,20 @@
       "change_1d_pct": -2.14,
       "rsi_14": 46.35,
       "momentum_5d": -2.88,
-      "sentiment": 0.057,
-      "score": -0.21,
+      "sentiment": 0.014,
+      "score": -0.218,
       "above_sma20": false
     },
     {
-      "ticker": "XRP-EUR",
-      "name": "XRP (EUR)",
-      "category": "Cripto",
-      "price_eur": 0.73,
-      "change_1d_pct": 1.21,
-      "rsi_14": 34.02,
-      "momentum_5d": 0.29,
-      "sentiment": 0.057,
-      "score": -0.216,
+      "ticker": "INTC",
+      "name": "Intel Corp.",
+      "category": "Tech EEUU",
+      "price_eur": 50.92,
+      "change_1d_pct": 2.85,
+      "rsi_14": 41.03,
+      "momentum_5d": -6.34,
+      "sentiment": 0.191,
+      "score": -0.224,
       "above_sma20": false
     },
     {
@@ -832,8 +832,8 @@
       "change_1d_pct": 0.79,
       "rsi_14": 41.31,
       "momentum_5d": -5.13,
-      "sentiment": 0.014,
-      "score": -0.231,
+      "sentiment": 0.004,
+      "score": -0.233,
       "above_sma20": false
     },
     {
@@ -856,20 +856,8 @@
       "change_1d_pct": 1.36,
       "rsi_14": 37.65,
       "momentum_5d": -5.48,
-      "sentiment": 0.057,
-      "score": -0.234,
-      "above_sma20": false
-    },
-    {
-      "ticker": "INTC",
-      "name": "Intel Corp.",
-      "category": "Tech EEUU",
-      "price_eur": 50.92,
-      "change_1d_pct": 2.85,
-      "rsi_14": 41.03,
-      "momentum_5d": -6.34,
-      "sentiment": 0.139,
-      "score": -0.235,
+      "sentiment": 0.014,
+      "score": -0.242,
       "above_sma20": false
     },
     {
@@ -880,8 +868,8 @@
       "change_1d_pct": -2.39,
       "rsi_14": 38.4,
       "momentum_5d": -2.48,
-      "sentiment": 0.389,
-      "score": -0.242,
+      "sentiment": 0.379,
+      "score": -0.244,
       "above_sma20": false
     },
     {
@@ -892,32 +880,20 @@
       "change_1d_pct": -4.56,
       "rsi_14": 36.24,
       "momentum_5d": -5.49,
-      "sentiment": 0.014,
-      "score": -0.243,
-      "above_sma20": false
-    },
-    {
-      "ticker": "CAT",
-      "name": "Caterpillar Inc.",
-      "category": "EEUU Blue Chip",
-      "price_eur": 495.59,
-      "change_1d_pct": 0.59,
-      "rsi_14": 36.87,
-      "momentum_5d": -9.05,
-      "sentiment": 0.057,
-      "score": -0.251,
+      "sentiment": 0.004,
+      "score": -0.245,
       "above_sma20": false
     },
     {
       "ticker": "BTC-EUR",
       "name": "Bitcoin (EUR)",
       "category": "Cripto",
-      "price_eur": 44303.3,
-      "change_1d_pct": 1.84,
-      "rsi_14": 33.63,
-      "momentum_5d": 1.61,
-      "sentiment": -0.361,
-      "score": -0.256,
+      "price_eur": 44464.3,
+      "change_1d_pct": 2.21,
+      "rsi_14": 34.12,
+      "momentum_5d": 1.98,
+      "sentiment": -0.371,
+      "score": -0.246,
       "above_sma20": false
     },
     {
@@ -928,8 +904,8 @@
       "change_1d_pct": -4.48,
       "rsi_14": 32.79,
       "momentum_5d": -6.18,
-      "sentiment": 0.014,
-      "score": -0.26,
+      "sentiment": 0.004,
+      "score": -0.262,
       "above_sma20": false
     },
     {
@@ -940,8 +916,32 @@
       "change_1d_pct": 1.06,
       "rsi_14": 39.68,
       "momentum_5d": -14.39,
-      "sentiment": 0.014,
-      "score": -0.26,
+      "sentiment": 0.004,
+      "score": -0.262,
+      "above_sma20": false
+    },
+    {
+      "ticker": "CAT",
+      "name": "Caterpillar Inc.",
+      "category": "EEUU Blue Chip",
+      "price_eur": 495.59,
+      "change_1d_pct": 0.59,
+      "rsi_14": 36.87,
+      "momentum_5d": -9.05,
+      "sentiment": 0.004,
+      "score": -0.262,
+      "above_sma20": false
+    },
+    {
+      "ticker": "SOL-EUR",
+      "name": "Solana (EUR)",
+      "category": "Cripto",
+      "price_eur": 53.87,
+      "change_1d_pct": 1.47,
+      "rsi_14": 34.21,
+      "momentum_5d": -1.15,
+      "sentiment": 0.004,
+      "score": -0.275,
       "above_sma20": false
     },
     {
@@ -952,20 +952,20 @@
       "change_1d_pct": 0.29,
       "rsi_14": 31.32,
       "momentum_5d": -4.34,
-      "sentiment": 0.057,
-      "score": -0.271,
+      "sentiment": 0.014,
+      "score": -0.279,
       "above_sma20": false
     },
     {
-      "ticker": "SOL-EUR",
-      "name": "Solana (EUR)",
-      "category": "Cripto",
-      "price_eur": 53.77,
-      "change_1d_pct": 1.28,
-      "rsi_14": 33.97,
-      "momentum_5d": -1.33,
-      "sentiment": 0.014,
-      "score": -0.279,
+      "ticker": "SMH",
+      "name": "VanEck Semiconductor ETF",
+      "category": "ETF Sectorial",
+      "price_eur": 398.6,
+      "change_1d_pct": 3.74,
+      "rsi_14": 43.01,
+      "momentum_5d": -2.68,
+      "sentiment": 0.191,
+      "score": -0.289,
       "above_sma20": false
     },
     {
@@ -976,8 +976,8 @@
       "change_1d_pct": 2.51,
       "rsi_14": 44.55,
       "momentum_5d": -1.64,
-      "sentiment": 0.057,
-      "score": -0.281,
+      "sentiment": 0.014,
+      "score": -0.289,
       "above_sma20": false
     },
     {
@@ -988,8 +988,8 @@
       "change_1d_pct": -0.58,
       "rsi_14": 41.36,
       "momentum_5d": -1.85,
-      "sentiment": 0.057,
-      "score": -0.288,
+      "sentiment": 0.014,
+      "score": -0.296,
       "above_sma20": false
     },
     {
@@ -1005,18 +1005,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "SMH",
-      "name": "VanEck Semiconductor ETF",
-      "category": "ETF Sectorial",
-      "price_eur": 398.6,
-      "change_1d_pct": 3.74,
-      "rsi_14": 43.01,
-      "momentum_5d": -2.68,
-      "sentiment": 0.139,
-      "score": -0.299,
-      "above_sma20": false
-    },
-    {
       "ticker": "MBG.DE",
       "name": "Mercedes-Benz Group",
       "category": "Europa",
@@ -1024,20 +1012,8 @@
       "change_1d_pct": 1.68,
       "rsi_14": 35.94,
       "momentum_5d": -2.03,
-      "sentiment": 0.014,
-      "score": -0.302,
-      "above_sma20": false
-    },
-    {
-      "ticker": "PEP",
-      "name": "PepsiCo Inc.",
-      "category": "EEUU Blue Chip",
-      "price_eur": 125.21,
-      "change_1d_pct": 0.43,
-      "rsi_14": 40.99,
-      "momentum_5d": -2.48,
-      "sentiment": 0.057,
-      "score": -0.309,
+      "sentiment": 0.004,
+      "score": -0.304,
       "above_sma20": false
     },
     {
@@ -1045,83 +1021,11 @@
       "name": "Cardano (EUR)",
       "category": "Cripto",
       "price_eur": 0.12,
-      "change_1d_pct": -0.02,
-      "rsi_14": 33.47,
-      "momentum_5d": -2.45,
-      "sentiment": 0.014,
-      "score": -0.316,
-      "above_sma20": false
-    },
-    {
-      "ticker": "XLV",
-      "name": "Health Care Select Sector ETF",
-      "category": "ETF Sectorial",
-      "price_eur": 167.39,
-      "change_1d_pct": 0.28,
-      "rsi_14": 44.96,
-      "momentum_5d": -2.83,
-      "sentiment": 0.057,
-      "score": -0.32,
-      "above_sma20": false
-    },
-    {
-      "ticker": "XOM",
-      "name": "Exxon Mobil",
-      "category": "EEUU Blue Chip",
-      "price_eur": 142.42,
-      "change_1d_pct": -4.81,
-      "rsi_14": 31.49,
-      "momentum_5d": -5.56,
-      "sentiment": 0.014,
-      "score": -0.32,
-      "above_sma20": false
-    },
-    {
-      "ticker": "GS",
-      "name": "Goldman Sachs",
-      "category": "EEUU Blue Chip",
-      "price_eur": 739.64,
-      "change_1d_pct": 0.68,
-      "rsi_14": 39.16,
-      "momentum_5d": -2.87,
-      "sentiment": 0.057,
-      "score": -0.322,
-      "above_sma20": false
-    },
-    {
-      "ticker": "CRM",
-      "name": "Salesforce Inc.",
-      "category": "Tech EEUU",
-      "price_eur": 153.27,
-      "change_1d_pct": -2.64,
-      "rsi_14": 24.6,
-      "momentum_5d": -8.48,
-      "sentiment": 0.057,
-      "score": -0.326,
-      "above_sma20": false
-    },
-    {
-      "ticker": "NOW",
-      "name": "ServiceNow Inc.",
-      "category": "Tech EEUU",
-      "price_eur": 70.47,
-      "change_1d_pct": -5.14,
-      "rsi_14": 22.59,
-      "momentum_5d": -10.21,
-      "sentiment": 0.057,
-      "score": -0.326,
-      "above_sma20": false
-    },
-    {
-      "ticker": "UBER",
-      "name": "Uber Technologies",
-      "category": "Tech EEUU",
-      "price_eur": 56.21,
-      "change_1d_pct": -0.1,
-      "rsi_14": 28.73,
-      "momentum_5d": -6.3,
-      "sentiment": 0.057,
-      "score": -0.326,
+      "change_1d_pct": 0.11,
+      "rsi_14": 33.67,
+      "momentum_5d": -2.32,
+      "sentiment": 0.004,
+      "score": -0.314,
       "above_sma20": false
     },
     {
@@ -1132,8 +1036,92 @@
       "change_1d_pct": 2.83,
       "rsi_14": 43.89,
       "momentum_5d": -3.53,
-      "sentiment": 0.139,
-      "score": -0.327,
+      "sentiment": 0.191,
+      "score": -0.317,
+      "above_sma20": false
+    },
+    {
+      "ticker": "PEP",
+      "name": "PepsiCo Inc.",
+      "category": "EEUU Blue Chip",
+      "price_eur": 125.21,
+      "change_1d_pct": 0.43,
+      "rsi_14": 40.99,
+      "momentum_5d": -2.48,
+      "sentiment": 0.014,
+      "score": -0.317,
+      "above_sma20": false
+    },
+    {
+      "ticker": "XOM",
+      "name": "Exxon Mobil",
+      "category": "EEUU Blue Chip",
+      "price_eur": 142.42,
+      "change_1d_pct": -4.81,
+      "rsi_14": 31.49,
+      "momentum_5d": -5.56,
+      "sentiment": 0.004,
+      "score": -0.322,
+      "above_sma20": false
+    },
+    {
+      "ticker": "XLV",
+      "name": "Health Care Select Sector ETF",
+      "category": "ETF Sectorial",
+      "price_eur": 167.39,
+      "change_1d_pct": 0.28,
+      "rsi_14": 44.96,
+      "momentum_5d": -2.83,
+      "sentiment": 0.014,
+      "score": -0.329,
+      "above_sma20": false
+    },
+    {
+      "ticker": "GS",
+      "name": "Goldman Sachs",
+      "category": "EEUU Blue Chip",
+      "price_eur": 739.64,
+      "change_1d_pct": 0.68,
+      "rsi_14": 39.16,
+      "momentum_5d": -2.87,
+      "sentiment": 0.014,
+      "score": -0.33,
+      "above_sma20": false
+    },
+    {
+      "ticker": "CRM",
+      "name": "Salesforce Inc.",
+      "category": "Tech EEUU",
+      "price_eur": 153.27,
+      "change_1d_pct": -2.64,
+      "rsi_14": 24.6,
+      "momentum_5d": -8.48,
+      "sentiment": 0.014,
+      "score": -0.335,
+      "above_sma20": false
+    },
+    {
+      "ticker": "NOW",
+      "name": "ServiceNow Inc.",
+      "category": "Tech EEUU",
+      "price_eur": 70.47,
+      "change_1d_pct": -5.14,
+      "rsi_14": 22.59,
+      "momentum_5d": -10.21,
+      "sentiment": 0.014,
+      "score": -0.335,
+      "above_sma20": false
+    },
+    {
+      "ticker": "UBER",
+      "name": "Uber Technologies",
+      "category": "Tech EEUU",
+      "price_eur": 56.21,
+      "change_1d_pct": -0.1,
+      "rsi_14": 28.73,
+      "momentum_5d": -6.3,
+      "sentiment": 0.004,
+      "score": -0.337,
       "above_sma20": false
     },
     {
@@ -1144,8 +1132,8 @@
       "change_1d_pct": 0.39,
       "rsi_14": 38.6,
       "momentum_5d": -3.16,
-      "sentiment": 0.057,
-      "score": -0.331,
+      "sentiment": 0.014,
+      "score": -0.34,
       "above_sma20": false
     },
     {
@@ -1156,8 +1144,8 @@
       "change_1d_pct": -0.22,
       "rsi_14": 36.66,
       "momentum_5d": -3.37,
-      "sentiment": 0.057,
-      "score": -0.338,
+      "sentiment": 0.014,
+      "score": -0.347,
       "above_sma20": false
     },
     {
@@ -1168,8 +1156,8 @@
       "change_1d_pct": 0.73,
       "rsi_14": 39.54,
       "momentum_5d": -3.44,
-      "sentiment": 0.057,
-      "score": -0.341,
+      "sentiment": 0.014,
+      "score": -0.349,
       "above_sma20": false
     },
     {
@@ -1180,8 +1168,20 @@
       "change_1d_pct": -1.72,
       "rsi_14": 35.45,
       "momentum_5d": -3.42,
-      "sentiment": 0.014,
-      "score": -0.349,
+      "sentiment": 0.004,
+      "score": -0.351,
+      "above_sma20": false
+    },
+    {
+      "ticker": "ORCL",
+      "name": "Oracle Corp.",
+      "category": "Tech EEUU",
+      "price_eur": 91.39,
+      "change_1d_pct": 1.65,
+      "rsi_14": 38.78,
+      "momentum_5d": 0.86,
+      "sentiment": -0.747,
+      "score": -0.358,
       "above_sma20": false
     },
     {
@@ -1192,8 +1192,8 @@
       "change_1d_pct": -0.06,
       "rsi_14": 40.67,
       "momentum_5d": -3.93,
-      "sentiment": 0.057,
-      "score": -0.357,
+      "sentiment": 0.014,
+      "score": -0.366,
       "above_sma20": false
     },
     {
@@ -1204,8 +1204,8 @@
       "change_1d_pct": 2.21,
       "rsi_14": 46.71,
       "momentum_5d": -2.28,
-      "sentiment": 0.057,
-      "score": -0.365,
+      "sentiment": 0.014,
+      "score": -0.373,
       "above_sma20": false
     },
     {
@@ -1216,8 +1216,8 @@
       "change_1d_pct": -1.86,
       "rsi_14": 36.99,
       "momentum_5d": -4.16,
-      "sentiment": 0.057,
-      "score": -0.365,
+      "sentiment": 0.014,
+      "score": -0.373,
       "above_sma20": false
     },
     {
@@ -1228,32 +1228,8 @@
       "change_1d_pct": -1.1,
       "rsi_14": 36.5,
       "momentum_5d": -4.9,
-      "sentiment": 0.057,
-      "score": -0.389,
-      "above_sma20": false
-    },
-    {
-      "ticker": "ADBE",
-      "name": "Adobe Inc.",
-      "category": "Tech EEUU",
-      "price_eur": 193.02,
-      "change_1d_pct": 1.82,
-      "rsi_14": 35.16,
-      "momentum_5d": -4.97,
-      "sentiment": 0.057,
-      "score": -0.392,
-      "above_sma20": false
-    },
-    {
-      "ticker": "RMS.PA",
-      "name": "Hermès International",
-      "category": "Europa",
-      "price_eur": 1230.0,
-      "change_1d_pct": -0.36,
-      "rsi_14": 36.3,
-      "momentum_5d": -5.46,
-      "sentiment": 0.057,
-      "score": -0.408,
+      "sentiment": 0.014,
+      "score": -0.398,
       "above_sma20": false
     },
     {
@@ -1264,20 +1240,32 @@
       "change_1d_pct": 2.38,
       "rsi_14": 39.9,
       "momentum_5d": -7.09,
-      "sentiment": 0.139,
-      "score": -0.41,
+      "sentiment": 0.191,
+      "score": -0.399,
       "above_sma20": false
     },
     {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corp.",
+      "ticker": "ADBE",
+      "name": "Adobe Inc.",
       "category": "Tech EEUU",
-      "price_eur": 119.21,
-      "change_1d_pct": 2.17,
-      "rsi_14": 33.22,
-      "momentum_5d": -7.58,
-      "sentiment": 0.121,
-      "score": -0.413,
+      "price_eur": 193.02,
+      "change_1d_pct": 1.82,
+      "rsi_14": 35.16,
+      "momentum_5d": -4.97,
+      "sentiment": 0.014,
+      "score": -0.4,
+      "above_sma20": false
+    },
+    {
+      "ticker": "RMS.PA",
+      "name": "Hermès International",
+      "category": "Europa",
+      "price_eur": 1230.0,
+      "change_1d_pct": -0.36,
+      "rsi_14": 36.3,
+      "momentum_5d": -5.46,
+      "sentiment": 0.014,
+      "score": -0.417,
       "above_sma20": false
     },
     {
@@ -1288,8 +1276,8 @@
       "change_1d_pct": -5.16,
       "rsi_14": 34.78,
       "momentum_5d": -6.7,
-      "sentiment": 0.057,
-      "score": -0.426,
+      "sentiment": 0.014,
+      "score": -0.435,
       "above_sma20": false
     },
     {
@@ -1300,8 +1288,20 @@
       "change_1d_pct": 3.5,
       "rsi_14": 43.45,
       "momentum_5d": -6.53,
-      "sentiment": 0.057,
-      "score": -0.426,
+      "sentiment": 0.014,
+      "score": -0.435,
+      "above_sma20": false
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp.",
+      "category": "Tech EEUU",
+      "price_eur": 119.21,
+      "change_1d_pct": 2.17,
+      "rsi_14": 33.22,
+      "momentum_5d": -7.58,
+      "sentiment": 0.004,
+      "score": -0.437,
       "above_sma20": false
     }
   ]
