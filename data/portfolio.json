@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 1,
   "eur_usd_rate": 1.0762,
-  "last_updated": "2026-12-12T09:21:16Z",
+  "last_updated": "2026-12-12T09:31:09Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.03).",
   "positions": [
@@ -412,8 +412,8 @@
       "change_1d_pct": 1.03,
       "rsi_14": 45.8,
       "momentum_5d": -1.52,
-      "sentiment": 0.029,
-      "score": 0.11,
+      "sentiment": 0.007,
+      "score": 0.106,
       "above_sma20": true
     },
     {
@@ -633,6 +633,18 @@
       "above_sma20": false
     },
     {
+      "ticker": "ETH-EUR",
+      "name": "Ethereum (EUR)",
+      "category": "Cripto",
+      "price_eur": 1359.85,
+      "change_1d_pct": 1.27,
+      "rsi_14": 36.83,
+      "momentum_5d": 2.52,
+      "sentiment": 0.007,
+      "score": -0.152,
+      "above_sma20": false
+    },
+    {
       "ticker": "CVX",
       "name": "Chevron Corp.",
       "category": "EEUU Blue Chip",
@@ -652,20 +664,8 @@
       "change_1d_pct": 1.73,
       "rsi_14": 42.1,
       "momentum_5d": -2.45,
-      "sentiment": -0.068,
-      "score": -0.158,
-      "above_sma20": false
-    },
-    {
-      "ticker": "ETH-EUR",
-      "name": "Ethereum (EUR)",
-      "category": "Cripto",
-      "price_eur": 1357.42,
-      "change_1d_pct": 1.09,
-      "rsi_14": 36.54,
-      "momentum_5d": 2.33,
-      "sentiment": 0.007,
-      "score": -0.158,
+      "sentiment": -0.076,
+      "score": -0.159,
       "above_sma20": false
     },
     {
@@ -753,6 +753,18 @@
       "above_sma20": false
     },
     {
+      "ticker": "BTC-EUR",
+      "name": "Bitcoin (EUR)",
+      "category": "Cripto",
+      "price_eur": 44272.3,
+      "change_1d_pct": 1.77,
+      "rsi_14": 33.53,
+      "momentum_5d": 1.54,
+      "sentiment": -0.118,
+      "score": -0.21,
+      "above_sma20": false
+    },
+    {
       "ticker": "SIE.DE",
       "name": "Siemens AG",
       "category": "Europa",
@@ -774,18 +786,6 @@
       "momentum_5d": -0.52,
       "sentiment": -0.368,
       "score": -0.216,
-      "above_sma20": false
-    },
-    {
-      "ticker": "BTC-EUR",
-      "name": "Bitcoin (EUR)",
-      "category": "Cripto",
-      "price_eur": 44165.2,
-      "change_1d_pct": 1.52,
-      "rsi_14": 33.2,
-      "momentum_5d": 1.29,
-      "sentiment": -0.18,
-      "score": -0.23,
       "above_sma20": false
     },
     {
@@ -825,18 +825,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "XRP-EUR",
-      "name": "XRP (EUR)",
-      "category": "Cripto",
-      "price_eur": 0.72,
-      "change_1d_pct": 0.81,
-      "rsi_14": 33.37,
-      "momentum_5d": -0.1,
-      "sentiment": 0.007,
-      "score": -0.239,
-      "above_sma20": false
-    },
-    {
       "ticker": "TTE.PA",
       "name": "TotalEnergies SE",
       "category": "Europa",
@@ -857,6 +845,18 @@
       "rsi_14": 38.4,
       "momentum_5d": -2.48,
       "sentiment": 0.382,
+      "score": -0.244,
+      "above_sma20": false
+    },
+    {
+      "ticker": "XRP-EUR",
+      "name": "XRP (EUR)",
+      "category": "Cripto",
+      "price_eur": 0.72,
+      "change_1d_pct": 0.66,
+      "rsi_14": 33.12,
+      "momentum_5d": -0.25,
+      "sentiment": 0.007,
       "score": -0.244,
       "above_sma20": false
     },
@@ -936,12 +936,12 @@
       "ticker": "SOL-EUR",
       "name": "Solana (EUR)",
       "category": "Cripto",
-      "price_eur": 53.55,
-      "change_1d_pct": 0.86,
-      "rsi_14": 33.44,
-      "momentum_5d": -1.74,
+      "price_eur": 53.58,
+      "change_1d_pct": 0.92,
+      "rsi_14": 33.52,
+      "momentum_5d": -1.68,
       "sentiment": 0.007,
-      "score": -0.294,
+      "score": -0.292,
       "above_sma20": false
     },
     {
@@ -969,18 +969,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "ADA-EUR",
-      "name": "Cardano (EUR)",
-      "category": "Cripto",
-      "price_eur": 0.12,
-      "change_1d_pct": 0.47,
-      "rsi_14": 34.27,
-      "momentum_5d": -1.97,
-      "sentiment": 0.007,
-      "score": -0.302,
-      "above_sma20": false
-    },
-    {
       "ticker": "GOOGL",
       "name": "Alphabet Inc.",
       "category": "Tech EEUU",
@@ -989,6 +977,18 @@
       "rsi_14": 37.86,
       "momentum_5d": -5.24,
       "sentiment": -0.368,
+      "score": -0.311,
+      "above_sma20": false
+    },
+    {
+      "ticker": "ADA-EUR",
+      "name": "Cardano (EUR)",
+      "category": "Cripto",
+      "price_eur": 0.12,
+      "change_1d_pct": 0.17,
+      "rsi_14": 33.77,
+      "momentum_5d": -2.26,
+      "sentiment": 0.007,
       "score": -0.311,
       "above_sma20": false
     },
@@ -1029,6 +1029,18 @@
       "above_sma20": false
     },
     {
+      "ticker": "LINK-EUR",
+      "name": "Chainlink (EUR)",
+      "category": "Cripto",
+      "price_eur": 6.72,
+      "change_1d_pct": 0.32,
+      "rsi_14": 32.47,
+      "momentum_5d": -1.55,
+      "sentiment": -0.18,
+      "score": -0.325,
+      "above_sma20": false
+    },
+    {
       "ticker": "XLV",
       "name": "Health Care Select Sector ETF",
       "category": "ETF Sectorial",
@@ -1038,30 +1050,6 @@
       "momentum_5d": -2.83,
       "sentiment": 0.029,
       "score": -0.326,
-      "above_sma20": false
-    },
-    {
-      "ticker": "LINK-EUR",
-      "name": "Chainlink (EUR)",
-      "category": "Cripto",
-      "price_eur": 6.72,
-      "change_1d_pct": 0.28,
-      "rsi_14": 32.42,
-      "momentum_5d": -1.59,
-      "sentiment": -0.18,
-      "score": -0.326,
-      "above_sma20": false
-    },
-    {
-      "ticker": "GS",
-      "name": "Goldman Sachs",
-      "category": "EEUU Blue Chip",
-      "price_eur": 739.64,
-      "change_1d_pct": 0.68,
-      "rsi_14": 39.16,
-      "momentum_5d": -2.87,
-      "sentiment": 0.029,
-      "score": -0.327,
       "above_sma20": false
     },
     {
@@ -1097,6 +1085,18 @@
       "rsi_14": 28.73,
       "momentum_5d": -6.3,
       "sentiment": 0.029,
+      "score": -0.332,
+      "above_sma20": false
+    },
+    {
+      "ticker": "GS",
+      "name": "Goldman Sachs",
+      "category": "EEUU Blue Chip",
+      "price_eur": 739.64,
+      "change_1d_pct": 0.68,
+      "rsi_14": 39.16,
+      "momentum_5d": -2.87,
+      "sentiment": 0.007,
       "score": -0.332,
       "above_sma20": false
     },
