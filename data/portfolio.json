@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 1,
   "eur_usd_rate": 1.0762,
-  "last_updated": "2026-12-12T07:11:17Z",
+  "last_updated": "2026-12-12T07:21:11Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.03).",
   "positions": [
@@ -657,6 +657,18 @@
       "above_sma20": false
     },
     {
+      "ticker": "ETH-EUR",
+      "name": "Ethereum (EUR)",
+      "category": "Cripto",
+      "price_eur": 1358.92,
+      "change_1d_pct": 1.2,
+      "rsi_14": 36.72,
+      "momentum_5d": 2.45,
+      "sentiment": 0.007,
+      "score": -0.154,
+      "above_sma20": false
+    },
+    {
       "ticker": "CVX",
       "name": "Chevron Corp.",
       "category": "EEUU Blue Chip",
@@ -666,18 +678,6 @@
       "momentum_5d": -6.14,
       "sentiment": 0.029,
       "score": -0.157,
-      "above_sma20": false
-    },
-    {
-      "ticker": "ETH-EUR",
-      "name": "Ethereum (EUR)",
-      "category": "Cripto",
-      "price_eur": 1355.96,
-      "change_1d_pct": 0.98,
-      "rsi_14": 36.37,
-      "momentum_5d": 2.22,
-      "sentiment": 0.007,
-      "score": -0.162,
       "above_sma20": false
     },
     {
@@ -765,6 +765,18 @@
       "above_sma20": false
     },
     {
+      "ticker": "XRP-EUR",
+      "name": "XRP (EUR)",
+      "category": "Cripto",
+      "price_eur": 0.73,
+      "change_1d_pct": 1.03,
+      "rsi_14": 33.73,
+      "momentum_5d": 0.12,
+      "sentiment": 0.029,
+      "score": -0.228,
+      "above_sma20": false
+    },
+    {
       "ticker": "VWCE.DE",
       "name": "Vanguard FTSE All-World",
       "category": "ETF Global",
@@ -798,18 +810,6 @@
       "momentum_5d": -5.48,
       "sentiment": 0.029,
       "score": -0.239,
-      "above_sma20": false
-    },
-    {
-      "ticker": "XRP-EUR",
-      "name": "XRP (EUR)",
-      "category": "Cripto",
-      "price_eur": 0.72,
-      "change_1d_pct": 0.64,
-      "rsi_14": 33.09,
-      "momentum_5d": -0.27,
-      "sentiment": 0.029,
-      "score": -0.241,
       "above_sma20": false
     },
     {
@@ -873,6 +873,18 @@
       "above_sma20": false
     },
     {
+      "ticker": "BTC-EUR",
+      "name": "Bitcoin (EUR)",
+      "category": "Cripto",
+      "price_eur": 44234.5,
+      "change_1d_pct": 1.68,
+      "rsi_14": 33.42,
+      "momentum_5d": 1.45,
+      "sentiment": -0.368,
+      "score": -0.263,
+      "above_sma20": false
+    },
+    {
       "ticker": "BAC",
       "name": "Bank of America",
       "category": "EEUU Blue Chip",
@@ -885,27 +897,27 @@
       "above_sma20": false
     },
     {
+      "ticker": "SOL-EUR",
+      "name": "Solana (EUR)",
+      "category": "Cripto",
+      "price_eur": 53.91,
+      "change_1d_pct": 1.54,
+      "rsi_14": 34.31,
+      "momentum_5d": -1.08,
+      "sentiment": 0.029,
+      "score": -0.268,
+      "above_sma20": false
+    },
+    {
       "ticker": "LINK-EUR",
       "name": "Chainlink (EUR)",
       "category": "Cripto",
       "price_eur": 6.75,
-      "change_1d_pct": 0.72,
-      "rsi_14": 33.06,
-      "momentum_5d": -1.16,
+      "change_1d_pct": 0.7,
+      "rsi_14": 33.03,
+      "momentum_5d": -1.18,
       "sentiment": 0.029,
-      "score": -0.27,
-      "above_sma20": false
-    },
-    {
-      "ticker": "BTC-EUR",
-      "name": "Bitcoin (EUR)",
-      "category": "Cripto",
-      "price_eur": 44106.7,
-      "change_1d_pct": 1.39,
-      "rsi_14": 33.02,
-      "momentum_5d": 1.16,
-      "sentiment": -0.368,
-      "score": -0.272,
+      "score": -0.271,
       "above_sma20": false
     },
     {
@@ -933,18 +945,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "SOL-EUR",
-      "name": "Solana (EUR)",
-      "category": "Cripto",
-      "price_eur": 53.74,
-      "change_1d_pct": 1.22,
-      "rsi_14": 33.9,
-      "momentum_5d": -1.39,
-      "sentiment": 0.029,
-      "score": -0.278,
-      "above_sma20": false
-    },
-    {
       "ticker": "SAP.DE",
       "name": "SAP SE",
       "category": "Europa",
@@ -961,11 +961,11 @@
       "name": "Cardano (EUR)",
       "category": "Cripto",
       "price_eur": 0.12,
-      "change_1d_pct": 0.38,
-      "rsi_14": 34.13,
-      "momentum_5d": -2.05,
+      "change_1d_pct": 0.62,
+      "rsi_14": 34.52,
+      "momentum_5d": -1.82,
       "sentiment": 0.007,
-      "score": -0.304,
+      "score": -0.297,
       "above_sma20": false
     },
     {
