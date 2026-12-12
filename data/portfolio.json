@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 1,
   "eur_usd_rate": 1.0762,
-  "last_updated": "2026-12-12T04:11:14Z",
+  "last_updated": "2026-12-12T04:21:15Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.03).",
   "positions": [
@@ -388,8 +388,8 @@
       "change_1d_pct": -0.51,
       "rsi_14": 53.54,
       "momentum_5d": 1.14,
-      "sentiment": 0.05,
-      "score": 0.203,
+      "sentiment": 0.055,
+      "score": 0.204,
       "above_sma20": true
     },
     {
@@ -628,8 +628,8 @@
       "change_1d_pct": 1.73,
       "rsi_14": 42.1,
       "momentum_5d": -2.45,
-      "sentiment": 0.046,
-      "score": -0.135,
+      "sentiment": 0.05,
+      "score": -0.134,
       "above_sma20": false
     },
     {
@@ -640,8 +640,8 @@
       "change_1d_pct": 1.32,
       "rsi_14": 47.28,
       "momentum_5d": -0.52,
-      "sentiment": 0.008,
-      "score": -0.141,
+      "sentiment": 0.033,
+      "score": -0.136,
       "above_sma20": false
     },
     {
@@ -721,11 +721,11 @@
       "name": "XRP (EUR)",
       "category": "Cripto",
       "price_eur": 0.72,
-      "change_1d_pct": -0.21,
-      "rsi_14": 32.6,
-      "momentum_5d": 1.7,
+      "change_1d_pct": -0.39,
+      "rsi_14": 32.45,
+      "momentum_5d": 1.52,
       "sentiment": 0.033,
-      "score": -0.174,
+      "score": -0.18,
       "above_sma20": false
     },
     {
@@ -741,18 +741,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "ETH-EUR",
-      "name": "Ethereum (EUR)",
-      "category": "Cripto",
-      "price_eur": 1353.63,
-      "change_1d_pct": 0.6,
-      "rsi_14": 35.87,
-      "momentum_5d": 2.34,
-      "sentiment": -0.242,
-      "score": -0.208,
-      "above_sma20": false
-    },
-    {
       "ticker": "MC.PA",
       "name": "LVMH Moët Hennessy",
       "category": "Europa",
@@ -765,15 +753,27 @@
       "above_sma20": false
     },
     {
+      "ticker": "ETH-EUR",
+      "name": "Ethereum (EUR)",
+      "category": "Cripto",
+      "price_eur": 1353.0,
+      "change_1d_pct": 0.55,
+      "rsi_14": 35.8,
+      "momentum_5d": 2.3,
+      "sentiment": -0.242,
+      "score": -0.209,
+      "above_sma20": false
+    },
+    {
       "ticker": "BTC-EUR",
       "name": "Bitcoin (EUR)",
       "category": "Cripto",
-      "price_eur": 44068.8,
-      "change_1d_pct": 1.17,
-      "rsi_14": 32.69,
-      "momentum_5d": 2.76,
+      "price_eur": 44030.7,
+      "change_1d_pct": 1.08,
+      "rsi_14": 32.58,
+      "momentum_5d": 2.67,
       "sentiment": -0.367,
-      "score": -0.219,
+      "score": -0.222,
       "above_sma20": false
     },
     {
@@ -1113,18 +1113,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "LINK-EUR",
-      "name": "Chainlink (EUR)",
-      "category": "Cripto",
-      "price_eur": 6.74,
-      "change_1d_pct": 1.13,
-      "rsi_14": 32.69,
-      "momentum_5d": -3.5,
-      "sentiment": 0.033,
-      "score": -0.348,
-      "above_sma20": false
-    },
-    {
       "ticker": "QCOM",
       "name": "Qualcomm Inc.",
       "category": "Tech EEUU",
@@ -1146,6 +1134,18 @@
       "momentum_5d": -3.68,
       "sentiment": 0.033,
       "score": -0.354,
+      "above_sma20": false
+    },
+    {
+      "ticker": "LINK-EUR",
+      "name": "Chainlink (EUR)",
+      "category": "Cripto",
+      "price_eur": 6.72,
+      "change_1d_pct": 0.89,
+      "rsi_14": 32.35,
+      "momentum_5d": -3.74,
+      "sentiment": 0.033,
+      "score": -0.356,
       "above_sma20": false
     },
     {
@@ -1233,18 +1233,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "SOL-EUR",
-      "name": "Solana (EUR)",
-      "category": "Cripto",
-      "price_eur": 53.65,
-      "change_1d_pct": -0.25,
-      "rsi_14": 32.95,
-      "momentum_5d": -5.21,
-      "sentiment": 0.033,
-      "score": -0.405,
-      "above_sma20": false
-    },
-    {
       "ticker": "SIE.DE",
       "name": "Siemens AG",
       "category": "Europa",
@@ -1254,6 +1242,18 @@
       "momentum_5d": -3.4,
       "sentiment": 0.033,
       "score": -0.407,
+      "above_sma20": false
+    },
+    {
+      "ticker": "SOL-EUR",
+      "name": "Solana (EUR)",
+      "category": "Cripto",
+      "price_eur": 53.61,
+      "change_1d_pct": -0.32,
+      "rsi_14": 32.9,
+      "momentum_5d": -5.28,
+      "sentiment": 0.008,
+      "score": -0.412,
       "above_sma20": false
     },
     {
