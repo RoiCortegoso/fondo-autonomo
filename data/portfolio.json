@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 1,
   "eur_usd_rate": 1.0762,
-  "last_updated": "2026-12-12T02:41:24Z",
+  "last_updated": "2026-12-12T02:51:24Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.04).",
   "positions": [
@@ -684,12 +684,12 @@
       "ticker": "ETH-EUR",
       "name": "Ethereum (EUR)",
       "category": "Cripto",
-      "price_eur": 1349.68,
-      "change_1d_pct": 0.3,
-      "rsi_14": 35.42,
-      "momentum_5d": 2.05,
+      "price_eur": 1350.44,
+      "change_1d_pct": 0.36,
+      "rsi_14": 35.51,
+      "momentum_5d": 2.1,
       "sentiment": 0.043,
-      "score": -0.161,
+      "score": -0.159,
       "above_sma20": false
     },
     {
@@ -733,11 +733,11 @@
       "name": "XRP (EUR)",
       "category": "Cripto",
       "price_eur": 0.72,
-      "change_1d_pct": -0.59,
-      "rsi_14": 32.3,
-      "momentum_5d": 1.32,
+      "change_1d_pct": -0.47,
+      "rsi_14": 32.39,
+      "momentum_5d": 1.43,
       "sentiment": 0.043,
-      "score": -0.185,
+      "score": -0.181,
       "above_sma20": false
     },
     {
@@ -762,6 +762,18 @@
       "momentum_5d": -2.71,
       "sentiment": 0.043,
       "score": -0.207,
+      "above_sma20": false
+    },
+    {
+      "ticker": "BTC-EUR",
+      "name": "Bitcoin (EUR)",
+      "category": "Cripto",
+      "price_eur": 44011.6,
+      "change_1d_pct": 1.04,
+      "rsi_14": 32.52,
+      "momentum_5d": 2.62,
+      "sentiment": -0.364,
+      "score": -0.223,
       "above_sma20": false
     },
     {
@@ -797,18 +809,6 @@
       "rsi_14": 37.86,
       "momentum_5d": -5.24,
       "sentiment": 0.043,
-      "score": -0.229,
-      "above_sma20": false
-    },
-    {
-      "ticker": "BTC-EUR",
-      "name": "Bitcoin (EUR)",
-      "category": "Cripto",
-      "price_eur": 43929.9,
-      "change_1d_pct": 0.85,
-      "rsi_14": 32.28,
-      "momentum_5d": 2.43,
-      "sentiment": -0.364,
       "score": -0.229,
       "above_sma20": false
     },
@@ -900,12 +900,12 @@
       "ticker": "LINK-EUR",
       "name": "Chainlink (EUR)",
       "category": "Cripto",
-      "price_eur": 6.7,
-      "change_1d_pct": 0.61,
-      "rsi_14": 31.97,
-      "momentum_5d": -4.0,
+      "price_eur": 6.69,
+      "change_1d_pct": 0.52,
+      "rsi_14": 31.84,
+      "momentum_5d": -4.09,
       "sentiment": 0.043,
-      "score": -0.262,
+      "score": -0.265,
       "above_sma20": false
     },
     {
@@ -1005,6 +1005,18 @@
       "above_sma20": false
     },
     {
+      "ticker": "ADA-EUR",
+      "name": "Cardano (EUR)",
+      "category": "Cripto",
+      "price_eur": 0.12,
+      "change_1d_pct": 0.66,
+      "rsi_14": 33.59,
+      "momentum_5d": -2.59,
+      "sentiment": 0.011,
+      "score": -0.322,
+      "above_sma20": false
+    },
+    {
       "ticker": "XLV",
       "name": "Health Care Select Sector ETF",
       "category": "ETF Sectorial",
@@ -1062,18 +1074,6 @@
       "momentum_5d": -10.21,
       "sentiment": 0.043,
       "score": -0.329,
-      "above_sma20": false
-    },
-    {
-      "ticker": "ADA-EUR",
-      "name": "Cardano (EUR)",
-      "category": "Cripto",
-      "price_eur": 0.12,
-      "change_1d_pct": 0.38,
-      "rsi_14": 33.15,
-      "momentum_5d": -2.86,
-      "sentiment": 0.011,
-      "score": -0.331,
       "above_sma20": false
     },
     {
