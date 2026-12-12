@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 1,
   "eur_usd_rate": 1.0762,
-  "last_updated": "2026-12-12T18:01:11Z",
+  "last_updated": "2026-12-12T18:11:17Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.03).",
   "positions": [
@@ -660,12 +660,12 @@
       "ticker": "ETH-EUR",
       "name": "Ethereum (EUR)",
       "category": "Cripto",
-      "price_eur": 1358.14,
-      "change_1d_pct": 1.14,
-      "rsi_14": 36.63,
-      "momentum_5d": 2.39,
+      "price_eur": 1357.75,
+      "change_1d_pct": 1.11,
+      "rsi_14": 36.58,
+      "momentum_5d": 2.36,
       "sentiment": 0.029,
-      "score": -0.152,
+      "score": -0.153,
       "above_sma20": false
     },
     {
@@ -693,18 +693,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "BTC-EUR",
-      "name": "Bitcoin (EUR)",
-      "category": "Cripto",
-      "price_eur": 44454.4,
-      "change_1d_pct": 2.19,
-      "rsi_14": 34.09,
-      "momentum_5d": 1.95,
-      "sentiment": 0.029,
-      "score": -0.167,
-      "above_sma20": false
-    },
-    {
       "ticker": "TM",
       "name": "Toyota Motor Corp.",
       "category": "Asia / Global",
@@ -714,6 +702,18 @@
       "momentum_5d": -3.58,
       "sentiment": 0.029,
       "score": -0.169,
+      "above_sma20": false
+    },
+    {
+      "ticker": "BTC-EUR",
+      "name": "Bitcoin (EUR)",
+      "category": "Cripto",
+      "price_eur": 44388.7,
+      "change_1d_pct": 2.03,
+      "rsi_14": 33.89,
+      "momentum_5d": 1.8,
+      "sentiment": 0.029,
+      "score": -0.172,
       "above_sma20": false
     },
     {
@@ -813,27 +813,27 @@
       "above_sma20": false
     },
     {
+      "ticker": "LINK-EUR",
+      "name": "Chainlink (EUR)",
+      "category": "Cripto",
+      "price_eur": 6.66,
+      "change_1d_pct": -0.63,
+      "rsi_14": 31.56,
+      "momentum_5d": -2.49,
+      "sentiment": 0.029,
+      "score": -0.215,
+      "above_sma20": false
+    },
+    {
       "ticker": "XRP-EUR",
       "name": "XRP (EUR)",
       "category": "Cripto",
       "price_eur": 0.73,
-      "change_1d_pct": 1.31,
-      "rsi_14": 34.18,
-      "momentum_5d": 0.4,
+      "change_1d_pct": 1.17,
+      "rsi_14": 33.96,
+      "momentum_5d": 0.26,
       "sentiment": 0.029,
-      "score": -0.218,
-      "above_sma20": false
-    },
-    {
-      "ticker": "LINK-EUR",
-      "name": "Chainlink (EUR)",
-      "category": "Cripto",
-      "price_eur": 6.64,
-      "change_1d_pct": -0.87,
-      "rsi_14": 31.4,
-      "momentum_5d": -2.72,
-      "sentiment": 0.029,
-      "score": -0.222,
+      "score": -0.223,
       "above_sma20": false
     },
     {
@@ -969,18 +969,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "SOL-EUR",
-      "name": "Solana (EUR)",
-      "category": "Cripto",
-      "price_eur": 53.61,
-      "change_1d_pct": 0.98,
-      "rsi_14": 33.59,
-      "momentum_5d": -1.63,
-      "sentiment": 0.007,
-      "score": -0.29,
-      "above_sma20": false
-    },
-    {
       "ticker": "MSFT",
       "name": "Microsoft Corp.",
       "category": "Tech EEUU",
@@ -1013,6 +1001,18 @@
       "rsi_14": 35.94,
       "momentum_5d": -2.03,
       "sentiment": 0.029,
+      "score": -0.299,
+      "above_sma20": false
+    },
+    {
+      "ticker": "SOL-EUR",
+      "name": "Solana (EUR)",
+      "category": "Cripto",
+      "price_eur": 53.46,
+      "change_1d_pct": 0.69,
+      "rsi_14": 33.23,
+      "momentum_5d": -1.9,
+      "sentiment": 0.007,
       "score": -0.299,
       "above_sma20": false
     },
@@ -1189,11 +1189,11 @@
       "name": "Cardano (EUR)",
       "category": "Cripto",
       "price_eur": 0.12,
-      "change_1d_pct": -0.32,
-      "rsi_14": 33.22,
-      "momentum_5d": -2.73,
+      "change_1d_pct": -0.42,
+      "rsi_14": 33.14,
+      "momentum_5d": -2.84,
       "sentiment": -0.18,
-      "score": -0.364,
+      "score": -0.368,
       "above_sma20": false
     },
     {
