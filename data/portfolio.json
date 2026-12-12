@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 1,
   "eur_usd_rate": 1.0762,
-  "last_updated": "2026-12-12T11:31:15Z",
+  "last_updated": "2026-12-12T11:41:14Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.07).",
   "positions": [
@@ -237,6 +237,18 @@
       "above_sma20": true
     },
     {
+      "ticker": "NFLX",
+      "name": "Netflix Inc.",
+      "category": "Tech EEUU",
+      "price_eur": 57.77,
+      "change_1d_pct": 3.63,
+      "rsi_14": 53.77,
+      "momentum_5d": 7.23,
+      "sentiment": 0.205,
+      "score": 0.396,
+      "above_sma20": true
+    },
+    {
       "ticker": "ENEL.MI",
       "name": "Enel S.p.A.",
       "category": "Europa",
@@ -294,18 +306,6 @@
       "momentum_5d": -1.26,
       "sentiment": 0.018,
       "score": 0.362,
-      "above_sma20": true
-    },
-    {
-      "ticker": "NFLX",
-      "name": "Netflix Inc.",
-      "category": "Tech EEUU",
-      "price_eur": 57.77,
-      "change_1d_pct": 3.63,
-      "rsi_14": 53.77,
-      "momentum_5d": 7.23,
-      "sentiment": 0.018,
-      "score": 0.359,
       "above_sma20": true
     },
     {
@@ -489,6 +489,18 @@
       "above_sma20": false
     },
     {
+      "ticker": "LLY",
+      "name": "Eli Lilly & Co.",
+      "category": "EEUU Blue Chip",
+      "price_eur": 1277.8,
+      "change_1d_pct": 0.38,
+      "rsi_14": 48.87,
+      "momentum_5d": -3.43,
+      "sentiment": 0.071,
+      "score": 0.02,
+      "above_sma20": false
+    },
+    {
       "ticker": "IBE.MC",
       "name": "Iberdrola",
       "category": "IBEX 35",
@@ -498,18 +510,6 @@
       "momentum_5d": -3.36,
       "sentiment": 0.018,
       "score": 0.012,
-      "above_sma20": false
-    },
-    {
-      "ticker": "LLY",
-      "name": "Eli Lilly & Co.",
-      "category": "EEUU Blue Chip",
-      "price_eur": 1277.8,
-      "change_1d_pct": 0.38,
-      "rsi_14": 48.87,
-      "momentum_5d": -3.43,
-      "sentiment": 0.018,
-      "score": 0.009,
       "above_sma20": false
     },
     {
@@ -669,6 +669,18 @@
       "above_sma20": false
     },
     {
+      "ticker": "ETH-EUR",
+      "name": "Ethereum (EUR)",
+      "category": "Cripto",
+      "price_eur": 1359.76,
+      "change_1d_pct": 1.26,
+      "rsi_14": 36.82,
+      "momentum_5d": 2.51,
+      "sentiment": 0.018,
+      "score": -0.15,
+      "above_sma20": false
+    },
+    {
       "ticker": "EEM",
       "name": "MSCI Emerging Markets",
       "category": "ETF Global",
@@ -677,18 +689,6 @@
       "rsi_14": 42.87,
       "momentum_5d": -3.09,
       "sentiment": 0.071,
-      "score": -0.151,
-      "above_sma20": false
-    },
-    {
-      "ticker": "ETH-EUR",
-      "name": "Ethereum (EUR)",
-      "category": "Cripto",
-      "price_eur": 1359.52,
-      "change_1d_pct": 1.24,
-      "rsi_14": 36.79,
-      "momentum_5d": 2.49,
-      "sentiment": 0.018,
       "score": -0.151,
       "above_sma20": false
     },
@@ -777,6 +777,18 @@
       "above_sma20": false
     },
     {
+      "ticker": "SIE.DE",
+      "name": "Siemens AG",
+      "category": "Europa",
+      "price_eur": 260.1,
+      "change_1d_pct": -2.14,
+      "rsi_14": 46.35,
+      "momentum_5d": -2.88,
+      "sentiment": 0.071,
+      "score": -0.207,
+      "above_sma20": false
+    },
+    {
       "ticker": "BAC",
       "name": "Bank of America",
       "category": "EEUU Blue Chip",
@@ -789,15 +801,15 @@
       "above_sma20": false
     },
     {
-      "ticker": "SIE.DE",
-      "name": "Siemens AG",
-      "category": "Europa",
-      "price_eur": 260.1,
-      "change_1d_pct": -2.14,
-      "rsi_14": 46.35,
-      "momentum_5d": -2.88,
-      "sentiment": 0.018,
-      "score": -0.217,
+      "ticker": "XRP-EUR",
+      "name": "XRP (EUR)",
+      "category": "Cripto",
+      "price_eur": 0.73,
+      "change_1d_pct": 1.02,
+      "rsi_14": 33.71,
+      "momentum_5d": 0.11,
+      "sentiment": 0.071,
+      "score": -0.22,
       "above_sma20": false
     },
     {
@@ -825,18 +837,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "XRP-EUR",
-      "name": "XRP (EUR)",
-      "category": "Cripto",
-      "price_eur": 0.72,
-      "change_1d_pct": 0.91,
-      "rsi_14": 33.53,
-      "momentum_5d": -0.0,
-      "sentiment": 0.071,
-      "score": -0.223,
-      "above_sma20": false
-    },
-    {
       "ticker": "SLV",
       "name": "iShares Silver Trust (Plata)",
       "category": "Materias Primas",
@@ -846,6 +846,18 @@
       "momentum_5d": -5.13,
       "sentiment": 0.018,
       "score": -0.23,
+      "above_sma20": false
+    },
+    {
+      "ticker": "BA",
+      "name": "Boeing Co.",
+      "category": "EEUU Blue Chip",
+      "price_eur": 148.85,
+      "change_1d_pct": 1.36,
+      "rsi_14": 37.65,
+      "momentum_5d": -5.48,
+      "sentiment": 0.071,
+      "score": -0.231,
       "above_sma20": false
     },
     {
@@ -861,15 +873,15 @@
       "above_sma20": false
     },
     {
-      "ticker": "BA",
-      "name": "Boeing Co.",
+      "ticker": "CAT",
+      "name": "Caterpillar Inc.",
       "category": "EEUU Blue Chip",
-      "price_eur": 148.85,
-      "change_1d_pct": 1.36,
-      "rsi_14": 37.65,
-      "momentum_5d": -5.48,
-      "sentiment": 0.018,
-      "score": -0.242,
+      "price_eur": 495.59,
+      "change_1d_pct": 0.59,
+      "rsi_14": 36.87,
+      "momentum_5d": -9.05,
+      "sentiment": 0.143,
+      "score": -0.234,
       "above_sma20": false
     },
     {
@@ -900,12 +912,12 @@
       "ticker": "BTC-EUR",
       "name": "Bitcoin (EUR)",
       "category": "Cripto",
-      "price_eur": 44324.0,
-      "change_1d_pct": 1.89,
-      "rsi_14": 33.69,
-      "momentum_5d": 1.65,
+      "price_eur": 44292.5,
+      "change_1d_pct": 1.81,
+      "rsi_14": 33.59,
+      "momentum_5d": 1.58,
       "sentiment": -0.357,
-      "score": -0.254,
+      "score": -0.256,
       "above_sma20": false
     },
     {
@@ -928,18 +940,6 @@
       "change_1d_pct": 2.85,
       "rsi_14": 41.03,
       "momentum_5d": -6.34,
-      "sentiment": 0.018,
-      "score": -0.259,
-      "above_sma20": false
-    },
-    {
-      "ticker": "CAT",
-      "name": "Caterpillar Inc.",
-      "category": "EEUU Blue Chip",
-      "price_eur": 495.59,
-      "change_1d_pct": 0.59,
-      "rsi_14": 36.87,
-      "momentum_5d": -9.05,
       "sentiment": 0.018,
       "score": -0.259,
       "above_sma20": false
@@ -973,9 +973,9 @@
       "name": "Chainlink (EUR)",
       "category": "Cripto",
       "price_eur": 6.7,
-      "change_1d_pct": 0.02,
-      "rsi_14": 32.04,
-      "momentum_5d": -1.84,
+      "change_1d_pct": 0.01,
+      "rsi_14": 32.02,
+      "momentum_5d": -1.85,
       "sentiment": 0.071,
       "score": -0.285,
       "above_sma20": false
@@ -1005,18 +1005,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "ADA-EUR",
-      "name": "Cardano (EUR)",
-      "category": "Cripto",
-      "price_eur": 0.12,
-      "change_1d_pct": 0.1,
-      "rsi_14": 33.66,
-      "momentum_5d": -2.32,
-      "sentiment": 0.093,
-      "score": -0.296,
-      "above_sma20": false
-    },
-    {
       "ticker": "PEP",
       "name": "PepsiCo Inc.",
       "category": "EEUU Blue Chip",
@@ -1038,6 +1026,18 @@
       "momentum_5d": -5.56,
       "sentiment": 0.071,
       "score": -0.309,
+      "above_sma20": false
+    },
+    {
+      "ticker": "ADA-EUR",
+      "name": "Cardano (EUR)",
+      "category": "Cripto",
+      "price_eur": 0.12,
+      "change_1d_pct": 0.14,
+      "rsi_14": 33.71,
+      "momentum_5d": -2.29,
+      "sentiment": 0.018,
+      "score": -0.31,
       "above_sma20": false
     },
     {
@@ -1149,6 +1149,18 @@
       "above_sma20": false
     },
     {
+      "ticker": "SOL-EUR",
+      "name": "Solana (EUR)",
+      "category": "Cripto",
+      "price_eur": 53.92,
+      "change_1d_pct": 1.56,
+      "rsi_14": 34.33,
+      "momentum_5d": -1.06,
+      "sentiment": -0.357,
+      "score": -0.344,
+      "above_sma20": false
+    },
+    {
       "ticker": "CABK.MC",
       "name": "CaixaBank",
       "category": "IBEX 35",
@@ -1158,18 +1170,6 @@
       "momentum_5d": -3.42,
       "sentiment": 0.018,
       "score": -0.348,
-      "above_sma20": false
-    },
-    {
-      "ticker": "SOL-EUR",
-      "name": "Solana (EUR)",
-      "category": "Cripto",
-      "price_eur": 53.83,
-      "change_1d_pct": 1.39,
-      "rsi_14": 34.12,
-      "momentum_5d": -1.22,
-      "sentiment": -0.357,
-      "score": -0.35,
       "above_sma20": false
     },
     {
