@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 1,
   "eur_usd_rate": 1.0762,
-  "last_updated": "2026-12-12T02:11:16Z",
+  "last_updated": "2026-12-12T02:21:22Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.03).",
   "positions": [
@@ -160,8 +160,8 @@
       "change_1d_pct": 5.21,
       "rsi_14": 63.76,
       "momentum_5d": 15.04,
-      "sentiment": 0.007,
-      "score": 0.489,
+      "sentiment": 0.029,
+      "score": 0.493,
       "above_sma20": true
     },
     {
@@ -577,11 +577,11 @@
       "name": "Walmart Inc.",
       "category": "EEUU Blue Chip",
       "price_eur": 115.48,
-      "change_1d_pct": -1.54,
-      "rsi_14": 45.13,
-      "momentum_5d": -1.4,
+      "change_1d_pct": -1.34,
+      "rsi_14": 45.77,
+      "momentum_5d": -1.2,
       "sentiment": 0.029,
-      "score": -0.096,
+      "score": -0.089,
       "above_sma20": false
     },
     {
@@ -648,12 +648,12 @@
       "ticker": "ETH-EUR",
       "name": "Ethereum (EUR)",
       "category": "Cripto",
-      "price_eur": 1352.16,
-      "change_1d_pct": 0.49,
-      "rsi_14": 35.7,
-      "momentum_5d": 2.23,
+      "price_eur": 1348.52,
+      "change_1d_pct": 0.22,
+      "rsi_14": 35.29,
+      "momentum_5d": 1.96,
       "sentiment": 0.029,
-      "score": -0.157,
+      "score": -0.166,
       "above_sma20": false
     },
     {
@@ -666,18 +666,6 @@
       "momentum_5d": -3.91,
       "sentiment": 0.082,
       "score": -0.176,
-      "above_sma20": false
-    },
-    {
-      "ticker": "XRP-EUR",
-      "name": "XRP (EUR)",
-      "category": "Cripto",
-      "price_eur": 0.72,
-      "change_1d_pct": -0.44,
-      "rsi_14": 32.41,
-      "momentum_5d": 1.46,
-      "sentiment": 0.029,
-      "score": -0.183,
       "above_sma20": false
     },
     {
@@ -700,6 +688,18 @@
       "change_1d_pct": -1.69,
       "rsi_14": 46.78,
       "momentum_5d": -2.16,
+      "sentiment": 0.029,
+      "score": -0.191,
+      "above_sma20": false
+    },
+    {
+      "ticker": "XRP-EUR",
+      "name": "XRP (EUR)",
+      "category": "Cripto",
+      "price_eur": 0.72,
+      "change_1d_pct": -0.68,
+      "rsi_14": 32.23,
+      "momentum_5d": 1.22,
       "sentiment": 0.029,
       "score": -0.191,
       "above_sma20": false
@@ -744,12 +744,12 @@
       "ticker": "BTC-EUR",
       "name": "Bitcoin (EUR)",
       "category": "Cripto",
-      "price_eur": 44023.3,
-      "change_1d_pct": 1.07,
-      "rsi_14": 32.56,
-      "momentum_5d": 2.65,
+      "price_eur": 43933.4,
+      "change_1d_pct": 0.86,
+      "rsi_14": 32.29,
+      "momentum_5d": 2.44,
       "sentiment": -0.368,
-      "score": -0.223,
+      "score": -0.23,
       "above_sma20": false
     },
     {
@@ -837,6 +837,18 @@
       "above_sma20": false
     },
     {
+      "ticker": "CAT",
+      "name": "Caterpillar Inc.",
+      "category": "EEUU Blue Chip",
+      "price_eur": 495.59,
+      "change_1d_pct": -7.22,
+      "rsi_14": 36.44,
+      "momentum_5d": -10.53,
+      "sentiment": 0.029,
+      "score": -0.257,
+      "above_sma20": false
+    },
+    {
       "ticker": "BA",
       "name": "Boeing Co.",
       "category": "EEUU Blue Chip",
@@ -849,27 +861,15 @@
       "above_sma20": false
     },
     {
-      "ticker": "CAT",
-      "name": "Caterpillar Inc.",
-      "category": "EEUU Blue Chip",
-      "price_eur": 495.59,
-      "change_1d_pct": -7.22,
-      "rsi_14": 36.44,
-      "momentum_5d": -10.53,
-      "sentiment": 0.007,
-      "score": -0.261,
-      "above_sma20": false
-    },
-    {
       "ticker": "LINK-EUR",
       "name": "Chainlink (EUR)",
       "category": "Cripto",
-      "price_eur": 6.7,
-      "change_1d_pct": 0.59,
-      "rsi_14": 31.95,
-      "momentum_5d": -4.02,
-      "sentiment": 0.007,
-      "score": -0.27,
+      "price_eur": 6.69,
+      "change_1d_pct": 0.38,
+      "rsi_14": 31.65,
+      "momentum_5d": -4.23,
+      "sentiment": 0.029,
+      "score": -0.273,
       "above_sma20": false
     },
     {
@@ -1197,18 +1197,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "SOL-EUR",
-      "name": "Solana (EUR)",
-      "category": "Cripto",
-      "price_eur": 53.39,
-      "change_1d_pct": -0.73,
-      "rsi_14": 32.65,
-      "momentum_5d": -5.67,
-      "sentiment": 0.029,
-      "score": -0.421,
-      "above_sma20": false
-    },
-    {
       "ticker": "XLK",
       "name": "Technology Select Sector ETF",
       "category": "ETF Sectorial",
@@ -1217,6 +1205,18 @@
       "rsi_14": 41.06,
       "momentum_5d": -6.12,
       "sentiment": 0.045,
+      "score": -0.428,
+      "above_sma20": false
+    },
+    {
+      "ticker": "SOL-EUR",
+      "name": "Solana (EUR)",
+      "category": "Cripto",
+      "price_eur": 53.27,
+      "change_1d_pct": -0.95,
+      "rsi_14": 32.51,
+      "momentum_5d": -5.88,
+      "sentiment": 0.029,
       "score": -0.428,
       "above_sma20": false
     },
