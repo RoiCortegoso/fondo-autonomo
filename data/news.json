@@ -1,13 +1,48 @@
 {
-  "last_updated": "2026-12-12T13:31:16Z",
-  "overall_sentiment": 0.014,
+  "last_updated": "2026-12-12T13:41:15Z",
+  "overall_sentiment": -0.014,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Directivo de Westinghouse Air Brake vende acciones por 382.357 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-12T13:41:15Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-westinghouse-air-brake-vende-acciones-por-382357-dolares-93CH-3963366",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Gran accionista de ATN International vende 28.350 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-12T13:41:15Z",
+      "link": "https://es.investing.com/news/insider-trading-news/gran-accionista-de-atn-international-vende-28350-dolares-en-acciones-93CH-3963365",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Pete O’Heeron vende 2.784 dólares en acciones de Liberty Star Uranium & Metals",
+      "source": "Investing.com ES",
+      "published": "2026-12-12T13:41:15Z",
+      "link": "https://es.investing.com/news/insider-trading-news/pete-oheeron-vende-2784-dolares-en-acciones-de-liberty-star-uranium--metals-93CH-3963364",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "META"
+      ],
+      "summary": ""
+    },
+    {
       "title": "La combinación de zanubrutinib de BeOne reduce el riesgo de progresión del MCL en un 43%",
       "source": "Investing.com ES",
-      "published": "2026-12-12T13:31:16Z",
+      "published": "2026-12-12T13:41:15Z",
       "link": "https://es.investing.com/news/company-news/la-combinacion-de-zanubrutinib-de-beone-reduce-el-riesgo-de-progresion-del-mcl-en-un-43-93CH-3963359",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -17,7 +52,7 @@
     {
       "title": "El CFO de GeneDx vende acciones por valor de 79.352 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-12T13:31:16Z",
+      "published": "2026-12-12T13:41:15Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-genedx-vende-acciones-por-valor-de-79352-dolares-93CH-3963358",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +62,7 @@
     {
       "title": "BDT Capital Partners vende acciones de Alliance Laundry por 346,5 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-12T13:31:16Z",
+      "published": "2026-12-12T13:41:15Z",
       "link": "https://es.investing.com/news/insider-trading-news/bdt-capital-partners-vende-acciones-de-alliance-laundry-por-3465-millones-de-dolares-93CH-3963357",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +72,7 @@
     {
       "title": "El director ejecutivo de Ascent Solar compra 6.144 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-12T13:31:16Z",
+      "published": "2026-12-12T13:41:15Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-ascent-solar-compra-6144-dolares-en-acciones-93CH-3963356",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -49,7 +84,7 @@
     {
       "title": "El vicepresidente de Oil-Dri Aaron Christiansen vende 775.957 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-12T13:31:16Z",
+      "published": "2026-12-12T13:41:15Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-vicepresidente-de-oildri-aaron-christiansen-vende-775957-dolares-en-acciones-93CH-3963355",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -64,7 +99,7 @@
     {
       "title": "El director legal de Magnite vende acciones por valor de 316.846 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-12T13:31:16Z",
+      "published": "2026-12-12T13:41:15Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-legal-de-magnite-vende-acciones-por-valor-de-316846-dolares-93CH-3963352",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -74,7 +109,7 @@
     {
       "title": "China convoca a GM y otros fabricantes de autos de EE.UU. por ley de vehículos conectados",
       "source": "Investing.com ES",
-      "published": "2026-12-12T13:31:16Z",
+      "published": "2026-12-12T13:41:15Z",
       "link": "https://es.investing.com/news/stock-market-news/china-convoca-a-gm-y-otros-fabricantes-de-autos-de-eeuu-por-ley-de-vehiculos-conectados-3963353",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -87,34 +122,16 @@
       "summary": ""
     },
     {
-      "title": "MetroGAS logra una ganancia del 58% tras la señal de valor justo de InvestingPro",
-      "source": "Investing.com ES",
-      "published": "2026-12-12T13:31:16Z",
-      "link": "https://es.investing.com/news/investment-ideas/metrogas-logra-una-ganancia-del-58-tras-la-senal-de-valor-justo-de-investingpro-93CH-3963351",
+      "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that wise?",
+      "source": "MarketWatch",
+      "published": "2026-12-12T13:32:00Z",
+      "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "KM&T Investment vende 1.460.898 dólares en acciones de Compass Minerals",
-      "source": "Investing.com ES",
-      "published": "2026-12-12T13:31:16Z",
-      "link": "https://es.investing.com/news/insider-trading-news/kmt-investment-vende-1460898-dolares-en-acciones-de-compass-minerals-93CH-3963350",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director de contabilidad de RingCentral vende acciones por 312.633 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-12T13:31:16Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-contabilidad-de-ringcentral-vende-acciones-por-312633-dolares-93CH-3963349",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "LLY"
+      ],
+      "summary": "“I finally decided on two separate brokerage accounts.”"
     },
     {
       "title": "The next stock-market winners are already revealing themselves. Here’s where to look.",
@@ -125,6 +142,18 @@
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": "Three corners of the market are showing surprising strength during the technology selloff"
+    },
+    {
+      "title": "The Space Launch Deficit Is Getting Bad, and Satellite Customers Are Getting Desperate",
+      "source": "Yahoo Finance",
+      "published": "2026-12-12T13:28:02Z",
+      "link": "https://www.fool.com/investing/2026/12/12/the-space-launch-deficit-is-getting-bad-and-satellite-customers-are-getting-desperate/?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "LINK-EUR"
+      ],
+      "summary": "When SpaceX takes Falcon 9 offline, it will tear a wide gap in the supply of space launch vehicles."
     },
     {
       "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
@@ -186,18 +215,6 @@
       "summary": "AI hardware exports to China are suddenly under a harsh spotlight, and the Nvidia-Megaspeed scandal has turned a technical compliance issue into a front-page story. That kind of shock can reroute capital flows quickly..."
     },
     {
-      "title": "Is the Bitcoin Crash a Buying Opportunity?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-12T13:00:01Z",
-      "link": "https://www.fool.com/investing/2026/12/12/is-the-bitcoin-crash-a-buying-opportunity/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "BTC-EUR"
-      ],
-      "summary": "Disruptive technologies can also get disrupted."
-    },
-    {
       "title": "The stock market is losing its most important asset. Investors should be worried.",
       "source": "Yahoo Finance",
       "published": "2026-12-12T13:00:00Z",
@@ -206,6 +223,24 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "Confidence is an important ingredient in the investing equation."
+    },
+    {
+      "title": "Nvidia's Business Model Faces Major Overhaul",
+      "source": "Yahoo Finance",
+      "published": "2026-12-12T12:59:34Z",
+      "link": "https://finance.yahoo.com/video/nvidias-business-model-faces-major-125934046.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
+      ],
+      "summary": "Bloomberg News Senior Editor for Technology and Strategic Industries Mike Shepard joins Bloomberg This Weekend hosts David Gura and Lisa Mateo to discuss Nvidia's plans to retain ownership of chips supplied to regiona..."
     },
     {
       "title": "Nvidia’s 10-Q Warning Is “Very, Very Bearish” for Neoclouds, per a Market Analyst. CoreWeave Holders Should Worry",
@@ -321,21 +356,6 @@
       "summary": "Key TakeawaysPalantir CEO Alex Karp said on CNBC on Dec. 10 that “it’s crazy important that Nvidia works,” for its open-weight AI models as well as its chips."
     },
     {
-      "title": "Nvidia Stock Faces a New Headache From Washington Over Jensen Huang",
-      "source": "Yahoo Finance",
-      "published": "2026-12-12T12:13:34Z",
-      "link": "https://247wallst.com/investing/2026/12/12/nvidia-stock-faces-a-new-headache-from-washington-over-jensen-huang/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA",
-        "BAC",
-        "ETH-EUR",
-        "ADA-EUR"
-      ],
-      "summary": "A congresswoman wants the SEC to say whether anyone tipped the White House before Nvidia's board brought Jensen Huang back. The stock has already given up its rehiring bounce, and a Dec. 17 hearing could decide what c..."
-    },
-    {
       "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
       "source": "MarketWatch",
       "published": "2026-12-12T02:30:00Z",
@@ -437,18 +457,6 @@
         "SLV"
       ],
       "summary": "Cerca de 70 grandes compañías han rechazado que la plataforma de OKX con la Bolsa de Nueva York tokenice sus acciones. Esta plataforma cuenta con 113 activos tokenizados. Leer"
-    },
-    {
-      "title": "La tokenización, un mercado con un potencial billonario",
-      "source": "Expansión Mercados",
-      "published": "2026-12-11T23:13:21Z",
-      "link": "https://www.expansion.com/mercados/criptomonedas/2026/12/12/tokenizacion-mercado-potencial-billonario.html",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "ADA-EUR"
-      ],
-      "summary": "Las previsiones de los expertos apuntan a un fuerte crecimiento de este mercado en lo que queda de década. Permite que los activos se negocien 24 horas del día, siete días de la semana. Leer"
     }
   ]
 }
