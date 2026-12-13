@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 1,
   "eur_usd_rate": 1.0762,
-  "last_updated": "2026-12-13T01:01:21Z",
+  "last_updated": "2026-12-13T01:11:11Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.00).",
   "positions": [
@@ -388,8 +388,8 @@
       "change_1d_pct": -0.51,
       "rsi_14": 53.54,
       "momentum_5d": 1.14,
-      "sentiment": 0.042,
-      "score": 0.201,
+      "sentiment": 0.034,
+      "score": 0.2,
       "above_sma20": true
     },
     {
@@ -592,8 +592,8 @@
       "change_1d_pct": 0.66,
       "rsi_14": 38.47,
       "momentum_5d": -2.74,
-      "sentiment": 0.188,
-      "score": -0.116,
+      "sentiment": 0.125,
+      "score": -0.129,
       "above_sma20": false
     },
     {
@@ -604,8 +604,8 @@
       "change_1d_pct": 1.73,
       "rsi_14": 42.1,
       "momentum_5d": -2.45,
-      "sentiment": 0.042,
-      "score": -0.136,
+      "sentiment": 0.034,
+      "score": -0.137,
       "above_sma20": false
     },
     {
@@ -732,12 +732,12 @@
       "ticker": "BTC-EUR",
       "name": "Bitcoin (EUR)",
       "category": "Cripto",
-      "price_eur": 44273.1,
-      "change_1d_pct": 1.77,
-      "rsi_14": 33.53,
-      "momentum_5d": 1.54,
+      "price_eur": 44296.9,
+      "change_1d_pct": 1.82,
+      "rsi_14": 33.61,
+      "momentum_5d": 1.59,
       "sentiment": 0.0,
-      "score": -0.186,
+      "score": -0.184,
       "above_sma20": false
     },
     {
@@ -837,15 +837,15 @@
       "above_sma20": false
     },
     {
-      "ticker": "ETH-EUR",
-      "name": "Ethereum (EUR)",
+      "ticker": "XRP-EUR",
+      "name": "XRP (EUR)",
       "category": "Cripto",
-      "price_eur": 1357.66,
-      "change_1d_pct": 1.1,
-      "rsi_14": 36.57,
-      "momentum_5d": 2.35,
-      "sentiment": -0.375,
-      "score": -0.234,
+      "price_eur": 0.73,
+      "change_1d_pct": 0.98,
+      "rsi_14": 33.64,
+      "momentum_5d": 0.07,
+      "sentiment": 0.0,
+      "score": -0.235,
       "above_sma20": false
     },
     {
@@ -858,18 +858,6 @@
       "momentum_5d": -5.24,
       "sentiment": 0.0,
       "score": -0.237,
-      "above_sma20": false
-    },
-    {
-      "ticker": "XRP-EUR",
-      "name": "XRP (EUR)",
-      "category": "Cripto",
-      "price_eur": 0.72,
-      "change_1d_pct": 0.85,
-      "rsi_14": 33.42,
-      "momentum_5d": -0.07,
-      "sentiment": 0.0,
-      "score": -0.24,
       "above_sma20": false
     },
     {
@@ -1029,15 +1017,27 @@
       "above_sma20": false
     },
     {
+      "ticker": "ETH-EUR",
+      "name": "Ethereum (EUR)",
+      "category": "Cripto",
+      "price_eur": 1357.36,
+      "change_1d_pct": 1.08,
+      "rsi_14": 36.53,
+      "momentum_5d": 2.33,
+      "sentiment": -0.75,
+      "score": -0.31,
+      "above_sma20": false
+    },
+    {
       "ticker": "SOL-EUR",
       "name": "Solana (EUR)",
       "category": "Cripto",
-      "price_eur": 53.17,
-      "change_1d_pct": 0.15,
-      "rsi_14": 32.51,
-      "momentum_5d": -2.44,
+      "price_eur": 53.19,
+      "change_1d_pct": 0.19,
+      "rsi_14": 32.56,
+      "momentum_5d": -2.4,
       "sentiment": 0.0,
-      "score": -0.319,
+      "score": -0.318,
       "above_sma20": false
     },
     {
@@ -1188,12 +1188,12 @@
       "ticker": "LINK-EUR",
       "name": "Chainlink (EUR)",
       "category": "Cripto",
-      "price_eur": 6.65,
-      "change_1d_pct": -0.76,
-      "rsi_14": 31.47,
-      "momentum_5d": -2.61,
+      "price_eur": 6.66,
+      "change_1d_pct": -0.61,
+      "rsi_14": 31.57,
+      "momentum_5d": -2.47,
       "sentiment": -0.75,
-      "score": -0.374,
+      "score": -0.37,
       "above_sma20": false
     },
     {
@@ -1273,11 +1273,11 @@
       "name": "Cardano (EUR)",
       "category": "Cripto",
       "price_eur": 0.12,
-      "change_1d_pct": -0.88,
-      "rsi_14": 32.76,
-      "momentum_5d": -3.28,
+      "change_1d_pct": -0.79,
+      "rsi_14": 32.82,
+      "momentum_5d": -3.2,
       "sentiment": -0.375,
-      "score": -0.422,
+      "score": -0.419,
       "above_sma20": false
     },
     {
