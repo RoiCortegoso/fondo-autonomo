@@ -1,17 +1,28 @@
 {
-  "last_updated": "2026-12-13T10:51:08Z",
+  "last_updated": "2026-12-13T11:01:13Z",
   "overall_sentiment": 0.014,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "El manual de Citi tras la FOMC: 2 divisas para vender frente al dólar",
+      "title": "El director de Galaxy Gaming, Bryan Waters, compra acciones por 13.574 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-13T10:51:08Z",
+      "published": "2026-12-13T11:01:13Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-galaxy-gaming-bryan-waters-compra-acciones-por-13574-dolares-93CH-3963476",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El manual de Citi tras la Fed: 2 divisas para vender frente al dólar",
+      "source": "Investing.com ES",
+      "published": "2026-12-13T11:01:13Z",
       "link": "https://es.investing.com/news/forex-news/el-manual-de-citi-tras-la-fomc-2-divisas-para-vender-frente-al-dolar-3963474",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
+        "SPY",
         "V"
       ],
       "summary": ""
@@ -19,7 +30,7 @@
     {
       "title": "La guerra en Ucrania amenaza el comercio en el Mar Negro mientras Rusia avanza menos",
       "source": "Investing.com ES",
-      "published": "2026-12-13T10:51:08Z",
+      "published": "2026-12-13T11:01:13Z",
       "link": "https://es.investing.com/news/economy-news/la-guerra-en-ucrania-amenaza-el-comercio-en-el-mar-negro-mientras-rusia-avanza-menos-3963472",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -29,7 +40,7 @@
     {
       "title": "Directivo de Primis Financial compra acciones por 3.825 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-13T10:51:08Z",
+      "published": "2026-12-13T11:01:13Z",
       "link": "https://es.investing.com/news/insider-trading-news/directivo-de-primis-financial-compra-acciones-por-3825-dolares-93CH-3963471",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,7 +50,7 @@
     {
       "title": "El director de Esco Technologies, Jeremy Abson, compra acciones por 394.000 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-13T10:51:08Z",
+      "published": "2026-12-13T11:01:13Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-de-esco-technologies-jeremy-abson-compra-acciones-por-394000-dolares-93CH-3963470",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -49,7 +60,7 @@
     {
       "title": "La turbulencia en el mercado eléctrico europeo aviva el temor a una crisis energética invernal",
       "source": "Investing.com ES",
-      "published": "2026-12-13T10:51:08Z",
+      "published": "2026-12-13T11:01:13Z",
       "link": "https://es.investing.com/news/economy-news/la-turbulencia-en-los-mercados-electricos-europeos-agrava-el-temor-a-una-crisis-energetica-invernal-3963468",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -59,7 +70,7 @@
     {
       "title": "Japón Post vende acciones de Aflac por 1,29 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-13T10:51:08Z",
+      "published": "2026-12-13T11:01:13Z",
       "link": "https://es.investing.com/news/insider-trading-news/japon-post-vende-acciones-de-aflac-por-129-millones-de-dolares-93CH-3963467",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -71,7 +82,7 @@
     {
       "title": "5 grandes movimientos de analistas en IA: Micron y Tesla rebajados, mejores valores para 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-13T10:51:08Z",
+      "published": "2026-12-13T11:01:13Z",
       "link": "https://es.investing.com/news/stock-market-news/5-grandes-movimientos-de-analistas-en-ia-micron-y-tesla-rebajados-mejores-valores-para-2027-3963466",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -83,7 +94,7 @@
     {
       "title": "Kingdom Holding busca una participación de 3.800 millones de dólares en Riyad Bank",
       "source": "Investing.com ES",
-      "published": "2026-12-13T10:51:08Z",
+      "published": "2026-12-13T11:01:13Z",
       "link": "https://es.investing.com/news/company-news/kingdom-holding-busca-una-participacion-de-3800-millones-de-dolares-en-riyad-bank-3963464",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -93,18 +104,8 @@
     {
       "title": "AstraZeneca estudia la compra de Rhythm por 10.000 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-13T10:51:08Z",
+      "published": "2026-12-13T11:01:13Z",
       "link": "https://es.investing.com/news/company-news/astrazeneca-estudia-la-compra-de-rhythm-por-10000-millones-de-dolares-3963462",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Samsung estudia una inversión de 226 millones de dólares en Rebellions",
-      "source": "Investing.com ES",
-      "published": "2026-12-13T10:51:08Z",
-      "link": "https://es.investing.com/news/company-news/samsung-estudia-una-inversion-de-226-millones-de-dolares-en-rebellions-3963460",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
