@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 1,
   "eur_usd_rate": 1.0762,
-  "last_updated": "2026-12-13T03:31:15Z",
+  "last_updated": "2026-12-13T03:41:11Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (-0.03).",
   "positions": [
@@ -684,12 +684,12 @@
       "ticker": "BTC-EUR",
       "name": "Bitcoin (EUR)",
       "category": "Cripto",
-      "price_eur": 44570.8,
-      "change_1d_pct": 2.45,
-      "rsi_14": 34.43,
-      "momentum_5d": 2.22,
+      "price_eur": 44591.8,
+      "change_1d_pct": 2.5,
+      "rsi_14": 34.5,
+      "momentum_5d": 2.27,
       "sentiment": -0.029,
-      "score": -0.169,
+      "score": -0.168,
       "above_sma20": false
     },
     {
@@ -780,12 +780,12 @@
       "ticker": "ETH-EUR",
       "name": "Ethereum (EUR)",
       "category": "Cripto",
-      "price_eur": 1366.56,
-      "change_1d_pct": 1.77,
-      "rsi_14": 37.6,
-      "momentum_5d": 3.02,
+      "price_eur": 1366.87,
+      "change_1d_pct": 1.79,
+      "rsi_14": 37.63,
+      "momentum_5d": 3.05,
       "sentiment": -0.382,
-      "score": -0.213,
+      "score": -0.212,
       "above_sma20": false
     },
     {
@@ -825,6 +825,18 @@
       "above_sma20": false
     },
     {
+      "ticker": "XRP-EUR",
+      "name": "XRP (EUR)",
+      "category": "Cripto",
+      "price_eur": 0.73,
+      "change_1d_pct": 1.12,
+      "rsi_14": 33.88,
+      "momentum_5d": 0.21,
+      "sentiment": -0.029,
+      "score": -0.236,
+      "above_sma20": false
+    },
+    {
       "ticker": "SLV",
       "name": "iShares Silver Trust (Plata)",
       "category": "Materias Primas",
@@ -832,18 +844,6 @@
       "change_1d_pct": 0.79,
       "rsi_14": 41.31,
       "momentum_5d": -5.13,
-      "sentiment": -0.029,
-      "score": -0.239,
-      "above_sma20": false
-    },
-    {
-      "ticker": "XRP-EUR",
-      "name": "XRP (EUR)",
-      "category": "Cripto",
-      "price_eur": 0.73,
-      "change_1d_pct": 1.03,
-      "rsi_14": 33.73,
-      "momentum_5d": 0.12,
       "sentiment": -0.029,
       "score": -0.239,
       "above_sma20": false
@@ -933,18 +933,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "SOL-EUR",
-      "name": "Solana (EUR)",
-      "category": "Cripto",
-      "price_eur": 53.57,
-      "change_1d_pct": 0.9,
-      "rsi_14": 33.49,
-      "momentum_5d": -1.7,
-      "sentiment": -0.007,
-      "score": -0.296,
-      "above_sma20": false
-    },
-    {
       "ticker": "ASML.AS",
       "name": "ASML Holding",
       "category": "Europa",
@@ -953,6 +941,18 @@
       "rsi_14": 44.55,
       "momentum_5d": -1.64,
       "sentiment": -0.029,
+      "score": -0.298,
+      "above_sma20": false
+    },
+    {
+      "ticker": "SOL-EUR",
+      "name": "Solana (EUR)",
+      "category": "Cripto",
+      "price_eur": 53.53,
+      "change_1d_pct": 0.83,
+      "rsi_14": 33.39,
+      "momentum_5d": -1.77,
+      "sentiment": -0.007,
       "score": -0.298,
       "above_sma20": false
     },
@@ -1164,12 +1164,12 @@
       "ticker": "LINK-EUR",
       "name": "Chainlink (EUR)",
       "category": "Cripto",
-      "price_eur": 6.67,
-      "change_1d_pct": -0.43,
-      "rsi_14": 31.7,
-      "momentum_5d": -2.28,
+      "price_eur": 6.68,
+      "change_1d_pct": -0.28,
+      "rsi_14": 31.8,
+      "momentum_5d": -2.14,
       "sentiment": -0.757,
-      "score": -0.365,
+      "score": -0.36,
       "above_sma20": false
     },
     {
@@ -1238,8 +1238,8 @@
       "category": "Cripto",
       "price_eur": 0.12,
       "change_1d_pct": -0.77,
-      "rsi_14": 32.85,
-      "momentum_5d": -3.17,
+      "rsi_14": 32.84,
+      "momentum_5d": -3.18,
       "sentiment": -0.382,
       "score": -0.42,
       "above_sma20": false
