@@ -1,126 +1,9 @@
 {
-  "last_updated": "2026-12-13T07:31:08Z",
-  "overall_sentiment": -0.038,
+  "last_updated": "2026-12-13T07:41:14Z",
+  "overall_sentiment": -0.049,
   "overall_sentiment_label": "Neutral",
-  "sources_checked": 4,
+  "sources_checked": 3,
   "items": [
-    {
-      "title": "Director de CTT Pharmaceutical compra 180 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-13T07:31:08Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-ctt-pharmaceutical-compra-180-dolares-en-acciones-93CH-3963459",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLV",
-        "JNJ",
-        "SAN.PA"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "La guerra de Irán agrava la crisis energética mientras EE.UU. afirma haber cortado sus exportaciones de petróleo a China",
-      "source": "Investing.com ES",
-      "published": "2026-12-13T07:31:08Z",
-      "link": "https://es.investing.com/news/economy-news/guerra-de-iran-agrava-crisis-energetica-eeuu-afirma-haber-cortado-sus-exportaciones-de-petroleo-a-china-3963457",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLE",
-        "USO",
-        "XOM",
-        "CVX",
-        "TTE.PA"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Director de Community West Bancshares compra acciones por 46.070 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-13T07:31:08Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-community-west-bancshares-compra-acciones-por-46070-dolares-93CH-3963454",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Bitcoin supera los 48.000 dólares mientras migración de carteras por 30.000 millones reshapes crypto",
-      "source": "Investing.com ES",
-      "published": "2026-12-13T07:31:08Z",
-      "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-supera-los-48000-dolares-mientras-migracion-de-carteras-por-30000-millones-reshapes-crypto-3963455",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "BTC-EUR",
-        "ETH-EUR",
-        "SOL-EUR",
-        "XRP-EUR",
-        "ADA-EUR",
-        "LINK-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Ejecutivo de Artivion Lance A. Berry vende acciones por 373.995 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-13T07:31:08Z",
-      "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-artivion-lance-a-berry-vende-acciones-por-373995-dolares-93CH-3963453",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director ejecutivo de Comfort Systems USA vende 5,66 millones de dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-13T07:31:08Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-comfort-systems-usa-vende-566-millones-de-dolares-en-acciones-93CH-3963452",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Ejecutiva de Essential Utilities vende acciones por 11.774 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-13T07:31:08Z",
-      "link": "https://es.investing.com/news/insider-trading-news/ejecutiva-de-essential-utilities-vende-acciones-por-11774-dolares-93CH-3963451",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Crexendo Jon Brinton compra 23.450 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-13T07:31:08Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-crexendo-jon-brinton-compra-23450-dolares-en-acciones-93CH-3963448",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La directora financiera de Hasbro, Gina Goetter, vende acciones por 325.535 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-13T07:31:08Z",
-      "link": "https://es.investing.com/news/insider-trading-news/la-directora-financiera-de-hasbro-gina-goetter-vende-acciones-por-325535-dolares-93CH-3963447",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Donegal Mutual compra 355.817 dólares en acciones de Donegal Group",
-      "source": "Investing.com ES",
-      "published": "2026-12-13T07:31:08Z",
-      "link": "https://es.investing.com/news/insider-trading-news/donegal-mutual-compra-355817-dolares-en-acciones-de-donegal-group-93CH-3963446",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
     {
       "title": "TSLA Stock Has Tumbled Over 22% This Year — Gary Black Sees It Falling Further: Here's Why",
       "source": "Yahoo Finance",
@@ -460,6 +343,135 @@
         "BBVA.MC"
       ],
       "summary": "La política más restrictiva de la Fed y el BCE allana el camino alcista para la banca y obliga a ser más selectivos con las tecnológicas. A priri representan la cara y la cruz de los grandes sectores a los que les imp..."
+    },
+    {
+      "title": "Así invierten los grandes fondos en la Bolsa española",
+      "source": "Expansión Mercados",
+      "published": "2026-12-11T23:23:02Z",
+      "link": "https://www.expansion.com/mercados/2026/12/12/asi-invierten-grandes-fondos-bolsa-espanola.html",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ITX.MC",
+        "IBE.MC",
+        "BBVA.MC",
+        "CABK.MC",
+        "AMS.MC",
+        "TEF.MC",
+        "FER.MC"
+      ],
+      "summary": "Los fondos de inversión poseen cerca del 28% del capital de las empresas del Ibex 35. Los bancos y las eléctricas destacan entre sus principales apuestas. Leer"
+    },
+    {
+      "title": "Las espadas siguen en alto",
+      "source": "Expansión Mercados",
+      "published": "2026-12-11T23:15:19Z",
+      "link": "https://www.expansion.com/mercados/2026/12/12/espadas-siguen-alto.html",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "BTC-EUR",
+        "ADA-EUR"
+      ],
+      "summary": "Las bolsas ponen a prueba sus soportes mientras el bitcoin busca suelo tras el desplome. Leer"
+    },
+    {
+      "title": "Grandes empresas de EEUU se oponen a la tokenización de sus acciones",
+      "source": "Expansión Mercados",
+      "published": "2026-12-11T23:14:23Z",
+      "link": "https://www.expansion.com/mercados/criptomonedas/2026/12/12/grandes-empresas-eeuu-oponen-tokenizacion-acciones.html",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SLV"
+      ],
+      "summary": "Cerca de 70 grandes compañías han rechazado que la plataforma de OKX con la Bolsa de Nueva York tokenice sus acciones. Esta plataforma cuenta con 113 activos tokenizados. Leer"
+    },
+    {
+      "title": "La tokenización, un mercado con un potencial billonario",
+      "source": "Expansión Mercados",
+      "published": "2026-12-11T23:13:21Z",
+      "link": "https://www.expansion.com/mercados/criptomonedas/2026/12/12/tokenizacion-mercado-potencial-billonario.html",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": "Las previsiones de los expertos apuntan a un fuerte crecimiento de este mercado en lo que queda de década. Permite que los activos se negocien 24 horas del día, siete días de la semana. Leer"
+    },
+    {
+      "title": "Los principales consejos de inversión de los lectores de 'Financial Times' para 2027",
+      "source": "Expansión Mercados",
+      "published": "2026-12-11T16:47:39Z",
+      "link": "https://www.expansion.com/economia/financial-times/2026/12/11/principales-consejos-inversion-lectores-financial-times-2027.html",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": "Han inundado mi buzón de entrada de grandes ideas, y estas son mis favoritas. Leer"
+    },
+    {
+      "title": "El bitcoin cae de nuevo con las \"ventas de liquidez\"",
+      "source": "Expansión Mercados",
+      "published": "2026-12-11T12:30:20Z",
+      "link": "https://www.expansion.com/mercados/criptomonedas/2026/12/11/bitcoin-cae-nuevo-ventas-liquidez.html",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "BTC-EUR",
+        "ADA-EUR"
+      ],
+      "summary": "Las caídas regresan al bitcoin después de una semana de minitregua. Las turbulencias generalizadas en los mercados, y en particular en las temáticas más vinculadas con la IA, alcanzan a los criptoactivos. Leer"
+    },
+    {
+      "title": "Euríbor hoy, 11 de diciembre: rompe la racha bajista y se acerca de nuevo al 3,3%",
+      "source": "Expansión Mercados",
+      "published": "2026-12-11T11:58:51Z",
+      "link": "https://www.expansion.com/mercados/euribor/2026/12/11/euribor-hoy-11-de-diciembre-rompe-la-racha-bajista-y-se-acerca-de-nuevo-al-3-3.html",
+      "sentiment_score": -0.333,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SOL-EUR"
+      ],
+      "summary": "El Euríbor a 12 meses cierra la segunda semana de diciembre con una subida de 17 milésimas, hasta el 3,298%, y rompe la tendencia bajista de los últimos días. La media provisional del mes se sitúa en el 3,317%, solo t..."
+    },
+    {
+      "title": "El Ibex encadena su tercera sesión al alza a la espera de los bancos centrales",
+      "source": "Expansión Mercados",
+      "published": "2026-10-27T21:03:08Z",
+      "link": "https://www.expansion.com/mercados/cronica-bolsa/2026/10/27/6ae04bd2e5fdea2c718b4596.html",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ITX.MC",
+        "IBE.MC",
+        "BBVA.MC",
+        "CABK.MC",
+        "AMS.MC",
+        "TEF.MC",
+        "FER.MC"
+      ],
+      "summary": "Las Bolsas europeas han cerrado con avances a la espera de la sucesión de reuniones de los bancos centrales y en medio de un continuo goteo de resultados empresariales. El Ibex ha sumado un 0,67%, impulsado por el ace..."
+    },
+    {
+      "title": "Solaria y Merlin aceleran en el Ibex con el nuevo decreto de centros de datos",
+      "source": "Expansión Mercados",
+      "published": "2026-10-27T12:26:41Z",
+      "link": "https://www.expansion.com/mercados/2026/10/27/6ae0794b468aeb796d8b459e.html",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ITX.MC",
+        "IBE.MC",
+        "BBVA.MC",
+        "CABK.MC",
+        "AMS.MC",
+        "TEF.MC",
+        "FER.MC",
+        "SOL-EUR"
+      ],
+      "summary": "La reformulación del decreto que ultima el Gobierno para regular los centros de datos en España resulta aún \"insuficiente\", a juicio de los analistas, pero incluye algunos ajustes \"positivos\" para las empresas con may..."
     }
   ]
 }
