@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 1,
   "eur_usd_rate": 1.0762,
-  "last_updated": "2026-12-13T16:21:14Z",
+  "last_updated": "2026-12-13T16:31:17Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (-0.01).",
   "positions": [
@@ -388,8 +388,8 @@
       "change_1d_pct": -0.51,
       "rsi_14": 53.54,
       "momentum_5d": 1.14,
-      "sentiment": 0.086,
-      "score": 0.21,
+      "sentiment": 0.096,
+      "score": 0.212,
       "above_sma20": true
     },
     {
@@ -616,8 +616,8 @@
       "change_1d_pct": 1.73,
       "rsi_14": 42.1,
       "momentum_5d": -2.45,
-      "sentiment": 0.086,
-      "score": -0.127,
+      "sentiment": 0.096,
+      "score": -0.125,
       "above_sma20": false
     },
     {
@@ -720,12 +720,12 @@
       "ticker": "BTC-EUR",
       "name": "Bitcoin (EUR)",
       "category": "Cripto",
-      "price_eur": 44320.7,
-      "change_1d_pct": 0.39,
-      "rsi_14": 33.72,
-      "momentum_5d": 1.81,
+      "price_eur": 44294.6,
+      "change_1d_pct": 0.33,
+      "rsi_14": 33.63,
+      "momentum_5d": 1.75,
       "sentiment": -0.005,
-      "score": -0.178,
+      "score": -0.18,
       "above_sma20": false
     },
     {
@@ -841,11 +841,11 @@
       "name": "XRP (EUR)",
       "category": "Cripto",
       "price_eur": 0.73,
-      "change_1d_pct": 0.68,
-      "rsi_14": 33.9,
-      "momentum_5d": -0.02,
+      "change_1d_pct": 0.6,
+      "rsi_14": 33.77,
+      "momentum_5d": -0.1,
       "sentiment": -0.005,
-      "score": -0.239,
+      "score": -0.242,
       "above_sma20": false
     },
     {
@@ -885,18 +885,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "CAT",
-      "name": "Caterpillar Inc.",
-      "category": "EEUU Blue Chip",
-      "price_eur": 495.59,
-      "change_1d_pct": 0.59,
-      "rsi_14": 36.87,
-      "momentum_5d": -9.05,
-      "sentiment": -0.001,
-      "score": -0.263,
-      "above_sma20": false
-    },
-    {
       "ticker": "XLE",
       "name": "Energy Select Sector ETF",
       "category": "ETF Sectorial",
@@ -904,6 +892,18 @@
       "change_1d_pct": -4.48,
       "rsi_14": 32.79,
       "momentum_5d": -6.18,
+      "sentiment": -0.005,
+      "score": -0.264,
+      "above_sma20": false
+    },
+    {
+      "ticker": "CAT",
+      "name": "Caterpillar Inc.",
+      "category": "EEUU Blue Chip",
+      "price_eur": 495.59,
+      "change_1d_pct": 0.59,
+      "rsi_14": 36.87,
+      "momentum_5d": -9.05,
       "sentiment": -0.005,
       "score": -0.264,
       "above_sma20": false
@@ -993,18 +993,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "SOL-EUR",
-      "name": "Solana (EUR)",
-      "category": "Cripto",
-      "price_eur": 53.36,
-      "change_1d_pct": 0.78,
-      "rsi_14": 33.23,
-      "momentum_5d": -2.81,
-      "sentiment": -0.005,
-      "score": -0.332,
-      "above_sma20": false
-    },
-    {
       "ticker": "XLV",
       "name": "Health Care Select Sector ETF",
       "category": "ETF Sectorial",
@@ -1012,6 +1000,18 @@
       "change_1d_pct": 0.28,
       "rsi_14": 44.96,
       "momentum_5d": -2.83,
+      "sentiment": -0.005,
+      "score": -0.333,
+      "above_sma20": false
+    },
+    {
+      "ticker": "SOL-EUR",
+      "name": "Solana (EUR)",
+      "category": "Cripto",
+      "price_eur": 53.34,
+      "change_1d_pct": 0.74,
+      "rsi_14": 33.18,
+      "momentum_5d": -2.84,
       "sentiment": -0.005,
       "score": -0.333,
       "above_sma20": false
@@ -1188,12 +1188,12 @@
       "ticker": "LINK-EUR",
       "name": "Chainlink (EUR)",
       "category": "Cripto",
-      "price_eur": 6.7,
-      "change_1d_pct": 1.28,
-      "rsi_14": 33.02,
-      "momentum_5d": 0.09,
+      "price_eur": 6.69,
+      "change_1d_pct": 1.13,
+      "rsi_14": 32.79,
+      "momentum_5d": -0.06,
       "sentiment": -0.751,
-      "score": -0.385,
+      "score": -0.39,
       "above_sma20": false
     },
     {
