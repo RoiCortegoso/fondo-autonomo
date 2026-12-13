@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 1,
   "eur_usd_rate": 1.0762,
-  "last_updated": "2026-12-13T19:11:23Z",
+  "last_updated": "2026-12-13T19:21:15Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.08).",
   "positions": [
@@ -573,18 +573,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "ETH-EUR",
-      "name": "Ethereum (EUR)",
-      "category": "Cripto",
-      "price_eur": 1369.71,
-      "change_1d_pct": 1.31,
-      "rsi_14": 38.1,
-      "momentum_5d": 4.16,
-      "sentiment": 0.02,
-      "score": -0.095,
-      "above_sma20": false
-    },
-    {
       "ticker": "WMT",
       "name": "Walmart Inc.",
       "category": "EEUU Blue Chip",
@@ -593,6 +581,18 @@
       "rsi_14": 45.75,
       "momentum_5d": -1.76,
       "sentiment": 0.081,
+      "score": -0.097,
+      "above_sma20": false
+    },
+    {
+      "ticker": "ETH-EUR",
+      "name": "Ethereum (EUR)",
+      "category": "Cripto",
+      "price_eur": 1368.99,
+      "change_1d_pct": 1.26,
+      "rsi_14": 38.02,
+      "momentum_5d": 4.1,
+      "sentiment": 0.02,
       "score": -0.097,
       "above_sma20": false
     },
@@ -657,6 +657,18 @@
       "above_sma20": false
     },
     {
+      "ticker": "EWJ",
+      "name": "MSCI Japan ETF",
+      "category": "ETF Global",
+      "price_eur": 82.05,
+      "change_1d_pct": 1.37,
+      "rsi_14": 44.27,
+      "momentum_5d": -2.71,
+      "sentiment": 0.081,
+      "score": -0.137,
+      "above_sma20": false
+    },
+    {
       "ticker": "SPY",
       "name": "SPDR S&P 500 ETF",
       "category": "ETF Global",
@@ -693,30 +705,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "EWJ",
-      "name": "MSCI Japan ETF",
-      "category": "ETF Global",
-      "price_eur": 82.05,
-      "change_1d_pct": 1.37,
-      "rsi_14": 44.27,
-      "momentum_5d": -2.71,
-      "sentiment": 0.02,
-      "score": -0.149,
-      "above_sma20": false
-    },
-    {
-      "ticker": "BTC-EUR",
-      "name": "Bitcoin (EUR)",
-      "category": "Cripto",
-      "price_eur": 44480.2,
-      "change_1d_pct": 0.75,
-      "rsi_14": 34.24,
-      "momentum_5d": 2.18,
-      "sentiment": 0.081,
-      "score": -0.149,
-      "above_sma20": false
-    },
-    {
       "ticker": "DIA",
       "name": "SPDR Dow Jones Industrial",
       "category": "ETF Global",
@@ -726,6 +714,18 @@
       "momentum_5d": -3.12,
       "sentiment": 0.081,
       "score": -0.15,
+      "above_sma20": false
+    },
+    {
+      "ticker": "BTC-EUR",
+      "name": "Bitcoin (EUR)",
+      "category": "Cripto",
+      "price_eur": 44454.6,
+      "change_1d_pct": 0.69,
+      "rsi_14": 34.16,
+      "momentum_5d": 2.12,
+      "sentiment": 0.081,
+      "score": -0.151,
       "above_sma20": false
     },
     {
@@ -829,11 +829,11 @@
       "name": "XRP (EUR)",
       "category": "Cripto",
       "price_eur": 0.73,
-      "change_1d_pct": 1.54,
-      "rsi_14": 35.37,
-      "momentum_5d": 0.83,
+      "change_1d_pct": 1.55,
+      "rsi_14": 35.39,
+      "momentum_5d": 0.84,
       "sentiment": 0.02,
-      "score": -0.206,
+      "score": -0.205,
       "above_sma20": false
     },
     {
@@ -841,9 +841,9 @@
       "name": "Chainlink (EUR)",
       "category": "Cripto",
       "price_eur": 6.71,
-      "change_1d_pct": 1.51,
-      "rsi_14": 33.35,
-      "momentum_5d": 0.31,
+      "change_1d_pct": 1.52,
+      "rsi_14": 33.36,
+      "momentum_5d": 0.32,
       "sentiment": 0.081,
       "score": -0.211,
       "above_sma20": false
@@ -1005,18 +1005,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "SOL-EUR",
-      "name": "Solana (EUR)",
-      "category": "Cripto",
-      "price_eur": 53.71,
-      "change_1d_pct": 1.44,
-      "rsi_14": 34.13,
-      "momentum_5d": -2.17,
-      "sentiment": 0.081,
-      "score": -0.294,
-      "above_sma20": false
-    },
-    {
       "ticker": "AAPL",
       "name": "Apple Inc.",
       "category": "Tech EEUU",
@@ -1026,6 +1014,18 @@
       "momentum_5d": -1.85,
       "sentiment": 0.02,
       "score": -0.295,
+      "above_sma20": false
+    },
+    {
+      "ticker": "SOL-EUR",
+      "name": "Solana (EUR)",
+      "category": "Cripto",
+      "price_eur": 53.61,
+      "change_1d_pct": 1.25,
+      "rsi_14": 33.87,
+      "momentum_5d": -2.35,
+      "sentiment": 0.081,
+      "score": -0.3,
       "above_sma20": false
     },
     {
@@ -1213,11 +1213,11 @@
       "name": "Cardano (EUR)",
       "category": "Cripto",
       "price_eur": 0.12,
-      "change_1d_pct": 0.84,
-      "rsi_14": 33.82,
-      "momentum_5d": -1.66,
+      "change_1d_pct": 0.62,
+      "rsi_14": 33.44,
+      "momentum_5d": -1.88,
       "sentiment": -0.355,
-      "score": -0.364,
+      "score": -0.371,
       "above_sma20": false
     },
     {
