@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 1,
   "eur_usd_rate": 1.0762,
-  "last_updated": "2026-12-13T07:11:13Z",
+  "last_updated": "2026-12-13T07:21:17Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (-0.04).",
   "positions": [
@@ -564,12 +564,12 @@
       "ticker": "ETH-EUR",
       "name": "Ethereum (EUR)",
       "category": "Cripto",
-      "price_eur": 1380.83,
-      "change_1d_pct": 2.13,
-      "rsi_14": 39.41,
-      "momentum_5d": 5.0,
+      "price_eur": 1382.2,
+      "change_1d_pct": 2.24,
+      "rsi_14": 39.57,
+      "momentum_5d": 5.11,
       "sentiment": -0.166,
-      "score": -0.104,
+      "score": -0.1,
       "above_sma20": false
     },
     {
@@ -585,6 +585,18 @@
       "above_sma20": false
     },
     {
+      "ticker": "BTC-EUR",
+      "name": "Bitcoin (EUR)",
+      "category": "Cripto",
+      "price_eur": 44983.0,
+      "change_1d_pct": 1.89,
+      "rsi_14": 35.83,
+      "momentum_5d": 3.33,
+      "sentiment": 0.053,
+      "score": -0.116,
+      "above_sma20": false
+    },
+    {
       "ticker": "BRK-B",
       "name": "Berkshire Hathaway",
       "category": "EEUU Blue Chip",
@@ -593,18 +605,6 @@
       "rsi_14": 42.72,
       "momentum_5d": -3.54,
       "sentiment": -0.038,
-      "score": -0.118,
-      "above_sma20": false
-    },
-    {
-      "ticker": "BTC-EUR",
-      "name": "Bitcoin (EUR)",
-      "category": "Cripto",
-      "price_eur": 44948.8,
-      "change_1d_pct": 1.81,
-      "rsi_14": 35.72,
-      "momentum_5d": 3.26,
-      "sentiment": 0.053,
       "score": -0.118,
       "above_sma20": false
     },
@@ -733,11 +733,11 @@
       "name": "XRP (EUR)",
       "category": "Cripto",
       "price_eur": 0.73,
-      "change_1d_pct": 1.71,
-      "rsi_14": 35.65,
-      "momentum_5d": 1.0,
+      "change_1d_pct": 1.73,
+      "rsi_14": 35.7,
+      "momentum_5d": 1.03,
       "sentiment": 0.053,
-      "score": -0.194,
+      "score": -0.193,
       "above_sma20": false
     },
     {
@@ -909,18 +909,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "SOL-EUR",
-      "name": "Solana (EUR)",
-      "category": "Cripto",
-      "price_eur": 53.9,
-      "change_1d_pct": 1.8,
-      "rsi_14": 34.61,
-      "momentum_5d": -1.82,
-      "sentiment": 0.053,
-      "score": -0.288,
-      "above_sma20": false
-    },
-    {
       "ticker": "JPM",
       "name": "JPMorgan Chase",
       "category": "EEUU Blue Chip",
@@ -933,15 +921,27 @@
       "above_sma20": false
     },
     {
+      "ticker": "SOL-EUR",
+      "name": "Solana (EUR)",
+      "category": "Cripto",
+      "price_eur": 53.84,
+      "change_1d_pct": 1.68,
+      "rsi_14": 34.46,
+      "momentum_5d": -1.93,
+      "sentiment": 0.053,
+      "score": -0.291,
+      "above_sma20": false
+    },
+    {
       "ticker": "ADA-EUR",
       "name": "Cardano (EUR)",
       "category": "Cripto",
       "price_eur": 0.12,
-      "change_1d_pct": 1.37,
-      "rsi_14": 34.69,
-      "momentum_5d": -1.15,
+      "change_1d_pct": 1.22,
+      "rsi_14": 34.46,
+      "momentum_5d": -1.29,
       "sentiment": -0.093,
-      "score": -0.294,
+      "score": -0.299,
       "above_sma20": false
     },
     {
