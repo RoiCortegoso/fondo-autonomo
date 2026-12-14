@@ -1,123 +1,189 @@
 {
-  "last_updated": "2026-12-14T12:41:15Z",
-  "overall_sentiment": 0.157,
-  "overall_sentiment_label": "Positivo",
+  "last_updated": "2026-12-14T12:51:17Z",
+  "overall_sentiment": 0.124,
+  "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Las acciones de Perimeter Group suben tras su inclusión en el S&P SmallCap 600",
+      "title": "Goldman Sachs recorta sus previsiones de envíos de PC por débil demanda",
       "source": "Investing.com ES",
-      "published": "2026-12-14T12:41:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-perimeter-group-suben-tras-su-inclusion-en-el-sp-smallcap-600-93CH-3964300",
+      "published": "2026-12-14T12:51:17Z",
+      "link": "https://es.investing.com/news/company-news/goldman-sachs-recorta-sus-previsiones-de-envios-de-pc-por-debil-demanda-93CH-3964353",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "GLD",
+        "GS"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Mista Resources planea una colocación privada de 2 millones de dólares canadienses para su proyecto aurífero",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T12:51:17Z",
+      "link": "https://es.investing.com/news/company-news/mista-resources-planea-una-colocacion-privada-de-2-millones-de-dolares-canadienses-para-su-proyecto-aurifero-93CH-3964351",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "SciSparc firma una carta de intención para adquirir el 52% de una empresa israelí de drones",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T12:51:17Z",
+      "link": "https://es.investing.com/news/company-news/scisparc-firma-una-carta-de-intencion-para-adquirir-el-52-de-una-empresa-israeli-de-drones-93CH-3964350",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Northern Shield planea una colocación privada de 844.000 dólares para programa de perforación",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T12:51:17Z",
+      "link": "https://es.investing.com/news/company-news/northern-shield-planea-una-colocacion-privada-de-844000-dolares-para-programa-de-perforacion-93CH-3964349",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Appia Rare Earths lanza una oferta de acciones flow-through de ~1.000.000 de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T12:51:17Z",
+      "link": "https://es.investing.com/news/company-news/appia-rare-earths-lanza-una-oferta-de-acciones-flowthrough-de-1000000-de-dolares-93CH-3964348",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué caen hoy las acciones de GE Aerospace?",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T12:51:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-ge-aerospace-93CH-3964346",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "BA",
+        "GE",
+        "AIR.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Tokenwell Platforms planea una consolidación de acciones de 1 por 12",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T12:51:17Z",
+      "link": "https://es.investing.com/news/company-news/tokenwell-platforms-planea-una-consolidacion-de-acciones-de-1-por-12-93CH-3964347",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SOL-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Boeing?",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T12:51:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-boeing-93CH-3964343",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "BA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Director de Bankwell Financial compra acciones por valor de 352.506 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T12:51:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-bankwell-financial-compra-acciones-por-valor-de-352506-dolares-93CH-3964341",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Seaport Global sube DTE Energy a comprar por venta de Vantage y centros de datos",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T12:51:17Z",
+      "link": "https://es.investing.com/news/analyst-ratings/seaport-global-sube-dte-energy-a-comprar-por-venta-de-vantage-y-centros-de-datos-93CH-3964340",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Rhythm Pharmaceuticals eleva su precio objetivo a 140 dólares por negociaciones con AstraZeneca",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T12:41:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/rhythm-pharmaceuticals-eleva-su-precio-objetivo-a-140-dolares-por-negociaciones-con-astrazeneca-93CH-3964298",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLV",
-        "JNJ",
-        "SAN.PA"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "H.C. Wainwright recorta el precio objetivo de Aligos Therapeutics a 40 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T12:41:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/hc-wainwright-recorta-el-precio-objetivo-de-aligos-therapeutics-a-40-dolares-93CH-3964296",
+      "title": "Tesla Stock Is Below $350 as Elon Musk Makes a Big New Robotaxi Claim About AI4 Cars",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T12:32:05Z",
+      "link": "https://247wallst.com/investing/2026/12/14/tesla-stock-is-below-350-as-elon-musk-makes-a-big-new-robotaxi-claim-about-ai4-cars/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "XLK",
-        "PLTR"
+        "TSLA",
+        "PLTR",
+        "UBER"
       ],
-      "summary": ""
+      "summary": "Elon Musk says every car with AI4 can be a robotaxi, a claim that could reshape Tesla's supply story overnight. But between capable hardware and paid rides sit approvals, owner terms, and a valuation that leaves no ro..."
     },
     {
-      "title": "Bambusa Therapeutics inicia cobertura con compra en H.C. Wainwright y precio objetivo de 40 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T12:41:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/bambusa-therapeutics-inicia-cobertura-con-compra-en-hc-wainwright-y-precio-objetivo-de-40-dolares-93CH-3964297",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "What Can Make Tesla Stock A Buy?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T12:25:41Z",
+      "link": "https://www.trefis.com/stock/tsla/articles/634519/what-can-make-tesla-stock-a-buy-2/2026-12-14?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLK",
+        "TSLA",
+        "PLTR"
+      ],
+      "summary": "If you own Tesla or have been waiting to buy it, the past year has been hard to watch, with the shares down about 23% while the S&P 500 gained about 4%. Its energy storage business grew in 2025 while car sales shrank,..."
+    },
+    {
+      "title": "Is VUG ETF's 16% Fall A Dip To Buy?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T12:22:34Z",
+      "link": "https://www.trefis.com/stock/vug/articles/634681/vug-etf-fell-hard-is-it-a-dip-to-buy/2026-12-14?.tsrc=rss",
+      "sentiment_score": 0.333,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": "Many people who run their own money hold a lot of the Vanguard Growth ETF (VUG), a fund of large US companies picked for fast growth. It now sits about 16% below its October 6 record. Every earlier fall this deep was..."
+    },
+    {
+      "title": "This Group Will Pay For AI Profits In 2027. It Owns 88% Of Stocks",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T12:22:34Z",
+      "link": "https://www.trefis.com/stock/googl/articles/634439/this-group-will-pay-for-ai-profits-in-2027-it-owns-88-of-stocks/2026-12-14?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
         "XLK",
         "PLTR"
       ],
-      "summary": ""
+      "summary": "For questions about this article or underlying research, email help@trefis.com."
     },
     {
-      "title": "H.C. Wainwright eleva el precio objetivo de Glaukos a 280 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T12:41:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/hc-wainwright-eleva-el-precio-objetivo-de-glaukos-a-280-dolares-93CH-3964295",
+      "title": "Nvidia's 10-Q Filing Is a Mess, but There's a Bigger Problem for Jensen Huang Beyond the Numbers",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T12:21:02Z",
+      "link": "https://www.fool.com/investing/2026/12/14/nvidia-10q-filing-is-a-mess-theres-bigger-problem-for-jensen-huang-beyond-the-numbers/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "XLK",
-        "PLTR"
+        "NVDA"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Dianthus Therapeutics fija una oferta de acciones por 376,2 millones de dólares en el Nasdaq",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T12:41:15Z",
-      "link": "https://es.investing.com/news/sec-filings/dianthus-therapeutics-fija-una-oferta-de-acciones-por-3762-millones-de-dolares-en-el-nasdaq-93CH-3964292",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Jefferies elige su valor favorito en neumáticos para 2027 y rebaja Michelin",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T12:41:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/jefferies-elige-su-valor-favorito-en-neumaticos-para-2027-y-rebaja-michelin-3964294",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Bristol-Myers Squibb?",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T12:41:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-bristolmyers-squibb-93CH-3964286",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Deutsche Bank inicia cobertura de Anthropic con compra y objetivo de 170 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T12:41:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/deutsche-bank-inicia-cobertura-de-anthropic-con-compra-y-objetivo-de-170-dolares-93CH-3964278",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Deutsche Bank inicia cobertura de Compass Pathways con compra por potencial de la terapia con psilocibina",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T12:41:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/deutsche-bank-inicia-cobertura-de-compass-pathways-con-compra-por-potencial-de-la-terapia-con-psilocibina-93CH-3964276",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "There’s no blueprint for quickly rebuilding investors’ trust."
     },
     {
       "title": "Should Instagram and WhatsApp Going Down During a Microsoft Azure Outage Worry Meta Investors",
@@ -136,6 +202,22 @@
         "LINK-EUR"
       ],
       "summary": "An Azure storage failure and a Meta app blackout hit on the same day, and the market barely blinked. Three specific triggers could still turn a quiet Sunday glitch into a real problem for both stocks."
+    },
+    {
+      "title": "Is Microsoft Stock At $440 Worth The AI Wait?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T12:18:14Z",
+      "link": "https://www.trefis.com/stock/msft/articles/634564/is-microsoft-stock-at-440-worth-the-ai-wait/2026-12-14?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "INTC",
+        "PLTR",
+        "BAC"
+      ],
+      "summary": "If you own Microsoft or are thinking about buying it, the stock's fall comes back to the question every company spending on artificial intelligence now faces: when does all that spending pay off? Microsoft's own resul..."
     },
     {
       "title": "Is Apple Stock High On Profit Or Fewer Shares?",
@@ -263,40 +345,6 @@
       "summary": "Asciende el precio del bitcoin hoy 14 de diciembre y se queda en 47.295,05 dólares. Leer"
     },
     {
-      "title": "Deloitte Sees Memory Taking 36% of Hyperscaler Capex, Up From About 30%. Micron Gains at Nvidia’s Expense",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T11:50:25Z",
-      "link": "https://www.tikr.com/blog/deloitte-sees-memory-taking-36-of-hyperscaler-capex-up-from-about-30-micron-gains-at-nvidias-expense?ref=yahoofinance&tlnk=yf-261214-x4cxpg38&.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysDeloitte expects memory to take 36% of hyperscalers’ data center spending in 2027, up from roughly 30% in 2026. That shift sends more of the AI budget to memory makers like Micron, SK hynix and Sandisk an..."
-    },
-    {
-      "title": "Lockheed Martin Expects Up to $8 Billion in Free Cash Flow This Year. Here's What That Means for Its Dividend in 2027.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T11:50:02Z",
-      "link": "https://www.fool.com/investing/2026/12/14/lockheed-martin-expects-up-to-8-billion-in-free-cash-flow-this-year-heres-what-that-means-for-its-dividend-in-2027/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": "Lockheed Martin has increased its dividend for the past 24 years, and investors can expect more of the same next year as well."
-    },
-    {
-      "title": "Energy Transfer vs. Enterprise Products Partners: Which High-Yield Pipeline Stock Will Outperform in 2027?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T11:50:02Z",
-      "link": "https://www.fool.com/investing/2026/12/14/energy-transfer-vs-enterprise-products-partners-which-high-yield-pipeline-stock-will-outperform-in-2027/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": "Energy Transfer and Enterprise Products Partners are two top midstream stocks heading into 2027, but one clearly offers more upside."
-    },
-    {
       "title": "Euríbor hoy: El euríbor diario baja al 3,287%, aunque la media mensual registra un mínimo repunte",
       "source": "Expansión Mercados",
       "published": "2026-12-14T11:48:31Z",
@@ -305,57 +353,6 @@
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": "Tras la subida del Euríbor diario, la media mensual se sitúa en el 3,314% en diciembre. Leer"
-    },
-    {
-      "title": "Amazon Down on Nvidia Chips With 2 Million GPU Order",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T11:46:59Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/amazon-down-nvidia-chips-2-114659539.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "DIA",
-        "XLK",
-        "SMH",
-        "NVDA",
-        "AMZN",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": "Amazon's Nvidia Shopping Spree Continues. Its Own AI Chips Could Change the Game"
-    },
-    {
-      "title": "NVDA: Fed Official Revisits Dot-Com Bubble to Deliver a Surprising Message on AI Stocks",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T11:45:37Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/nvda-fed-official-revisits-dot-114537055.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "QQQ",
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Fed's Kashkari says AI is lifting productivity as bubble fears weigh on tech stocks"
-    },
-    {
-      "title": "3 Things To Watch This Week: Oracle's $1.61, Micron's 57% And The Yen At 160",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T11:43:50Z",
-      "link": "https://www.trefis.com/stock/orcl/articles/634442/3-things-to-watch-this-week-oracle-s-1-61-micron-s-57-and-the-yen-at-160/2026-12-14?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "EWJ",
-        "XLK",
-        "ORCL",
-        "PLTR"
-      ],
-      "summary": "For questions about this article or underlying research, email help@trefis.com."
     },
     {
       "title": "Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event",
