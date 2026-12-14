@@ -1,13 +1,67 @@
 {
-  "last_updated": "2026-12-14T20:11:17Z",
-  "overall_sentiment": 0.019,
+  "last_updated": "2026-12-14T20:21:15Z",
+  "overall_sentiment": -0.01,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "La acción de Calix alcanza su mínimos de 52 semanas en 30,53 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T20:21:15Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-calix-alcanza-su-minimos-de-52-semanas-en-3053-dolares-93CH-3964783",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Chipotle reduce pérdidas tras prometer retirar superficies antiadherentes",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T20:21:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/chipotle-reduce-perdidas-tras-prometer-retirar-superficies-antiadherentes-3964780",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Xeris Biopharma alcanzan un máximo de 52 semanas en 19,05 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T20:21:15Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-xeris-biopharma-alcanzan-un-maximo-de-52-semanas-en-1905-dolares-93CH-3964778",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV",
+        "JNJ",
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Los rendimientos canadienses caen tras datos de IPC mejores de lo esperado",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T20:21:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/los-rendimientos-canadienses-caen-tras-datos-de-ipc-mejores-de-lo-esperado-3964777",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Quantum-Si en la conferencia virtual A.G.P.: Proteus se acerca al lanzamiento",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T20:21:15Z",
+      "link": "https://es.investing.com/news/transcripts/quantumsi-en-la-conferencia-virtual-agp-proteus-se-acerca-al-lanzamiento-93CH-3964774",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "¿Por qué las acciones de Principal Financial se disparan hoy?",
       "source": "Investing.com ES",
-      "published": "2026-12-14T20:11:17Z",
+      "published": "2026-12-14T20:21:15Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-principal-financial-se-disparan-hoy-93CH-3964773",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +71,7 @@
     {
       "title": "Principal Financial restaura el acceso de clientes tras un ciberataque",
       "source": "Investing.com ES",
-      "published": "2026-12-14T20:11:17Z",
+      "published": "2026-12-14T20:21:15Z",
       "link": "https://es.investing.com/news/stock-market-news/principal-financial-restaura-el-acceso-de-clientes-tras-un-ciberataque-3964771",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +81,7 @@
     {
       "title": "El dólar canadiense cae tras el mayor descenso mensual del IPC desde diciembre de 2022",
       "source": "Investing.com ES",
-      "published": "2026-12-14T20:11:17Z",
+      "published": "2026-12-14T20:21:15Z",
       "link": "https://es.investing.com/news/forex-news/el-dolar-canadiense-cae-tras-el-mayor-descenso-mensual-del-ipc-desde-diciembre-de-2022-3964767",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -37,7 +91,7 @@
     {
       "title": "Agios en la conferencia ASH: los datos de mitapivat amplían el caso de crecimiento",
       "source": "Investing.com ES",
-      "published": "2026-12-14T20:11:17Z",
+      "published": "2026-12-14T20:21:15Z",
       "link": "https://es.investing.com/news/transcripts/agios-en-la-conferencia-ash-los-datos-de-mitapivat-amplian-el-caso-de-crecimiento-93CH-3964766",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -47,7 +101,7 @@
     {
       "title": "Las mejores acciones de semiconductores de Citi para 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-14T20:11:17Z",
+      "published": "2026-12-14T20:21:15Z",
       "link": "https://es.investing.com/news/stock-market-news/las-mejores-acciones-de-semiconductores-de-citi-para-2027-3964763",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -60,67 +114,14 @@
       "summary": ""
     },
     {
-      "title": "Las acciones de Magnolia Petróleo y gas alcanzan un mínimo anual en 21,06 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T20:11:17Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-magnolia-petroleo-y-gas-alcanzan-un-minimo-anual-en-2106-dolares-93CH-3964761",
+      "title": "My late mother promised me her jewelry 10 years ago — now my sister wants ‘proof.’ What can I do?",
+      "source": "MarketWatch",
+      "published": "2026-12-14T20:15:00Z",
+      "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLE",
-        "USO",
-        "XOM",
-        "CVX",
-        "TTE.PA"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "OpenAI lanza Skydive para Mac para controlar ordenadores con IA",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T20:11:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/openai-lanza-skydive-para-mac-para-controlar-ordenadores-con-ia-93CH-3964760",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "PLTR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "EnGold Mines lanza una colocación privada de 1.000.000 de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T20:11:17Z",
-      "link": "https://es.investing.com/news/company-news/engold-mines-lanza-una-colocacion-privada-de-1000000-de-dolares-93CH-3964759",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "GLD",
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "PAVmed en la conferencia de tecnología médica emergente de A.G.P.: potencial alcista de su cartera",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T20:11:17Z",
-      "link": "https://es.investing.com/news/transcripts/pavmed-en-la-conferencia-de-tecnologia-medica-emergente-de-agp-potencial-alcista-de-su-cartera-93CH-3964757",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
       "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Century Communities alcanzan mínimos de 52 semanas en 47,27 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T20:11:17Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-century-communities-alcanzan-minimos-de-52-semanas-en-4727-dolares-93CH-3964756",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "‘I left the jewelry box at my father’s house for personal reasons’"
     },
     {
       "title": "Buffett incluye en el testamento a varios empleados",
@@ -133,6 +134,20 @@
         "ADA-EUR"
       ],
       "summary": "Su viuda, Astrid Buffett, recibirá 100 millones de dólares. Sus tres hijos, que heredarán 20 millones de dólares cada uno, tienen el encargo de donar la inmensa mayoría de su fortuna. Leer"
+    },
+    {
+      "title": "‘Tesla Makes Great Cars,’ Says Elon Musk. The Stock Just Climbed 4%, but It’s Still Down 11% in a Week After the SpaceX Merger Talks Collapsed",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T20:02:22Z",
+      "link": "https://247wallst.com/investing/2026/12/14/tesla-makes-great-cars-says-elon-musk-the-stock-just-climbed-4-but-its-still-down-11-in-a-week-after-the-spacex-merger-talks-collapsed/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIA",
+        "TSLA",
+        "LLY"
+      ],
+      "summary": "Elon Musk is selling Tesla's quality while the stock fights to recover from a brutal week. With merger talks dead, a bearish valuation call looming, and rivals moving the other way, who is really driving this rebound?"
     },
     {
       "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
@@ -167,6 +182,47 @@
         "BAC"
       ],
       "summary": "Bank of America slashed its Nvidia target to $180 from $280 on management, accounting and competition worries. It still rates the stock a buy, and its reasoning comes down to price."
+    },
+    {
+      "title": "Cathie Wood’s ARK Bought $11 Million of AMD Last Week While Selling NVIDIA. AMD Stock Has Sunk 25% in a Month Despite a 94% Gain This Year",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T19:57:06Z",
+      "link": "https://247wallst.com/investing/2026/12/14/cathie-woods-ark-bought-11-million-of-amd-last-week-while-selling-nvidia-amd-stock-has-sunk-25-in-a-month-despite-a-94-gain-this-year/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "NVDA",
+        "AMD",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "CAT",
+        "TSM"
+      ],
+      "summary": "Cathie Wood's ARK made a pointed swap in AI chips just as the whole sector buckled. Was it a contrarian bet on AMD's Helios ramp, or a mistake the rate hikes and financing fears will punish?"
+    },
+    {
+      "title": "Broadcom Is Up 11% in a Week, and Nomura Sees Custom AI Chip Shipments Roughly Doubling. What Will It Take to Get AVGO Stock Back to $400?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T19:56:17Z",
+      "link": "https://247wallst.com/investing/2026/12/14/broadcom-is-up-11-in-a-week-and-nomura-sees-custom-ai-chip-shipments-roughly-doubling-what-will-it-take-to-get-avgo-stock-back-to-400/?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "NVDA",
+        "AVGO",
+        "AMD",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "BAC",
+        "TSM"
+      ],
+      "summary": "Broadcom rallied while NVIDIA and AMD slid, and a bullish forecast for custom AI chips has bulls dreaming of a return to old highs. Five conditions stand in the way, and one of them is out of the company's hands."
     },
     {
       "title": "Nvidia Stock Hits New Lows Amid 30% Drop In 2026; Is Nvidia A Buy Now?",
@@ -259,20 +315,6 @@
       "summary": "Key TakeawaysElon Musk said today that owning a car “will be a choice,” because robotaxi rides will cost much less most of the time. JPMorgan’s model puts $314 billion of Tesla’s $319 billion of 2035 robotaxi revenue..."
     },
     {
-      "title": "Musk: SpaceX’s Unreleased 1.7T Is “Our Best Model So Far.” Morgan Stanley Values Its AI Arm Above the Whole Stock",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T19:35:46Z",
-      "link": "https://www.tikr.com/blog/musk-spacexs-unreleased-1-7t-is-our-best-model-so-far-morgan-stanley-values-its-ai-arm-above-the-whole-stock?ref=yahoofinance&tlnk=yf-261214-92xc6hjm&.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysElon Musk said SpaceX’s unreleased 1. 7T model is “our best model so far,” beating its 2."
-    },
-    {
       "title": "December outages: From Principal Financial to Meta, a running list as AI hacking fears grow",
       "source": "Yahoo Finance",
       "published": "2026-12-14T19:31:24Z",
@@ -286,26 +328,6 @@
         "PANW"
       ],
       "summary": "There have been a handful of high-profile outages and cybersecurity incidents in the first half of December."
-    },
-    {
-      "title": "AI chip loans hit $232 billion",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T19:27:45Z",
-      "link": "http://videos.coindesk.com/previews/aiNfgwXq?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "AVGO",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "BAC",
-        "TSM"
-      ],
-      "summary": "Loans backed by AI chips have reached $232 billion, with nearly all of it raised this year. SpaceX closed a $44 billion deal to lease Nvidia processors and Broadcom helped raise $98 billion for chips leased to Anthrop..."
     },
     {
       "title": "Feeling checked out at work? Here’s how to get your spark back.",
@@ -376,23 +398,6 @@
       "summary": "Sometimes the smartest move during a sell-off is simply staying put."
     },
     {
-      "title": "Apple Delays Controversial Watch AI Listening Features Indefinitely",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T18:56:09Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/apple-delays-controversial-watch-ai-185609251.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "AAPL",
-        "INTC",
-        "PLTR",
-        "CAT",
-        "LINK-EUR"
-      ],
-      "summary": "Apple Inc. is indefinitely delaying a set of artificial intelligence-based listening and conversation analysis features for its smartwatches after the technology sparked controversy over its privacy implications."
-    },
-    {
       "title": "Why value investor Bill Nygren says the S&P 500 should not be your only investment",
       "source": "MarketWatch",
       "published": "2026-12-14T18:45:00Z",
@@ -461,16 +466,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "“My wife loves it and calls it her happy place.”"
-    },
-    {
-      "title": "Los mercados aún no están lo suficientemente asustados",
-      "source": "Expansión Mercados",
-      "published": "2026-12-14T17:25:28Z",
-      "link": "https://www.expansion.com/economia/financial-times/2026/12/14/mercados-aun-estan-suficientemente-asustados.html",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "El miedo se extiende, pero la capitulación está lejos. Leer"
     }
   ]
 }
