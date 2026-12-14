@@ -1,115 +1,124 @@
 {
-  "last_updated": "2026-12-14T13:21:19Z",
-  "overall_sentiment": 0.114,
+  "last_updated": "2026-12-14T13:31:13Z",
+  "overall_sentiment": 0.1,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Oppenheimer reitera su calificación de Coherus Biosciences ante catalizadores de 2027",
+      "title": "Superplanet adquiere ocho Bitcoin en tres días a 47.467 dólares cada uno",
       "source": "Investing.com ES",
-      "published": "2026-12-14T13:21:19Z",
-      "link": "https://es.investing.com/news/analyst-ratings/oppenheimer-reitera-su-calificacion-de-coherus-biosciences-ante-catalizadores-de-2027-93CH-3964390",
+      "published": "2026-12-14T13:31:13Z",
+      "link": "https://es.investing.com/news/sec-filings/superplanet-adquiere-ocho-bitcoin-en-tres-dias-a-47467-dolares-cada-uno-93CH-3964441",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "VNQ",
-        "CAT"
+        "BTC-EUR",
+        "ADA-EUR"
       ],
       "summary": ""
     },
     {
-      "title": "Capstone Holding amplía el vencimiento de su línea de crédito y modifica sus condiciones",
+      "title": "¿Por qué cae hoy la acción de HP?",
       "source": "Investing.com ES",
-      "published": "2026-12-14T13:21:19Z",
-      "link": "https://es.investing.com/news/sec-filings/capstone-holding-amplia-el-vencimiento-de-su-linea-de-credito-y-modifica-sus-condiciones-93CH-3964388",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de AJ Bell caen más del 3% tras una brecha de seguridad",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T13:21:19Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-aj-bell-caen-mas-del-3-tras-una-brecha-de-seguridad-3964389",
+      "published": "2026-12-14T13:31:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-hp-93CH-3964438",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "¿Por qué se dispara hoy la acción de Oruka Therapeutics?",
+      "title": "El director financiero de Medalist Diversified compra 3.336 dólares en acciones de la empresa",
       "source": "Investing.com ES",
-      "published": "2026-12-14T13:21:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-oruka-therapeutics-93CH-3964379",
+      "published": "2026-12-14T13:31:13Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-financiero-de-medalist-diversified-compra-3336-dolares-en-acciones-de-la-empresa-93CH-3964437",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Athene Holding reporta un incidente de ciberseguridad detectado el 9 de diciembre",
+      "title": "Strategy Inc informa sobre compra de bitcoin y expansión de su programa de recompra",
       "source": "Investing.com ES",
-      "published": "2026-12-14T13:21:19Z",
-      "link": "https://es.investing.com/news/sec-filings/athene-holding-reporta-un-incidente-de-ciberseguridad-detectado-el-9-de-diciembre-93CH-3964376",
+      "published": "2026-12-14T13:31:13Z",
+      "link": "https://es.investing.com/news/sec-filings/strategy-inc-informa-sobre-compra-de-bitcoin-y-expansion-de-su-programa-de-recompra-93CH-3964435",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "BTC-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Goldman Sachs rebaja la calificación de Birkenstock por preocupaciones sobre las perspectivas",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T13:31:13Z",
+      "link": "https://es.investing.com/news/analyst-ratings/goldman-sachs-rebaja-la-calificacion-de-birkenstock-por-preocupaciones-sobre-las-perspectivas-93CH-3964434",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GLD",
+        "GS"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de HP caen tras la advertencia de JPMorgan sobre el mercado de PC e impresión",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T13:31:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-hp-caen-tras-la-advertencia-de-jpmorgan-sobre-el-mercado-de-pc-e-impresion-3964432",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "JPM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Digital Realty obtiene 600 millones de dólares de APG para centros de datos a hiperescala",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T13:31:13Z",
+      "link": "https://es.investing.com/news/company-news/digital-realty-obtiene-600-millones-de-dolares-de-apg-para-centros-de-datos-a-hiperescala-93CH-3964430",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Oppenheimer reitera su calificación Mejor Rendimiento en Costco tras visitar su piloto de belleza",
+      "title": "Kratos obtiene ~200 millones de dólares en financiación hipersónica",
       "source": "Investing.com ES",
-      "published": "2026-12-14T13:21:19Z",
-      "link": "https://es.investing.com/news/analyst-ratings/oppenheimer-reitera-su-calificacion-mejor-rendimiento-en-costco-tras-visitar-su-piloto-de-belleza-93CH-3964372",
+      "published": "2026-12-14T13:31:13Z",
+      "link": "https://es.investing.com/news/company-news/kratos-obtiene-200-millones-de-dolares-en-financiacion-hipersonica-93CH-3964429",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Goldman Sachs recorta el precio objetivo de Robinhood a 97 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T13:31:13Z",
+      "link": "https://es.investing.com/news/analyst-ratings/goldman-sachs-recorta-el-precio-objetivo-de-robinhood-a-97-dolares-93CH-3964426",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GLD",
+        "GS"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Goldman Sachs reitera su recomendación de compra en Kinder Morgan antes de resultados del 4T26",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T13:31:13Z",
+      "link": "https://es.investing.com/news/analyst-ratings/goldman-sachs-reitera-su-recomendacion-de-compra-en-kinder-morgan-antes-de-resultados-del-4t26-93CH-3964424",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "VNQ",
-        "COST"
+        "GLD",
+        "GS"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Oppenheimer eleva el precio objetivo de Karman Holdings a 50 dólares por el acuerdo con L3Harris",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T13:21:19Z",
-      "link": "https://es.investing.com/news/analyst-ratings/oppenheimer-eleva-el-precio-objetivo-de-karman-holdings-a-50-dolares-por-el-acuerdo-con-l3harris-93CH-3964371",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Oppenheimer eleva el precio objetivo de Planet Labs a 26 dólares por sus sólidos ingresos",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T13:21:19Z",
-      "link": "https://es.investing.com/news/analyst-ratings/oppenheimer-eleva-el-precio-objetivo-de-planet-labs-a-26-dolares-por-sus-solidos-ingresos-93CH-3964370",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Black Spade Acquisition III firma acuerdos de no reembolso antes de la votación",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T13:21:19Z",
-      "link": "https://es.investing.com/news/sec-filings/black-spade-acquisition-iii-firma-acuerdos-de-no-reembolso-antes-de-la-votacion-93CH-3964369",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "EEM"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de KPN?",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T13:21:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-kpn-93CH-3964368",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
       "summary": ""
     },
     {
