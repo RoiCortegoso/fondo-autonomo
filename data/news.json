@@ -1,13 +1,98 @@
 {
-  "last_updated": "2026-12-14T14:01:15Z",
-  "overall_sentiment": 0.171,
-  "overall_sentiment_label": "Positivo",
+  "last_updated": "2026-12-14T14:11:12Z",
+  "overall_sentiment": 0.086,
+  "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "CoastalSouth Bancshares anuncia período de bloqueo para transacciones del plan 401(k)",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T14:11:12Z",
+      "link": "https://es.investing.com/news/sec-filings/coastalsouth-bancshares-anuncia-periodo-de-bloqueo-para-transacciones-del-plan-401k-93CH-3964490",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La inflación de Canadá en noviembre se modera más de lo esperado hasta el 2,4%",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T14:11:12Z",
+      "link": "https://es.investing.com/news/economy-news/la-inflacion-de-canada-en-noviembre-se-modera-mas-de-lo-esperado-hasta-el-24-3964492",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de Bankwell Financial, Eric J. Dale, compra acciones por 35.568 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T14:11:12Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-bankwell-financial-eric-j-dale-compra-acciones-por-35568-dolares-93CH-3964487",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de Bankwell Financial, Carl M. Porto, compra acciones por 21.944 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T14:11:12Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-bankwell-financial-carl-m-porto-compra-acciones-por-21944-dolares-93CH-3964485",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de Bankwell Financial compra 17.515 dólares en acciones de la empresa",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T14:11:12Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-bankwell-financial-compra-17515-dolares-en-acciones-de-la-empresa-93CH-3964486",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El director de Bankwell Financial, Blake Drexler, compra 7.784 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T14:11:12Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-bankwell-financial-blake-drexler-compra-7784-dolares-en-acciones-93CH-3964484",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Nuvectis presenta datos de 48 semanas de ciprocopan para el tratamiento de la HPN",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T14:11:12Z",
+      "link": "https://es.investing.com/news/company-news/nuvectis-presenta-datos-de-48-semanas-de-ciprocopan-para-el-tratamiento-de-la-hpn-93CH-3964481",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Dow Jones, Nasdaq, S&P 500: inversores inquietos esperan resultados de Micron y Oracle",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T14:11:12Z",
+      "link": "https://es.investing.com/news/stock-market-news/dow-jones-nasdaq-sp-500-inversores-inquietos-esperan-resultados-de-micron-y-oracle-3964491",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "QQQ",
+        "DIA",
+        "ORCL"
+      ],
+      "summary": ""
+    },
+    {
       "title": "HEICO adquiere Parker Medical en una operación totalmente en efectivo",
       "source": "Investing.com ES",
-      "published": "2026-12-14T14:01:15Z",
+      "published": "2026-12-14T14:11:12Z",
       "link": "https://es.investing.com/news/company-news/heico-adquiere-parker-medical-en-una-operacion-totalmente-en-efectivo-93CH-3964476",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +102,7 @@
     {
       "title": "Las acciones de Principal rebotan mientras el ciberataque entra en su día 12",
       "source": "Investing.com ES",
-      "published": "2026-12-14T14:01:15Z",
+      "published": "2026-12-14T14:11:12Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-principal-rebotan-mientras-el-ciberataque-entra-en-su-dia-12-3964477",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -25,86 +110,45 @@
       "summary": ""
     },
     {
-      "title": "DA Davidson eleva el precio objetivo de MP Materials a 65 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T14:01:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/da-davidson-eleva-el-precio-objetivo-de-mp-materials-a-65-dolares-93CH-3964474",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "DA Davidson recorta el precio objetivo de Huntington Bancshares a 18 dólares tras una brecha de datos",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T14:01:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/da-davidson-recorta-el-precio-objetivo-de-huntington-bancshares-a-18-dolares-tras-una-brecha-de-datos-93CH-3964473",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "DA Davidson recorta el precio objetivo de Lakeland Industries a 14 dólares tras sus resultados",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T14:01:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/da-davidson-recorta-el-precio-objetivo-de-lakeland-industries-a-14-dolares-tras-sus-resultados-93CH-3964472",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "IceCure Medical en la conferencia de tecnología médica emergente de A.G.P.: plan de crecimiento",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T14:01:15Z",
-      "link": "https://es.investing.com/news/transcripts/icecure-medical-en-la-conferencia-de-tecnologia-medica-emergente-de-agp-plan-de-crecimiento-93CH-3964470",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "DA Davidson eleva el precio objetivo de Costco a 1.040 dólares por sus sólidas ventas comparables",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T14:01:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/da-davidson-eleva-el-precio-objetivo-de-costco-a-1040-dolares-por-sus-solidas-ventas-comparables-93CH-3964464",
+      "title": "Cloudbees Taps Veteran Engineering Leader Prabhat Jha as Chief Technology Officer",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T14:00:00Z",
+      "link": "https://finance.yahoo.com/technology/articles/cloudbees-taps-veteran-engineering-leader-140000790.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "COST"
+        "ORCL"
       ],
-      "summary": ""
+      "summary": "Former DataStax and IBM leader to shape Cloudbees next chapter focused on governed software delivery for the agentic enterpriseSAN FRANCISCO, Dec. 14, 2026 (GLOBE NEWSWIRE) -- Cloudbees, which helps enterprises build,..."
     },
     {
-      "title": "DA Davidson eleva el precio objetivo de Marzetti a 125 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T14:01:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/da-davidson-eleva-el-precio-objetivo-de-marzetti-a-125-dolares-93CH-3964463",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué las acciones de Perimeter se disparan hoy?",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T14:01:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-perimeter-se-disparan-hoy-93CH-3964456",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de AJ Bell caen tras un presunto ciberataque a datos de clientes",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T14:01:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-aj-bell-caen-tras-un-presunto-ciberataque-a-datos-de-clientes-93CH-3964455",
-      "sentiment_score": -0.5,
+      "title": "Stock Market Today: Dow Rises But Anthropic Tumbles Ahead Of Firm's IPO Lockup Expiration (Live Coverage)",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T13:59:37Z",
+      "link": "https://finance.yahoo.com/m/32c1ddf2-7aa5-3449-a8c2-a2e159308967/stock-market-today%3A-dow-rises.html?.tsrc=rss",
+      "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "DIA"
+      ],
+      "summary": "The Dow Jones index rises Monday, but Anthropic stock tumbles ahead of its IPO lockup expiration Tuesday."
+    },
+    {
+      "title": "Oracle Quietly Installed Its Hardware Inside 69 AWS, Azure, and Google Data Centers So I Continue Buying",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T13:45:43Z",
+      "link": "https://247wallst.com/investing/2026/12/14/oracle-quietly-installed-its-hardware-inside-69-aws-azure-and-google-data-centers-so-i-continue-buying/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "GOOGL",
+        "AMZN",
+        "ORCL",
+        "PLTR"
+      ],
+      "summary": "Oracle's stock has been cut nearly in half this year, and its debt is edging toward junk territory. One investor keeps buying anyway, convinced the company has found a way to get paid by its biggest rivals. What does..."
     },
     {
       "title": "The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks",
@@ -170,20 +214,6 @@
         "VWCE.DE"
       ],
       "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was up 0.2%, and the actively tra"
-    },
-    {
-      "title": "Micron Can Finally Buy Back Its Stock. Should You?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T13:27:02Z",
-      "link": "https://www.fool.com/investing/2026/12/14/micron-can-finally-buy-back-its-stock-should-you/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "BAC",
-        "LLY"
-      ],
-      "summary": "A two-year federal handcuff just came off a chipmaker that trades for less than 10 times last year's earnings. Here is why that matters for your share of the pie."
     },
     {
       "title": "“I’m Expecting Nvidia To Go To $30,” Says Former Fidelity Fund Manager George Noble, Who Predicts “A Total Meltdown In AI”",
@@ -269,37 +299,6 @@
         "XLK"
       ],
       "summary": "A team at Oppenheimer see the benchmark index reaching 8,550 points by the end of next year on strong fundamentals."
-    },
-    {
-      "title": "Nvidia vs. AMD: Which Is the Better AI Chip Stock to Own for 2027?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T13:05:02Z",
-      "link": "https://www.fool.com/investing/2026/12/14/nvidia-vs-amd-which-is-the-better-ai-chip-stock-to-own-for-2027/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "AMD",
-        "PLTR"
-      ],
-      "summary": "Nvidia and AMD have both fallen from their highs and look poised to rebound in 2027, but one appears to be the better buy."
-    },
-    {
-      "title": "Has AI just created its own next major investment opportunity?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T13:05:02Z",
-      "link": "https://www.fool.com/investing/2026/12/14/has-ai-created-its-own-next-major-investment-opportunity/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "PANW",
-        "SOL-EUR"
-      ],
-      "summary": "AI has recently become a data security story. Three cybersecurity ETFs offer very different ways to invest in the solution."
     },
     {
       "title": "Stocks are off to their worst December start since 2018. Now comes Oracle.",
