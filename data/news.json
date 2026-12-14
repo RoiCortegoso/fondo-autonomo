@@ -1,13 +1,81 @@
 {
-  "last_updated": "2026-12-14T19:31:10Z",
-  "overall_sentiment": -0.029,
+  "last_updated": "2026-12-14T19:41:11Z",
+  "overall_sentiment": -0.043,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Agios en la conferencia ASH: los datos de mitapivat amplían el caso de crecimiento",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T19:41:11Z",
+      "link": "https://es.investing.com/news/transcripts/agios-en-la-conferencia-ash-los-datos-de-mitapivat-amplian-el-caso-de-crecimiento-93CH-3964766",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las mejores acciones de semiconductores de Citi para 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T19:41:11Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-mejores-acciones-de-semiconductores-de-citi-para-2027-3964763",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SMH",
+        "AVGO",
+        "TXN",
+        "ASML.AS"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Magnolia Petróleo y gas alcanzan un mínimo anual en 21,06 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T19:41:11Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-magnolia-petroleo-y-gas-alcanzan-un-minimo-anual-en-2106-dolares-93CH-3964761",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLE",
+        "USO",
+        "XOM",
+        "CVX",
+        "TTE.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "OpenAI lanza Skydive para Mac para controlar ordenadores con IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T19:41:11Z",
+      "link": "https://es.investing.com/news/stock-market-news/openai-lanza-skydive-para-mac-para-controlar-ordenadores-con-ia-93CH-3964760",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "EnGold Mines lanza una colocación privada de 1.000.000 de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T19:41:11Z",
+      "link": "https://es.investing.com/news/company-news/engold-mines-lanza-una-colocacion-privada-de-1000000-de-dolares-93CH-3964759",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GLD",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
       "title": "PAVmed en la conferencia de tecnología médica emergente de A.G.P.: potencial alcista de su cartera",
       "source": "Investing.com ES",
-      "published": "2026-12-14T19:31:10Z",
+      "published": "2026-12-14T19:41:11Z",
       "link": "https://es.investing.com/news/transcripts/pavmed-en-la-conferencia-de-tecnologia-medica-emergente-de-agp-potencial-alcista-de-su-cartera-93CH-3964757",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -17,7 +85,7 @@
     {
       "title": "Las acciones de Century Communities alcanzan mínimos de 52 semanas en 47,27 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-14T19:31:10Z",
+      "published": "2026-12-14T19:41:11Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-century-communities-alcanzan-minimos-de-52-semanas-en-4727-dolares-93CH-3964756",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -27,7 +95,7 @@
     {
       "title": "Colombia: Banrep elevaría tasa 25pb a 12.50% en diciembre",
       "source": "Investing.com ES",
-      "published": "2026-12-14T19:31:10Z",
+      "published": "2026-12-14T19:41:11Z",
       "link": "https://es.investing.com/news/economy-news/colombia-banrep-elevaria-tasa-25pb-a-1250-en-diciembre-3964755",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +105,7 @@
     {
       "title": "Fossil Group anuncia la suspensión temporal de operaciones en planes de empleados",
       "source": "Investing.com ES",
-      "published": "2026-12-14T19:31:10Z",
+      "published": "2026-12-14T19:41:11Z",
       "link": "https://es.investing.com/news/sec-filings/fossil-group-anuncia-la-suspension-temporal-de-operaciones-en-planes-de-empleados-93CH-3964754",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,7 +115,7 @@
     {
       "title": "Barclays prevé que Banxico mantenga tasas en diciembre y recorte en marzo de 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-14T19:31:10Z",
+      "published": "2026-12-14T19:41:11Z",
       "link": "https://es.investing.com/news/economy-news/barclays-preve-que-banxico-mantenga-tasas-en-diciembre-y-recorte-en-marzo-de-2027-3964753",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -55,56 +123,57 @@
       "summary": ""
     },
     {
-      "title": "Objetivo de precio de AMREP recortado a 21 dólares desde 22 dólares por Freedom Broker",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T19:31:10Z",
-      "link": "https://es.investing.com/news/analyst-ratings/objetivo-de-precio-de-amrep-recortado-a-21-dolares-desde-22-dolares-por-freedom-broker-93CH-3964750",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Sarepta Therapeutics toca mínimos de 52 semanas en 13,24 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T19:31:10Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-sarepta-therapeutics-toca-minimos-de-52-semanas-en-1324-dolares-93CH-3964749",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Cuando Banxico hable, el 55% de descuento habrá expirado: ¡tus ganancias en juego!",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T19:31:10Z",
-      "link": "https://es.investing.com/news/stock-market-news/cuando-banxico-hable-el-55-de-descuento-habra-expirado-tus-ganancias-en-juego-3964748",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La FDA emite carta de respuesta completa para imsidolimab de Vanda",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T19:31:10Z",
-      "link": "https://es.investing.com/news/sec-filings/la-fda-emite-carta-de-respuesta-completa-para-imsidolimab-de-vanda-93CH-3964746",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Calificación de Lakefront Biotherapeutics mejorada por Raymond James tras datos de ASH",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T19:31:10Z",
-      "link": "https://es.investing.com/news/analyst-ratings/calificacion-de-lakefront-biotherapeutics-mejorada-por-raymond-james-tras-datos-de-ash-93CH-3964745",
+      "title": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
+      "source": "MarketWatch",
+      "published": "2026-12-14T19:37:00Z",
+      "link": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "ADA-EUR"
+        "XLK",
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
       ],
-      "summary": ""
+      "summary": "Bipartisan group of four senators calls for an end to certain export licenses that let Nvidia sell AI chips and server systems"
+    },
+    {
+      "title": "December outages: From Principal Financial to Meta, a running list as AI hacking fears grow",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T19:31:24Z",
+      "link": "https://finance.yahoo.com/markets/article/december-outages-from-principal-financial-to-meta-a-running-list-as-ai-hacking-fears-grow-193124048.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "META",
+        "PLTR",
+        "PANW"
+      ],
+      "summary": "There have been a handful of high-profile outages and cybersecurity incidents in the first half of December."
+    },
+    {
+      "title": "AI Chip Loans Hit $232 Billion",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T19:27:45Z",
+      "link": "http://videos.coindesk.com/previews/aiNfgwXq?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "NVDA",
+        "AVGO",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "BAC",
+        "TSM"
+      ],
+      "summary": "Loans backed by AI chips have reached $232 billion, with nearly all of it raised this year. SpaceX closed a $44 billion deal to lease Nvidia processors and Broadcom helped raise $98 billion for chips leased to Anthrop..."
     },
     {
       "title": "Feeling checked out at work? Here’s how to get your spark back.",
@@ -221,23 +290,6 @@
       "summary": "Anthropic stock got a rash of positive ratings ahead of a big lock-up expiration."
     },
     {
-      "title": "Wells Fargo’s Ken Gawrelski Just Cut His SpaceX Target to $240. The Stock Is Up 11% in a Week Anyway as Goldman Sachs Sees Trillion-Dollar Opportunities",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T18:52:48Z",
-      "link": "https://247wallst.com/investing/2026/12/14/wells-fargos-ken-gawrelski-just-cut-his-spacex-target-to-240-the-stock-is-up-11-in-a-week-anyway-as-goldman-sachs-sees-trillion-dollar-opportunities/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "GLD",
-        "GS",
-        "LLY",
-        "ETH-EUR"
-      ],
-      "summary": "A supportive Wall Street analyst just lowered his SpaceX target, yet buyers kept piling in while rivals slid. Goldman Sachs sees a far bigger prize ahead, but one looming report could decide whether the rally holds."
-    },
-    {
       "title": "Could Investing $100 a Month in Anthropic Help You Retire a Millionaire?",
       "source": "Yahoo Finance",
       "published": "2026-12-14T18:50:02Z",
@@ -318,19 +370,6 @@
         "TSLA"
       ],
       "summary": "According to Tesla’s website, the three-row Model Y L is now priced at $63,990, after being launched with a starting price of $61,990 earlier this year."
-    },
-    {
-      "title": "A Small China Update Sends Tesla Stock 5% Higher After SpaceX Merger Collapse",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T18:35:33Z",
-      "link": "https://beincrypto.com/why-tesla-stock-rising-spacex-merger/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "TSLA",
-        "LLY"
-      ],
-      "summary": "Tesla stock rose after China joined its self-driving subscription list. See if Tuesday's EU vote can keep the rally alive."
     },
     {
       "title": "El petróleo del mar del Norte está ahora en manos del segundo equipo",
@@ -431,19 +470,6 @@
         "PLTR"
       ],
       "summary": "The Wall Street banks that underwrote Anthropic’s stock-market offering are giving one word of advice now that the post-IPO quiet period is over: buy."
-    },
-    {
-      "title": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
-      "source": "MarketWatch",
-      "published": "2026-12-14T15:39:00Z",
-      "link": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "NVDA",
-        "ORCL"
-      ],
-      "summary": "An analyst cut his estimates for the chip maker’s future revenue as its neocloud partners face challenges with financing."
     }
   ]
 }
