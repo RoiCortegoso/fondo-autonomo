@@ -1,13 +1,45 @@
 {
-  "last_updated": "2026-12-14T10:31:18Z",
-  "overall_sentiment": 0.0,
+  "last_updated": "2026-12-14T10:41:18Z",
+  "overall_sentiment": -0.014,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "La brecha comercial de India se amplía hasta 49.630 millones de dólares en noviembre",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T10:41:18Z",
+      "link": "https://es.investing.com/news/economic-indicators/la-brecha-comercial-de-india-se-amplia-hasta-49630-millones-de-dolares-en-noviembre-93CH-3964007",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La oficina de estadísticas del Reino Unido publicará datos de inflación ajustados desde el miércoles",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T10:41:18Z",
+      "link": "https://es.investing.com/news/economic-indicators/la-oficina-de-estadisticas-del-reino-unido-publicara-datos-de-inflacion-ajustados-desde-el-miercoles-93CH-3964006",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Vicepresidenta de Kennametal vende 293.115 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T10:41:18Z",
+      "link": "https://es.investing.com/news/insider-trading-news/vicepresidenta-de-kennametal-vende-293115-dolares-en-acciones-93CH-3963978",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "META"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Cinco cosas a seguir en los mercados esta semana",
       "source": "Investing.com ES",
-      "published": "2026-12-14T10:31:18Z",
+      "published": "2026-12-14T10:41:18Z",
       "link": "https://es.investing.com/news/economy-news/cinco-cosas-a-seguir-en-los-mercados-esta-semana-3963977",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +49,7 @@
     {
       "title": "Saba Capital vende 229.733 dólares en PIMCO Dynamic Income Strategy Fund",
       "source": "Investing.com ES",
-      "published": "2026-12-14T10:31:18Z",
+      "published": "2026-12-14T10:41:18Z",
       "link": "https://es.investing.com/news/insider-trading-news/saba-capital-vende-229733-dolares-en-pimco-dynamic-income-strategy-fund-93CH-3963973",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +59,7 @@
     {
       "title": "Rio Tinto presenta un plan de liberación de capital de 12.000 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-14T10:31:18Z",
+      "published": "2026-12-14T10:41:18Z",
       "link": "https://es.investing.com/news/company-news/rio-tinto-presenta-un-plan-de-liberacion-de-capital-de-12000-millones-de-dolares-3963972",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +69,7 @@
     {
       "title": "Ejecutivo de Verizon vende acciones por valor de 54.978 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-14T10:31:18Z",
+      "published": "2026-12-14T10:41:18Z",
       "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-verizon-vende-acciones-por-valor-de-54978-dolares-93CH-3963970",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,7 +79,7 @@
     {
       "title": "¿Por qué caen hoy las acciones de Vanda Pharmaceuticals?",
       "source": "Investing.com ES",
-      "published": "2026-12-14T10:31:18Z",
+      "published": "2026-12-14T10:41:18Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-vanda-pharmaceuticals-93CH-3963969",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -61,7 +93,7 @@
     {
       "title": "¿Por qué se dispara hoy la acción de Rhythm Pharmaceuticals?",
       "source": "Investing.com ES",
-      "published": "2026-12-14T10:31:18Z",
+      "published": "2026-12-14T10:41:18Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-rhythm-pharmaceuticals-93CH-3963968",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -75,43 +107,11 @@
     {
       "title": "El gas europeo cae a mínimos de dos meses en medio de ataques hutíes",
       "source": "Investing.com ES",
-      "published": "2026-12-14T10:31:18Z",
+      "published": "2026-12-14T10:41:18Z",
       "link": "https://es.investing.com/news/commodities-news/el-gas-europeo-cae-a-minimos-de-dos-meses-en-medio-de-ataques-huties-3963967",
       "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¡Se termina la oferta! Suscríbete ya a InvestingPro por menos de 7,50€/mes",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T10:31:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/se-termina-la-oferta-suscribete-ya-a-investingpro-por-menos-de-750mes-3963965",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Rebaja de calificación de Sherwin-Williams por BMO Capital ante perspectivas de BPA moderado",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T10:31:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/rebaja-de-calificacion-de-sherwinwilliams-por-bmo-capital-ante-perspectivas-de-bpa-moderado-93CH-3963964",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Calificación de Celanese mejorada por BMO Capital por objetivos de BPA",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T10:31:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/calificacion-de-celanese-mejorada-por-bmo-capital-por-objetivos-de-bpa-93CH-3963953",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ADA-EUR"
-      ],
       "summary": ""
     },
     {
