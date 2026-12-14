@@ -1,13 +1,26 @@
 {
-  "last_updated": "2026-12-14T04:11:24Z",
+  "last_updated": "2026-12-14T04:21:15Z",
   "overall_sentiment": -0.071,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "El oro cae por un dólar más fuerte y una Fed restrictiva",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T04:21:15Z",
+      "link": "https://es.investing.com/news/commodities-news/el-oro-cae-por-un-dolar-mas-fuerte-y-una-fed-restrictiva-3963577",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "GLD"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Hershey Trust Co. vende acciones de Hershey por 3,45 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-14T04:11:24Z",
+      "published": "2026-12-14T04:21:15Z",
       "link": "https://es.investing.com/news/insider-trading-news/hershey-trust-co-vende-acciones-de-hershey-por-345-millones-de-dolares-93CH-3963574",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +30,7 @@
     {
       "title": "Director financiero de Chime Financial vende 642.529 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-14T04:11:24Z",
+      "published": "2026-12-14T04:21:15Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-financiero-de-chime-financial-vende-642529-dolares-en-acciones-93CH-3963573",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +40,7 @@
     {
       "title": "Directora de Playboy Tracey Edmonds vende 30.043 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-14T04:11:24Z",
+      "published": "2026-12-14T04:21:15Z",
       "link": "https://es.investing.com/news/insider-trading-news/directora-de-playboy-tracey-edmonds-vende-30043-dolares-en-acciones-93CH-3963572",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +50,7 @@
     {
       "title": "Las acciones de Anthropic caen ante el vencimiento de un gran periodo de bloqueo",
       "source": "Investing.com ES",
-      "published": "2026-12-14T04:11:24Z",
+      "published": "2026-12-14T04:21:15Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-anthropic-caen-ante-el-vencimiento-de-un-gran-periodo-de-bloqueo-3963575",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -47,7 +60,7 @@
     {
       "title": "Las acciones asiáticas suben con el rebote de los chips; persisten las dudas sobre la IA",
       "source": "Investing.com ES",
-      "published": "2026-12-14T04:11:24Z",
+      "published": "2026-12-14T04:21:15Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-asiaticas-suben-con-el-rebote-de-los-chips-persisten-las-dudas-sobre-la-ia-3963569",
       "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
@@ -62,7 +75,7 @@
     {
       "title": "El consejero general de Venture Global vende acciones por 35,68 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-14T04:11:24Z",
+      "published": "2026-12-14T04:21:15Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-consejero-general-de-venture-global-vende-acciones-por-3568-millones-de-dolares-93CH-3963568",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -72,7 +85,7 @@
     {
       "title": "Directivo de Rockwell Automation Isaac Woods vende 66.624 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-14T04:11:24Z",
+      "published": "2026-12-14T04:21:15Z",
       "link": "https://es.investing.com/news/insider-trading-news/directivo-de-rockwell-automation-isaac-woods-vende-66624-dolares-en-acciones-93CH-3963567",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -82,7 +95,7 @@
     {
       "title": "Ejecutivo de Samsara Dominic Phillips vende 1,31 millones de dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-14T04:11:24Z",
+      "published": "2026-12-14T04:21:15Z",
       "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-samsara-dominic-phillips-vende-131-millones-de-dolares-en-acciones-93CH-3963566",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -92,7 +105,7 @@
     {
       "title": "Bitcoin se frena en los 47.000 dólares por tipos de interés e incertidumbre",
       "source": "Investing.com ES",
-      "published": "2026-12-14T04:11:24Z",
+      "published": "2026-12-14T04:21:15Z",
       "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-frena-en-los-47000-dolares-por-tipos-de-interes-e-incertidumbre-3963564",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -100,16 +113,6 @@
         "TLT",
         "BTC-EUR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Director de Prosperity Bancshares Ned S. Holmes vende acciones por 78.566 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T04:11:24Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-prosperity-bancshares-ned-s-holmes-vende-acciones-por-78566-dolares-93CH-3963563",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
       "summary": ""
     },
     {
