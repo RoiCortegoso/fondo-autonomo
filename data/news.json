@@ -1,13 +1,96 @@
 {
-  "last_updated": "2026-12-14T12:01:15Z",
-  "overall_sentiment": 0.014,
+  "last_updated": "2026-12-14T12:11:17Z",
+  "overall_sentiment": 0.086,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "News Corp actualiza su programa de recompra de acciones ante la SEC",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T12:11:17Z",
+      "link": "https://es.investing.com/news/sec-filings/news-corp-actualiza-su-programa-de-recompra-de-acciones-ante-la-sec-93CH-3964243",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Barclays rebaja su recomendación sobre LVMH y recorta el precio objetivo a €410",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T12:11:17Z",
+      "link": "https://es.investing.com/news/analyst-ratings/barclays-rebaja-su-recomendacion-sobre-lvmh-y-recorta-el-precio-objetivo-a-410-93CH-3964241",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "MC.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Northland inicia cobertura de Funko con Mejor Rendimiento y precio objetivo de 12 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T12:11:17Z",
+      "link": "https://es.investing.com/news/analyst-ratings/northland-inicia-cobertura-de-funko-con-mejor-rendimiento-y-precio-objetivo-de-12-dolares-93CH-3964239",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "BofA sube Marvell a Comprar por su crecimiento en infraestructura de IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T12:11:17Z",
+      "link": "https://es.investing.com/news/analyst-ratings/bofa-sube-marvell-a-comprar-por-su-crecimiento-en-infraestructura-de-ia-93CH-3964213",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "BAC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "BofA mejora su valoración de Lattice Semiconductor por su oportunidad en servidores de IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T12:11:17Z",
+      "link": "https://es.investing.com/news/analyst-ratings/bofa-mejora-su-valoracion-de-lattice-semiconductor-por-su-oportunidad-en-servidores-de-ia-93CH-3964212",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SMH",
+        "AVGO",
+        "TXN",
+        "BAC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "BofA Securities mejora la calificación de Coherent por la demanda de redes de IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T12:11:17Z",
+      "link": "https://es.investing.com/news/analyst-ratings/bofa-securities-mejora-la-calificacion-de-coherent-por-la-demanda-de-redes-de-ia-93CH-3964211",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "BAC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué se dispara hoy la acción de Legend Biotech?",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T12:11:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-legend-biotech-93CH-3964210",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Deutsche Bank realiza cuatro cambios de calificación en materiales de construcción europeos",
       "source": "Investing.com ES",
-      "published": "2026-12-14T12:01:15Z",
+      "published": "2026-12-14T12:11:17Z",
       "link": "https://es.investing.com/news/analyst-ratings/deutsche-bank-realiza-cuatro-cambios-de-calificacion-en-materiales-de-construccion-europeos-3964203",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +100,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Coherent?",
       "source": "Investing.com ES",
-      "published": "2026-12-14T12:01:15Z",
+      "published": "2026-12-14T12:11:17Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-coherent-93CH-3964186",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -27,7 +110,7 @@
     {
       "title": "¿Por qué caen las acciones de Tronox hoy?",
       "source": "Investing.com ES",
-      "published": "2026-12-14T12:01:15Z",
+      "published": "2026-12-14T12:11:17Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-caen-las-acciones-de-tronox-hoy-93CH-3964185",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -35,81 +118,20 @@
       "summary": ""
     },
     {
-      "title": "¿Por qué sube hoy la acción de Red Rock Resorts?",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T12:01:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-red-rock-resorts-93CH-3964184",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Barclays rebaja dos valores del lujo europeo y se vuelve negativo en el sector",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T12:01:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/barclays-rebaja-dos-valores-del-lujo-europeo-y-se-vuelve-negativo-en-el-sector-3964199",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "MC.PA",
-        "RMS.PA"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Stellantis producirá la mitad de los Fiat 500 previstos en 2026",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T12:01:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/stellantis-producira-la-mitad-de-los-fiat-500-previstos-en-2026-93CH-3964182",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Sherwin-Williams?",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T12:01:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-sherwinwilliams-93CH-3964181",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "BofA mejora su valoración de United Therapeutics por perspectivas 2027 y lanzamiento de Tyvaso para FPI",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T12:01:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/bofa-mejora-su-valoracion-de-united-therapeutics-por-perspectivas-2027-y-lanzamiento-de-tyvaso-para-fpi-93CH-3964180",
+      "title": "The quiet period on Anthropic is over. How Wall Street banks are valuing the AI giant.",
+      "source": "MarketWatch",
+      "published": "2026-12-14T12:07:00Z",
+      "link": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
-        "BAC"
+        "SPY",
+        "DIA",
+        "XLF",
+        "XLK",
+        "PLTR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "BofA Securities inicia cobertura de Anthropic con recomendación de compra y objetivo de 148 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T12:01:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/bofa-securities-inicia-cobertura-de-anthropic-con-recomendacion-de-compra-y-objetivo-de-148-dolares-93CH-3964179",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "BAC"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Nektar Therapeutics?",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T12:01:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-nektar-therapeutics-93CH-3964178",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "The Wall Street banks that underwrote Anthropic’s stock-market offering are now giving one word of advice now that the post-IPO quiet period is over: buy."
     },
     {
       "title": "The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise.",
@@ -138,6 +160,26 @@
       "summary": "Asciende el precio del bitcoin hoy 14 de diciembre y se queda en 47.295,05 dólares. Leer"
     },
     {
+      "title": "Lockheed Martin Expects Up to $8 Billion in Free Cash Flow This Year. Here's What That Means for Its Dividend in 2027.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T11:50:02Z",
+      "link": "https://www.fool.com/investing/2026/12/14/lockheed-martin-expects-up-to-8-billion-in-free-cash-flow-this-year-heres-what-that-means-for-its-dividend-in-2027/?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": "Lockheed Martin has increased its dividend for the past 24 years, and investors can expect more of the same next year as well."
+    },
+    {
+      "title": "Energy Transfer vs. Enterprise Products Partners: Which High-Yield Pipeline Stock Will Outperform in 2027?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T11:50:02Z",
+      "link": "https://www.fool.com/investing/2026/12/14/energy-transfer-vs-enterprise-products-partners-which-high-yield-pipeline-stock-will-outperform-in-2027/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": "Energy Transfer and Enterprise Products Partners are two top midstream stocks heading into 2027, but one clearly offers more upside."
+    },
+    {
       "title": "Euríbor hoy: El euríbor diario baja al 3,287%, aunque la media mensual registra un mínimo repunte",
       "source": "Expansión Mercados",
       "published": "2026-12-14T11:48:31Z",
@@ -146,6 +188,78 @@
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": "Tras la subida del Euríbor diario, la media mensual se sitúa en el 3,314% en diciembre. Leer"
+    },
+    {
+      "title": "Amazon Down on Nvidia Chips With 2 Million GPU Order",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T11:46:59Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/amazon-down-nvidia-chips-2-114659539.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIA",
+        "XLK",
+        "SMH",
+        "NVDA",
+        "AMZN",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
+      ],
+      "summary": "Amazon's Nvidia Shopping Spree Continues. Its Own AI Chips Could Change the Game"
+    },
+    {
+      "title": "NVDA: Fed Official Revisits Dot-Com Bubble to Deliver a Surprising Message on AI Stocks",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T11:45:37Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/nvda-fed-official-revisits-dot-114537055.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "QQQ",
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Fed's Kashkari says AI is lifting productivity as bubble fears weigh on tech stocks"
+    },
+    {
+      "title": "Your Neighbor's Tesla Is A Robot. Physical AI Chips Just Hit $25 Billion",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T11:41:42Z",
+      "link": "https://www.trefis.com/stock/tsla/articles/634446/your-neighbor-s-tesla-is-a-robot-physical-ai-chips-just-hit-25-billion/2026-12-14?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "TSLA",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
+      ],
+      "summary": "For questions about this article or underlying research, email help@trefis.com."
+    },
+    {
+      "title": "AI Chips Today - Revolutionizing Data Centers With Sustainable Cooling Innovations",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T11:37:13Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/ai-chips-today-revolutionizing-data-113713910.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "CAT",
+        "TSM"
+      ],
+      "summary": "Karman Industries has announced a significant development in the thermal and power infrastructure sector for AI data centers with a $320 million Series B funding round. As AI computing increasingly stresses existing d..."
     },
     {
       "title": "Microsoft restores Azure Storage after multi-region outage",
@@ -263,40 +377,6 @@
       "summary": "Key TakeawaysU. S. trade officials disclosed a national security investigation into battery imports on Dec."
     },
     {
-      "title": "AI Chips “Outgrew Their Own Packaging,” per SemiAnalysis. It Sees Intel’s EMIB-T at 17% of 2.5D Demand by 2030",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T11:05:21Z",
-      "link": "https://www.tikr.com/blog/ai-chips-outgrew-their-own-packaging-per-semianalysis-it-sees-intels-emib-t-at-17-of-2-5d-demand-by-2030?ref=yahoofinance&tlnk=yf-261214-q397c45c&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": "Key TakeawaysSemiAnalysis sees TSMC’s CoWoS-L at 77% of 2. 5D packaging demand by 2030 and Intel’s EMIB-T at 17%."
-    },
-    {
-      "title": "The Data Center Build-Out Is “Poised to Slow Down” Next Year, per Torsten Slok. Bad News for Nvidia",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T11:05:19Z",
-      "link": "https://www.tikr.com/blog/the-data-center-build-out-is-poised-to-slow-down-next-year-per-torsten-slok-bad-news-for-nvidia?ref=yahoofinance&tlnk=yf-261214-6mgr9224&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLK",
-        "NVDA",
-        "PLTR",
-        "SAP.DE"
-      ],
-      "summary": "Key TakeawaysApollo chief economist Torsten Slok said the data center build-out is set to slow next year, right after the Fed raised rates on Dec. 9."
-    },
-    {
       "title": "Morgan Stanley strategist says peak hawkishness is serving up a second ‘fat pitch’ for stocks",
       "source": "MarketWatch",
       "published": "2026-12-14T11:04:00Z",
@@ -307,63 +387,6 @@
         "SPY"
       ],
       "summary": "Morgan Stanley’s Mike Wilson thinks he can already see signs, from falling 2-year yields to reserve banking operations, that suggest the top is in for hawkish Fed expectations."
-    },
-    {
-      "title": "Calling iPhone owners. Apple settlement claim deadline is days away",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T11:01:59Z",
-      "link": "https://www.usatoday.com/story/money/personal-finance/income/2026/12/14/apple-iphone-settlement-claim-deadline-payout/93193428007/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "AAPL",
-        "AMZN",
-        "PLTR"
-      ],
-      "summary": "iPhone owners, you may be eligible for money from an Apple class action lawsuit settlement. But you only have days to act."
-    },
-    {
-      "title": "Is Nvidia Stock a Once-in-a-Decade Buying Opportunity Heading Into 2027?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T11:01:01Z",
-      "link": "https://www.fool.com/investing/2026/12/14/is-nvidia-stock-a-once-in-a-decade-buying-opportunity-heading-into-2027/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "The stock looks cheap, but that does not guarantee it is a slam-dunk buy."
-    },
-    {
-      "title": "Why NASCAR's TV deal is worth more than all of F1's: Jimmie Johnson",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T11:00:00Z",
-      "link": "https://finance.yahoo.com/video/why-nascars-tv-deal-worth-110000400.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "DIA"
-      ],
-      "summary": "NASCAR champion and Legacy Motor Club owner Jimmie Johnson sits down with Yahoo Finance Executive Editor Brian Sozzi to unpack the money behind the sport: how the charter settlement with NASCAR this year turned teams..."
-    },
-    {
-      "title": "Evercore Lowers Nvidia Price Target to $151 as Neocloud Financing Risks Increase",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T10:57:53Z",
-      "link": "https://investorshub.advfn.com/market-news/article/41746/evercore-lowers-nvidia-price-target-to-151-as-neocloud-financing-risks-increase?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "NVDA",
-        "ORCL",
-        "INTC",
-        "PLTR",
-        "CAT"
-      ],
-      "summary": "Evercore ISI has reduced its price target on Nvidia (NASDAQ:NVDA) from $184 to $151, citing growing financing uncertainties among artificial intelligence infrastructure providers and potential risks to the chipmaker’s..."
     },
     {
       "title": "Puma se desploma en Bolsa tras empeorar sus previsiones para el año",
@@ -434,18 +457,6 @@
         "FER.MC"
       ],
       "summary": "Las utilities han tomado este año el relevo de la banca al frente de las subidas del Ibex. Esta tendencia podría peligrar en 2027 si se confirman las nuevas perspectivas emitidas por los analistas de Jefferies sobre l..."
-    },
-    {
-      "title": "Las mejores carteras esquivan las turbulencias",
-      "source": "Expansión Mercados",
-      "published": "2026-12-14T09:28:59Z",
-      "link": "https://www.expansion.com/mercados/2026/12/14/mejores-carteras-esquivan-turbulencias.html",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SOL-EUR"
-      ],
-      "summary": "Solo cuatro de las veinte carteras agresivas consiguen esquivar las pérdidas en noviembre. Las cestas conservadoras muestran una mayor resistencia. Leer"
     }
   ]
 }
