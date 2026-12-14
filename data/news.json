@@ -1,13 +1,96 @@
 {
-  "last_updated": "2026-12-14T07:51:14Z",
-  "overall_sentiment": 0.01,
+  "last_updated": "2026-12-14T08:01:15Z",
+  "overall_sentiment": -0.033,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Morgan Stanley inicia cobertura de Anthropic con calificación Sobreponderada y objetivo de 175 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T08:01:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/morgan-stanley-inicia-cobertura-de-anthropic-con-calificacion-sobreponderada-y-objetivo-de-175-dolares-93CH-3963764",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El director de operaciones de Tarsus Pharmaceuticals vende acciones por 387.940 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T08:01:15Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-operaciones-de-tarsus-pharmaceuticals-vende-acciones-por-387940-dolares-93CH-3963761",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV",
+        "JNJ",
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Directora de marketing de Dell vende acciones por 2,85 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T08:01:15Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directora-de-marketing-de-dell-vende-acciones-por-285-millones-de-dolares-93CH-3963760",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El director ejecutivo de Relay Therapeutics vende acciones por 912.889 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T08:01:15Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-relay-therapeutics-vende-acciones-por-912889-dolares-93CH-3963759",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Invertir con IA? Estas 3 carteras baten a su índice de referencia en 2026",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T08:01:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/invertir-con-ia-estas-3-carteras-baten-a-su-indice-de-referencia-en-2026-3963758",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las apps de Meta sufren una caída masiva: Instagram, Facebook y WhatsApp afectadas",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T08:01:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-apps-de-meta-sufren-una-caida-masiva-instagram-facebook-y-whatsapp-afectadas-3963756",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "META",
+        "SAP.DE",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Goldman Sachs inicia cobertura de Anthropic con recomendación de compra y objetivo de 164 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T08:01:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/goldman-sachs-inicia-cobertura-de-anthropic-con-recomendacion-de-compra-y-objetivo-de-164-dolares-93CH-3963755",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GLD",
+        "GS"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Director ejecutivo de Prospect Capital compra 2,7 millones de dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-14T07:51:14Z",
+      "published": "2026-12-14T08:01:15Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-prospect-capital-compra-27-millones-de-dolares-en-acciones-93CH-3963753",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +100,7 @@
     {
       "title": "Directora de RRHH de Dell vende acciones por 13,1 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-14T07:51:14Z",
+      "published": "2026-12-14T08:01:15Z",
       "link": "https://es.investing.com/news/insider-trading-news/directora-de-rrhh-de-dell-vende-acciones-por-131-millones-de-dolares-93CH-3963752",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,90 +110,11 @@
     {
       "title": "TD Cowen inicia cobertura de Anthropic con recomendación de compra y precio objetivo de 175 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-14T07:51:14Z",
+      "published": "2026-12-14T08:01:15Z",
       "link": "https://es.investing.com/news/analyst-ratings/td-cowen-inicia-cobertura-de-anthropic-con-recomendacion-de-compra-y-precio-objetivo-de-175-dolares-93CH-3963747",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Evernorth Holdings iniciada con Mejor Rendimiento de mercado por Citizens, precio objetivo de 15 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T07:51:14Z",
-      "link": "https://es.investing.com/news/analyst-ratings/evernorth-holdings-iniciada-con-mejor-rendimiento-de-mercado-por-citizens-precio-objetivo-de-15-dolares-93CH-3963746",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "TD Cowen rebaja Apollo Global Management a \"mantener\" por dudas sobre la calidad de sus beneficios",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T07:51:14Z",
-      "link": "https://es.investing.com/news/analyst-ratings/td-cowen-rebaja-apollo-global-management-a-mantener-por-dudas-sobre-la-calidad-de-sus-beneficios-93CH-3963745",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Baird sube M&T Bank a Mejor Rendimiento por valoración y capital",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T07:51:14Z",
-      "link": "https://es.investing.com/news/analyst-ratings/baird-sube-mt-bank-a-mejor-rendimiento-por-valoracion-y-capital-93CH-3963744",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "TotalEnergies eleva su participación en Casa dos Ventos al 49%",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T07:51:14Z",
-      "link": "https://es.investing.com/news/stock-market-news/totalenergies-eleva-su-participacion-en-casa-dos-ventos-al-49-93CH-3963742",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TTE.PA"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Cantor Fitzgerald inicia cobertura de Anthropic con Sobreponderación y objetivo de 160 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T07:51:14Z",
-      "link": "https://es.investing.com/news/analyst-ratings/cantor-fitzgerald-inicia-cobertura-de-anthropic-con-sobreponderacion-y-objetivo-de-160-dolares-93CH-3963720",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Anthropic recibe calificación de Mejor Rendimiento y objetivo de 154 dólares de RBC Capital",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T07:51:14Z",
-      "link": "https://es.investing.com/news/analyst-ratings/anthropic-recibe-calificacion-de-mejor-rendimiento-y-objetivo-de-154-dolares-de-rbc-capital-93CH-3963716",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de Netflix Richard Barton vende acciones por 55.871 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T07:51:14Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-netflix-richard-barton-vende-acciones-por-55871-dolares-93CH-3963715",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NFLX"
-      ],
       "summary": ""
     },
     {
