@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-14T18:21:12Z",
-  "overall_sentiment": -0.014,
+  "last_updated": "2026-12-14T18:31:18Z",
+  "overall_sentiment": -0.1,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
       "title": "La acción de QuantumScape alcanza un mínimos de 52 semanas en 2,61 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-14T18:21:12Z",
+      "published": "2026-12-14T18:31:18Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-quantumscape-alcanza-un-minimos-de-52-semanas-en-261-dolares-93CH-3964734",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -17,7 +17,7 @@
     {
       "title": "Cisco habla de IA y criptografía poscuántica en redes empresariales",
       "source": "Investing.com ES",
-      "published": "2026-12-14T18:21:12Z",
+      "published": "2026-12-14T18:31:18Z",
       "link": "https://es.investing.com/news/transcripts/cisco-habla-de-ia-y-criptografia-poscuantica-en-redes-empresariales-93CH-3964733",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +27,7 @@
     {
       "title": "¿Por qué cae hoy la acción de JPMorgan Chase?",
       "source": "Investing.com ES",
-      "published": "2026-12-14T18:21:12Z",
+      "published": "2026-12-14T18:31:18Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-jpmorgan-chase-93CH-3964732",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -39,7 +39,7 @@
     {
       "title": "Immix Biopharma registra una tasa de respuesta completa del 89% en ensayo CAR-T",
       "source": "Investing.com ES",
-      "published": "2026-12-14T18:21:12Z",
+      "published": "2026-12-14T18:31:18Z",
       "link": "https://es.investing.com/news/company-news/immix-biopharma-registra-una-tasa-de-respuesta-completa-del-89-en-ensayo-cart-93CH-3964730",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -53,7 +53,7 @@
     {
       "title": "Jefferies reitera su recomendación de compra en Sarepta por datos de su pipeline siRNA",
       "source": "Investing.com ES",
-      "published": "2026-12-14T18:21:12Z",
+      "published": "2026-12-14T18:31:18Z",
       "link": "https://es.investing.com/news/analyst-ratings/jefferies-reitera-su-recomendacion-de-compra-en-sarepta-por-datos-de-su-pipeline-sirna-93CH-3964729",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -65,7 +65,7 @@
     {
       "title": "La acción de SATA alcanza su mínimos de 52 semanas en 69,56 USD",
       "source": "Investing.com ES",
-      "published": "2026-12-14T18:21:12Z",
+      "published": "2026-12-14T18:31:18Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-sata-alcanza-su-minimos-de-52-semanas-en-6956-usd-93CH-3964728",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -75,7 +75,7 @@
     {
       "title": "Truist reitera su recomendación de compra en Immunome tras datos de IM-1021 en ASH",
       "source": "Investing.com ES",
-      "published": "2026-12-14T18:21:12Z",
+      "published": "2026-12-14T18:31:18Z",
       "link": "https://es.investing.com/news/analyst-ratings/truist-reitera-su-recomendacion-de-compra-en-immunome-tras-datos-de-im1021-en-ash-93CH-3964727",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -87,7 +87,7 @@
     {
       "title": "BTIG reitera su calificación de Climb Bio tras los datos de ASH",
       "source": "Investing.com ES",
-      "published": "2026-12-14T18:21:12Z",
+      "published": "2026-12-14T18:31:18Z",
       "link": "https://es.investing.com/news/analyst-ratings/btig-reitera-su-calificacion-de-climb-bio-tras-los-datos-de-ash-93CH-3964726",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -99,7 +99,7 @@
     {
       "title": "Jefferies reitera compra en Bloom Energy y mantiene objetivo de 230 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-14T18:21:12Z",
+      "published": "2026-12-14T18:31:18Z",
       "link": "https://es.investing.com/news/analyst-ratings/jefferies-reitera-compra-en-bloom-energy-y-mantiene-objetivo-de-230-dolares-93CH-3964723",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -111,12 +111,53 @@
     {
       "title": "Las acciones de Renasant Corporation alcanzan mínimos de 52 semanas a 33,88 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-14T18:21:12Z",
+      "published": "2026-12-14T18:31:18Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-renasant-corporation-alcanzan-minimos-de-52-semanas-a-3388-dolares-93CH-3964719",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
+    },
+    {
+      "title": "After Dario Amodei's 60 Minutes interview, who can really measure AI risk?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T18:27:13Z",
+      "link": "https://finance.yahoo.com/video/after-dario-amodeis-60-minutes-interview-who-can-really-measure-ai-risk-182713835.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "LLY",
+        "ETH-EUR"
+      ],
+      "summary": "Following Anthropic (ANT) CEO Dario Amodei's 60 Minutes interview, which aired Sunday night, the Market Hang panel discusses whether anyone can credibly estimate AI's risks. In the interview, Amodei suggests that even..."
+    },
+    {
+      "title": "Fastenal More Than Tripled Its Regular Dividend. Here’s What $1,000 Invested 10 Years Ago Is Worth Now",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T18:17:34Z",
+      "link": "https://247wallst.com/investing/2026/12/14/fastenal-more-than-tripled-its-regular-dividend-heres-what-1000-invested-10-years-ago-is-worth-now/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "ETH-EUR"
+      ],
+      "summary": "Fastenal quietly moved inside its customers' factories, and a decade of rising dividends followed. The stock has crushed the S&P 500, but one number in the valuation could decide whether new buyers keep any of that ma..."
+    },
+    {
+      "title": "Exchange-Traded Funds Fall as US Equities Decline After Midday",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T18:13:56Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-fall-us-181356998.html?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "IWM",
+        "CAT"
+      ],
+      "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I"
     },
     {
       "title": "El petróleo del mar del Norte está ahora en manos del segundo equipo",
@@ -151,6 +192,34 @@
       "summary": "Esta incorporación se suma a la entrada de Ferrovial en el Nasdaq 100 en diciembre de 2025, índice en el que se mantiene tras la revisión anual de este mes. Leer"
     },
     {
+      "title": "If You'd Invested $10,000 in Nvidia, Broadcom, and Micron at the Start of 2026, Here's What You'd Have Now",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T18:05:02Z",
+      "link": "https://www.fool.com/investing/2026/12/14/if-you-d-invested-usd10-000-in-nvidia-broadcom-and-micron-at-the-start-of-2026-here-s-what-you-d-have-now/?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "NVDA",
+        "AVGO"
+      ],
+      "summary": "The market has been bearish on this trio since July began."
+    },
+    {
+      "title": "Oracle Faces a Brutal Year as Shares Tumble 49%, Dan Ives Sounds the Alarm",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T18:03:02Z",
+      "link": "https://247wallst.com/investing/2026/12/14/oracle-faces-a-brutal-year-as-shares-tumble-49-dan-ives-sounds-the-alarm/?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "ORCL",
+        "PLTR"
+      ],
+      "summary": "Oracle's stock has been cut nearly in half on fears about debt and a giant OpenAI bet, yet the numbers behind tonight's earnings tell a stranger story. Which side of the AI trade is the market misreading?"
+    },
+    {
       "title": "AMD just delivered a massive AI demand signal, not unlike Broadcom",
       "source": "Yahoo Finance",
       "published": "2026-12-14T18:00:56Z",
@@ -176,6 +245,18 @@
         "LLY"
       ],
       "summary": "“I finally decided on two separate brokerage accounts.”"
+    },
+    {
+      "title": "‘The Bottom Can’t Be Predicted Yet,’ Says Steve Eisman of ‘The Big Short.’ NVIDIA Has Plunged 28% in a Month as Huang Faces Washington Scrutiny",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T17:56:21Z",
+      "link": "https://247wallst.com/investing/2026/12/14/the-bottom-cant-be-predicted-yet-says-steve-eisman-of-the-big-short-nvidia-has-plunged-28-in-a-month-as-huang-faces-washington-scrutiny/?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "Congress is grilling Jensen Huang, a smuggling admission has rattled investors, and one famous skeptic says the damage is still leaking out. Why does Steve Eisman think the Justice Department is not the real threat to..."
     },
     {
       "title": "Microsoft Stocks Move Lower After an 11-Hour Azure Storage Outage",
@@ -245,54 +326,6 @@
       "summary": "Apple's (AAPL) challenge to the U.S. International Trade Commission's decision to ban imports of App"
     },
     {
-      "title": "Perplexity CEO unveils $35B valuation, Nvidia backing in year-end business update",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T17:34:18Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/perplexity-ceo-unveils-35b-valuation-173418867.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "NVDA",
-        "PLTR",
-        "BAC"
-      ],
-      "summary": "Investing.com -- Perplexity AI closed its latest funding round at a $35 billion valuation with \"substantial\" backing from NVIDIA Corporation (NASDAQ:NVDA), Chief Executive Officer Aravind Srinivas announced on Monday...."
-    },
-    {
-      "title": "Billionaire Charles Schwab’s Schwab Investment Management Reported a $774 Billion 13F Portfolio, Up 3.1%, Led by Nvidia, Apple and Microsoft",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T17:32:25Z",
-      "link": "https://247wallst.com/investing/2026/12/14/billionaire-charles-schwabs-schwab-investment-management-reported-a-774-billion-13f-portfolio-up-3-1-led-by-nvidia-apple-and-microsoft/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "AAPL",
-        "MSFT",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Schwab's $774 billion portfolio holds more than 3,400 stocks, yet three tech giants still dominate the top. If you already own an index fund, you may be sitting on a bigger bet than you realize."
-    },
-    {
-      "title": "Nvidia faces custom chip competition as BofA cuts forecasts",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T17:31:00Z",
-      "link": "https://www.proactiveinvestors.com/companies/news/1103509/nvidia-faces-custom-chip-competition-as-bofa-cuts-forecasts-1103509.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "NVDA",
-        "PLTR",
-        "BAC"
-      ],
-      "summary": "Nvidia Corp (NASDAQ:NVDA, XETRA:NVD) has had its price target cut by Bank of America to $180 from $280, as the bank lowered its sales and earnings forecasts but maintained its “buy” rating on valuation grounds. The ba..."
-    },
-    {
       "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
       "source": "MarketWatch",
       "published": "2026-12-14T17:31:00Z",
@@ -313,55 +346,13 @@
       "summary": "El miedo se extiende, pero la capitulación está lejos. Leer"
     },
     {
-      "title": "Teslas Carry About 80 Million Cameras. Who Gets To See The Footage?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T17:25:11Z",
-      "link": "https://www.trefis.com/stock/tsla/articles/634447/teslas-carry-about-80-million-cameras-who-gets-to-see-the-footage/2026-12-14?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "PLTR"
-      ],
-      "summary": "For questions about this article or underlying research, email help@trefis.com."
-    },
-    {
-      "title": "Musk: “Access Your Grok Bots From Your Tesla!” The Merger Is Dead. So What Does Tesla Get Out of It?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T17:20:58Z",
-      "link": "https://www.tikr.com/blog/musk-access-your-grok-bots-from-your-tesla-the-merger-is-dead-so-what-does-tesla-get-out-of-it?ref=yahoofinance&tlnk=yf-261214-wh38jxjg&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TSLA"
-      ],
-      "summary": "Key TakeawaysTesla owners can now use SpaceX’s Grok Bots from their cars, a week after the two companies ended merger talks. With the merger dead, Tesla is opening its cars to a SpaceX product while owning less than 1..."
-    },
-    {
-      "title": "Apple CEO John Ternus calls AI 'profoundly important,' but won't ship 'technology for technology's sake'",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T17:17:43Z",
-      "link": "https://finance.yahoo.com/markets/stocks/article/apple-ceo-john-ternus-calls-ai-profoundly-important-but-wont-ship-technology-for-technologys-sake-171743414.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "AAPL",
-        "PLTR"
-      ],
-      "summary": "Apple CEO John Ternus says the company won't build technology for technology's sake."
-    },
-    {
-      "title": "My mother left me her jewelry 10 years ago. My sister now wants proof it’s mine. How can I fight back?",
+      "title": "My late mother promised me her jewelry 10 years ago — now my sister wants ‘proof.’ What can I do?",
       "source": "MarketWatch",
       "published": "2026-12-14T17:00:00Z",
       "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "BAC"
-      ],
+      "matched_tickers": [],
       "summary": "‘I left the jewelry box at my father’s house for personal reasons’"
     },
     {
