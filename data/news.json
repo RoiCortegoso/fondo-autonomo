@@ -1,120 +1,153 @@
 {
-  "last_updated": "2026-12-14T11:31:18Z",
-  "overall_sentiment": 0.014,
+  "last_updated": "2026-12-14T11:41:23Z",
+  "overall_sentiment": -0.014,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Las acciones de Gerresheimer suben un 6% tras la mejora de Berenberg",
+      "title": "FibroBiologics anuncia cambios en su junta directiva y equipo ejecutivo",
       "source": "Investing.com ES",
-      "published": "2026-12-14T11:31:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-gerresheimer-suben-un-6-tras-la-mejora-de-berenberg-93CH-3964082",
-      "sentiment_score": 1.0,
+      "published": "2026-12-14T11:41:23Z",
+      "link": "https://es.investing.com/news/sec-filings/fibrobiologics-anuncia-cambios-en-su-junta-directiva-y-equipo-ejecutivo-93CH-3964149",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Wells Fargo rebaja Southern Copper a infraponderar por perspectivas de oferta",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T11:41:23Z",
+      "link": "https://es.investing.com/news/analyst-ratings/wells-fargo-rebaja-southern-copper-a-infraponderar-por-perspectivas-de-oferta-93CH-3964124",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Wells Fargo sube Kaiser Aluminum a Sobreponderar por perspectivas del aluminio",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T11:41:23Z",
+      "link": "https://es.investing.com/news/analyst-ratings/wells-fargo-sube-kaiser-aluminum-a-sobreponderar-por-perspectivas-del-aluminio-93CH-3964123",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Stanley Black & Decker anuncia período de bloqueo para su plan de jubilación",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T11:41:23Z",
+      "link": "https://es.investing.com/news/sec-filings/stanley-black--decker-anuncia-periodo-de-bloqueo-para-su-plan-de-jubilacion-93CH-3964122",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "AleAnna se une a los índices Russell 2000 y Russell 3000",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T11:41:23Z",
+      "link": "https://es.investing.com/news/company-news/aleanna-se-une-a-los-indices-russell-2000-y-russell-3000-93CH-3964118",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "IWM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El PIB de Moldavia crece un 2,6% en el tercer trimestre de 2026",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T11:41:23Z",
+      "link": "https://es.investing.com/news/economic-indicators/el-pib-de-moldavia-crece-un-26-en-el-tercer-trimestre-de-2026-93CH-3964117",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de Biogen?",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T11:41:23Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-biogen-93CH-3964116",
+      "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "La acción de Carl Zeiss Meditec se recupera tras la rebaja de Bernstein",
+      "title": "¿Por qué suben hoy las acciones de Marvell Technology?",
       "source": "Investing.com ES",
-      "published": "2026-12-14T11:31:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/la-accion-de-carl-zeiss-meditec-se-recupera-tras-la-rebaja-de-bernstein-93CH-3964081",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-14T11:41:23Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-suben-hoy-las-acciones-de-marvell-technology-93CH-3964115",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Acciones de Global Net Lease calificadas con Mejor Rendimiento por Citizens",
+      "title": "¿Por qué cae hoy la acción de Expedia?",
       "source": "Investing.com ES",
-      "published": "2026-12-14T11:31:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/acciones-de-global-net-lease-calificadas-con-mejor-rendimiento-por-citizens-93CH-3964080",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Calificación de Warby Parker reiterada por Citizens por demanda de gafas inteligentes",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T11:31:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/calificacion-de-warby-parker-reiterada-por-citizens-por-demanda-de-gafas-inteligentes-93CH-3964078",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "VNQ",
-        "INTC",
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Prelude Therapeutics mantiene su calificación de Mejor Rendimiento de mercado por Citizens",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T11:31:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/prelude-therapeutics-mantiene-su-calificacion-de-mejor-rendimiento-de-mercado-por-citizens-93CH-3964079",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Citizens reitera su calificación de Allogene y mantiene el precio objetivo de 6 dólares tras el evento ASH",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T11:31:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/citizens-reitera-su-calificacion-de-allogene-y-mantiene-el-precio-objetivo-de-6-dolares-tras-el-evento-ash-93CH-3964077",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "VNQ"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Wallbox nombra a Javier Pujol como director financiero interino",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T11:31:18Z",
-      "link": "https://es.investing.com/news/company-news/wallbox-nombra-a-javier-pujol-como-director-financiero-interino-93CH-3964070",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Solidion comprará la división de baterías de Expion Energy por hasta 6 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T11:31:18Z",
-      "link": "https://es.investing.com/news/company-news/solidion-comprara-la-division-de-baterias-de-expion-energy-por-hasta-6-millones-de-dolares-93CH-3964069",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SOL-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "NHP completa la venta de OMF por 330 millones de dólares y alcanza 1.100 millones en desinversiones",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T11:31:18Z",
-      "link": "https://es.investing.com/news/company-news/nhp-completa-la-venta-de-omf-por-330-millones-de-dolares-y-alcanza-1100-millones-en-desinversiones-93CH-3964068",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El valor razonable de InvestingPro anticipó la caída del 43% de Avino Silver con 10 meses de antelación",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T11:31:18Z",
-      "link": "https://es.investing.com/news/investment-ideas/el-valor-razonable-de-investingpro-anticipo-la-caida-del-43-de-avino-silver-con-10-meses-de-antelacion-93CH-3964051",
+      "published": "2026-12-14T11:41:23Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-expedia-93CH-3964114",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SLV"
-      ],
+      "matched_tickers": [],
       "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Freeport-McMoRan?",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T11:41:23Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-freeportmcmoran-93CH-3964111",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Microsoft restores Azure Storage after multi-region outage",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T11:34:18Z",
+      "link": "https://www.verdict.co.uk/microsoft-restores-azure-storage-outage/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "MSFT"
+      ],
+      "summary": "According to the US tech giant, the incident began at about 17:20 UTC on 13 December and lasted until 04:30 UTC on 14 December 2026."
+    },
+    {
+      "title": "US Equity Investors to Focus on Oracle, Micron Technology's Earnings, Secretary Lutnick's Testimony on Nvidia This Week",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T11:26:21Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-investors-focus-oracle-112621095.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA",
+        "ORCL"
+      ],
+      "summary": "US equity investors will focus this week on Oracle (ORCL) and Micron Technology's (MU) quarterly ear"
+    },
+    {
+      "title": "Five Key Market Events This Week: AI Stocks, Technology Earnings, Central Bank Decisions and US Inflation",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T11:22:44Z",
+      "link": "https://investorshub.advfn.com/market-news/article/41754/five-key-market-events-this-week-ai-stocks-technology-earnings-central-bank-decisions-and-us-inflation?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "INTC",
+        "PLTR"
+      ],
+      "summary": "Global financial markets face a busy week as investors assess developments across the artificial intelligence sector, major corporate earnings, international monetary policy decisions and fresh US inflation data. The..."
     },
     {
       "title": "Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event",
@@ -127,6 +160,18 @@
         "BAC"
       ],
       "summary": "Citadel Securities is watching out for a major options event as strategist Scott Redler points to weakening market internals and one group of buyers that is stalling out."
+    },
+    {
+      "title": "Tesla and SpaceX Couldn't Agree on a Price. Here's What That Says About Each Stock's Valuation.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T11:20:02Z",
+      "link": "https://www.fool.com/investing/2026/12/14/tesla-and-spacex-couldn-t-agree-on-a-price-here-s-what-that-says-about-each-stock-s-valuation/?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "TSLA"
+      ],
+      "summary": "Elon Musk wanted his two biggest companies under one roof, and the deal still fell apart over price."
     },
     {
       "title": "My mother left me her jewelry 10 years ago. My sister now wants proof it’s mine. How can I fight back?",
@@ -155,19 +200,50 @@
       "summary": "The billionaire hedge fund manager said predicting Nvidia’s gross margin over the next five years is likely to become challenging."
     },
     {
-      "title": "Anthropic Just Caught an AI Model Trying to Hide Its Reasoning. Wall Street Has Billions Riding on Getting This Right.",
+      "title": "Trade Officials Probe Battery Imports. Tesla’s Megapack Business Has a Big Problem",
       "source": "Yahoo Finance",
-      "published": "2026-12-14T11:04:23Z",
-      "link": "https://247wallst.com/investing/2026/12/14/anthropic-just-caught-an-ai-model-trying-to-hide-its-reasoning-wall-street-has-billions-riding-on-getting-this-right/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
+      "published": "2026-12-14T11:12:47Z",
+      "link": "https://www.tikr.com/blog/trade-officials-probe-battery-imports-teslas-megapack-business-has-a-big-problem?ref=yahoofinance&tlnk=yf-261214-62cc6hg4&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "TSLA"
+      ],
+      "summary": "Key TakeawaysU. S. trade officials disclosed a national security investigation into battery imports on Dec."
+    },
+    {
+      "title": "AI Chips “Outgrew Their Own Packaging,” per SemiAnalysis. It Sees Intel’s EMIB-T at 17% of 2.5D Demand by 2030",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T11:05:21Z",
+      "link": "https://www.tikr.com/blog/ai-chips-outgrew-their-own-packaging-per-semianalysis-it-sees-intels-emib-t-at-17-of-2-5d-demand-by-2030?ref=yahoofinance&tlnk=yf-261214-q397c45c&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
+      ],
+      "summary": "Key TakeawaysSemiAnalysis sees TSMC’s CoWoS-L at 77% of 2. 5D packaging demand by 2030 and Intel’s EMIB-T at 17%."
+    },
+    {
+      "title": "The Data Center Build-Out Is “Poised to Slow Down” Next Year, per Torsten Slok. Bad News for Nvidia",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T11:05:19Z",
+      "link": "https://www.tikr.com/blog/the-data-center-build-out-is-poised-to-slow-down-next-year-per-torsten-slok-bad-news-for-nvidia?ref=yahoofinance&tlnk=yf-261214-6mgr9224&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [
         "SPY",
         "DIA",
         "XLK",
-        "PLTR"
+        "NVDA",
+        "PLTR",
+        "SAP.DE"
       ],
-      "summary": "A physics problem, a wrong answer, and a made-up language called Gaberil. When an unreleased AI model decided reviewers shouldn't see its reasoning, it exposed a risk that investors betting on autonomous agents have b..."
+      "summary": "Key TakeawaysApollo chief economist Torsten Slok said the data center build-out is set to slow next year, right after the Fed raised rates on Dec. 9."
     },
     {
       "title": "Morgan Stanley strategist says peak hawkishness is serving up a second ‘fat pitch’ for stocks",
@@ -284,18 +360,6 @@
       "summary": "“She makes $40,000 a year, and I make close to $150,000.”"
     },
     {
-      "title": "2026 Is Almost Over. Here Are 3 Things Every Amazon Investor Should Know Heading Into 2027.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T10:05:02Z",
-      "link": "https://www.fool.com/investing/2026/12/14/2026-is-almost-over-here-are-3-things-every-amazon-investor-should-know-heading-into-2027/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "AMZN"
-      ],
-      "summary": "Amazon is entering 2027 from a position of strength."
-    },
-    {
       "title": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown",
       "source": "MarketWatch",
       "published": "2026-12-14T10:04:00Z",
@@ -308,21 +372,6 @@
         "AAPL"
       ],
       "summary": "The Nasdaq 100’s done this before – and it meant a sell-off 100% of the time"
-    },
-    {
-      "title": "The Zacks Analyst Blog Highlights NVIDIA",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T09:58:00Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-nvidia-095800209.html?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR",
-        "CAT"
-      ],
-      "summary": "NVIDIA's exceptional 80.2% ROIC, triple-digit revenue growth and robust AI infrastructure demand signal strong growth potential in 2027 despite headwinds."
     },
     {
       "title": "Jefferies se desconecta del rally de Iberdrola y Endesa",
@@ -372,47 +421,6 @@
       "summary": "Solo cuatro de las veinte carteras agresivas consiguen esquivar las pérdidas en noviembre. Las cestas conservadoras muestran una mayor resistencia. Leer"
     },
     {
-      "title": "Forget Microsoft: Broadcom Has 10 Gigawatts Riding on “the WeWork of AI”",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T09:28:28Z",
-      "link": "https://www.tikr.com/blog/forget-microsoft-broadcom-has-10-gigawatts-riding-on-the-wework-of-ai?ref=yahoofinance&tlnk=yf-261214-j83m75g9&.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "AVGO",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysMicrosoft (MSFT) faces renewed scrutiny after OpenAI reportedly missed nearly all its internal fourth-quarter revenue targets in November. Broadcom (AVGO) has a 10-gigawatt partnership with OpenAI, making..."
-    },
-    {
-      "title": "The S&P 500 Just Did Something for the First Time in 7 Months. History Says This Will Happen Before 2027",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T09:22:01Z",
-      "link": "https://www.fool.com/investing/2026/12/14/the-s-and-p-500-just-did-something-for-the-first-time-in-7-months-history-says-this-will-happen-before-2027/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "ETH-EUR"
-      ],
-      "summary": "Investors are wondering if more declines are ahead."
-    },
-    {
-      "title": "Market Chatter: Nvidia Chip Probe Draws Scrutiny to Alice Huang's Continued Role at Megaspeed",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T09:19:54Z",
-      "link": "https://finance.yahoo.com/technology/articles/market-chatter-nvidia-chip-probe-091954999.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA",
-        "AMZN"
-      ],
-      "summary": "Alice Huang continued directing business for Megaspeed through a closely affiliated Chinese company"
-    },
-    {
       "title": "Los inversores suben su apuesta por la Bolsa pese a las caídas",
       "source": "Expansión Mercados",
       "published": "2026-12-14T09:17:05Z",
@@ -423,21 +431,6 @@
         "ADA-EUR"
       ],
       "summary": "Los fondos de renta variable internacional concentran las suscripciones del sector, con entradas de 1.450 millones de euros, frente a las salidas en renta fija. Leer"
-    },
-    {
-      "title": "Microsoft Fixes Azure Services After Outage – Meta Restores Instagram, WhatsApp After Glitch",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T09:13:21Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/microsoft-fixes-azure-outage-that-disrupted-instagram-whats-app-and-flights-in-india/cN5vYu4R9CM?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "MSFT",
-        "META",
-        "CAT",
-        "SAP.DE"
-      ],
-      "summary": "On Sunday, Microsoft disclosed that a bug in Azure storage infrastructure affected services across regions"
     },
     {
       "title": "Último día para cobrar el dividendo de Unicaja",
