@@ -1,13 +1,71 @@
 {
-  "last_updated": "2026-12-14T17:41:18Z",
-  "overall_sentiment": -0.005,
+  "last_updated": "2026-12-14T17:51:20Z",
+  "overall_sentiment": 0.01,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Jefferies reitera su recomendación de compra en Sarepta por datos de su pipeline siRNA",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T17:51:20Z",
+      "link": "https://es.investing.com/news/analyst-ratings/jefferies-reitera-su-recomendacion-de-compra-en-sarepta-por-datos-de-su-pipeline-sirna-93CH-3964729",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La acción de SATA alcanza su mínimos de 52 semanas en 69,56 USD",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T17:51:20Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-sata-alcanza-su-minimos-de-52-semanas-en-6956-usd-93CH-3964728",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Truist reitera su recomendación de compra en Immunome tras datos de IM-1021 en ASH",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T17:51:20Z",
+      "link": "https://es.investing.com/news/analyst-ratings/truist-reitera-su-recomendacion-de-compra-en-immunome-tras-datos-de-im1021-en-ash-93CH-3964727",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "BTIG reitera su calificación de Climb Bio tras los datos de ASH",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T17:51:20Z",
+      "link": "https://es.investing.com/news/analyst-ratings/btig-reitera-su-calificacion-de-climb-bio-tras-los-datos-de-ash-93CH-3964726",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Jefferies reitera compra en Bloom Energy y mantiene objetivo de 230 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T17:51:20Z",
+      "link": "https://es.investing.com/news/analyst-ratings/jefferies-reitera-compra-en-bloom-energy-y-mantiene-objetivo-de-230-dolares-93CH-3964723",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Las acciones de Renasant Corporation alcanzan mínimos de 52 semanas a 33,88 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-14T17:41:18Z",
+      "published": "2026-12-14T17:51:20Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-renasant-corporation-alcanzan-minimos-de-52-semanas-a-3388-dolares-93CH-3964719",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -17,7 +75,7 @@
     {
       "title": "La acción de Towne Bank alcanza su mínimos de 52 semanas en 32,07 USD",
       "source": "Investing.com ES",
-      "published": "2026-12-14T17:41:18Z",
+      "published": "2026-12-14T17:51:20Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-towne-bank-alcanza-su-minimos-de-52-semanas-en-3207-usd-93CH-3964718",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -27,7 +85,7 @@
     {
       "title": "El ETF Hashdex Nasdaq CME Crypto Index firma acuerdo de staking con Figment",
       "source": "Investing.com ES",
-      "published": "2026-12-14T17:41:18Z",
+      "published": "2026-12-14T17:51:20Z",
       "link": "https://es.investing.com/news/sec-filings/el-etf-hashdex-nasdaq-cme-crypto-index-firma-acuerdo-de-staking-con-figment-93CH-3964717",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -45,7 +103,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Chewy?",
       "source": "Investing.com ES",
-      "published": "2026-12-14T17:41:18Z",
+      "published": "2026-12-14T17:51:20Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-chewy-93CH-3964716",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -55,65 +113,11 @@
     {
       "title": "Las acciones de ServisFirst Bancshares alcanzan un mínimo anual en 35,3 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-14T17:41:18Z",
+      "published": "2026-12-14T17:51:20Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-servisfirst-bancshares-alcanzan-un-minimo-anual-en-353-dolares-93CH-3964714",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Iren alcanza su mínimos de 52 semanas en 11,33 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T17:41:18Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-iren-alcanza-su-minimos-de-52-semanas-en-1133-dolares-93CH-3964715",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Simmons First National alcanzan mínimos de 52 semanas en 18,24 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T17:41:18Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-simmons-first-national-alcanzan-minimos-de-52-semanas-en-1824-dolares-93CH-3964713",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Google lanza un agente de IA Gemini para automatizar tareas cotidianas",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T17:41:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/google-lanza-un-agente-de-ia-gemini-para-automatizar-tareas-cotidianas-3964711",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "GOOGL"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Trustmark Corporation tocan mínimos de 52 semanas en 38,41 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T17:41:18Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-trustmark-corporation-tocan-minimos-de-52-semanas-en-3841-dolares-93CH-3964701",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director ejecutivo de Perplexity desvela una valoración de 35.000 millones de dólares y el respaldo de Nvidia",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T17:41:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/el-director-ejecutivo-de-perplexity-desvela-una-valoracion-de-35000-millones-de-dolares-y-el-respaldo-de-nvidia-3964700",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
       "summary": ""
     },
     {
@@ -135,6 +139,32 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "El miedo se extiende, pero la capitulación está lejos. Leer"
+    },
+    {
+      "title": "Teslas Carry About 80 Million Cameras. Who Gets To See The Footage?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T17:25:11Z",
+      "link": "https://www.trefis.com/stock/tsla/articles/634447/teslas-carry-about-80-million-cameras-who-gets-to-see-the-footage/2026-12-14?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "TSLA",
+        "PLTR"
+      ],
+      "summary": "For questions about this article or underlying research, email help@trefis.com."
+    },
+    {
+      "title": "Musk: “Access Your Grok Bots From Your Tesla!” The Merger Is Dead. So What Does Tesla Get Out of It?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T17:20:58Z",
+      "link": "https://www.tikr.com/blog/musk-access-your-grok-bots-from-your-tesla-the-merger-is-dead-so-what-does-tesla-get-out-of-it?ref=yahoofinance&tlnk=yf-261214-wh38jxjg&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "TSLA"
+      ],
+      "summary": "Key TakeawaysTesla owners can now use SpaceX’s Grok Bots from their cars, a week after the two companies ended merger talks. With the merger dead, Tesla is opening its cars to a SpaceX product while owning less than 1..."
     },
     {
       "title": "Why Shares in GE Vernova Popped Today (Hint: The AI Infrastructure Market Is Far From in Decline)",
@@ -280,19 +310,6 @@
       "summary": "“She makes $40,000 a year, and I make close to $150,000.”"
     },
     {
-      "title": "Nebius Rises 2% as CoreWeave’s “Investment-Grade” $4.3 Billion Loan Eases Neocloud Financing Fears",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T16:42:38Z",
-      "link": "https://www.tikr.com/blog/nebius-rises-2-as-coreweaves-investment-grade-4-3-billion-loan-eases-neocloud-financing-fears?ref=yahoofinance&tlnk=yf-261214-wgj629p4&.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "ORCL",
-        "BAC"
-      ],
-      "summary": "Key TakeawaysNebius shares jumped 2% after CoreWeave closed a $4. 3 billion investment-grade loan backed by a customer’s contract."
-    },
-    {
       "title": "Is a Stock Market Crash Coming in 2027? Here's What History Says.",
       "source": "Yahoo Finance",
       "published": "2026-12-14T16:35:02Z",
@@ -301,21 +318,6 @@
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": "Bear markets happen all the time over decades. This shouldn't keep you from investing for the long term."
-    },
-    {
-      "title": "Chip Stocks Have Lost More Than A Third Of Their Value Since June. Could A Nvidia Forecast Cut Be The Turning Point?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T16:33:17Z",
-      "link": "https://www.ibtimes.com/chip-stocks-nvidia-forecast-cut-semiconductor-selloff-3810852?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SMH",
-        "NVDA",
-        "AVGO",
-        "TXN"
-      ],
-      "summary": "Nvidia could help stabilize semiconductor stocks by lowering its revenue growth forecast as tighter U.S. export controls weigh on growth expectations."
     },
     {
       "title": "The Anthropic post-IPO quiet period is over. Here’s how Wall Street banks are valuing the AI giant.",
