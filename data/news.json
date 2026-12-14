@@ -1,13 +1,36 @@
 {
-  "last_updated": "2026-12-14T03:11:22Z",
+  "last_updated": "2026-12-14T03:21:13Z",
   "overall_sentiment": -0.071,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Bitcoin se frena en los 47.000 dólares por tipos de interés e incertidumbre",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T03:21:13Z",
+      "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-frena-en-los-47000-dolares-por-tipos-de-interes-e-incertidumbre-3963564",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "TLT",
+        "BTC-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Director de Prosperity Bancshares Ned S. Holmes vende acciones por 78.566 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T03:21:13Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-prosperity-bancshares-ned-s-holmes-vende-acciones-por-78566-dolares-93CH-3963563",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Directivo de Harmony Biosciences vende acciones por 1,45 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-14T03:11:22Z",
+      "published": "2026-12-14T03:21:13Z",
       "link": "https://es.investing.com/news/insider-trading-news/directivo-de-harmony-biosciences-vende-acciones-por-145-millones-de-dolares-93CH-3963562",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +40,7 @@
     {
       "title": "El director ejecutivo de Dycom adquiere 252.246 dólares en acciones de la empresa",
       "source": "Investing.com ES",
-      "published": "2026-12-14T03:11:22Z",
+      "published": "2026-12-14T03:21:13Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-dycom-adquiere-252246-dolares-en-acciones-de-la-empresa-93CH-3963561",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +50,7 @@
     {
       "title": "El presidente de Ambiq Micro, Sean Chen, vende 857.557 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-14T03:11:22Z",
+      "published": "2026-12-14T03:21:13Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-presidente-de-ambiq-micro-sean-chen-vende-857557-dolares-en-acciones-93CH-3963559",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +60,7 @@
     {
       "title": "Director de D-Wave Quantum vende acciones por valor de 19.800 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-14T03:11:22Z",
+      "published": "2026-12-14T03:21:13Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-dwave-quantum-vende-acciones-por-valor-de-19800-dolares-93CH-3963558",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,7 +70,7 @@
     {
       "title": "Director de Ambiq Micro Ker Zhang vende 10.530 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-14T03:11:22Z",
+      "published": "2026-12-14T03:21:13Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-ambiq-micro-ker-zhang-vende-10530-dolares-en-acciones-93CH-3963557",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -57,7 +80,7 @@
     {
       "title": "+451%, +125%, +120%: Cómo las selecciones de IA siguen ganando mientras el mercado cae",
       "source": "Investing.com ES",
-      "published": "2026-12-14T03:11:22Z",
+      "published": "2026-12-14T03:21:13Z",
       "link": "https://es.investing.com/news/stock-market-news/451-125-120-como-las-selecciones-de-ia-siguen-ganando-mientras-el-mercado-cae-3963560",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -67,7 +90,7 @@
     {
       "title": "Deborah Pfeiffer, vicepresidenta ejecutiva de Pitney Bowes, vende 342.239 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-14T03:11:22Z",
+      "published": "2026-12-14T03:21:13Z",
       "link": "https://es.investing.com/news/insider-trading-news/deborah-pfeiffer-vicepresidenta-ejecutiva-de-pitney-bowes-vende-342239-dolares-en-acciones-93CH-3963556",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -77,28 +100,8 @@
     {
       "title": "Directivo de Amplitude vende acciones por 3,89 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-14T03:11:22Z",
+      "published": "2026-12-14T03:21:13Z",
       "link": "https://es.investing.com/news/insider-trading-news/directivo-de-amplitude-vende-acciones-por-389-millones-de-dolares-93CH-3963555",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "+112%, +62%, +52% en 2026: Las selecciones de la IA con un 55% de descuento antes de que termine la oferta",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T03:11:22Z",
-      "link": "https://es.investing.com/news/stock-market-news/112-62-52-en-2026-las-selecciones-de-la-ia-con-un-55-de-descuento-antes-de-que-termine-la-oferta-3963554",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Restaurant Brands vende acciones por 4,67 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T03:11:22Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-restaurant-brands-vende-acciones-por-467-millones-de-dolares-93CH-3963553",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
