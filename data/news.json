@@ -1,13 +1,87 @@
 {
-  "last_updated": "2026-12-14T18:31:18Z",
-  "overall_sentiment": -0.1,
+  "last_updated": "2026-12-14T18:41:12Z",
+  "overall_sentiment": -0.071,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Cuando Banxico hable, el 55% de descuento habrá expirado: ¡tus ganancias en juego!",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T18:41:12Z",
+      "link": "https://es.investing.com/news/stock-market-news/cuando-banxico-hable-el-55-de-descuento-habra-expirado-tus-ganancias-en-juego-3964748",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La FDA emite carta de respuesta completa para imsidolimab de Vanda",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T18:41:12Z",
+      "link": "https://es.investing.com/news/sec-filings/la-fda-emite-carta-de-respuesta-completa-para-imsidolimab-de-vanda-93CH-3964746",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Calificación de Lakefront Biotherapeutics mejorada por Raymond James tras datos de ASH",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T18:41:12Z",
+      "link": "https://es.investing.com/news/analyst-ratings/calificacion-de-lakefront-biotherapeutics-mejorada-por-raymond-james-tras-datos-de-ash-93CH-3964745",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Zumiez nombra a Aline de Best como nueva directora financiera",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T18:41:12Z",
+      "link": "https://es.investing.com/news/sec-filings/zumiez-nombra-a-aline-de-best-como-nueva-directora-financiera-93CH-3964743",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de BKV alcanza un mínimos de 52 semanas en 10,97 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T18:41:12Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-bkv-alcanza-un-minimos-de-52-semanas-en-1097-dolares-93CH-3964742",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Stifel eleva el precio objetivo de Marriott Vacations a 160 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T18:41:12Z",
+      "link": "https://es.investing.com/news/analyst-ratings/stifel-eleva-el-precio-objetivo-de-marriott-vacations-a-160-dolares-93CH-3964740",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "CAT"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Circle Internet Group toca mínimos de 52 semanas en 43,1 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T18:41:12Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-circle-internet-group-toca-minimos-de-52-semanas-en-431-dolares-93CH-3964739",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "La acción de QuantumScape alcanza un mínimos de 52 semanas en 2,61 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-14T18:31:18Z",
+      "published": "2026-12-14T18:41:12Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-quantumscape-alcanza-un-minimos-de-52-semanas-en-261-dolares-93CH-3964734",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -17,7 +91,7 @@
     {
       "title": "Cisco habla de IA y criptografía poscuántica en redes empresariales",
       "source": "Investing.com ES",
-      "published": "2026-12-14T18:31:18Z",
+      "published": "2026-12-14T18:41:12Z",
       "link": "https://es.investing.com/news/transcripts/cisco-habla-de-ia-y-criptografia-poscuantica-en-redes-empresariales-93CH-3964733",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +101,7 @@
     {
       "title": "¿Por qué cae hoy la acción de JPMorgan Chase?",
       "source": "Investing.com ES",
-      "published": "2026-12-14T18:31:18Z",
+      "published": "2026-12-14T18:41:12Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-jpmorgan-chase-93CH-3964732",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -37,86 +111,20 @@
       "summary": ""
     },
     {
-      "title": "Immix Biopharma registra una tasa de respuesta completa del 89% en ensayo CAR-T",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T18:31:18Z",
-      "link": "https://es.investing.com/news/company-news/immix-biopharma-registra-una-tasa-de-respuesta-completa-del-89-en-ensayo-cart-93CH-3964730",
+      "title": "Why Bill Nygren says the S&P 500 should not be your only stock holding",
+      "source": "MarketWatch",
+      "published": "2026-12-14T18:37:00Z",
+      "link": "https://www.marketwatch.com/story/why-bill-nygren-says-the-s-p-500-should-not-be-your-only-stock-holding-5da57ab2?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "XLV",
-        "JNJ",
-        "SAN.PA"
+        "SPY",
+        "XLK",
+        "META",
+        "PLTR",
+        "ETH-EUR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Jefferies reitera su recomendación de compra en Sarepta por datos de su pipeline siRNA",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T18:31:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/jefferies-reitera-su-recomendacion-de-compra-en-sarepta-por-datos-de-su-pipeline-sirna-93CH-3964729",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "VNQ"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "La acción de SATA alcanza su mínimos de 52 semanas en 69,56 USD",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T18:31:18Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-sata-alcanza-su-minimos-de-52-semanas-en-6956-usd-93CH-3964728",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Truist reitera su recomendación de compra en Immunome tras datos de IM-1021 en ASH",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T18:31:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/truist-reitera-su-recomendacion-de-compra-en-immunome-tras-datos-de-im1021-en-ash-93CH-3964727",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "VNQ"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "BTIG reitera su calificación de Climb Bio tras los datos de ASH",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T18:31:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/btig-reitera-su-calificacion-de-climb-bio-tras-los-datos-de-ash-93CH-3964726",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "VNQ"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Jefferies reitera compra en Bloom Energy y mantiene objetivo de 230 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T18:31:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/jefferies-reitera-compra-en-bloom-energy-y-mantiene-objetivo-de-230-dolares-93CH-3964723",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "VNQ"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Renasant Corporation alcanzan mínimos de 52 semanas a 33,88 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T18:31:18Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-renasant-corporation-alcanzan-minimos-de-52-semanas-a-3388-dolares-93CH-3964719",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "The Oakmark Fund manager explains why a 50-50 mix of the S&P 500 and a value fund can lower risk, how he decides whether to buy or sell a falling stock and what the market is missing about Meta"
     },
     {
       "title": "After Dario Amodei's 60 Minutes interview, who can really measure AI risk?",
@@ -436,20 +444,6 @@
         "SAP.DE"
       ],
       "summary": "‘We are bigger and better’: As the AI labs threaten traditional enterprise software, Benioff is reshaping his business."
-    },
-    {
-      "title": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown",
-      "source": "MarketWatch",
-      "published": "2026-12-14T14:38:00Z",
-      "link": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "QQQ",
-        "DIA",
-        "AAPL"
-      ],
-      "summary": "The Nasdaq-100 has done this before — and it meant a selloff each time."
     }
   ]
 }
