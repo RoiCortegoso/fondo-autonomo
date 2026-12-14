@@ -1,113 +1,131 @@
 {
-  "last_updated": "2026-12-14T21:11:20Z",
-  "overall_sentiment": -0.043,
+  "last_updated": "2026-12-14T21:21:13Z",
+  "overall_sentiment": 0.0,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Otter Tail amplía acuerdos de crédito y aumenta su capacidad de endeudamiento",
+      "title": "Huntington Bancshares recibe calificación de rendimiento de mercado de Raymond James",
       "source": "Investing.com ES",
-      "published": "2026-12-14T21:11:20Z",
-      "link": "https://es.investing.com/news/sec-filings/otter-tail-amplia-acuerdos-de-credito-y-aumenta-su-capacidad-de-endeudamiento-93CH-3964797",
+      "published": "2026-12-14T21:21:13Z",
+      "link": "https://es.investing.com/news/analyst-ratings/huntington-bancshares-recibe-calificacion-de-rendimiento-de-mercado-de-raymond-james-93CH-3964834",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "SR Bancorp anuncia período de bloqueo para operaciones bursátiles de directivos tras apagón del sistema 401(k)",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T21:21:13Z",
+      "link": "https://es.investing.com/news/sec-filings/sr-bancorp-anuncia-periodo-de-bloqueo-para-operaciones-bursatiles-de-directivos-tras-apagon-del-sistema-401k-93CH-3964820",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Subsidiaria de MGRX recibe 300.000 dólares más de inversión de 2,5 millones",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T21:21:13Z",
+      "link": "https://es.investing.com/news/company-news/subsidiaria-de-mgrx-recibe-300000-dolares-mas-de-inversion-de-25-millones-93CH-3964817",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Arhaus nombra a Joe Berean como director de marketing",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T21:21:13Z",
+      "link": "https://es.investing.com/news/company-news/arhaus-nombra-a-joe-berean-como-director-de-marketing-93CH-3964813",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "CoinShares se incorpora a los índices Russell 3000 y Russell 2000",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T21:21:13Z",
+      "link": "https://es.investing.com/news/company-news/coinshares-se-incorpora-a-los-indices-russell-3000-y-russell-2000-93CH-3964811",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "IWM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Roblox amplía su publicidad con nuevos anuncios de vídeo en móvil",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T21:21:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/roblox-amplia-su-publicidad-con-nuevos-anuncios-de-video-en-movil-3964810",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Yunhong Green CTI reembolsará un préstamo de 5,2 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T21:21:13Z",
+      "link": "https://es.investing.com/news/sec-filings/yunhong-green-cti-reembolsara-un-prestamo-de-52-millones-de-dolares-93CH-3964808",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "EEM",
+        "UNH"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Liderazgo en 2027: el reto de avanzar con la inteligencia artificial sin perder el criterio humano",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T21:21:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/liderazgo-en-2027-el-reto-de-avanzar-con-la-inteligencia-artificial-sin-perder-el-criterio-humano-3964807",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "INTC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Core Scientific toca mínimos de 52 semanas en 10,23 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T21:21:13Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-core-scientific-toca-minimos-de-52-semanas-en-1023-dolares-93CH-3964805",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Halliburton alcanza su mínimos de 52 semanas en 26,78 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T21:21:13Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-halliburton-alcanza-su-minimos-de-52-semanas-en-2678-dolares-93CH-3964804",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks",
+      "source": "MarketWatch",
+      "published": "2026-12-14T21:13:00Z",
+      "link": "https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "XLK",
-        "PLTR"
+        "XLV",
+        "PLTR",
+        "JNJ",
+        "SAN.PA"
       ],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Criteo alcanza su un máximo de 52 semanas en 25,30 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T21:11:20Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-criteo-alcanza-su-un-maximo-de-52-semanas-en-2530-dolares-93CH-3964796",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Apple retrasa el lanzamiento de las herramientas de IA para el Watch",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T21:11:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/apple-retrasa-el-lanzamiento-de-las-herramientas-de-ia-para-el-watch-3964795",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "AAPL"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Titan America toca mínimos de 52 semanas en 9,89 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T21:11:20Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-titan-america-toca-minimos-de-52-semanas-en-989-dolares-93CH-3964792",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de FB Financial Corp toca mínimos de 52 semanas en 44,42 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T21:11:20Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-fb-financial-corp-toca-minimos-de-52-semanas-en-4442-dolares-93CH-3964791",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Viridian Therapeutics alcanza un máximo de 52 semanas en 40,09 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T21:11:20Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-viridian-therapeutics-alcanza-un-maximo-de-52-semanas-en-4009-dolares-93CH-3964789",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Dutch Bros alcanzan mínimos de 52 semanas en 32,61 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T21:11:20Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-dutch-bros-alcanzan-minimos-de-52-semanas-en-3261-dolares-93CH-3964787",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Applied Digital demanda al CRO de Nscale por robo de secretos comerciales",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T21:11:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/applied-digital-demanda-al-director-de-ingresos-de-nscale-por-robo-de-secretos-comerciales-3964786",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Whirlpool toca mínimos de 52 semanas en 20,42 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T21:11:20Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-whirlpool-toca-minimos-de-52-semanas-en-2042-dolares-93CH-3964784",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Calix alcanza su mínimos de 52 semanas en 30,53 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T21:11:20Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-calix-alcanza-su-minimos-de-52-semanas-en-3053-dolares-93CH-3964783",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "Shares of Bristol-Myers Squibb closed 8.4% lower on Monday."
     },
     {
       "title": "Tesla Hikes Prices Of Model Y, While Its Rivals Cut Their EV Prices",
@@ -398,21 +416,6 @@
         "BAC"
       ],
       "summary": "U.S. worker engagement fell to 29% this year — the lowest it’s been since 2011."
-    },
-    {
-      "title": "Subprime déjà vu? BofA sees 2008-style risks building amid the AI boom.",
-      "source": "MarketWatch",
-      "published": "2026-12-14T19:15:00Z",
-      "link": "https://www.marketwatch.com/story/subprime-deja-vu-bofa-sees-2008-style-risks-building-amid-the-ai-boom-6cb228e5?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "AMZN",
-        "PLTR",
-        "BAC"
-      ],
-      "summary": "A bear market would cut the value of stocks held by U.S. residents by roughly $25 trillion, J.P. Morgan Asset Management said."
     },
     {
       "title": "El petróleo del mar del Norte está ahora en manos del segundo equipo",
