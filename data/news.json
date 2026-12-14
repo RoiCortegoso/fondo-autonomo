@@ -1,13 +1,25 @@
 {
-  "last_updated": "2026-12-14T10:51:19Z",
-  "overall_sentiment": -0.014,
+  "last_updated": "2026-12-14T11:01:15Z",
+  "overall_sentiment": 0.029,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Las acciones de Volkswagen suben tras rechazo judicial en India",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T11:01:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-volkswagen-suben-tras-rechazo-judicial-en-india-3964010",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "VOW3.DE"
+      ],
+      "summary": ""
+    },
+    {
       "title": "La brecha comercial de India se amplía hasta 49.630 millones de dólares en noviembre",
       "source": "Investing.com ES",
-      "published": "2026-12-14T10:51:19Z",
+      "published": "2026-12-14T11:01:15Z",
       "link": "https://es.investing.com/news/economic-indicators/la-brecha-comercial-de-india-se-amplia-hasta-49630-millones-de-dolares-en-noviembre-93CH-3964007",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +29,7 @@
     {
       "title": "La oficina de estadísticas del Reino Unido publicará datos de inflación ajustados desde el miércoles",
       "source": "Investing.com ES",
-      "published": "2026-12-14T10:51:19Z",
+      "published": "2026-12-14T11:01:15Z",
       "link": "https://es.investing.com/news/economic-indicators/la-oficina-de-estadisticas-del-reino-unido-publicara-datos-de-inflacion-ajustados-desde-el-miercoles-93CH-3964006",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -27,7 +39,7 @@
     {
       "title": "Vicepresidenta de Kennametal vende 293.115 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-14T10:51:19Z",
+      "published": "2026-12-14T11:01:15Z",
       "link": "https://es.investing.com/news/insider-trading-news/vicepresidenta-de-kennametal-vende-293115-dolares-en-acciones-93CH-3963978",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,7 +51,7 @@
     {
       "title": "Cinco cosas a seguir en los mercados esta semana",
       "source": "Investing.com ES",
-      "published": "2026-12-14T10:51:19Z",
+      "published": "2026-12-14T11:01:15Z",
       "link": "https://es.investing.com/news/economy-news/cinco-cosas-a-seguir-en-los-mercados-esta-semana-3963977",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -49,7 +61,7 @@
     {
       "title": "Saba Capital vende 229.733 dólares en PIMCO Dynamic Income Strategy Fund",
       "source": "Investing.com ES",
-      "published": "2026-12-14T10:51:19Z",
+      "published": "2026-12-14T11:01:15Z",
       "link": "https://es.investing.com/news/insider-trading-news/saba-capital-vende-229733-dolares-en-pimco-dynamic-income-strategy-fund-93CH-3963973",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -59,7 +71,7 @@
     {
       "title": "Rio Tinto presenta un plan de liberación de capital de 12.000 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-14T10:51:19Z",
+      "published": "2026-12-14T11:01:15Z",
       "link": "https://es.investing.com/news/company-news/rio-tinto-presenta-un-plan-de-liberacion-de-capital-de-12000-millones-de-dolares-3963972",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -69,7 +81,7 @@
     {
       "title": "Ejecutivo de Verizon vende acciones por valor de 54.978 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-14T10:51:19Z",
+      "published": "2026-12-14T11:01:15Z",
       "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-verizon-vende-acciones-por-valor-de-54978-dolares-93CH-3963970",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -79,7 +91,7 @@
     {
       "title": "¿Por qué caen hoy las acciones de Vanda Pharmaceuticals?",
       "source": "Investing.com ES",
-      "published": "2026-12-14T10:51:19Z",
+      "published": "2026-12-14T11:01:15Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-vanda-pharmaceuticals-93CH-3963969",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -93,7 +105,7 @@
     {
       "title": "¿Por qué se dispara hoy la acción de Rhythm Pharmaceuticals?",
       "source": "Investing.com ES",
-      "published": "2026-12-14T10:51:19Z",
+      "published": "2026-12-14T11:01:15Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-rhythm-pharmaceuticals-93CH-3963968",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -105,14 +117,24 @@
       "summary": ""
     },
     {
-      "title": "El gas europeo cae a mínimos de dos meses en medio de ataques hutíes",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T10:51:19Z",
-      "link": "https://es.investing.com/news/commodities-news/el-gas-europeo-cae-a-minimos-de-dos-meses-en-medio-de-ataques-huties-3963967",
-      "sentiment_score": -1.0,
+      "title": "QuantumScape Could Turn $1,000 Into $10,000 if 1 Thing Happens by 2028",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T10:50:02Z",
+      "link": "https://www.fool.com/investing/2026/12/14/quantumscape-turn-1000-to-10000-if-1-thing-happens-2028/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": "A 10x return is a tall order, but one crucial milestone could send QuantumScape stock flying."
+    },
+    {
+      "title": "Puma se desploma en Bolsa tras empeorar sus previsiones para el año",
+      "source": "Expansión Mercados",
+      "published": "2026-12-14T10:49:38Z",
+      "link": "https://www.expansion.com/mercados/2026/12/14/puma-desploma-bolsa-empeorar-previsiones-ano.html",
+      "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
-      "summary": ""
+      "summary": "La firma alemana de calzado y material deportivo informó el viernes de que espera mayores pérdidas operativas en 2026 de lo anticipado inicialmente. Leer"
     },
     {
       "title": "Deutsche Bank ve potencial de hasta el 16% en los principales índices mundiales",
@@ -364,18 +386,6 @@
       "summary": "The authority is working with the NCSC and external experts while staff face varying operational arrangements during recovery."
     },
     {
-      "title": "Nvidia’s Fall “Has Already Been Steeper” Than Cisco’s Dot-Com Slide, per Joe Weisenthal. Is the Worst Over?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T08:36:07Z",
-      "link": "https://www.tikr.com/blog/nvidias-fall-has-already-been-steeper-than-ciscos-dot-com-slide-per-joe-weisenthal-is-the-worst-over?ref=yahoofinance&tlnk=yf-261214-g94hqmpp&.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Key TakeawaysNvidia’s forward P/E hit its five-year low of 8. 7x on Dec."
-    },
-    {
       "title": "Último día para cobrar el dividendo de Unicaja",
       "source": "Expansión Mercados",
       "published": "2026-12-14T08:22:24Z",
@@ -450,16 +460,6 @@
         "BBVA.MC"
       ],
       "summary": "Anthropic puede recibir hoy una avalancha de nuevas coberturas sobre sus acciones porque acaba el periodo de veto para que los bancos de inversión que trabajaron en su salida a Bolsa pueda lanzar valoraciones sobre la..."
-    },
-    {
-      "title": "BlackRock pide al nuevo Gobierno mantener la cuenta de inversión",
-      "source": "Expansión Mercados",
-      "published": "2026-12-13T23:19:27Z",
-      "link": "https://www.expansion.com/mercados/2026/12/14/blackrock-pide-nuevo-gobierno-mantener-cuenta-inversion.html",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "La mayor gestora del mundo valora la creación de este vehículo, aunque cuestiona alguno de sus límites, como el sesgo hacia Europa, y Reclama más incentivos para llevar el ahorro a inversión. Leer"
     }
   ]
 }
