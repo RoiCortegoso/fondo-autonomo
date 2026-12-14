@@ -1,120 +1,161 @@
 {
-  "last_updated": "2026-12-14T11:11:18Z",
-  "overall_sentiment": 0.014,
+  "last_updated": "2026-12-14T11:21:11Z",
+  "overall_sentiment": 0.029,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Las acciones de Volkswagen suben tras rechazo judicial en India",
+      "title": "Las acciones de Gerresheimer suben un 6% tras la mejora de Berenberg",
       "source": "Investing.com ES",
-      "published": "2026-12-14T11:11:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-volkswagen-suben-tras-rechazo-judicial-en-india-3964010",
-      "sentiment_score": 0.5,
+      "published": "2026-12-14T11:21:11Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-gerresheimer-suben-un-6-tras-la-mejora-de-berenberg-93CH-3964082",
+      "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "VOW3.DE"
-      ],
+      "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "La brecha comercial de India se amplía hasta 49.630 millones de dólares en noviembre",
+      "title": "La acción de Carl Zeiss Meditec se recupera tras la rebaja de Bernstein",
       "source": "Investing.com ES",
-      "published": "2026-12-14T11:11:18Z",
-      "link": "https://es.investing.com/news/economic-indicators/la-brecha-comercial-de-india-se-amplia-hasta-49630-millones-de-dolares-en-noviembre-93CH-3964007",
+      "published": "2026-12-14T11:21:11Z",
+      "link": "https://es.investing.com/news/stock-market-news/la-accion-de-carl-zeiss-meditec-se-recupera-tras-la-rebaja-de-bernstein-93CH-3964081",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "La oficina de estadísticas del Reino Unido publicará datos de inflación ajustados desde el miércoles",
+      "title": "Acciones de Global Net Lease calificadas con Mejor Rendimiento por Citizens",
       "source": "Investing.com ES",
-      "published": "2026-12-14T11:11:18Z",
-      "link": "https://es.investing.com/news/economic-indicators/la-oficina-de-estadisticas-del-reino-unido-publicara-datos-de-inflacion-ajustados-desde-el-miercoles-93CH-3964006",
+      "published": "2026-12-14T11:21:11Z",
+      "link": "https://es.investing.com/news/analyst-ratings/acciones-de-global-net-lease-calificadas-con-mejor-rendimiento-por-citizens-93CH-3964080",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Calificación de Warby Parker reiterada por Citizens por demanda de gafas inteligentes",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T11:21:11Z",
+      "link": "https://es.investing.com/news/analyst-ratings/calificacion-de-warby-parker-reiterada-por-citizens-por-demanda-de-gafas-inteligentes-93CH-3964078",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ",
+        "INTC",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Prelude Therapeutics mantiene su calificación de Mejor Rendimiento de mercado por Citizens",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T11:21:11Z",
+      "link": "https://es.investing.com/news/analyst-ratings/prelude-therapeutics-mantiene-su-calificacion-de-mejor-rendimiento-de-mercado-por-citizens-93CH-3964079",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Citizens reitera su calificación de Allogene y mantiene el precio objetivo de 6 dólares tras el evento ASH",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T11:21:11Z",
+      "link": "https://es.investing.com/news/analyst-ratings/citizens-reitera-su-calificacion-de-allogene-y-mantiene-el-precio-objetivo-de-6-dolares-tras-el-evento-ash-93CH-3964077",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Wallbox nombra a Javier Pujol como director financiero interino",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T11:21:11Z",
+      "link": "https://es.investing.com/news/company-news/wallbox-nombra-a-javier-pujol-como-director-financiero-interino-93CH-3964070",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Solidion comprará la división de baterías de Expion Energy por hasta 6 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T11:21:11Z",
+      "link": "https://es.investing.com/news/company-news/solidion-comprara-la-division-de-baterias-de-expion-energy-por-hasta-6-millones-de-dolares-93CH-3964069",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SOL-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "NHP completa la venta de OMF por 330 millones de dólares y alcanza 1.100 millones en desinversiones",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T11:21:11Z",
+      "link": "https://es.investing.com/news/company-news/nhp-completa-la-venta-de-omf-por-330-millones-de-dolares-y-alcanza-1100-millones-en-desinversiones-93CH-3964068",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El valor razonable de InvestingPro anticipó la caída del 43% de Avino Silver con 10 meses de antelación",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T11:21:11Z",
+      "link": "https://es.investing.com/news/investment-ideas/el-valor-razonable-de-investingpro-anticipo-la-caida-del-43-de-avino-silver-con-10-meses-de-antelacion-93CH-3964051",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Vicepresidenta de Kennametal vende 293.115 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T11:11:18Z",
-      "link": "https://es.investing.com/news/insider-trading-news/vicepresidenta-de-kennametal-vende-293115-dolares-en-acciones-93CH-3963978",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
       "matched_tickers": [
-        "META"
+        "SLV"
       ],
       "summary": ""
     },
     {
-      "title": "Cinco cosas a seguir en los mercados esta semana",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T11:11:18Z",
-      "link": "https://es.investing.com/news/economy-news/cinco-cosas-a-seguir-en-los-mercados-esta-semana-3963977",
+      "title": "My mother left me her jewelry 10 years ago. My sister now wants proof it’s mine. How can I fight back?",
+      "source": "MarketWatch",
+      "published": "2026-12-14T11:15:00Z",
+      "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "BAC"
+      ],
+      "summary": "‘I left the jewelry box at my father’s house for personal reasons’"
     },
     {
-      "title": "Saba Capital vende 229.733 dólares en PIMCO Dynamic Income Strategy Fund",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T11:11:18Z",
-      "link": "https://es.investing.com/news/insider-trading-news/saba-capital-vende-229733-dolares-en-pimco-dynamic-income-strategy-fund-93CH-3963973",
+      "title": "Bill Ackman is steering clear of Nvidia’s stock — and says these three tech giants are much easier to bet on",
+      "source": "MarketWatch",
+      "published": "2026-12-14T11:15:00Z",
+      "link": "https://www.marketwatch.com/story/bill-ackman-is-steering-clear-of-nvidias-stock-and-says-these-three-tech-giants-are-much-easier-to-bet-on-d4c0de1c?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "The billionaire hedge fund manager said predicting Nvidia’s gross margin over the next five years is likely to become challenging."
     },
     {
-      "title": "Rio Tinto presenta un plan de liberación de capital de 12.000 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T11:11:18Z",
-      "link": "https://es.investing.com/news/company-news/rio-tinto-presenta-un-plan-de-liberacion-de-capital-de-12000-millones-de-dolares-3963972",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Ejecutivo de Verizon vende acciones por valor de 54.978 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T11:11:18Z",
-      "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-verizon-vende-acciones-por-valor-de-54978-dolares-93CH-3963970",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué caen hoy las acciones de Vanda Pharmaceuticals?",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T11:11:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-vanda-pharmaceuticals-93CH-3963969",
+      "title": "Anthropic Just Caught an AI Model Trying to Hide Its Reasoning. Wall Street Has Billions Riding on Getting This Right.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T11:04:23Z",
+      "link": "https://247wallst.com/investing/2026/12/14/anthropic-just-caught-an-ai-model-trying-to-hide-its-reasoning-wall-street-has-billions-riding-on-getting-this-right/?.tsrc=rss",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [
-        "XLV",
-        "JNJ",
-        "SAN.PA"
+        "SPY",
+        "DIA",
+        "XLK",
+        "PLTR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué se dispara hoy la acción de Rhythm Pharmaceuticals?",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T11:11:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-rhythm-pharmaceuticals-93CH-3963968",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLV",
-        "JNJ",
-        "SAN.PA"
-      ],
-      "summary": ""
+      "summary": "A physics problem, a wrong answer, and a made-up language called Gaberil. When an unreleased AI model decided reviewers shouldn't see its reasoning, it exposed a risk that investors betting on autonomous agents have b..."
     },
     {
       "title": "Morgan Stanley strategist says peak hawkishness is serving up a second ‘fat pitch’ for stocks",
@@ -127,6 +168,51 @@
         "SPY"
       ],
       "summary": "Morgan Stanley’s Mike Wilson thinks he can already see signs, from falling 2-year yields to reserve banking operations, that suggest the top is in for hawkish Fed expectations."
+    },
+    {
+      "title": "Calling iPhone owners. Apple settlement claim deadline is days away",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T11:01:59Z",
+      "link": "https://www.usatoday.com/story/money/personal-finance/income/2026/12/14/apple-iphone-settlement-claim-deadline-payout/93193428007/?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "AAPL",
+        "AMZN",
+        "PLTR"
+      ],
+      "summary": "iPhone owners, you may be eligible for money from an Apple class action lawsuit settlement. But you only have days to act."
+    },
+    {
+      "title": "Is Nvidia Stock a Once-in-a-Decade Buying Opportunity Heading Into 2027?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T11:01:01Z",
+      "link": "https://www.fool.com/investing/2026/12/14/is-nvidia-stock-a-once-in-a-decade-buying-opportunity-heading-into-2027/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "The stock looks cheap, but that does not guarantee it is a slam-dunk buy."
+    },
+    {
+      "title": "Evercore Lowers Nvidia Price Target to $151 as Neocloud Financing Risks Increase",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T10:57:53Z",
+      "link": "https://investorshub.advfn.com/market-news/article/41746/evercore-lowers-nvidia-price-target-to-151-as-neocloud-financing-risks-increase?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "NVDA",
+        "ORCL",
+        "INTC",
+        "PLTR",
+        "CAT"
+      ],
+      "summary": "Evercore ISI has reduced its price target on Nvidia (NASDAQ:NVDA) from $184 to $151, citing growing financing uncertainties among artificial intelligence infrastructure providers and potential risks to the chipmaker’s..."
     },
     {
       "title": "QuantumScape Could Turn $1,000 Into $10,000 if 1 Thing Happens by 2028",
@@ -164,19 +250,16 @@
       "summary": "La entidad recomienda diversificar las carteras entre sectores y activos, con tecnología, banca, salud e infraestructuras entre sus apuestas. También vuelve a encontrar atractivo en la renta fija y espera que el oro a..."
     },
     {
-      "title": "Bye, Bye American AI? Markets Adjust, Painfully, to the Big Change in Tech Stocks.",
+      "title": "Electric Vehicles Today - Asia-Pacific Connector Market Surges With EV Innovations",
       "source": "Yahoo Finance",
-      "published": "2026-12-14T10:15:00Z",
-      "link": "https://finance.yahoo.com/m/4d2b20f7-970f-3c40-af6f-e264d627a8fc/bye%2C-bye-american-ai%3F-markets.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-14T10:39:24Z",
+      "link": "https://finance.yahoo.com/technology/articles/electric-vehicles-today-asia-pacific-103924969.html?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "PLTR",
-        "LLY"
+        "CAT"
       ],
-      "summary": "AI stocks once dominated the market. We’re not there any longer."
+      "summary": "The Asia-Pacific wire-to-board electric vehicle connectors market is anticipated to grow significantly, with projections indicating an expansion from $440.1 million in 2024 to $2.46 billion by 2031. This growth is dri..."
     },
     {
       "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
@@ -187,16 +270,6 @@
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": "“She makes $40,000 a year, and I make close to $150,000.”"
-    },
-    {
-      "title": "When The Mill Closed In The 1980s, He Took His Payout And Invested It In Stocks And Mutual Funds. He Took A Job As The Caretaker Of A Mobile Home Park. By 2023, Geoffrey Holt Had Enough To Leave His Town $3.8 Million",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T10:12:19Z",
-      "link": "https://247wallst.com/investing/2026/12/14/when-the-mill-closed-in-the-1980s-he-took-his-payout-and-invested-it-in-stocks-and-mutual-funds-he-took-a-job-as-the-caretaker-of-a-mobile-home-park-by-2023-geoffrey-holt-had-enough-to-leave-his-t/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "Geoffrey Holt mowed his lawn on a riding mower and owned no TV, yet his quiet portfolio built a gift for his town that now faces a slow, hidden threat. Can a fixed payout outlast rising prices?"
     },
     {
       "title": "2026 Is Almost Over. Here Are 3 Things Every Amazon Investor Should Know Heading Into 2027.",
@@ -223,6 +296,21 @@
         "AAPL"
       ],
       "summary": "The Nasdaq 100’s done this before – and it meant a sell-off 100% of the time"
+    },
+    {
+      "title": "The Zacks Analyst Blog Highlights NVIDIA",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T09:58:00Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-nvidia-095800209.html?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR",
+        "CAT"
+      ],
+      "summary": "NVIDIA's exceptional 80.2% ROIC, triple-digit revenue growth and robust AI infrastructure demand signal strong growth potential in 2027 despite headwinds."
     },
     {
       "title": "Jefferies se desconecta del rally de Iberdrola y Endesa",
@@ -340,62 +428,6 @@
       "summary": "On Sunday, Microsoft disclosed that a bug in Azure storage infrastructure affected services across regions"
     },
     {
-      "title": "Nvidia Investors Who Bought at the Peak Need an 84% Gain to Break Even. Here's What It Would Take.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T09:10:02Z",
-      "link": "https://www.fool.com/investing/2026/12/14/nvidia-investors-who-bought-peak-need-84-gain-to-break-even-what-it-would-take/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Nvidia's business is still growing fast, but the stock needs more than good numbers to return to its October 2026 high."
-    },
-    {
-      "title": "How Much Capital Gains Tax Will a 59-Year-Old Owe on $500,000 of Nvidia Stock She Inherits From Her Father?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T09:07:40Z",
-      "link": "https://247wallst.com/personal-finance/2026/12/14/how-much-capital-gains-tax-will-a-59-year-old-owe-on-500000-of-nvidia-stock-she-inherits-from-her-father/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "She expects the IRS to claim a huge slice of her father's decades of Nvidia gains. A little-known tax rule changes the math, but the same stock's recent slide and one lifetime-gift mistake could flip everything."
-    },
-    {
-      "title": "Nvidia Is “Not Pursuing Licenses” for an H200 Successor in China. Holders Should Write China Off",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T09:05:52Z",
-      "link": "https://www.tikr.com/blog/nvidia-is-not-pursuing-licenses-for-an-h200-successor-in-china-holders-should-write-china-off?ref=yahoofinance&tlnk=yf-261214-v5536pp6&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Key TakeawaysNvidia isn’t seeking licenses for an H200 successor in China, its 10-Q says. Holders should count China’s data centers as zero."
-    },
-    {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq futures waver with AI trade in focus",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T09:00:00Z",
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "QQQ",
-        "DIA",
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Stocks enter the last full week of trading before the Christmas holiday season with the AI trade in focus."
-    },
-    {
       "title": "Último día para cobrar el dividendo de Unicaja",
       "source": "Expansión Mercados",
       "published": "2026-12-14T08:22:24Z",
@@ -424,39 +456,6 @@
         "ADA-EUR"
       ],
       "summary": "Las dos Socimis inmobiliarias cotizadas en el Ibex reciben al unísono, en medio de la nueva ola de subidas de los tipos de interés, un aumento de la ofensiva de las firmas bajistas. Leer"
-    },
-    {
-      "title": "¿En qué valores invierto en la recta final del año?",
-      "source": "Expansión Mercados",
-      "published": "2026-12-14T06:45:43Z",
-      "link": "https://www.expansion.com/mercados/2026/12/14/valores-invierto-recta-final-ano.html",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ITX.MC",
-        "IBE.MC",
-        "BBVA.MC",
-        "CABK.MC",
-        "AMS.MC",
-        "TEF.MC",
-        "FER.MC",
-        "BTC-EUR"
-      ],
-      "summary": "¿Cuándo veremos al Ibex en los 20.000 puntos? ¿Qué opinión le merece ahora el bitcoin? ¿Debo aprovechar sus caídas para entrar? Gerardo Ortega, responsable de Gerardoortega.es, responde a sus dudas hoy 14 de diciembre..."
-    },
-    {
-      "title": "Suiza emerge también como refugio en Bolsa frente a la IA",
-      "source": "Expansión Mercados",
-      "published": "2026-12-14T00:25:35Z",
-      "link": "https://www.expansion.com/mercados/2026/12/14/suiza-emerge-tambien-refugio-bolsa-frente-ia.html",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "EWJ",
-        "V",
-        "ADA-EUR"
-      ],
-      "summary": "El franco suizo es uno de los activos refugio por excelencia. Pero más allá del mercado de divisas, las previsiones de los analistas para 2027 incluyen entre sus preferencias a la Bolsa de Zurich, gracias a su elevada..."
     }
   ]
 }
