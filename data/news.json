@@ -1,13 +1,123 @@
 {
-  "last_updated": "2026-12-14T06:31:15Z",
-  "overall_sentiment": -0.005,
+  "last_updated": "2026-12-14T06:41:14Z",
+  "overall_sentiment": -0.062,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Director de Disc Medicine vende 135.052 dólares en acciones de la empresa",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T06:41:14Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-disc-medicine-vende-135052-dolares-en-acciones-de-la-empresa-93CH-3963661",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "BofA nombra sus valores favoritos en el sector europeo de audífonos",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T06:41:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/bofa-nombra-sus-valores-favoritos-en-el-sector-europeo-de-audifonos-3963662",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "BAC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Jefferies rebaja Michelin a \"mantener\" y recorta el precio objetivo a 34 euros",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T06:41:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/jefferies-rebaja-michelin-a-mantener-y-recorta-el-precio-objetivo-a-34-euros-93CH-3963656",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Rio Tinto firma un acuerdo de streaming de plata con Franco-Nevada por 2.750 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T06:41:14Z",
+      "link": "https://es.investing.com/news/company-news/rio-tinto-firma-un-acuerdo-de-streaming-de-plata-con-franconevada-por-2750-millones-de-dolares-3963659",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SLV",
+        "NFLX",
+        "DIS",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Trump y Xi se reúnen en Florida el martes en medio de tensiones comerciales",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T06:41:14Z",
+      "link": "https://es.investing.com/news/economy-news/trump-y-xi-se-reunen-en-florida-el-martes-en-medio-de-tensiones-comerciales-3963654",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Burbuja de IA o crisis de deuda? Los cisnes negros que pueden sacudir 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T06:41:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/burbuja-de-ia-o-crisis-de-deuda-los-cisnes-negros-que-pueden-sacudir-2027-3963650",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El director de operaciones de Abercrombie & Fitch vende acciones por 293.640 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T06:41:14Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-operaciones-de-abercrombie--fitch-vende-acciones-por-293640-dolares-93CH-3963649",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Luckin Coffee recibe calificación de compra y precio objetivo de 45,40 dólares por parte de HSBC",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T06:41:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/luckin-coffee-recibe-calificacion-de-compra-y-precio-objetivo-de-4540-dolares-por-parte-de-hsbc-93CH-3963647",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La bolsa hoy: IBEX 35, Euro Dólar, petróleo, IA y bancos centrales",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T06:41:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/la-bolsa-hoy-ibex-35-euro-dolar-petroleo-ia-y-bancos-centrales-3963641",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLE",
+        "USO",
+        "XOM",
+        "CVX",
+        "TTE.PA",
+        "ITX.MC",
+        "IBE.MC",
+        "BBVA.MC",
+        "CABK.MC",
+        "AMS.MC",
+        "TEF.MC",
+        "FER.MC"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Jefferies rebaja Costco a neutral por valoración",
       "source": "Investing.com ES",
-      "published": "2026-12-14T06:31:15Z",
+      "published": "2026-12-14T06:41:14Z",
       "link": "https://es.investing.com/news/analyst-ratings/jefferies-rebaja-costco-a-neutral-por-valoracion-93CH-3963640",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,101 +127,23 @@
       "summary": ""
     },
     {
-      "title": "BMO Capital rebaja la calificación de Abaxx Technologies por perspectivas de ingresos más lentas",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T06:31:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/bmo-capital-rebaja-la-calificacion-de-abaxx-technologies-por-perspectivas-de-ingresos-mas-lentas-93CH-3963639",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Jefferies inicia cobertura de Anthropic con compra y ve un alza del 36%",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T06:31:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/jefferies-inicia-cobertura-de-anthropic-con-compra-y-ve-un-alza-del-36-93CH-3963635",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Anthropic obtiene calificación de Mejor Rendimiento y objetivo de 150 dólares de BMO Capital",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T06:31:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/anthropic-obtiene-calificacion-de-mejor-rendimiento-y-objetivo-de-150-dolares-de-bmo-capital-93CH-3963633",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El CFO de J.Jill, Mark W. Webb, vende 102.482 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T06:31:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-jjill-mark-w-webb-vende-102482-dolares-en-acciones-93CH-3963617",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "JPMorgan mejora su valoración de Ormat Technologies tras la caída y por las perspectivas geotérmicas",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T06:31:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/jpmorgan-mejora-su-valoracion-de-ormat-technologies-tras-la-caida-y-por-las-perspectivas-geotermicas-93CH-3963616",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "JPM"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de vehículos eléctricos chinos suben por apoyo gubernamental",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T06:31:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-vehiculos-electricos-chinos-suben-por-apoyo-gubernamental-3963609",
+      "title": "Beth Kindig Flags A ‘Buying Spree’ At NVDA’s 13-Year Valuation Low — Nomura Sees 52% AI Chip Supply Surge In 2027",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T06:26:40Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/beth-kindig-buying-spree-nvda-13-year-valuation-low-nomura-ai-chip-supply-surge-2027/cN5vZXZR9C0?.tsrc=rss",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
-        "UBER"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "KPN sube a Compra en UBS por perspectivas de crecimiento del FCL",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T06:31:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/kpn-sube-a-compra-en-ubs-por-perspectivas-de-crecimiento-del-fcl-93CH-3963607",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "UBS sube la calificación de Aegon a Comprar por una rentabilidad prevista del 12%",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T06:31:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/ubs-sube-la-calificacion-de-aegon-a-comprar-por-una-rentabilidad-prevista-del-12-93CH-3963606",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Evercore recorta el precio objetivo de Nvidia por riesgos de financiación en neoclouds",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T06:31:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/evercore-recorta-el-precio-objetivo-de-nvidia-por-riesgos-de-financiacion-en-neoclouds-3963605",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
+        "XLK",
+        "SMH",
         "NVDA",
-        "ORCL"
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM",
+        "ETH-EUR"
       ],
-      "summary": ""
+      "summary": "Nomura expects custom chip supply to nearly double to 33.4 GW in 2027, overtaking Nvidia’s VR200 chips at 30.3 GW."
     },
     {
       "title": "Nvidia: Evercore cuts price target on rising neocloud financing risks",
@@ -141,6 +173,23 @@
         "NVDA"
       ],
       "summary": "Key TakeawaysNvidia (NVDA) stands to benefit from Morgan Stanley’s forecast of $1. 6 trillion in hyperscaler capital spending in 2027."
+    },
+    {
+      "title": "Apple Isn’t Taking a ‘Passive Role’ in AI, Says John Ternus, but Is Siri Really ‘Uniquely’ Capable?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T05:27:33Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/apple-isn-t-taking-passive-052733055.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "AAPL",
+        "MSFT",
+        "PLTR",
+        "LLY"
+      ],
+      "summary": "Apple Inc. (NASDAQ:AAPL) CEO John Ternus has defended the company’s AI strategy amid criticism that it is falling behind rivals, including OpenAI’s ChatGPT, Space Exploration Technologies Corp.’s (NASDAQ:SPCX) Grok an..."
     },
     {
       "title": "Ranking the \"Magnificent Seven\" by Upside Into 2027: Here's Where Nvidia Lands",
@@ -258,36 +307,6 @@
         "AAPL"
       ],
       "summary": "Apple shares are up 25% so far this year, eclipsing most major technology stocks and outperforming the S&P 500."
-    },
-    {
-      "title": "CoreWeave, IREN and Nebius Slump After Nvidia Flags Neocloud Funding Delays. Time to Buy?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T04:15:14Z",
-      "link": "https://www.tikr.com/blog/coreweave-iren-and-nebius-slump-after-nvidia-flags-neocloud-funding-delays-time-to-buy?ref=yahoofinance&tlnk=yf-261213-chm4fj3p&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "ORCL",
-        "PLTR",
-        "CAT"
-      ],
-      "summary": "Key TakeawaysNvidia (NVDA) flagged funding and construction delays among neocloud providers, adding pressure to AI infrastructure stocks. CoreWeave (CRWV) reported quarterly net interest expense exceeding operating in..."
-    },
-    {
-      "title": "FPT and GitHub Launch Center of Excellence to Scale AI-Powered Software Development",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T04:00:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/fpt-github-launch-center-excellence-040000541.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "PLTR"
-      ],
-      "summary": "HANOI, Vietnam, December 14, 2026--Global technology and IT services provider FPT and GitHub, a Microsoft-owned company, has launched the FPT x GitHub Copilot Center of Excellence. The program aims to accelerate AI-po..."
     },
     {
       "title": "Suiza emerge también como refugio en Bolsa frente a la IA",
