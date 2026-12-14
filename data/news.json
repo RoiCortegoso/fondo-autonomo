@@ -1,125 +1,169 @@
 {
-  "last_updated": "2026-12-14T13:41:12Z",
-  "overall_sentiment": 0.129,
-  "overall_sentiment_label": "Neutral",
+  "last_updated": "2026-12-14T13:51:16Z",
+  "overall_sentiment": 0.157,
+  "overall_sentiment_label": "Positivo",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Superplanet adquiere ocho Bitcoin en tres días a 47.467 dólares cada uno",
+      "title": "HEICO adquiere Parker Medical en una operación totalmente en efectivo",
       "source": "Investing.com ES",
-      "published": "2026-12-14T13:41:12Z",
-      "link": "https://es.investing.com/news/sec-filings/superplanet-adquiere-ocho-bitcoin-en-tres-dias-a-47467-dolares-cada-uno-93CH-3964441",
+      "published": "2026-12-14T13:51:16Z",
+      "link": "https://es.investing.com/news/company-news/heico-adquiere-parker-medical-en-una-operacion-totalmente-en-efectivo-93CH-3964476",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Principal rebotan mientras el ciberataque entra en su día 12",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T13:51:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-principal-rebotan-mientras-el-ciberataque-entra-en-su-dia-12-3964477",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "DA Davidson eleva el precio objetivo de MP Materials a 65 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T13:51:16Z",
+      "link": "https://es.investing.com/news/analyst-ratings/da-davidson-eleva-el-precio-objetivo-de-mp-materials-a-65-dolares-93CH-3964474",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "DA Davidson recorta el precio objetivo de Huntington Bancshares a 18 dólares tras una brecha de datos",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T13:51:16Z",
+      "link": "https://es.investing.com/news/analyst-ratings/da-davidson-recorta-el-precio-objetivo-de-huntington-bancshares-a-18-dolares-tras-una-brecha-de-datos-93CH-3964473",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "DA Davidson recorta el precio objetivo de Lakeland Industries a 14 dólares tras sus resultados",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T13:51:16Z",
+      "link": "https://es.investing.com/news/analyst-ratings/da-davidson-recorta-el-precio-objetivo-de-lakeland-industries-a-14-dolares-tras-sus-resultados-93CH-3964472",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "IceCure Medical en la conferencia de tecnología médica emergente de A.G.P.: plan de crecimiento",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T13:51:16Z",
+      "link": "https://es.investing.com/news/transcripts/icecure-medical-en-la-conferencia-de-tecnologia-medica-emergente-de-agp-plan-de-crecimiento-93CH-3964470",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "DA Davidson eleva el precio objetivo de Costco a 1.040 dólares por sus sólidas ventas comparables",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T13:51:16Z",
+      "link": "https://es.investing.com/news/analyst-ratings/da-davidson-eleva-el-precio-objetivo-de-costco-a-1040-dolares-por-sus-solidas-ventas-comparables-93CH-3964464",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "BTC-EUR",
-        "ADA-EUR"
+        "COST"
       ],
       "summary": ""
     },
     {
-      "title": "¿Por qué cae hoy la acción de HP?",
+      "title": "DA Davidson eleva el precio objetivo de Marzetti a 125 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-14T13:41:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-hp-93CH-3964438",
+      "published": "2026-12-14T13:51:16Z",
+      "link": "https://es.investing.com/news/analyst-ratings/da-davidson-eleva-el-precio-objetivo-de-marzetti-a-125-dolares-93CH-3964463",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué las acciones de Perimeter se disparan hoy?",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T13:51:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-perimeter-se-disparan-hoy-93CH-3964456",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de AJ Bell caen tras un presunto ciberataque a datos de clientes",
+      "source": "Investing.com ES",
+      "published": "2026-12-14T13:51:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-aj-bell-caen-tras-un-presunto-ciberataque-a-datos-de-clientes-93CH-3964455",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "El director financiero de Medalist Diversified compra 3.336 dólares en acciones de la empresa",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T13:41:12Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-financiero-de-medalist-diversified-compra-3336-dolares-en-acciones-de-la-empresa-93CH-3964437",
+      "title": "The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks",
+      "source": "MarketWatch",
+      "published": "2026-12-14T13:42:00Z",
+      "link": "https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "XLK",
+        "XLV",
+        "PLTR",
+        "JNJ",
+        "SAN.PA"
+      ],
+      "summary": "Shares of Bristol-Myers Squibb and Johnson & Johnson tumbled in premarket trade."
     },
     {
-      "title": "Strategy Inc informa sobre compra de bitcoin y expansión de su programa de recompra",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T13:41:12Z",
-      "link": "https://es.investing.com/news/sec-filings/strategy-inc-informa-sobre-compra-de-bitcoin-y-expansion-de-su-programa-de-recompra-93CH-3964435",
+      "title": "Exchange-Traded Funds Higher, Equity Futures Mixed Pre-Bell Monday Amid Recovery in Global Stocks",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T13:30:33Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-equity-133033447.html?.tsrc=rss",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
-        "BTC-EUR"
+        "SPY",
+        "VWCE.DE"
       ],
-      "summary": ""
+      "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was up 0.2%, and the actively tra"
     },
     {
-      "title": "Goldman Sachs rebaja la calificación de Birkenstock por preocupaciones sobre las perspectivas",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T13:41:12Z",
-      "link": "https://es.investing.com/news/analyst-ratings/goldman-sachs-rebaja-la-calificacion-de-birkenstock-por-preocupaciones-sobre-las-perspectivas-93CH-3964434",
+      "title": "Micron Can Finally Buy Back Its Stock. Should You?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T13:27:02Z",
+      "link": "https://www.fool.com/investing/2026/12/14/micron-can-finally-buy-back-its-stock-should-you/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "BAC",
+        "LLY"
+      ],
+      "summary": "A two-year federal handcuff just came off a chipmaker that trades for less than 10 times last year's earnings. Here is why that matters for your share of the pie."
+    },
+    {
+      "title": "“I’m Expecting Nvidia To Go To $30,” Says Former Fidelity Fund Manager George Noble, Who Predicts “A Total Meltdown In AI”",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T13:24:48Z",
+      "link": "https://247wallst.com/investing/2026/12/14/im-expecting-nvidia-to-go-to-30-says-former-fidelity-fund-manager-george-noble-who-predicts-a-total-meltdown-in-ai/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "GLD",
-        "GS"
+        "DIA",
+        "XLK",
+        "NVDA",
+        "PLTR",
+        "BAC"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de HP caen tras la advertencia de JPMorgan sobre el mercado de PC e impresión",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T13:41:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-hp-caen-tras-la-advertencia-de-jpmorgan-sobre-el-mercado-de-pc-e-impresion-3964432",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "JPM"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Digital Realty obtiene 600 millones de dólares de APG para centros de datos a hiperescala",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T13:41:12Z",
-      "link": "https://es.investing.com/news/company-news/digital-realty-obtiene-600-millones-de-dolares-de-apg-para-centros-de-datos-a-hiperescala-93CH-3964430",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Kratos obtiene ~200 millones de dólares en financiación hipersónica",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T13:41:12Z",
-      "link": "https://es.investing.com/news/company-news/kratos-obtiene-200-millones-de-dolares-en-financiacion-hipersonica-93CH-3964429",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Goldman Sachs recorta el precio objetivo de Robinhood a 97 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T13:41:12Z",
-      "link": "https://es.investing.com/news/analyst-ratings/goldman-sachs-recorta-el-precio-objetivo-de-robinhood-a-97-dolares-93CH-3964426",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "GLD",
-        "GS"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Goldman Sachs reitera su recomendación de compra en Kinder Morgan antes de resultados del 4T26",
-      "source": "Investing.com ES",
-      "published": "2026-12-14T13:41:12Z",
-      "link": "https://es.investing.com/news/analyst-ratings/goldman-sachs-reitera-su-recomendacion-de-compra-en-kinder-morgan-antes-de-resultados-del-4t26-93CH-3964424",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "VNQ",
-        "GLD",
-        "GS"
-      ],
-      "summary": ""
+      "summary": "A former Fidelity manager says a few lines of pencil math prove Nvidia is headed far lower. Nvidia's own earnings tell a different story in places, and one of his key claims has no source to back it."
     },
     {
       "title": "The Fed Just Hiked Rates Again. How Many More Hikes Are in Store?",
@@ -149,20 +193,35 @@
       "summary": "Tesla's merger hopes are gone, and what's left is shrinking profits and a sky-high valuation."
     },
     {
-      "title": "Goldman Sachs Sees the S&P 500 Rising 23% by the End of 2027",
+      "title": "AMD Is Down 16% This Week but Still Up Nearly 88% This Year. Is the Pullback a Buying Opportunity?",
       "source": "Yahoo Finance",
-      "published": "2026-12-14T13:13:18Z",
-      "link": "https://247wallst.com/investing/2026/12/14/goldman-sachs-sees-the-sp-500-rising-23-by-the-end-of-2027/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-14T13:17:11Z",
+      "link": "https://247wallst.com/investing/2026/12/14/amd-is-down-16-this-week-but-still-up-nearly-88-this-year-is-the-pullback-a-buying-opportunity/?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
-        "SPY",
-        "GLD",
-        "GS",
-        "ETH-EUR",
-        "SOL-EUR"
+        "DIA",
+        "XLK",
+        "AMD",
+        "PLTR",
+        "BAC",
+        "ETH-EUR"
       ],
-      "summary": "Goldman refused to cut its target even as the market sold off, which made the bet look bolder than before. The real test is whether earnings can carry it, and one cheaper rival fund may let you keep more of the upside."
+      "summary": "AMD's business is booming while its stock sinks on fears about AI financing and export controls. Rivals look cheaper and faster growing, so one question decides whether this slide creates a bargain or a trap."
+    },
+    {
+      "title": "Apple Stock Could Outperform Again In 2027 Despite Smartphone Market Pressure, Citi Says — Raises AAPL Price Target",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T13:16:19Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/apple-stock-could-outperform-again-in-2027-despite-smartphone-market-pressure-citi-says-raises-target-to-400/cN5vwO3R96e?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "AAPL",
+        "PLTR"
+      ],
+      "summary": "iPhone demand “should remain comparatively resilient,” with the broader smartphone market expected to return to growth in 2028, according to Citi."
     },
     {
       "title": "Target vs. Walmart: Which Stock Is Better Positioned for 2027?",
@@ -253,66 +312,6 @@
       "summary": "Investing.com -- Citi raised its price target on Apple to $400, saying iPhone demand should stay comparatively resilient even as the broader smartphone market faces pressure through 2027."
     },
     {
-      "title": "Dan Ives Says ORCL Stock Faces ‘White Knuckle’ Earnings Moment, Oracle May Have To ‘Rip The Bandaid Off’ On OpenAI Buildout",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T12:55:06Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-says-orcl-stock-faces-white-knuckle-earnings-moment-oracle-may-have-to-rip-the-bandaid-off-on-open-ai-buildout/cN5vHplR96E?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "ORCL",
-        "PLTR"
-      ],
-      "summary": "In an interview with CNBC, the tech bull stated that Oracle is the “poster child” for AI taking on debt."
-    },
-    {
-      "title": "Investors may be underestimating the risk of an economic slowdown, Goldman Sachs strategist warns",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T12:52:30Z",
-      "link": "https://finance.yahoo.com/markets/article/investors-may-be-underestimating-the-risk-of-an-economic-slowdown-goldman-sachs-strategist-warns-125230961.html?.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "DIA",
-        "GLD",
-        "GS"
-      ],
-      "summary": "Investors may be overlooking the first signs of economic weakness."
-    },
-    {
-      "title": "Tesla Stock Is Below $350 as Elon Musk Makes a Big New Robotaxi Claim About AI4 Cars",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T12:32:05Z",
-      "link": "https://247wallst.com/investing/2026/12/14/tesla-stock-is-below-350-as-elon-musk-makes-a-big-new-robotaxi-claim-about-ai4-cars/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "PLTR",
-        "UBER"
-      ],
-      "summary": "Elon Musk says every car with AI4 can be a robotaxi, a claim that could reshape Tesla's supply story overnight. But between capable hardware and paid rides sit approvals, owner terms, and a valuation that leaves no ro..."
-    },
-    {
-      "title": "What Can Make Tesla Stock A Buy?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T12:25:41Z",
-      "link": "https://www.trefis.com/stock/tsla/articles/634519/what-can-make-tesla-stock-a-buy-2/2026-12-14?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLK",
-        "TSLA",
-        "PLTR"
-      ],
-      "summary": "If you own Tesla or have been waiting to buy it, the past year has been hard to watch, with the shares down about 23% while the S&P 500 gained about 4%. Its energy storage business grew in 2025 while car sales shrank,..."
-    },
-    {
       "title": "Stocks are off to their worst December start since 2018. Now comes Oracle.",
       "source": "MarketWatch",
       "published": "2026-12-14T12:15:00Z",
@@ -330,7 +329,7 @@
       "summary": "Plus, Micron could take Nvidia’s profit-growth crown, and Wall Street wonders whether Netflix’s World Cup bet will pay off."
     },
     {
-      "title": "The quiet period on Anthropic is over. How Wall Street banks are valuing the AI giant.",
+      "title": "The Anthropic post-IPO quiet period is over. Here’s how Wall Street banks are valuing the AI giant.",
       "source": "MarketWatch",
       "published": "2026-12-14T12:07:00Z",
       "link": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories",
@@ -455,16 +454,6 @@
         "FER.MC"
       ],
       "summary": "La entidad recomienda diversificar las carteras entre sectores y activos, con tecnología, banca, salud e infraestructuras entre sus apuestas. También vuelve a encontrar atractivo en la renta fija y espera que el oro a..."
-    },
-    {
-      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-      "source": "MarketWatch",
-      "published": "2026-12-14T10:15:00Z",
-      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": "“She makes $40,000 a year, and I make close to $150,000.”"
     }
   ]
 }
