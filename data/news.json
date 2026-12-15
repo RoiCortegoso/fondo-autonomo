@@ -1,13 +1,29 @@
 {
-  "last_updated": "2026-12-15T01:51:18Z",
-  "overall_sentiment": 0.157,
-  "overall_sentiment_label": "Positivo",
+  "last_updated": "2026-12-15T02:01:18Z",
+  "overall_sentiment": 0.129,
+  "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "El petróleo se mantiene cerca de mínimos de 4 meses por temor a exceso de oferta",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T02:01:18Z",
+      "link": "https://es.investing.com/news/commodities-news/el-petroleo-se-mantiene-cerca-de-minimos-de-4-meses-por-temor-a-exceso-de-oferta-3964969",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLE",
+        "USO",
+        "XOM",
+        "CVX",
+        "TTE.PA"
+      ],
+      "summary": ""
+    },
+    {
       "title": "ARK de Cathie Wood compra acciones de CRISPR y vende NVIDIA",
       "source": "Investing.com ES",
-      "published": "2026-12-15T01:51:18Z",
+      "published": "2026-12-15T02:01:18Z",
       "link": "https://es.investing.com/news/company-news/ark-de-cathie-wood-compra-acciones-de-crispr-y-vende-nvidia-93CH-3964967",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -20,7 +36,7 @@
     {
       "title": "¿Por qué se desploma hoy la acción de Inghams?",
       "source": "Investing.com ES",
-      "published": "2026-12-15T01:51:18Z",
+      "published": "2026-12-15T02:01:18Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-inghams-93CH-3964966",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -30,7 +46,7 @@
     {
       "title": "Los futuros de las acciones de EE.UU. avanzan tras las caídas tecnológicas; Oracle sube",
       "source": "Investing.com ES",
-      "published": "2026-12-15T01:51:18Z",
+      "published": "2026-12-15T02:01:18Z",
       "link": "https://es.investing.com/news/stock-market-news/los-futuros-de-las-acciones-de-eeuu-avanzan-tras-las-caidas-tecnologicas-oracle-sube-3964964",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -43,7 +59,7 @@
     {
       "title": "La confianza del consumidor en Australia sube en diciembre pero sigue siendo pesimista",
       "source": "Investing.com ES",
-      "published": "2026-12-15T01:51:18Z",
+      "published": "2026-12-15T02:01:18Z",
       "link": "https://es.investing.com/news/economic-indicators/la-confianza-del-consumidor-en-australia-sube-en-diciembre-pero-sigue-siendo-pesimista-3964961",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -53,7 +69,7 @@
     {
       "title": "Orange County Bancorp impone un período de bloqueo para ejecutivos tras una interrupción de su plan 401(k)",
       "source": "Investing.com ES",
-      "published": "2026-12-15T01:51:18Z",
+      "published": "2026-12-15T02:01:18Z",
       "link": "https://es.investing.com/news/sec-filings/orange-county-bancorp-impone-un-periodo-de-bloqueo-para-ejecutivos-tras-una-interrupcion-de-su-plan-401k-93CH-3964960",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -63,7 +79,7 @@
     {
       "title": "Genius Sports en conferencia Craig-Hallum: flujo de caja y ventaja en datos",
       "source": "Investing.com ES",
-      "published": "2026-12-15T01:51:18Z",
+      "published": "2026-12-15T02:01:18Z",
       "link": "https://es.investing.com/news/transcripts/genius-sports-en-conferencia-craighallum-flujo-de-caja-y-ventaja-en-datos-93CH-3964959",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -78,7 +94,7 @@
     {
       "title": "Preformed Line Products anuncia cambios ejecutivos tras la jubilación de su vicepresidente",
       "source": "Investing.com ES",
-      "published": "2026-12-15T01:51:18Z",
+      "published": "2026-12-15T02:01:18Z",
       "link": "https://es.investing.com/news/sec-filings/preformed-line-products-anuncia-cambios-ejecutivos-tras-la-jubilacion-de-su-vicepresidente-93CH-3964958",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -88,7 +104,7 @@
     {
       "title": "El Banco de la Reserva de Australia vendió 36 toneladas de oro en una reestructuración de reservas",
       "source": "Investing.com ES",
-      "published": "2026-12-15T01:51:18Z",
+      "published": "2026-12-15T02:01:18Z",
       "link": "https://es.investing.com/news/economy-news/el-banco-de-la-reserva-de-australia-vendio-36-toneladas-de-oro-en-una-reestructuracion-de-cartera-3964956",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -101,7 +117,7 @@
     {
       "title": "Equinix emite 750 millones de dólares en bonos sénior al 6,300% con vencimiento en 2034",
       "source": "Investing.com ES",
-      "published": "2026-12-15T01:51:18Z",
+      "published": "2026-12-15T02:01:18Z",
       "link": "https://es.investing.com/news/sec-filings/equinix-emite-750-millones-de-dolares-en-bonos-senior-al-6300-con-vencimiento-en-2034-93CH-3964955",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -111,14 +127,52 @@
       "summary": ""
     },
     {
-      "title": "New England Realty Associates recibe propuesta de compra de un grupo inversor",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T01:51:18Z",
-      "link": "https://es.investing.com/news/sec-filings/new-england-realty-associates-recibe-propuesta-de-compra-de-un-grupo-inversor-93CH-3964954",
+      "title": "Democrats Will Soon Reclaim Control of Congress, While President Donald Trump Holds Veto Power. History Says This Is How the S&P 500 Will Perform in This Scenario.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T01:50:02Z",
+      "link": "https://www.fool.com/investing/2026/12/14/democrats-will-soon-reclaim-control-of-congress-while-president-donald-trump-holds-veto-power-history-says-this-is-how-the-s-and-p-500-will-perform-in-this-scenario/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "SPY",
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "Congress is in for a big shake-up in a few weeks."
+    },
+    {
+      "title": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T01:47:20Z",
+      "link": "https://finance.yahoo.com/m/168e3edf-639c-3715-b2fe-d64f7a61200e/dow-jones-futures%3A-s%26p-500%2C.html?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "QQQ",
+        "DIA",
+        "NVDA",
+        "TSLA",
+        "ORCL",
+        "LLY",
+        "SOL-EUR"
+      ],
+      "summary": "Dow Jones Futures: The S&P 500, Nasdaq and Nvidia stock sold off Monday, while Anthropic, SpaceX and Tesla rallied."
+    },
+    {
+      "title": "$500,000 Put Into QYLD in 2014 Has Paid Out $583,357 in Monthly Checks. The Shares Have Lost a Third of Their Value",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T01:33:31Z",
+      "link": "https://247wallst.com/investing/etf/2026/12/14/500000-put-into-qyld-in-2014-has-paid-out-583357-in-monthly-checks-the-shares-have-lost-a-third-of-their-value/?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "LLY",
+        "CAT"
+      ],
+      "summary": "A monthly income fund never missed a payment in over a decade, and the checks more than repaid the original stake. So why does the final tally tell a more complicated story about what a retiree really keeps?"
     },
     {
       "title": "Nvidia Stock Is Down 46%. Is It a No-Brainer Buy at $127 or a Value Trap?",
@@ -134,19 +188,6 @@
         "PLTR"
       ],
       "summary": "Nvidia has shed trillions of dollars in market value amid a wave of negative headlines."
-    },
-    {
-      "title": "Anthropic vs SpaceX: Which IPO Is the One to Own in 2027 and Beyond",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T01:20:02Z",
-      "link": "https://www.fool.com/investing/2026/12/14/anthropic-vs-spacex-which-ipo-is-the-one-to-own-in-2027-and-beyond/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "The two companies will spend huge amounts on AI over the next few years."
     },
     {
       "title": "‘That Stock Could Go Down Considerably,’ Suze Orman Just Warned if Nvidia Breaks This Price. An S&P 500 Index Fund Has Fallen on Every One of the Stock’s 7 Worst Days Since October",
@@ -219,25 +260,6 @@
         "LLY"
       ],
       "summary": "The final tally of his estate reads much like his investment decisions."
-    },
-    {
-      "title": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T00:55:54Z",
-      "link": "https://finance.yahoo.com/m/168e3edf-639c-3715-b2fe-d64f7a61200e/dow-jones-futures%3A-s%26p-500%2C.html?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "QQQ",
-        "DIA",
-        "NVDA",
-        "TSLA",
-        "ORCL",
-        "LLY",
-        "SOL-EUR"
-      ],
-      "summary": "Dow Jones Futures: The S&P 500, Nasdaq and Nvidia stock sold off Monday, while Anthropic, SpaceX and Tesla rallied."
     },
     {
       "title": "JPMorgan alaba a BBVA, CaixaBank y Bankinter y descarta a Sabadell",
@@ -396,18 +418,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "‘I left the jewelry box at my father’s house for personal reasons’"
-    },
-    {
-      "title": "Tapper questions CEO on his company’s pending sale to Nvidia",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T23:19:52Z",
-      "link": "https://www.cnn.com/2026/12/14/business/video/tapper-presses-ceo-on-his-companys-pending-sale-to-nvidia-the-lead-jake-tapper?cid=external-feeds_iluminar_yahoo&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Hugging Face CEO & Co-founder Clément Delangue joins The Lead."
     },
     {
       "title": "Las constructoras dan el ‘sorpasso’ en Bolsa a la banca, que se va a la cola",
