@@ -1,112 +1,129 @@
 {
-  "last_updated": "2026-12-15T12:41:16Z",
-  "overall_sentiment": 0.105,
+  "last_updated": "2026-12-15T12:51:19Z",
+  "overall_sentiment": 0.067,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "¿Por qué se dispara hoy la acción de Kodiak Sciences?",
+      "title": "Gold Hart Copper actualiza el avance de su exploración en Chile",
       "source": "Investing.com ES",
-      "published": "2026-12-15T12:41:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-kodiak-sciences-93CH-3965809",
+      "published": "2026-12-15T12:51:19Z",
+      "link": "https://es.investing.com/news/company-news/gold-hart-copper-actualiza-el-avance-de-su-exploracion-en-chile-93CH-3965839",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GLD"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "YYForce recomprará 75.748 acciones a 1,00 dólar cada una",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T12:51:19Z",
+      "link": "https://es.investing.com/news/company-news/yyforce-recomprara-75748-acciones-a-100-dolar-cada-una-93CH-3965838",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "S&P Global logra un rendimiento del 67% tras la señal de Valor Justo de InvestingPro",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T12:51:19Z",
+      "link": "https://es.investing.com/news/investment-ideas/sp-global-logra-un-rendimiento-del-67-tras-la-senal-de-valor-justo-de-investingpro-93CH-3965837",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Canaccord reitera su recomendación de compra en AbbVie por los datos del ensayo de Rinvoq en HS",
+      "title": "¿Por qué sube hoy la acción de Tesla?",
       "source": "Investing.com ES",
-      "published": "2026-12-15T12:41:16Z",
-      "link": "https://es.investing.com/news/analyst-ratings/canaccord-reitera-su-recomendacion-de-compra-en-abbvie-por-los-datos-del-ensayo-de-rinvoq-en-hs-93CH-3965798",
+      "published": "2026-12-15T12:51:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-tesla-93CH-3965836",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "TSLA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Gerresheimer confirma conversaciones de adquisición mientras One Rock Capital estudia una oferta",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T12:51:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/gerresheimer-confirma-conversaciones-de-adquisicion-mientras-one-rock-capital-estudia-una-oferta-3965831",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Baird reitera su calificación de Mejor Rendimiento en Micron con objetivo de 1.520 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T12:51:19Z",
+      "link": "https://es.investing.com/news/analyst-ratings/baird-reitera-su-calificacion-de-mejor-rendimiento-en-micron-con-objetivo-de-1520-dolares-93CH-3965823",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
+        "XLK",
         "VNQ",
-        "NVO"
+        "PLTR"
       ],
       "summary": ""
     },
     {
-      "title": "Deutsche Bank rebaja la calificación de Arthur J. Gallagher por el ciclo de seguros",
+      "title": "Baird eleva el precio objetivo de Cloudflare a 425 dólares por acuerdo de IA de 8.600 millones",
       "source": "Investing.com ES",
-      "published": "2026-12-15T12:41:16Z",
-      "link": "https://es.investing.com/news/analyst-ratings/deutsche-bank-rebaja-la-calificacion-de-arthur-j-gallagher-por-el-ciclo-de-seguros-93CH-3965797",
+      "published": "2026-12-15T12:51:19Z",
+      "link": "https://es.investing.com/news/analyst-ratings/baird-eleva-el-precio-objetivo-de-cloudflare-a-425-dolares-por-acuerdo-de-ia-de-8600-millones-93CH-3965822",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "ALV.DE"
+        "XLK",
+        "ORCL",
+        "PLTR"
       ],
       "summary": ""
     },
     {
-      "title": "Kodiak Sciences sube un 14% tras el éxito de Keyzelody en ensayo de fase 3",
+      "title": "Baird recorta el precio objetivo de Oracle a 150 dólares por revisión de valoración",
       "source": "Investing.com ES",
-      "published": "2026-12-15T12:41:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/kodiak-sciences-sube-un-14-tras-el-exito-de-keyzelody-en-ensayo-de-fase-3-3965796",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
+      "published": "2026-12-15T12:51:19Z",
+      "link": "https://es.investing.com/news/analyst-ratings/baird-recorta-el-precio-objetivo-de-oracle-a-150-dolares-por-revision-de-valoracion-93CH-3965820",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "ORCL",
+        "PLTR"
+      ],
       "summary": ""
     },
     {
-      "title": "SLB anuncia que su director de Tecnología, Demosthenis Pafitis, dejará el cargo para asumir un rol asesor",
+      "title": "Needham recorta el precio objetivo de MKS Instruments a 255 dólares tras el Día del Inversor",
       "source": "Investing.com ES",
-      "published": "2026-12-15T12:41:16Z",
-      "link": "https://es.investing.com/news/sec-filings/slb-anuncia-que-su-director-de-tecnologia-demosthenis-pafitis-dejara-el-cargo-para-asumir-un-rol-asesor-93CH-3965768",
+      "published": "2026-12-15T12:51:19Z",
+      "link": "https://es.investing.com/news/analyst-ratings/needham-recorta-el-precio-objetivo-de-mks-instruments-a-255-dolares-tras-el-dia-del-inversor-93CH-3965819",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "BlossomHill presenta datos sobre el cáncer de BH-30236 en la reunión ASH",
+      "title": "Perspectivas de UBS para metales preciosos hasta 2027: objetivos para oro y plata",
       "source": "Investing.com ES",
-      "published": "2026-12-15T12:41:16Z",
-      "link": "https://es.investing.com/news/company-news/blossomhill-presenta-datos-sobre-el-cancer-de-bh30236-en-la-reunion-ash-93CH-3965767",
+      "published": "2026-12-15T12:51:19Z",
+      "link": "https://es.investing.com/news/commodities-news/perspectivas-de-ubs-para-metales-preciosos-hasta-2027-objetivos-para-oro-y-plata-3965829",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "uniQure publica datos a 36 meses de su terapia génica para el Huntington en The Lancet",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T12:41:16Z",
-      "link": "https://es.investing.com/news/company-news/uniqure-publica-datos-a-36-meses-de-su-terapia-genica-para-el-huntington-en-the-lancet-93CH-3965766",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "LSI Industries presenta objetivos para el año fiscal 2032 con un plan de crecimiento de ingresos del 60%",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T12:41:16Z",
-      "link": "https://es.investing.com/news/company-news/lsi-industries-presenta-objetivos-para-el-ano-fiscal-2032-con-un-plan-de-crecimiento-de-ingresos-del-60-93CH-3965765",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "IsoEnergy cartografía 260 km de objetivos de uranio en la cuenca de Athabasca",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T12:41:16Z",
-      "link": "https://es.investing.com/news/company-news/isoenergy-cartografia-260-km-de-objetivos-de-uranio-en-la-cuenca-de-athabasca-93CH-3965764",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "L3Harris invierte en Skyways y firma un acuerdo de VTOL autónomo",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T12:41:16Z",
-      "link": "https://es.investing.com/news/company-news/l3harris-invierte-en-skyways-y-firma-un-acuerdo-de-vtol-autonomo-93CH-3965762",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
+      "matched_tickers": [
+        "GLD",
+        "SLV",
+        "META"
+      ],
       "summary": ""
     },
     {
@@ -120,6 +137,20 @@
         "IBE.MC"
       ],
       "summary": "Iberdrola abonará en febrero un dividendo a cuenta de 0,275 euros brutos por acción con cargo a los resultados de 2026, un 8,7% más que el año anterior. Los accionistas podrán elegir entre cobrar en efectivo, recibir..."
+    },
+    {
+      "title": "The Crash May Only Be Getting Started: 2 ETF Moves to Make Before the Next Leg Down",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T12:35:00Z",
+      "link": "https://www.marketbeat.com/articles/the-crash-may-only-be-getting-started-2-etf-moves-to-make-before-the-next-leg-down/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "sentiment_score": -0.333,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "DIA",
+        "XLV",
+        "CAT"
+      ],
+      "summary": "Small put hedges on communication services and an equal-weight biotech ETF offer a 2-part plan to ride out a deeper sell-off and position for a 2027 rebound."
     },
     {
       "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
@@ -223,21 +254,6 @@
         "BAC"
       ],
       "summary": "Investing.com -- JPMorgan has added Microsoft (NASDAQ: MSFT) to its Analyst Focus List, describing the stock’s recent pullback as an attractive entry point."
-    },
-    {
-      "title": "Premarket movers: Oracle rises; Kodak, Cloudflare and Dave & Buster’s jump",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T12:27:02Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-oracle-rises-kodak-122702690.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "ORCL",
-        "INTC",
-        "PLTR"
-      ],
-      "summary": "Investing.com -U.S. stock index futures rose on Tuesday as Oracle’s stronger-than-expected quarterly results and upbeat revenue outlook helped ease concerns about the sustainability of artificial intelligence infrastr..."
     },
     {
       "title": "Below $130 a Share, Nvidia Trades at “Less Than 10 Times Next Year’s” Earnings. What’s Priced In?",
