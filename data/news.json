@@ -1,13 +1,82 @@
 {
-  "last_updated": "2026-12-15T03:11:20Z",
-  "overall_sentiment": 0.129,
+  "last_updated": "2026-12-15T03:21:17Z",
+  "overall_sentiment": 0.071,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Bitcoin cae a 45.500 dólares por temores sobre tipos de interés e IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T03:21:17Z",
+      "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-cae-a-45500-dolares-por-temores-sobre-tipos-de-interes-e-ia-3965004",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "TLT",
+        "BTC-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Las bolsas asiáticas caen arrastradas por los fabricantes de chips",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T03:21:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-bolsas-asiaticas-caen-arrastradas-por-los-fabricantes-de-chips-3964994",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SMH",
+        "QCOM",
+        "INTC",
+        "TSM",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Heartland Express declara un dividendo trimestral de 0,02 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T03:21:17Z",
+      "link": "https://es.investing.com/news/company-news/heartland-express-declara-un-dividendo-trimestral-de-002-dolares-93CH-3964983",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "World Kinect declara un dividendo trimestral de 0,23 dólares por acción pagadero el 15 de enero",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T03:21:17Z",
+      "link": "https://es.investing.com/news/company-news/world-kinect-declara-un-dividendo-trimestral-de-023-dolares-por-accion-pagadero-el-15-de-enero-93CH-3964982",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "KREF declara un dividendo de 0,10 dólares por acción para el cuarto trimestre de 2026",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T03:21:17Z",
+      "link": "https://es.investing.com/news/company-news/kref-declara-un-dividendo-de-010-dolares-por-accion-para-el-cuarto-trimestre-de-2026-93CH-3964981",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Ameris Bancorp declara un dividendo trimestral de 0,20 dólares por acción",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T03:21:17Z",
+      "link": "https://es.investing.com/news/company-news/ameris-bancorp-declara-un-dividendo-trimestral-de-020-dolares-por-accion-93CH-3964980",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Japón retrasa la modernización de destructores Aegis por presupuesto",
       "source": "Investing.com ES",
-      "published": "2026-12-15T03:11:20Z",
+      "published": "2026-12-15T03:21:17Z",
       "link": "https://es.investing.com/news/stock-market-news/japon-retrasa-la-modernizacion-de-destructores-aegis-por-presupuesto-93CH-3964974",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -19,7 +88,7 @@
     {
       "title": "Quedan menos de 3 días: encuentra tus acciones ganadoras de 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-15T03:11:20Z",
+      "published": "2026-12-15T03:21:17Z",
       "link": "https://es.investing.com/news/stock-market-news/quedan-menos-de-3-dias-encuentra-tus-acciones-ganadoras-de-2027-3964973",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -29,7 +98,7 @@
     {
       "title": "La producción industrial de China crece menos de lo esperado en noviembre",
       "source": "Investing.com ES",
-      "published": "2026-12-15T03:11:20Z",
+      "published": "2026-12-15T03:21:17Z",
       "link": "https://es.investing.com/news/economic-indicators/la-produccion-industrial-de-china-crece-menos-de-lo-esperado-en-noviembre-3964972",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -41,7 +110,7 @@
     {
       "title": "El petróleo se mantiene cerca de mínimos de 4 meses por temor a exceso de oferta",
       "source": "Investing.com ES",
-      "published": "2026-12-15T03:11:20Z",
+      "published": "2026-12-15T03:21:17Z",
       "link": "https://es.investing.com/news/commodities-news/el-petroleo-se-mantiene-cerca-de-minimos-de-4-meses-por-temor-a-exceso-de-oferta-3964969",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -55,75 +124,16 @@
       "summary": ""
     },
     {
-      "title": "ARK de Cathie Wood compra acciones de CRISPR y vende NVIDIA",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T03:11:20Z",
-      "link": "https://es.investing.com/news/company-news/ark-de-cathie-wood-compra-acciones-de-crispr-y-vende-nvidia-93CH-3964967",
+      "title": "Oracle's next move could rattle more than its own stock",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T03:03:00Z",
+      "link": "https://www.thestreet.com/investing/stocks/oracles-next-move-could-rattle-more-than-its-own-stock?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "NVDA",
-        "CAT"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué se desploma hoy la acción de Inghams?",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T03:11:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-inghams-93CH-3964966",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Los futuros de las acciones de EE.UU. avanzan tras las caídas tecnológicas; Oracle sube",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T03:11:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/los-futuros-de-las-acciones-de-eeuu-avanzan-tras-las-caidas-tecnologicas-oracle-sube-3964964",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "QQQ",
         "ORCL"
       ],
-      "summary": ""
-    },
-    {
-      "title": "La confianza del consumidor en Australia sube en diciembre pero sigue siendo pesimista",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T03:11:20Z",
-      "link": "https://es.investing.com/news/economic-indicators/la-confianza-del-consumidor-en-australia-sube-en-diciembre-pero-sigue-siendo-pesimista-3964961",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Orange County Bancorp impone un período de bloqueo para ejecutivos tras una interrupción de su plan 401(k)",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T03:11:20Z",
-      "link": "https://es.investing.com/news/sec-filings/orange-county-bancorp-impone-un-periodo-de-bloqueo-para-ejecutivos-tras-una-interrupcion-de-su-plan-401k-93CH-3964960",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Genius Sports en conferencia Craig-Hallum: flujo de caja y ventaja en datos",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T03:11:20Z",
-      "link": "https://es.investing.com/news/transcripts/genius-sports-en-conferencia-craighallum-flujo-de-caja-y-ventaja-en-datos-93CH-3964959",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "MC.PA",
-        "RMS.PA"
-      ],
-      "summary": ""
+      "summary": "Oracle’s results after the close of Dec. 14 could move chip stocks, bond funds and the 401(k)s that hold them."
     },
     {
       "title": "Wall Street makes bold call on Anthropic stock after 46% rally",
@@ -185,6 +195,21 @@
       "summary": "Dow Jones Futures: The S&P 500, Nasdaq and Nvidia stock sold off Monday, while Anthropic, SpaceX and Tesla rallied."
     },
     {
+      "title": "Oracle Wraps Abilene Data Center Ahead of Schedule, Earning Praise From OpenAI’s Greg Brockman: ‘Grateful for Our Partnership’",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T01:46:32Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/oracle-wraps-abilene-data-center-014632123.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "ORCL",
+        "PLTR"
+      ],
+      "summary": "On Monday, OpenAI president and co-founder Greg Brockman praised Oracle Corp. (NYSE:ORCL) after the company completed a massive AI data center campus in Abilene, Texas, ahead of schedule, marking a major milestone in..."
+    },
+    {
       "title": "$500,000 Put Into QYLD in 2014 Has Paid Out $583,357 in Monthly Checks. The Shares Have Lost a Third of Their Value",
       "source": "Yahoo Finance",
       "published": "2026-12-15T01:33:31Z",
@@ -213,6 +238,19 @@
         "PLTR"
       ],
       "summary": "Nvidia has shed trillions of dollars in market value amid a wave of negative headlines."
+    },
+    {
+      "title": "Anthropic vs SpaceX: Which IPO Is the One to Own in 2027 and Beyond",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T01:20:02Z",
+      "link": "https://www.fool.com/investing/2026/12/14/anthropic-vs-spacex-which-ipo-is-the-one-to-own-in-2027-and-beyond/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "The two companies will spend huge amounts on AI over the next few years."
     },
     {
       "title": "‘That Stock Could Go Down Considerably,’ Suze Orman Just Warned if Nvidia Breaks This Price. An S&P 500 Index Fund Has Fallen on Every One of the Stock’s 7 Worst Days Since October",
@@ -364,47 +402,6 @@
         "PLTR"
       ],
       "summary": "At 12 times run rate earnings, investors are being paid to take on a lot of uncertainty."
-    },
-    {
-      "title": "Microsoft (MSFT) Said An Internal Glitch Caused Its Azure Storage Outage",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T00:13:06Z",
-      "link": "https://finance.yahoo.com/technology/articles/microsoft-msft-said-internal-glitch-001306188.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "MSFT",
-        "ORCL",
-        "PLTR"
-      ],
-      "summary": "Microsoft (NasdaqGS:MSFT) experienced a multi region Azure Storage outage traced to an internal agent glitch, rather than a cyberattack. The disruption affected customers across several cloud regions before services w..."
-    },
-    {
-      "title": "Is FSD Subscription Expansion Altering The Investment Case For Tesla (TSLA)?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T00:12:37Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/fsd-subscription-expansion-altering-investment-001237964.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "TSLA"
-      ],
-      "summary": "Tesla has added China to the list of markets eligible for its monthly Full Self-Driving subscription and is preparing to roll out FSD Supervised to four Latin American countries, extending its shift toward software an..."
-    },
-    {
-      "title": "Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T00:07:28Z",
-      "link": "https://247wallst.com/investing/2026/12/14/chamath-palihapitiya-warns-the-ai-data-center-boom-is-hitting-a-funding-wall/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "A multi-gigawatt data center for Anthropic just stopped mid-build because its developer couldn't raise the cash. If debt now funds the AI boom, your 401(k) index fund may be more exposed than you think."
     },
     {
       "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
