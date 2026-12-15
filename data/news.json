@@ -1,13 +1,25 @@
 {
-  "last_updated": "2026-12-15T19:01:27Z",
-  "overall_sentiment": 0.04,
+  "last_updated": "2026-12-15T19:11:25Z",
+  "overall_sentiment": 0.011,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "El dólar canadiense sube ligeramente tras datos mixtos de inflación productora en EE.UU.",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T19:11:25Z",
+      "link": "https://es.investing.com/news/forex-news/el-dolar-canadiense-sube-ligeramente-mientras-el-billete-verde-cae-3966374",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIS"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Volvo confirma negociaciones con Geely sobre fábricas en Bélgica y China",
       "source": "Investing.com ES",
-      "published": "2026-12-15T19:01:27Z",
+      "published": "2026-12-15T19:11:25Z",
       "link": "https://es.investing.com/news/stock-market-news/volvo-confirma-negociaciones-con-geely-sobre-fabricas-en-belgica-y-china-3966372",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +29,7 @@
     {
       "title": "La acción de Sempra Energy alcanza un mínimos de 52 semanas en 17,45 USD",
       "source": "Investing.com ES",
-      "published": "2026-12-15T19:01:27Z",
+      "published": "2026-12-15T19:11:25Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-sempra-energy-alcanza-un-minimos-de-52-semanas-en-1745-usd-93CH-3966370",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -27,7 +39,7 @@
     {
       "title": "La acción de Valley National alcanza su mínimos de 52 semanas en 23,92 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-15T19:01:27Z",
+      "published": "2026-12-15T19:11:25Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-valley-national-alcanza-su-minimos-de-52-semanas-en-2392-dolares-93CH-3966368",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -37,7 +49,7 @@
     {
       "title": "Exclusiva: El director ejecutivo de Extreme Networks sobre cómo construir un negocio mayor en la era de la IA",
       "source": "Investing.com ES",
-      "published": "2026-12-15T19:01:27Z",
+      "published": "2026-12-15T19:11:25Z",
       "link": "https://es.investing.com/news/stock-market-news/exclusiva-el-director-ejecutivo-de-extreme-networks-sobre-como-construir-un-negocio-mayor-en-la-era-de-la-ia-3966369",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,7 +59,7 @@
     {
       "title": "Irregular triplica su valoración a 1.500 millones de dólares en ronda Serie B de 200 millones",
       "source": "Investing.com ES",
-      "published": "2026-12-15T19:01:27Z",
+      "published": "2026-12-15T19:11:25Z",
       "link": "https://es.investing.com/news/stock-market-news/irregular-triplica-su-valoracion-a-1500-millones-de-dolares-en-ronda-serie-b-de-200-millones-93CH-3966366",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -57,7 +69,7 @@
     {
       "title": "Las acciones de First Citizens BancShares tocan mínimos de 52 semanas en 17,20 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-15T19:01:27Z",
+      "published": "2026-12-15T19:11:25Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-first-citizens-bancshares-tocan-minimos-de-52-semanas-en-1720-dolares-93CH-3966363",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -67,7 +79,7 @@
     {
       "title": "Goldman Sachs señala los temas clave del sector minorista de cara a 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-15T19:01:27Z",
+      "published": "2026-12-15T19:11:25Z",
       "link": "https://es.investing.com/news/stock-market-news/goldman-sachs-senala-los-temas-clave-del-sector-minorista-de-cara-a-2027-3966365",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -80,7 +92,7 @@
     {
       "title": "Williams (Fed) pide más subidas de tipos para controlar la inflación",
       "source": "Investing.com ES",
-      "published": "2026-12-15T19:01:27Z",
+      "published": "2026-12-15T19:11:25Z",
       "link": "https://es.investing.com/news/economy-news/williams-fed-pide-mas-subidas-de-tipos-para-controlar-la-inflacion-3966361",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -92,20 +104,10 @@
     {
       "title": "Group 1 Automotive nombra vicepresidente de IA y Tecnología empresarial",
       "source": "Investing.com ES",
-      "published": "2026-12-15T19:01:27Z",
+      "published": "2026-12-15T19:11:25Z",
       "link": "https://es.investing.com/news/company-news/group-1-automotive-nombra-vicepresidente-de-ia-y-tecnologia-empresarial-93CH-3966360",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "In Touch Insight en la conferencia virtual GeoInvesting y MS Microcaps: impulso al crecimiento",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T19:01:27Z",
-      "link": "https://es.investing.com/news/transcripts/in-touch-insight-en-la-conferencia-virtual-geoinvesting-y-ms-microcaps-impulso-al-crecimiento-93CH-3966359",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
