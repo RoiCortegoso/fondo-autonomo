@@ -1,113 +1,127 @@
 {
-  "last_updated": "2026-12-15T22:01:12Z",
-  "overall_sentiment": 0.009,
+  "last_updated": "2026-12-15T22:11:15Z",
+  "overall_sentiment": -0.02,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Bloomia Holdings firma nuevos acuerdos de préstamo con directivos e inversores",
+      "title": "Las acciones de National Healthcare Properties caen tras oferta de acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-15T22:01:12Z",
-      "link": "https://es.investing.com/news/sec-filings/bloomia-holdings-firma-nuevos-acuerdos-de-prestamo-con-directivos-e-inversores-93CH-3966529",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
+      "published": "2026-12-15T22:11:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-national-healthcare-properties-caen-tras-oferta-de-acciones-3966543",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLV",
+        "UNH"
+      ],
       "summary": ""
     },
     {
-      "title": "Egan-Jones apoya el acuerdo entre Organigram y Aurora antes del voto del 21 de diciembre",
+      "title": "Wilton Resources cierra el primer tramo de su colocación privada",
       "source": "Investing.com ES",
-      "published": "2026-12-15T22:01:12Z",
-      "link": "https://es.investing.com/news/company-news/eganjones-apoya-el-acuerdo-entre-organigram-y-aurora-antes-del-voto-del-21-de-diciembre-93CH-3966525",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "MVB Financial ahorra 87.000 horas anuales con trabajadores de IA Claude",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T22:01:12Z",
-      "link": "https://es.investing.com/news/company-news/mvb-financial-ahorra-87000-horas-anuales-con-trabajadores-de-ia-claude-93CH-3966524",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Dana y PACCAR crean una empresa conjunta de transmisión para América del Norte",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T22:01:12Z",
-      "link": "https://es.investing.com/news/company-news/dana-y-paccar-crean-una-empresa-conjunta-de-transmision-para-america-del-norte-93CH-3966523",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director ejecutivo de Faraday Future invierte 125.000 dólares en acciones FFAI",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T22:01:12Z",
-      "link": "https://es.investing.com/news/company-news/el-director-ejecutivo-de-faraday-future-invierte-125000-dolares-en-acciones-ffai-93CH-3966522",
+      "published": "2026-12-15T22:11:15Z",
+      "link": "https://es.investing.com/news/company-news/wilton-resources-cierra-el-primer-tramo-de-su-colocacion-privada-93CH-3966542",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "XLK",
-        "PLTR",
+        "AMZN",
         "ADA-EUR"
       ],
       "summary": ""
     },
     {
-      "title": "X-energy nombra a E. James Ferland miembro de su consejo de administración",
+      "title": "La junta directiva de Stewards, Inc. aprueba cambios en su código de conducta empresarial y ética",
       "source": "Investing.com ES",
-      "published": "2026-12-15T22:01:12Z",
-      "link": "https://es.investing.com/news/company-news/xenergy-nombra-a-e-james-ferland-miembro-de-su-consejo-de-administracion-93CH-3966521",
+      "published": "2026-12-15T22:11:15Z",
+      "link": "https://es.investing.com/news/sec-filings/la-junta-directiva-de-stewards-inc-aprueba-cambios-en-su-codigo-de-conducta-empresarial-y-etica-93CH-3966541",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "First Farmers Financial eleva su dividendo trimestral un 9,8%",
+      "title": "Ocugen cancela su junta especial y presenta una propuesta revisada para aumentar acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-15T22:01:12Z",
-      "link": "https://es.investing.com/news/company-news/first-farmers-financial-eleva-su-dividendo-trimestral-un-98-93CH-3966520",
+      "published": "2026-12-15T22:11:15Z",
+      "link": "https://es.investing.com/news/sec-filings/ocugen-cancela-su-junta-especial-y-presenta-una-propuesta-revisada-para-aumentar-acciones-93CH-3966539",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director de Astrotech Robert McFarland renuncia a la junta",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T22:01:12Z",
-      "link": "https://es.investing.com/news/sec-filings/el-director-de-astrotech-robert-mcfarland-renuncia-a-la-junta-93CH-3966519",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Phoenix Energy One anuncia cambios en su equipo directivo",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T22:01:12Z",
-      "link": "https://es.investing.com/news/sec-filings/phoenix-energy-one-anuncia-cambios-en-su-equipo-directivo-93CH-3966513",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Banco Central de Chile sorprende con su primera subida de tipos desde 2022",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T22:01:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/banco-central-de-chile-sorprende-con-su-primera-subida-de-tipos-desde-2022-3966511",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "AMZN"
+        "V",
+        "ADA-EUR"
       ],
+      "summary": ""
+    },
+    {
+      "title": "Aprobaciones regulatorias completadas para la fusión de Rocket Lab con Iridium",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T22:11:15Z",
+      "link": "https://es.investing.com/news/sec-filings/aprobaciones-regulatorias-completadas-para-la-fusion-de-rocket-lab-con-iridium-93CH-3966536",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "BAC",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Directora de Mercantile Bank Amy L. Sparks compra acciones por 49.954 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T22:11:15Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directora-de-mercantile-bank-amy-l-sparks-compra-acciones-por-49954-dolares-93CH-3966535",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El presidente de Pagaya vende acciones por valor de 203.338 dólares para retención fiscal",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T22:11:15Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-presidente-de-pagaya-vende-acciones-por-valor-de-203338-dolares-para-retencion-fiscal-93CH-3966534",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Acción de SOLV Energy recibe calificación de compra y objetivo de 46 dólares de Clear Street",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T22:11:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/accion-de-solv-energy-recibe-calificacion-de-compra-y-objetivo-de-46-dolares-de-clear-street-93CH-3966533",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SOL-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Air Industries Group enfrenta demanda de Tenax Aerospace por fusión cancelada",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T22:11:15Z",
+      "link": "https://es.investing.com/news/sec-filings/air-industries-group-enfrenta-demanda-de-tenax-aerospace-por-fusion-cancelada-93CH-3966532",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "BA",
+        "AIR.PA",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Bloomia Holdings firma nuevos acuerdos de préstamo con directivos e inversores",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T22:11:15Z",
+      "link": "https://es.investing.com/news/sec-filings/bloomia-holdings-firma-nuevos-acuerdos-de-prestamo-con-directivos-e-inversores-93CH-3966529",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
       "summary": ""
     },
     {
