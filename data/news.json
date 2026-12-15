@@ -1,13 +1,89 @@
 {
-  "last_updated": "2026-12-15T06:11:16Z",
-  "overall_sentiment": 0.043,
+  "last_updated": "2026-12-15T06:21:17Z",
+  "overall_sentiment": 0.057,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Director ejecutivo de Adaptive Biotechnologies vende acciones por 14.841.581 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T06:21:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-adaptive-biotechnologies-vende-acciones-por-14841581-dolares-93CH-3965131",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El director ejecutivo de Dolphin Entertainment compra 4.890 dólares en acciones ordinarias",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T06:21:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-dolphin-entertainment-compra-4890-dolares-en-acciones-ordinarias-93CH-3965130",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Un accionista mayoritario compra 58.211 dólares en acciones de CV Sciences",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T06:21:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/un-accionista-mayoritario-compra-58211-dolares-en-acciones-de-cv-sciences-93CH-3965129",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "UBS rebaja la valoración de Indra por los riesgos de Minsait en IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T06:21:17Z",
+      "link": "https://es.investing.com/news/analyst-ratings/ubs-rebaja-la-valoracion-de-indra-por-los-riesgos-de-minsait-en-ia-93CH-3965123",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Nvidia ofrece a Amazon un año para pagar sus chips de IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T06:21:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/nvidia-ofrece-a-amazon-un-ano-para-pagar-sus-chips-de-ia-3965121",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SMH",
+        "NVDA",
+        "AMZN",
+        "QCOM",
+        "INTC",
+        "TSM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Las mejores acciones europeas de utilities para 2027, según JP Morgan",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T06:21:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-mejores-acciones-europeas-de-utilities-para-2027-segun-jp-morgan-3965122",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Paul J. Isaac compra 56.450 dólares en acciones de Stereotaxis",
       "source": "Investing.com ES",
-      "published": "2026-12-15T06:11:16Z",
+      "published": "2026-12-15T06:21:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/paul-j-isaac-compra-56450-dolares-en-acciones-de-stereotaxis-93CH-3965117",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +93,7 @@
     {
       "title": "La bolsa hoy: IBEX 35, Euro Dólar, Bitcoin, Nvidia y datos macro",
       "source": "Investing.com ES",
-      "published": "2026-12-15T06:11:16Z",
+      "published": "2026-12-15T06:21:17Z",
       "link": "https://es.investing.com/news/stock-market-news/la-bolsa-hoy-ibex-35-euro-dolar-bitcoin-nvidia-y-datos-macro-3965116",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +113,7 @@
     {
       "title": "Gran accionista compra 14.747 dólares en acciones de CV Sciences",
       "source": "Investing.com ES",
-      "published": "2026-12-15T06:11:16Z",
+      "published": "2026-12-15T06:21:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/gran-accionista-compra-14747-dolares-en-acciones-de-cv-sciences-93CH-3965115",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,74 +123,8 @@
     {
       "title": "Jefferies selecciona sus mejores valores en restauración y hoteles europeos",
       "source": "Investing.com ES",
-      "published": "2026-12-15T06:11:16Z",
+      "published": "2026-12-15T06:21:17Z",
       "link": "https://es.investing.com/news/stock-market-news/jefferies-selecciona-sus-mejores-valores-en-restauracion-y-hoteles-europeos-3965114",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Nvidia detiene envíos a China de chips de IA que cumplen la normativa estadounidense",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T06:11:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/nvidia-detiene-envios-a-china-de-chips-de-ia-que-cumplen-la-normativa-estadounidense-3965110",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SMH",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "TSM"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de APA Group caen tras una ampliación de capital de 744 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T06:11:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-apa-group-caen-tras-una-ampliacion-de-capital-de-744-millones-de-dolares-3965108",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director ejecutivo de BETA Technologies vende acciones por valor de 507.841 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T06:11:16Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-beta-technologies-vende-acciones-por-valor-de-507841-dolares-93CH-3965105",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Mitek Systems vende más de 1 millón de dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T06:11:16Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-mitek-systems-vende-mas-de-1-millon-de-dolares-en-acciones-93CH-3965104",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Argos Holdings vende acciones de Chewy por 400 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T06:11:16Z",
-      "link": "https://es.investing.com/news/insider-trading-news/argos-holdings-vende-acciones-de-chewy-por-400-millones-de-dolares-93CH-3965103",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Trump firma acuerdos comerciales provisionales con India y Vietnam en el G20",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T06:11:16Z",
-      "link": "https://es.investing.com/news/economy-news/trump-firma-acuerdos-comerciales-provisionales-con-india-y-vietnam-en-el-g20-3965102",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
