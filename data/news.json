@@ -1,119 +1,131 @@
 {
-  "last_updated": "2026-12-15T06:51:22Z",
-  "overall_sentiment": 0.057,
+  "last_updated": "2026-12-15T07:01:13Z",
+  "overall_sentiment": 0.086,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Hargreaves Lansdown suspende su servicio premium tras un ciberataque",
+      "title": "Directivo de SiTime vende acciones por valor de 566.054 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-15T06:51:22Z",
-      "link": "https://es.investing.com/news/company-news/hargreaves-lansdown-suspende-su-servicio-premium-tras-un-ciberataque-93CH-3965162",
+      "published": "2026-12-15T07:01:13Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-sitime-vende-acciones-por-valor-de-566054-dolares-93CH-3965181",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de Universal Electronics vende acciones por valor de 417.507 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T07:01:13Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-universal-electronics-vende-acciones-por-valor-de-417507-dolares-93CH-3965180",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Nvidia suspende envíos a China: ¿qué esperar de la acción?",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T07:01:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/nvidia-suspende-envios-a-china-que-esperar-de-la-accion-3965177",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "DIA"
+        "NVDA"
       ],
       "summary": ""
     },
     {
-      "title": "Barclays rebaja la calificación de la acción de Prysmian a neutral",
+      "title": "Deutsche Bank mejora la calificación de Renishaw por valoración",
       "source": "Investing.com ES",
-      "published": "2026-12-15T06:51:22Z",
-      "link": "https://es.investing.com/news/analyst-ratings/barclays-rebaja-la-calificacion-de-la-accion-de-prysmian-a-neutral-93CH-3965156",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-15T07:01:13Z",
+      "link": "https://es.investing.com/news/analyst-ratings/deutsche-bank-mejora-la-calificacion-de-renishaw-por-valoracion-93CH-3965176",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Stellantis llega a un acuerdo por el recall de airbags Takata defectuosos",
+      "title": "Brightspeed, respaldada por Apollo, se declara en quiebra y obtiene préstamo de 2.500 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-15T06:51:22Z",
-      "link": "https://es.investing.com/news/stock-market-news/stellantis-llega-a-un-acuerdo-por-el-recall-de-airbags-takata-defectuosos-93CH-3965155",
+      "published": "2026-12-15T07:01:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/brightspeed-respaldada-por-apollo-se-declara-en-quiebra-y-obtiene-prestamo-de-2500-millones-de-dolares-93CH-3965173",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Piper Sandler inicia cobertura de Coherent con Sobreponderar y objetivo de 330 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T06:51:22Z",
-      "link": "https://es.investing.com/news/analyst-ratings/piper-sandler-inicia-cobertura-de-coherent-con-sobreponderar-y-objetivo-de-330-dolares-93CH-3965145",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Piper Sandler rebaja Figma y recorta el precio objetivo a 20 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T06:51:22Z",
-      "link": "https://es.investing.com/news/analyst-ratings/piper-sandler-rebaja-figma-y-recorta-el-precio-objetivo-a-20-dolares-93CH-3965143",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director ejecutivo de Snowflake vende 541.653 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T06:51:22Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-snowflake-vende-541653-dolares-en-acciones-93CH-3965142",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director ejecutivo de Snowflake vende 17.684 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T06:51:22Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-snowflake-vende-17684-dolares-en-acciones-93CH-3965141",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director ejecutivo de Adaptive Biotechnologies vende acciones por 14.841.581 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T06:51:22Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-adaptive-biotechnologies-vende-acciones-por-14841581-dolares-93CH-3965131",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLV",
         "ADA-EUR"
       ],
       "summary": ""
     },
     {
-      "title": "El director ejecutivo de Dolphin Entertainment compra 4.890 dólares en acciones ordinarias",
+      "title": "¿Quieres batir al mercado? Esta estrategia IA gana +50% en 2026",
       "source": "Investing.com ES",
-      "published": "2026-12-15T06:51:22Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-dolphin-entertainment-compra-4890-dolares-en-acciones-ordinarias-93CH-3965130",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
+      "published": "2026-12-15T07:01:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/quieres-batir-al-mercado-esta-estrategia-ia-gana-50-en-2026-3965172",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Un accionista mayoritario compra 58.211 dólares en acciones de CV Sciences",
+      "title": "State Street negocia posibles acuerdos con unidades de UBS",
       "source": "Investing.com ES",
-      "published": "2026-12-15T06:51:22Z",
-      "link": "https://es.investing.com/news/insider-trading-news/un-accionista-mayoritario-compra-58211-dolares-en-acciones-de-cv-sciences-93CH-3965129",
+      "published": "2026-12-15T07:01:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/state-street-negocia-posibles-acuerdos-con-unidades-de-ubs-93CH-3965171",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
+    },
+    {
+      "title": "ABB invierte 200 millones de dólares para ampliar infraestructura eléctrica en Europa",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T07:01:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/abb-invierte-200-millones-de-dolares-para-ampliar-infraestructura-electrica-en-europa-93CH-3965169",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Cobertura de Northern Star restablecida por Goldman Sachs con calificación neutral",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T07:01:13Z",
+      "link": "https://es.investing.com/news/analyst-ratings/cobertura-de-northern-star-restablecida-por-goldman-sachs-con-calificacion-neutral-93CH-3965167",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GLD",
+        "GS"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La FDA aprueba Khondaya de Novartis para la enfermedad de Sjögren",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T07:01:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/la-fda-aprueba-khondaya-de-novartis-para-la-enfermedad-de-sjogren-93CH-3965163",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "SWI Compute Selects GIGABYTE as Primary OEM for Its NVIDIA-Accelerated AI Cloud in Europe",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T06:45:00Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/swi-compute-selects-gigabyte-primary-064500406.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "ORCL",
+        "PLTR",
+        "CAT"
+      ],
+      "summary": "SWI Compute, the AI Infrastructure business of SWI Group (Euronext Amsterdam: SWICH) an NVIDIA Cloud Partner, today announced that it has selected GIGABYTE as its primary OEM partner for its European AI factories. The..."
     },
     {
       "title": "Nvidia offers Amazon one-year payment window for AI chips, FT reports",
@@ -290,21 +302,6 @@
         "SOL-EUR"
       ],
       "summary": "Dow Jones Futures: The S&P 500, Nasdaq and Nvidia stock sold off Monday, while Anthropic, SpaceX and Tesla rallied."
-    },
-    {
-      "title": "Cathie Wood’s ARK Invest Trims NVDA Stock For Second Week, Doubles Down On This Gene-Editing Company",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T03:25:04Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-trims-nvda-stock-for-second-week-doubles-down-on-this-gene-editing-company/cN5UF8lRaG4?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "DIA",
-        "NVDA",
-        "CAT",
-        "SOL-EUR"
-      ],
-      "summary": "ARK Investment Management sold 42,518 Nvidia shares worth $5.3 million, while buying 333,808 shares in Crispr Therapeutics AG worth $13.2 million on Monday."
     },
     {
       "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
