@@ -1,24 +1,123 @@
 {
-  "last_updated": "2026-12-15T12:01:15Z",
-  "overall_sentiment": 0.033,
+  "last_updated": "2026-12-15T12:11:17Z",
+  "overall_sentiment": 0.005,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Mizuho eleva el precio objetivo de Medtronic a 120 dólares por perspectivas de crecimiento",
+      "title": "H.C. Wainwright reitera su recomendación de compra en Ionis Pharmaceuticals por las perspectivas de Tryngolza",
       "source": "Investing.com ES",
-      "published": "2026-12-15T12:01:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/mizuho-eleva-el-precio-objetivo-de-medtronic-a-120-dolares-por-perspectivas-de-crecimiento-93CH-3965632",
+      "published": "2026-12-15T12:11:17Z",
+      "link": "https://es.investing.com/news/analyst-ratings/hc-wainwright-reitera-su-recomendacion-de-compra-en-ionis-pharmaceuticals-por-las-perspectivas-de-tryngolza-93CH-3965686",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "XLV",
+        "VNQ",
+        "PLTR",
+        "JNJ",
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "GameStop amplía el plazo de aprobación del premio al rendimiento del director ejecutivo a 36 meses",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T12:11:17Z",
+      "link": "https://es.investing.com/news/sec-filings/gamestop-amplia-el-plazo-de-aprobacion-del-premio-al-rendimiento-del-director-ejecutivo-a-36-meses-93CH-3965685",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "BAC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "H.C. Wainwright reitera su recomendación de compra en Dianthus Therapeutics",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T12:11:17Z",
+      "link": "https://es.investing.com/news/analyst-ratings/hc-wainwright-reitera-su-recomendacion-de-compra-en-dianthus-therapeutics-93CH-3965684",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "VNQ",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Movimientos antes de la apertura: Oracle sube; Kodak, Cloudflare y Dave & Buster’s repuntan",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T12:11:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/movimientos-antes-de-la-apertura-oracle-sube-kodak-cloudflare-y-dave--busters-repuntan-3965682",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "ORCL"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Las previsiones de ingresos de Pfizer para 2027 no alcanzan el consenso",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T12:11:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-previsiones-de-ingresos-de-pfizer-para-2027-no-alcanzan-el-consenso-93CH-3965680",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Mizuho reafirma el precio objetivo de Oracle en 250 dólares tras un sólido trimestre",
+      "title": "Rick Rule adquiere el 9,9% de Orecap mediante colocación privada de 2,85 millones de dólares canadienses",
       "source": "Investing.com ES",
-      "published": "2026-12-15T12:01:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/mizuho-reafirma-el-precio-objetivo-de-oracle-en-250-dolares-tras-un-solido-trimestre-93CH-3965631",
+      "published": "2026-12-15T12:11:17Z",
+      "link": "https://es.investing.com/news/company-news/rick-rule-adquiere-el-99-de-orecap-mediante-colocacion-privada-de-285-millones-de-dolares-canadienses-93CH-3965679",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Pfizer presenta guía para 2027 y prevé caída de ingresos por vencimiento de patentes",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T12:11:17Z",
+      "link": "https://es.investing.com/news/company-news/pfizer-presenta-guia-para-2027-y-preve-caida-de-ingresos-por-vencimiento-de-patentes-93CH-3965674",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El tulisokibart de Merck cumple objetivos de fase 3 en colitis ulcerosa",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T12:11:17Z",
+      "link": "https://es.investing.com/news/company-news/el-tulisokibart-de-merck-cumple-objetivos-de-fase-3-en-colitis-ulcerosa-93CH-3965673",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Guggenheim reitera su recomendación de compra en Pinterest con objetivo de 22 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T12:11:17Z",
+      "link": "https://es.investing.com/news/analyst-ratings/guggenheim-reitera-su-recomendacion-de-compra-en-pinterest-con-objetivo-de-22-dolares-93CH-3965671",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Guggenheim mantiene su precio objetivo de 400 dólares en Oracle tras sólidos resultados del segundo trimestre fiscal",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T12:11:17Z",
+      "link": "https://es.investing.com/news/analyst-ratings/guggenheim-mantiene-su-precio-objetivo-de-400-dolares-en-oracle-tras-solidos-resultados-del-segundo-trimestre-fiscal-93CH-3965670",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
@@ -27,93 +126,16 @@
       "summary": ""
     },
     {
-      "title": "Needham eleva el precio objetivo de Lattice Semiconductor a 175 dólares por el catalizador PQC",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T12:01:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/needham-eleva-el-precio-objetivo-de-lattice-semiconductor-a-175-dolares-por-el-catalizador-pqc-93CH-3965629",
+      "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
+      "source": "MarketWatch",
+      "published": "2026-12-15T12:02:00Z",
+      "link": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "SMH",
-        "AVGO",
-        "TXN",
-        "CAT"
+        "AAPL"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Drugs Made In America Acquisition aumenta su compromiso de financiación provisional",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T12:01:15Z",
-      "link": "https://es.investing.com/news/sec-filings/drugs-made-in-america-acquisition-aumenta-su-compromiso-de-financiacion-provisional-93CH-3965628",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Mizuho recorta el precio objetivo de Fermi a 4 dólares desde 11 por cambio estratégico",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T12:01:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/mizuho-recorta-el-precio-objetivo-de-fermi-a-4-dolares-desde-11-por-cambio-estrategico-93CH-3965626",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Cantor Fitzgerald inicia cobertura de Comfort Systems USA con calificación de Sobreponderar",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T12:01:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/cantor-fitzgerald-inicia-cobertura-de-comfort-systems-usa-con-calificacion-de-sobreponderar-93CH-3965625",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Calificación de CNH Industrial mejorada por BofA por recuperación agrícola",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T12:01:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/calificacion-de-cnh-industrial-mejorada-por-bofa-por-recuperacion-agricola-93CH-3965612",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "BAC",
-        "SIE.DE",
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "El consejo de Chipotle autoriza un aumento de 1.300 millones de dólares en su programa de recompra de acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T12:01:15Z",
-      "link": "https://es.investing.com/news/sec-filings/el-consejo-de-chipotle-autoriza-un-aumento-de-1300-millones-de-dolares-en-su-programa-de-recompra-de-acciones-93CH-3965611",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Los inversores aumentan las apuestas bajistas en los principales mercados de acciones globales: Citi",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T12:01:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/los-inversores-aumentan-las-apuestas-bajistas-en-los-principales-mercados-de-acciones-globales-citi-3965610",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Close Brothers?",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T12:01:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-close-brothers-93CH-3965604",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "The drug company expects lower-than-expected sales next year as it grapples with top-selling therapies losing patent protection."
     },
     {
       "title": "Despite the stock-market selloff, fund managers are still bullish. And that’s why Bank of America is still bearish.",
@@ -129,6 +151,37 @@
       "summary": "Some 85% of fund managers think the Fed’s done tightening by the end of the first half. If the Fed isn’t, this could spell trouble."
     },
     {
+      "title": "Meta's $299 Muse Charm Is a Bet Against Apple's App Store",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T11:50:02Z",
+      "link": "https://www.fool.com/investing/2026/12/15/meta-usd299-muse-charm-is-a-bet-against-apple-app-store/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "AAPL",
+        "META",
+        "PLTR"
+      ],
+      "summary": "This social media enterprise's new pocket gadget looks like a toy, but it could be a play for control of AI commerce."
+    },
+    {
+      "title": "Nvidia Halts AI Chip Shipments to China as US Scrutiny Mounts",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T11:48:07Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-halts-ai-chip-shipments-114807800.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "NVDA",
+        "INTC",
+        "PLTR"
+      ],
+      "summary": "The suspension threatens Nvidia's efforts to maintain its presence in the Chinese artificial intelligence market."
+    },
+    {
       "title": "AI Fears Weigh on Asian Markets, Closing Tuesday in Red",
       "source": "Yahoo Finance",
       "published": "2026-12-15T11:45:09Z",
@@ -142,6 +195,34 @@
         "PLTR"
       ],
       "summary": "Asian markets closed in the red Tuesday, weighed down by artificial intelligence concerns, coupled w"
+    },
+    {
+      "title": "What Does Seagate Stock Offer That Apple Does Not?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T11:41:24Z",
+      "link": "https://www.trefis.com/stock/aapl/articles/634886/what-does-seagate-stock-offer-that-apple-does-not/2026-12-15?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "AAPL",
+        "PLTR"
+      ],
+      "summary": "If you're choosing between Apple and Seagate Technology, you're choosing between two ways to own the hardware that AI runs on. Apple sells the phones and computers people use it on, while Seagate sells the hard drives..."
+    },
+    {
+      "title": "Jim Cramer: OpenAI’s Astra Is “Hurting ANT.” Anthropic’s Lockup Couldn’t Come at a Worse Time",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T11:38:35Z",
+      "link": "https://www.tikr.com/blog/jim-cramer-openais-astra-is-hurting-ant-anthropics-lockup-couldnt-come-at-a-worse-time?ref=yahoofinance&tlnk=yf-261215-j45qp34p&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "PLTR"
+      ],
+      "summary": "Key TakeawaysOpenAI’s GPT-6. 3 Astra nearly matches Anthropic’s Claude Fable 5."
     },
     {
       "title": "Nvidia Gives Amazon 364 Days to Pay for AI Chips in Stunning Deal",
@@ -185,20 +266,6 @@
       "summary": "Restricted chips stayed in place while the computing power crossed borders. Bloomberg traced a rental chain linking an Alibaba executive's firm to a data center tied to an alleged smuggler, yet the stocks barely moved..."
     },
     {
-      "title": "“I Don’t Trust U.S. Fiat Currency, And Neither Should Anyone Else,” Says Texas Comptroller Don Huffines As The State Buys Nearly $500 Million Of Gold Bars",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T11:26:17Z",
-      "link": "https://247wallst.com/investing/2026/12/15/i-dont-trust-u-s-fiat-currency-and-neither-should-anyone-else-says-texas-comptroller-don-huffines-as-the-state-buys-nearly-500-million-of-gold-bars/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "GLD",
-        "PLTR"
-      ],
-      "summary": "Texas just moved a fortune in bullion into a vault outside Austin, and the timing is awkward: gold has tumbled since its peak and the man who ordered it is leaving office. The details of the deal raise a bigger questi..."
-    },
-    {
       "title": "Citi Revamps Apple Stock Price Target For 2027",
       "source": "Yahoo Finance",
       "published": "2026-12-15T11:22:07Z",
@@ -209,16 +276,6 @@
         "AAPL"
       ],
       "summary": "Apple Could Beat the Smartphone Slump in 2027. Citi Just Made a Bold Call"
-    },
-    {
-      "title": "Wedbush Delivers Urgent Message on Micron Stock Ahead of Earnings",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T11:21:17Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/wedbush-delivers-urgent-message-micron-112117756.html?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": "Micron Stock Gets a Major Earnings Boost as Wedbush Sees a Surprise Beat Ahead"
     },
     {
       "title": "Barron’s Jack Hough Says Dividends Gave Rise to the Stock Market, Not the Other Way Around",
@@ -298,44 +355,6 @@
         "BAC"
       ],
       "summary": "Tesla (NASDAQ:TSLA) received backing from European Union member states on Tuesday for the wider deployment of its assisted driving system, paving the way for regulatory approval across the bloc. Shares in the electric..."
-    },
-    {
-      "title": "Nvidia Extends AI Chip Payment Terms for Amazon and Meta, Financial Times Reports",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T10:52:37Z",
-      "link": "https://investorshub.advfn.com/market-news/article/41844/nvidia-extends-ai-chip-payment-terms-for-amazon-and-meta-financial-times-reports?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "SMH",
-        "NVDA",
-        "AMZN",
-        "META",
-        "AVGO",
-        "INTC",
-        "TXN",
-        "PLTR"
-      ],
-      "summary": "Nvidia (NASDAQ:NVDA) has reportedly introduced longer payment periods for some of its largest customers as the semiconductor manufacturer seeks to maintain demand for its artificial intelligence processors while reduc..."
-    },
-    {
-      "title": "Stock Futures Rise Ahead Of PPI Data — NVDA, ORCL, AZN, ZEC In Focus",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T10:48:40Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/stock-futures-rise-ahead-of-ppi-data-nvda-orcl-azn-zec-in-focus/cN5Uz1BRaGx?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLE",
-        "NVDA",
-        "ORCL",
-        "XOM",
-        "CVX",
-        "TTE.PA"
-      ],
-      "summary": "Oil prices edged lower as concerns over a global supply surplus outweighed Saudi Arabia’s production cuts and fresh attacks in the Middle East."
     },
     {
       "title": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
@@ -463,16 +482,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "‘I left the jewelry box at my father’s house for personal reasons’"
-    },
-    {
-      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-      "source": "MarketWatch",
-      "published": "2026-12-15T01:15:00Z",
-      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": "“She makes $40,000 a year, and I make close to $150,000.”"
     }
   ]
 }
