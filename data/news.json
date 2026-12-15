@@ -1,14 +1,24 @@
 {
-  "last_updated": "2026-12-15T11:31:09Z",
-  "overall_sentiment": 0.033,
+  "last_updated": "2026-12-15T11:43:55Z",
+  "overall_sentiment": 0.014,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "BTIG eleva el precio objetivo de Cloudflare a 430 dólares por acuerdos de IA por 8.650 millones",
+      "title": "Mizuho eleva el precio objetivo de Medtronic a 120 dólares por perspectivas de crecimiento",
       "source": "Investing.com ES",
-      "published": "2026-12-15T11:31:09Z",
-      "link": "https://es.investing.com/news/analyst-ratings/btig-eleva-el-precio-objetivo-de-cloudflare-a-430-dolares-por-acuerdos-de-ia-por-8650-millones-93CH-3965590",
+      "published": "2026-12-15T11:43:55Z",
+      "link": "https://es.investing.com/news/analyst-ratings/mizuho-eleva-el-precio-objetivo-de-medtronic-a-120-dolares-por-perspectivas-de-crecimiento-93CH-3965632",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Mizuho reafirma el precio objetivo de Oracle en 250 dólares tras un sólido trimestre",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T11:43:55Z",
+      "link": "https://es.investing.com/news/analyst-ratings/mizuho-reafirma-el-precio-objetivo-de-oracle-en-250-dolares-tras-un-solido-trimestre-93CH-3965631",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
@@ -17,105 +27,160 @@
       "summary": ""
     },
     {
-      "title": "News Corp actualiza su programa de recompra de acciones por 1.000 millones de dólares",
+      "title": "Needham eleva el precio objetivo de Lattice Semiconductor a 175 dólares por el catalizador PQC",
       "source": "Investing.com ES",
-      "published": "2026-12-15T11:31:09Z",
-      "link": "https://es.investing.com/news/sec-filings/news-corp-actualiza-su-programa-de-recompra-de-acciones-por-1000-millones-de-dolares-93CH-3965589",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Rabobank y Cognizant firman un acuerdo tecnológico hipotecario a 10 años",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T11:31:09Z",
-      "link": "https://es.investing.com/news/company-news/rabobank-y-cognizant-firman-un-acuerdo-tecnologico-hipotecario-a-10-anos-93CH-3965588",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Strive sube la tasa de dividendo preferente de SATA y declara dividendos para SATA y SATS",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T11:31:09Z",
-      "link": "https://es.investing.com/news/sec-filings/strive-sube-la-tasa-de-dividendo-preferente-de-sata-y-declara-dividendos-para-sata-y-sats-93CH-3965581",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Calificación de Cloudflare reiterada por Citizens tras acuerdo de IA por 8.600 millones",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T11:31:09Z",
-      "link": "https://es.investing.com/news/analyst-ratings/calificacion-de-cloudflare-reiterada-por-citizens-tras-acuerdo-de-ia-por-8600-millones-93CH-3965577",
+      "published": "2026-12-15T11:43:55Z",
+      "link": "https://es.investing.com/news/analyst-ratings/needham-eleva-el-precio-objetivo-de-lattice-semiconductor-a-175-dolares-por-el-catalizador-pqc-93CH-3965629",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "VNQ",
-        "ORCL",
+        "SMH",
+        "AVGO",
+        "TXN",
+        "CAT"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Drugs Made In America Acquisition aumenta su compromiso de financiación provisional",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T11:43:55Z",
+      "link": "https://es.investing.com/news/sec-filings/drugs-made-in-america-acquisition-aumenta-su-compromiso-de-financiacion-provisional-93CH-3965628",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Mizuho recorta el precio objetivo de Fermi a 4 dólares desde 11 por cambio estratégico",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T11:43:55Z",
+      "link": "https://es.investing.com/news/analyst-ratings/mizuho-recorta-el-precio-objetivo-de-fermi-a-4-dolares-desde-11-por-cambio-estrategico-93CH-3965626",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Cantor Fitzgerald inicia cobertura de Comfort Systems USA con calificación de Sobreponderar",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T11:43:55Z",
+      "link": "https://es.investing.com/news/analyst-ratings/cantor-fitzgerald-inicia-cobertura-de-comfort-systems-usa-con-calificacion-de-sobreponderar-93CH-3965625",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Calificación de CNH Industrial mejorada por BofA por recuperación agrícola",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T11:43:55Z",
+      "link": "https://es.investing.com/news/analyst-ratings/calificacion-de-cnh-industrial-mejorada-por-bofa-por-recuperacion-agricola-93CH-3965612",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "BAC",
+        "SIE.DE",
         "ADA-EUR"
       ],
       "summary": ""
     },
     {
-      "title": "Citizens reitera su calificación de CoreWeave en medio de preocupaciones por los rendimientos de bonos",
+      "title": "El consejo de Chipotle autoriza un aumento de 1.300 millones de dólares en su programa de recompra de acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-15T11:31:09Z",
-      "link": "https://es.investing.com/news/analyst-ratings/citizens-reitera-su-calificacion-de-coreweave-en-medio-de-preocupaciones-por-los-rendimientos-de-bonos-93CH-3965576",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "VNQ",
-        "TLT"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Costamare logra un rendimiento del 62% tras la señal de infravaloración de InvestingPro",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T11:31:09Z",
-      "link": "https://es.investing.com/news/investment-ideas/costamare-logra-un-rendimiento-del-62-tras-la-senal-de-infravaloracion-de-investingpro-93CH-3965575",
+      "published": "2026-12-15T11:43:55Z",
+      "link": "https://es.investing.com/news/sec-filings/el-consejo-de-chipotle-autoriza-un-aumento-de-1300-millones-de-dolares-en-su-programa-de-recompra-de-acciones-93CH-3965611",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "¿Por qué se dispara hoy la acción de Dave & Buster’s?",
+      "title": "Los inversores aumentan las apuestas bajistas en los principales mercados de acciones globales: Citi",
       "source": "Investing.com ES",
-      "published": "2026-12-15T11:31:09Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-dave--busters-93CH-3965569",
+      "published": "2026-12-15T11:43:55Z",
+      "link": "https://es.investing.com/news/stock-market-news/los-inversores-aumentan-las-apuestas-bajistas-en-los-principales-mercados-de-acciones-globales-citi-3965610",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "¿Pueden las sobre la IA amenazar el rally de fin de año en Wall Street?",
+      "title": "¿Por qué cae hoy la acción de Close Brothers?",
       "source": "Investing.com ES",
-      "published": "2026-12-15T11:31:09Z",
-      "link": "https://es.investing.com/news/stock-market-news/pueden-las-sobre-la-ia-amenazar-el-rally-de-fin-de-ano-en-wall-street-3965568",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
+      "published": "2026-12-15T11:43:55Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-close-brothers-93CH-3965604",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Nvidia Gives Amazon 364 Days to Pay for AI Chips in Stunning Deal",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T11:34:43Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-gives-amazon-364-days-113443775.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [
-        "SPY",
         "DIA",
-        "LLY"
+        "XLK",
+        "SMH",
+        "NVDA",
+        "AMZN",
+        "META",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
       ],
-      "summary": ""
+      "summary": "Amazon and Meta Get Longer Payment Windows From Nvidia"
     },
     {
-      "title": "Relay Therapeutics: Citizens eleva el precio objetivo a 30 dólares por sólidos datos",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T11:31:09Z",
-      "link": "https://es.investing.com/news/analyst-ratings/relay-therapeutics-citizens-eleva-el-precio-objetivo-a-30-dolares-por-solidos-datos-93CH-3965559",
+      "title": "A Firm Tied to an Alibaba Executive Rented Restricted Nvidia Chips. What That Means for Investors.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T11:32:33Z",
+      "link": "https://247wallst.com/investing/2026/12/15/a-firm-tied-to-an-alibaba-executive-rented-restricted-nvidia-chips-what-that-means-for-investors/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM",
+        "BABA",
+        "LINK-EUR"
+      ],
+      "summary": "Restricted chips stayed in place while the computing power crossed borders. Bloomberg traced a rental chain linking an Alibaba executive's firm to a data center tied to an alleged smuggler, yet the stocks barely moved..."
+    },
+    {
+      "title": "“I Don’t Trust U.S. Fiat Currency, And Neither Should Anyone Else,” Says Texas Comptroller Don Huffines As The State Buys Nearly $500 Million Of Gold Bars",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T11:26:17Z",
+      "link": "https://247wallst.com/investing/2026/12/15/i-dont-trust-u-s-fiat-currency-and-neither-should-anyone-else-says-texas-comptroller-don-huffines-as-the-state-buys-nearly-500-million-of-gold-bars/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "GLD",
+        "PLTR"
+      ],
+      "summary": "Texas just moved a fortune in bullion into a vault outside Austin, and the timing is awkward: gold has tumbled since its peak and the man who ordered it is leaving office. The details of the deal raise a bigger questi..."
+    },
+    {
+      "title": "Citi Revamps Apple Stock Price Target For 2027",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T11:22:07Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/citi-revamps-apple-stock-price-112207313.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "AAPL"
+      ],
+      "summary": "Apple Could Beat the Smartphone Slump in 2027. Citi Just Made a Bold Call"
     },
     {
       "title": "Barron’s Jack Hough Says Dividends Gave Rise to the Stock Market, Not the Other Way Around",
@@ -146,6 +211,25 @@
       "summary": "Tesla’s stock got a boost in premarket trading on Tuesday after a European Union vote to allow assisted driving on the Continent."
     },
     {
+      "title": "Nvidia Reportedly Suspends Shipments of US-Approved AI Chips to China Amid Regulatory Scrutiny",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T11:15:00Z",
+      "link": "https://investorshub.advfn.com/market-news/article/41862/nvidia-reportedly-suspends-shipments-of-us-approved-ai-chips-to-china-amid-regulatory-scrutiny?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
+      ],
+      "summary": "Nvidia (NASDAQ:NVDA) has reportedly informed Chinese customers that it is suspending shipments of several artificial intelligence chips that comply with US export restrictions, according to Reuters, citing two people..."
+    },
+    {
       "title": "You Own an S&P 500 Fund and a Nasdaq Fund. You Didn’t Diversify. You Doubled Down.",
       "source": "Yahoo Finance",
       "published": "2026-12-15T11:13:28Z",
@@ -160,6 +244,22 @@
         "PLTR"
       ],
       "summary": "Two funds on your 401(k) menu look like separate bets, but a handful of megacaps quietly runs both. For retirees already holding more stock than planned, that hidden overlap raises a question few portfolios ever ask."
+    },
+    {
+      "title": "Tesla Gains EU Member State Backing for Wider Rollout of Assisted Driving Technology",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T11:02:09Z",
+      "link": "https://investorshub.advfn.com/market-news/article/41848/tesla-gains-eu-member-state-backing-for-wider-rollout-of-assisted-driving-technology?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "TSLA",
+        "PLTR",
+        "BAC"
+      ],
+      "summary": "Tesla (NASDAQ:TSLA) received backing from European Union member states on Tuesday for the wider deployment of its assisted driving system, paving the way for regulatory approval across the bloc. Shares in the electric..."
     },
     {
       "title": "Nvidia Extends AI Chip Payment Terms for Amazon and Meta, Financial Times Reports",
@@ -236,39 +336,6 @@
       "summary": "Nvidia's downfall, in one fascinating chart."
     },
     {
-      "title": "Smuggled Blackwells Are an “Irrelevant Amount of Compute,” Says Gavin Baker. Nvidia’s Bigger Problem Is Washington",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T10:25:42Z",
-      "link": "https://www.tikr.com/blog/smuggled-blackwells-are-an-irrelevant-amount-of-compute-says-gavin-baker-nvidias-bigger-problem-is-washington?ref=yahoofinance&tlnk=yf-261215-jgpcc34q&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysWill Depue estimates that 27,000 to 40,000 Nvidia (NVDA) Blackwell GPUs are in mainland China, representing just 0. 27% to 0."
-    },
-    {
-      "title": "Apple vs. Intel: As AI Stocks Face Growing Scrutiny, Which Tech Giant Offers Better Value for 2027?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T10:20:02Z",
-      "link": "https://www.fool.com/coverage/better-buy/2026/12/15/apple-vs-intel-as-ai-stocks-face-growing-scrutiny-which-tech-giant-offers-better-value-for-2027/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "SMH",
-        "AAPL",
-        "AVGO",
-        "INTC",
-        "TXN",
-        "PLTR"
-      ],
-      "summary": "Apple's enormous cash-generating business and Intel's ambitious semiconductor turnaround present two very different investment opportunities as the technology industry heads into 2027."
-    },
-    {
       "title": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook",
       "source": "MarketWatch",
       "published": "2026-12-15T10:16:00Z",
@@ -284,21 +351,6 @@
       "summary": "The year hasn’t even ended and the first of the big Wall Street investment banks’ S&P 500 target prices for 2027 are starting to buckle already."
     },
     {
-      "title": "Congress Is Racing to Restrict Foreign Chip Sales. What It Means for Nvidia.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T10:15:00Z",
-      "link": "https://finance.yahoo.com/m/58f1a887-d6e2-307f-aa12-2e3a1a066136/congress-is-racing-to.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Representatives will begin voting this week on the National Defense Authorization Act, which includes three provision to restrict advanced AI chip exports to foreign adversaries."
-    },
-    {
       "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
       "source": "MarketWatch",
       "published": "2026-12-15T10:15:00Z",
@@ -307,18 +359,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "“My career was in finance, so I am savvier than many about money.”"
-    },
-    {
-      "title": "Fabrinet Is Down 31% in 2026 Despite Record Sales: Dead Money, or Due for a Bounce?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T10:11:32Z",
-      "link": "https://www.tikr.com/blog/fabrinet-is-down-25-in-2026-despite-record-sales-dead-money-or-due-for-a-bounce?ref=yahoofinance&tlnk=yf-261215-gw34vqhw&.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "DIA"
-      ],
-      "summary": "Key TakeawaysFabrinet stock is down 31% in 2026, even though revenue rose 51% to a record $1. 47 billion in its latest quarter."
     },
     {
       "title": "Wall Street prevé alzas de dos dígitos en la bolsa de EEUU para 2027 pese a las dudas sobre la IA",
@@ -345,40 +385,6 @@
         "BTC-EUR"
       ],
       "summary": "La cotización del bitcoin se acerca a sus recientes mínimos de tres años. Las caídas cobran fuerza de nuevo con las alertas procedentes de China sobre la seguridad de la criptografía. Leer"
-    },
-    {
-      "title": "US Stock Futures Rise After Oracle Earnings Beat as Investors Await Inflation Data and Bitcoin Falls: Dow Jones, S&P, Nasdaq, Wall Street",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T10:02:15Z",
-      "link": "https://investorshub.advfn.com/market-news/article/41836/us-stock-futures-rise-after-oracle-earnings-beat-as-investors-await-inflation-data-and-bitcoin-falls-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
-      "sentiment_score": -0.333,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "QQQ",
-        "DIA",
-        "XLK",
-        "NVDA",
-        "ORCL",
-        "INTC",
-        "PLTR",
-        "CAT",
-        "BTC-EUR"
-      ],
-      "summary": "US stock futures advanced on Tuesday following stronger-than-expected quarterly results from Oracle (NYSE:ORCL), supported by growing demand for artificial intelligence infrastructure. Meanwhile, Nvidia (NASDAQ:NVDA)..."
-    },
-    {
-      "title": "Urban Transit Riders Are “Not Likely CyberCab Customers,” Warns Jim Chanos. Tesla’s Valuation Needs Them Anyway",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T09:55:01Z",
-      "link": "https://www.tikr.com/blog/urban-transit-riders-are-not-likely-cybercab-customers-warns-jim-chanos-teslas-valuation-needs-them-anyway?ref=yahoofinance&tlnk=yf-261215-vr9vc44g&.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "TSLA",
-        "LLY"
-      ],
-      "summary": "Key TakeawaysTesla (TSLA) launched Cybercab rides in Miami on December 10, with trips initially priced at a flat $5. General Motors (GM) could benefit if suburban households continue purchasing multiple vehicles rathe..."
     },
     {
       "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
