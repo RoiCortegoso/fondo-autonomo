@@ -1,14 +1,44 @@
 {
-  "last_updated": "2026-12-15T13:01:18Z",
+  "last_updated": "2026-12-15T13:11:14Z",
   "overall_sentiment": 0.024,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Gold Hart Copper actualiza el avance de su exploración en Chile",
+      "title": "El director de LifeMD, Joseph DiTrolio, compra 35.000 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-15T13:01:18Z",
-      "link": "https://es.investing.com/news/company-news/gold-hart-copper-actualiza-el-avance-de-su-exploracion-en-chile-93CH-3965839",
+      "published": "2026-12-15T13:11:14Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-lifemd-joseph-ditrolio-compra-35000-dolares-en-acciones-93CH-3965861",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El director de LifeMD, Calum MacRae, compra acciones por 14.600 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T13:11:14Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-lifemd-calum-macrae-compra-acciones-por-14600-dolares-93CH-3965860",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El COO de Matador Resources compra acciones por 32.415 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T13:11:14Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-coo-de-matador-resources-compra-acciones-por-32415-dolares-93CH-3965859",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Goldman inicia cobertura de California Resources con compra y rebaja Ovintiv",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T13:11:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/goldman-inicia-cobertura-de-california-resources-con-compra-y-rebaja-ovintiv-3965854",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
@@ -17,114 +47,83 @@
       "summary": ""
     },
     {
-      "title": "YYForce recomprará 75.748 acciones a 1,00 dólar cada una",
+      "title": "Los futuros del TSX suben levemente mientras el oro se afirma antes del dato de precios al productor de EE.UU.",
       "source": "Investing.com ES",
-      "published": "2026-12-15T13:01:18Z",
-      "link": "https://es.investing.com/news/company-news/yyforce-recomprara-75748-acciones-a-100-dolar-cada-una-93CH-3965838",
+      "published": "2026-12-15T13:11:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/los-futuros-del-tsx-suben-levemente-mientras-el-oro-se-afirma-antes-del-dato-de-precios-al-productor-de-eeuu-3965850",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "GLD"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Directivo de Opal Fuels compra acciones por 94.000 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T13:11:14Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-opal-fuels-compra-acciones-por-94000-dolares-93CH-3965845",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Directivo de Opal Fuels compra acciones por 4.450 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T13:11:14Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-opal-fuels-compra-acciones-por-4450-dolares-93CH-3965846",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El director de Opal Fuels, Mark Comora, compra 22.750 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T13:11:14Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-opal-fuels-mark-comora-compra-22750-dolares-en-acciones-93CH-3965844",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "DA Davidson recorta el precio objetivo de Civista Bancshares a 30 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T13:11:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/da-davidson-recorta-el-precio-objetivo-de-civista-bancshares-a-30-dolares-93CH-3965842",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Calificación de Cellebrite reiterada por DA Davidson ante perspectivas 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T13:11:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/calificacion-de-cellebrite-reiterada-por-da-davidson-ante-perspectivas-2027-93CH-3965843",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
+        "VNQ",
         "ADA-EUR"
       ],
       "summary": ""
     },
     {
-      "title": "S&P Global logra un rendimiento del 67% tras la señal de Valor Justo de InvestingPro",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T13:01:18Z",
-      "link": "https://es.investing.com/news/investment-ideas/sp-global-logra-un-rendimiento-del-67-tras-la-senal-de-valor-justo-de-investingpro-93CH-3965837",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Tesla?",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T13:01:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-tesla-93CH-3965836",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "TSLA"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Gerresheimer confirma conversaciones de adquisición mientras One Rock Capital estudia una oferta",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T13:01:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/gerresheimer-confirma-conversaciones-de-adquisicion-mientras-one-rock-capital-estudia-una-oferta-3965831",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Baird reitera su calificación de Mejor Rendimiento en Micron con objetivo de 1.520 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T13:01:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/baird-reitera-su-calificacion-de-mejor-rendimiento-en-micron-con-objetivo-de-1520-dolares-93CH-3965823",
+      "title": "Setara Financial and Voltry Begin Evaluating GPU Condition Data for an Independent Benchmark",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T13:00:00Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/setara-financial-voltry-begin-evaluating-130000556.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "XLK",
-        "VNQ",
-        "PLTR"
+        "NVDA",
+        "LLY",
+        "ETH-EUR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Baird eleva el precio objetivo de Cloudflare a 425 dólares por acuerdo de IA de 8.600 millones",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T13:01:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/baird-eleva-el-precio-objetivo-de-cloudflare-a-425-dolares-por-acuerdo-de-ia-de-8600-millones-93CH-3965822",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "ORCL",
-        "PLTR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Baird recorta el precio objetivo de Oracle a 150 dólares por revisión de valoración",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T13:01:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/baird-recorta-el-precio-objetivo-de-oracle-a-150-dolares-por-revision-de-valoracion-93CH-3965820",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "ORCL",
-        "PLTR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Needham recorta el precio objetivo de MKS Instruments a 255 dólares tras el Día del Inversor",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T13:01:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/needham-recorta-el-precio-objetivo-de-mks-instruments-a-255-dolares-tras-el-dia-del-inversor-93CH-3965819",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Perspectivas de UBS para metales preciosos hasta 2027: objetivos para oro y plata",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T13:01:18Z",
-      "link": "https://es.investing.com/news/commodities-news/perspectivas-de-ubs-para-metales-preciosos-hasta-2027-objetivos-para-oro-y-plata-3965829",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "GLD",
-        "SLV",
-        "META"
-      ],
-      "summary": ""
+      "summary": "Setara Financial Corp. and Voltry, Inc. today announced that they have begun evaluating whether GPU condition data can support an independent benchmark. The private evaluation focuses initially on NVIDIA H100 GPUs and..."
     },
     {
       "title": "Tesla stock jumps after EU votes to approve Assisted Driving",
@@ -140,18 +139,17 @@
       "summary": "Tesla (TSLA) shares rose more than 2% in premarket trading Tuesday after it announced that European Union member states backed a plan to let the automaker roll out its assisted-driving software."
     },
     {
-      "title": "Wall Street Is Comparing Nvidia to Cisco, but What Does Its Own History Tells Us?",
+      "title": "US Equity Futures Rise Pre-Bell as Traders Await Major Inflation Report",
       "source": "Yahoo Finance",
-      "published": "2026-12-15T12:48:39Z",
-      "link": "https://247wallst.com/investing/2026/12/15/wall-street-is-comparing-nvidia-to-cisco-but-what-does-its-own-history-tells-us/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-15T12:55:44Z",
+      "link": "https://finance.yahoo.com/economy/articles/us-equity-futures-rise-pre-125544271.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
-        "SPY",
-        "DIA",
-        "NVDA"
+        "XLK",
+        "PLTR"
       ],
-      "summary": "Wall Street keeps calling Nvidia the next Cisco as the stock craters. But the chipmaker has already survived three brutal collapses, and each one hinged on a single question that decides how this one ends."
+      "summary": "US equity futures were higher pre-bell Tuesday as traders awaited the release of another major infla"
     },
     {
       "title": "Apple Just Had Its Best Fiscal Year Ever and Still Yields Only 0.32%",
@@ -364,21 +362,6 @@
         "QQQ"
       ],
       "summary": "The latest bout of weakness in the U.S. stock market Monday pushed major indexes like the S&P 500 and the Nasdaq Composite past a critical, make-or-break threshold."
-    },
-    {
-      "title": "JPMorgan adds Microsoft to focus list, calls selloff concerns overblown",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T12:29:50Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-adds-microsoft-focus-list-122950934.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "QQQ",
-        "MSFT",
-        "JPM",
-        "BAC"
-      ],
-      "summary": "Investing.com -- JPMorgan has added Microsoft (NASDAQ: MSFT) to its Analyst Focus List, describing the stock’s recent pullback as an attractive entry point."
     },
     {
       "title": "Nvidia reportedly gives Amazon extra time to pay billions for AI chips — testing the AI boom",
