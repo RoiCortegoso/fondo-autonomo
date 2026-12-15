@@ -1,13 +1,82 @@
 {
-  "last_updated": "2026-12-15T09:01:17Z",
-  "overall_sentiment": -0.057,
+  "last_updated": "2026-12-15T09:11:14Z",
+  "overall_sentiment": 0.029,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Amylyx Pharmaceuticals inicia cobertura con Sobreponderar por Morgan Stanley",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T09:11:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/amylyx-pharmaceuticals-inicia-cobertura-con-sobreponderar-por-morgan-stanley-93CH-3965365",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV",
+        "JNJ",
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Radian Group sube a Compra en UBS por potencial alcista en valoración",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T09:11:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/radian-group-sube-a-compra-en-ubs-por-potencial-alcista-en-valoracion-93CH-3965364",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "UBS eleva el precio objetivo de NMI Holdings a 46 dólares y sube a Comprar",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T09:11:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/ubs-eleva-el-precio-objetivo-de-nmi-holdings-a-46-dolares-y-sube-a-comprar-93CH-3965363",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Bitcoin: hasta dónde puede caer y cómo invertir ahora",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T09:11:14Z",
+      "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-hasta-donde-puede-caer-y-como-invertir-ahora-3965361",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "BTC-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "JPMorgan coloca a Givaudan en vigilancia de catalizador positivo",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T09:11:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/jpmorgan-coloca-a-givaudan-en-vigilancia-de-catalizador-positivo-3965345",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "JPM",
+        "CAT"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Puma?",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T09:11:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-puma-93CH-3965327",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "La inflación de Polonia se ralentiza hasta el 3,1% en noviembre",
       "source": "Investing.com ES",
-      "published": "2026-12-15T09:01:17Z",
+      "published": "2026-12-15T09:11:14Z",
       "link": "https://es.investing.com/news/economic-indicators/la-inflacion-de-polonia-se-ralentiza-hasta-el-31-en-noviembre-93CH-3965320",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -15,9 +84,22 @@
       "summary": ""
     },
     {
+      "title": "Stellantis acuerda compensar a conductores por airbags Takata; las acciones caen",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T09:11:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/stellantis-acuerda-compensar-a-conductores-por-airbags-takata-las-acciones-caen-3965321",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
       "title": "La inflación de Eslovaquia cae a su nivel más bajo en 29 meses",
       "source": "Investing.com ES",
-      "published": "2026-12-15T09:01:17Z",
+      "published": "2026-12-15T09:11:14Z",
       "link": "https://es.investing.com/news/economic-indicators/la-inflacion-de-eslovaquia-cae-a-su-nivel-mas-bajo-en-29-meses-93CH-3965291",
       "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
@@ -27,7 +109,7 @@
     {
       "title": "Directivo de Royal Caribbean Robert Lake vende acciones por 518.000 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-15T09:01:17Z",
+      "published": "2026-12-15T09:11:14Z",
       "link": "https://es.investing.com/news/insider-trading-news/directivo-de-royal-caribbean-robert-lake-vende-acciones-por-518000-dolares-93CH-3965289",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -35,78 +117,21 @@
       "summary": ""
     },
     {
-      "title": "El FTSE 100 de Londres se frena por datos salariales del Reino Unido",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T09:01:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/el-ftse-100-de-londres-se-frena-por-datos-salariales-del-reino-unido-3965286",
+      "title": "Quantum-resistant token crashes despite analyst's 370% upside call",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T09:08:03Z",
+      "link": "https://www.thestreet.com/crypto/markets/quantum-resistant-token-crashes-despite-analysts-370-upside-call-?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones europeas caen por nuevas señales negativas sobre la IA tras los resultados de Oracle",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T09:01:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-europeas-caen-por-nuevas-senales-negativas-sobre-la-ia-tras-los-resultados-de-oracle-3965284",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
       "matched_tickers": [
-        "ORCL"
+        "BTC-EUR",
+        "ETH-EUR",
+        "SOL-EUR",
+        "XRP-EUR",
+        "ADA-EUR",
+        "LINK-EUR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "La inflación armonizada de España cae al 4,1% en noviembre",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T09:01:17Z",
-      "link": "https://es.investing.com/news/economic-indicators/la-inflacion-armonizada-de-espana-cae-al-41-en-noviembre-93CH-3965283",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Sudáfrica registra salidas de IED de 1.240 millones de dólares en el tercer trimestre de 2026",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T09:01:17Z",
-      "link": "https://es.investing.com/news/economic-indicators/sudafrica-registra-salidas-de-ied-de-1240-millones-de-dolares-en-el-tercer-trimestre-de-2026-93CH-3965282",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Puma cae tras la rebaja de RBC por el impacto de United Legwear",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T09:01:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/puma-cae-tras-la-rebaja-de-rbc-por-el-impacto-de-united-legwear-3965290",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Externalizar recursos humanos: una decisión estratégica que va mucho más allá del ahorro de costes",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T09:01:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/externalizar-recursos-humanos-una-decision-estrategica-que-va-mucho-mas-alla-del-ahorro-de-costes-3965281",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El presidente ejecutivo de OneWater Marina compra 90.144 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T09:01:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-presidente-ejecutivo-de-onewater-marina-compra-90144-dolares-en-acciones-93CH-3965274",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "This crypto bull says a Bitcoin recovery could carry the privacy token far above today’s levels."
     },
     {
       "title": "A winning European hedge fund shares its top five stock picks — and the high-flying pharma it’s betting against",
@@ -307,31 +332,19 @@
       "summary": "The U.S. dominated the chatbot era, but Asia’s factories—and the real-world data they generate—could let the region win physical AI."
     },
     {
-      "title": "Microsoft Stock Just Fell 20% From Its Record High for the 15th Time Since 1986. History Says What Came Next.",
+      "title": "Jensen Huang Reportedly Sits Out Trump’s Mar-a-Lago Dinner While Elon Musk, Tim Cook, Altman May Attend",
       "source": "Yahoo Finance",
-      "published": "2026-12-15T05:07:02Z",
-      "link": "https://www.fool.com/investing/2026/12/14/microsoft-stock-just-fell-20-from-its-record-high-for-the-15th-time-since-1986-history-says-what-came-next/?.tsrc=rss",
+      "published": "2026-12-15T05:28:36Z",
+      "link": "https://finance.yahoo.com/technology/articles/jensen-huang-reportedly-sits-trump-052836649.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "MSFT"
+        "QQQ",
+        "AAPL",
+        "NVDA",
+        "TSLA"
       ],
-      "summary": "The software giant's best rebounds came before 2000, and its last three drops this size went very differently."
-    },
-    {
-      "title": "Satya Nadella's Microsoft outage hit 51,000 IndiGo flyers",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T05:03:00Z",
-      "link": "https://www.thestreet.com/travel/satya-nadellas-microsoft-outage-hit-51000-indigo-flyers?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "ORCL",
-        "PLTR"
-      ],
-      "summary": "India’s largest airline canceled 287 flights after a Microsoft cloud failure. It’s the second big Microsoft outage in about a month."
+      "summary": "President Donald Trump is hosting some of the technology industry’s most influential executives at an exclusive Mar-a-Lago dinner during the Group of 20 summit, but Nvidia Corp. (NASDAQ:NVDA) CEO Jensen Huang is repor..."
     },
     {
       "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
