@@ -1,115 +1,123 @@
 {
-  "last_updated": "2026-12-15T10:21:23Z",
-  "overall_sentiment": 0.029,
+  "last_updated": "2026-12-15T10:31:14Z",
+  "overall_sentiment": 0.0,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "¿Por qué cae hoy la acción de Partners Group?",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T10:31:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-partners-group-93CH-3965475",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Citi prevé mayor fortaleza del yen frente al dólar australiano",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T10:31:14Z",
+      "link": "https://es.investing.com/news/forex-news/citi-preve-mayor-fortaleza-del-yen-frente-al-dolar-australiano-93CH-3965474",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "EWJ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Mitsubishi Electric suben por posibles nuevos objetivos",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T10:31:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-mitsubishi-electric-suben-por-posibles-nuevos-objetivos-93CH-3965473",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Seres suben un 9% antes del lanzamiento del robot AIROB",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T10:31:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-seres-suben-un-9-antes-del-lanzamiento-del-robot-airob-93CH-3965457",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Sharp vende la planta Kameyama a Renesas por 85.000 millones de yenes",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T10:31:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/sharp-vende-la-planta-kameyama-a-renesas-por-85000-millones-de-yenes-93CH-3965456",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "EWJ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Phillip Securities rebaja Adobe por desaceleración del crecimiento y riesgos de IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T10:31:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/phillip-securities-rebaja-adobe-por-desaceleracion-del-crecimiento-y-riesgos-de-ia-93CH-3965455",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "ADBE"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Partners Group caen tras posición corta de Grizzly Research",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T10:31:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-partners-group-caen-tras-posicion-corta-de-grizzly-research-93CH-3965453",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Dynamite Blockchain adquiere una participación del 10% en firma de centros de datos de IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T10:31:14Z",
+      "link": "https://es.investing.com/news/company-news/dynamite-blockchain-adquiere-una-participacion-del-10-en-firma-de-centros-de-datos-de-ia-93CH-3965449",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Qué valores minoristas del Reino Unido ganarán en 2027? JPMorgan elige sus favoritos",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T10:31:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/que-valores-minoristas-del-reino-unido-ganaran-en-2027-jpmorgan-elige-sus-favoritos-3965451",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "JPM"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Las bolsas cotizan mixtas, con la atención puesta ya en el BCE: cómo operar hoy",
       "source": "Investing.com ES",
-      "published": "2026-12-15T10:21:23Z",
+      "published": "2026-12-15T10:31:14Z",
       "link": "https://es.investing.com/news/stock-market-news/las-bolsas-cotizan-mixtas-con-la-atencion-puesta-ya-en-el-bce-como-operar-hoy-3965418",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "SAN.MC",
         "BBVA.MC"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Jefferies mejora la calificación de First Advantage por perspectivas laborales",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T10:21:23Z",
-      "link": "https://es.investing.com/news/analyst-ratings/jefferies-mejora-la-calificacion-de-first-advantage-por-perspectivas-laborales-93CH-3965416",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Acciones europeas de defensa: Morgan Stanley elige ganadores y perdedores para 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T10:21:23Z",
-      "link": "https://es.investing.com/news/analyst-ratings/acciones-europeas-de-defensa-morgan-stanley-elige-ganadores-y-perdedores-para-2027-3965414",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director ejecutivo de Neonc Technologies compra 22.430 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T10:21:23Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-neonc-technologies-compra-22430-dolares-en-acciones-93CH-3965411",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de Mid Penn Bancorp compra acciones por 65.978 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T10:21:23Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-mid-penn-bancorp-compra-acciones-por-65978-dolares-93CH-3965410",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Goldman Sachs rebaja Ovintiv a Neutral y recorta el precio objetivo a 61 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T10:21:23Z",
-      "link": "https://es.investing.com/news/analyst-ratings/goldman-sachs-rebaja-ovintiv-a-neutral-y-recorta-el-precio-objetivo-a-61-dolares-93CH-3965409",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "GLD",
-        "GS"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Deutsche Bank inicia cobertura de aseguradora italiana con crecimiento del 11%",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T10:21:23Z",
-      "link": "https://es.investing.com/news/analyst-ratings/deutsche-bank-inicia-cobertura-de-aseguradora-italiana-con-crecimiento-del-11-3965407",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El CFO de Azenta, Lawrence Y. Lin, compra 27.000 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T10:21:23Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-azenta-lawrence-y-lin-compra-27000-dolares-en-acciones-93CH-3965406",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El presidente de General American Investors compra 29.739 dólares en acciones preferentes",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T10:21:23Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-presidente-de-general-american-investors-compra-29739-dolares-en-acciones-preferentes-93CH-3965405",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Jefferies elige sus ganadores tecnológicos europeos para 2027: Softcat sube, Capgemini baja",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T10:21:23Z",
-      "link": "https://es.investing.com/news/analyst-ratings/jefferies-elige-sus-ganadores-tecnologicos-europeos-para-2027-softcat-sube-capgemini-baja-3965403",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "GOOGL",
-        "CAT"
       ],
       "summary": ""
     },
