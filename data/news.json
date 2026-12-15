@@ -1,120 +1,111 @@
 {
-  "last_updated": "2026-12-15T08:21:17Z",
-  "overall_sentiment": 0.086,
+  "last_updated": "2026-12-15T08:31:13Z",
+  "overall_sentiment": -0.043,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "AstraZeneca adquirirá la farmacéutica de enfermedades raras Rhythm por 11.200 millones de dólares",
+      "title": "La inflación de Eslovaquia cae a su nivel más bajo en 29 meses",
       "source": "Investing.com ES",
-      "published": "2026-12-15T08:21:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/astrazeneca-adquirira-la-farmaceutica-de-enfermedades-raras-rhythm-por-11200-millones-de-dolares-3965260",
+      "published": "2026-12-15T08:31:13Z",
+      "link": "https://es.investing.com/news/economic-indicators/la-inflacion-de-eslovaquia-cae-a-su-nivel-mas-bajo-en-29-meses-93CH-3965291",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Directivo de Royal Caribbean Robert Lake vende acciones por 518.000 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T08:31:13Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-royal-caribbean-robert-lake-vende-acciones-por-518000-dolares-93CH-3965289",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Las expectativas de inflación del cuarto trimestre en Sudáfrica suben por los costes energéticos",
+      "title": "El FTSE 100 de Londres se frena por datos salariales del Reino Unido",
       "source": "Investing.com ES",
-      "published": "2026-12-15T08:21:17Z",
-      "link": "https://es.investing.com/news/economic-indicators/las-expectativas-de-inflacion-del-cuarto-trimestre-en-sudafrica-suben-por-los-costes-energeticos-93CH-3965230",
+      "published": "2026-12-15T08:31:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/el-ftse-100-de-londres-se-frena-por-datos-salariales-del-reino-unido-3965286",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "El director ejecutivo de Roblox vende acciones por 4.860 millones de dólares",
+      "title": "Las acciones europeas caen por nuevas señales negativas sobre la IA tras los resultados de Oracle",
       "source": "Investing.com ES",
-      "published": "2026-12-15T08:21:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-roblox-vende-acciones-por-4860-millones-de-dolares-93CH-3965229",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
+      "published": "2026-12-15T08:31:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-europeas-caen-por-nuevas-senales-negativas-sobre-la-ia-tras-los-resultados-de-oracle-3965284",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "ORCL"
+      ],
       "summary": ""
     },
     {
-      "title": "Acción de Avere Therapeutics iniciada en Compra por TD Cowen por el potencial de AVR-001",
+      "title": "La inflación armonizada de España cae al 4,1% en noviembre",
       "source": "Investing.com ES",
-      "published": "2026-12-15T08:21:17Z",
-      "link": "https://es.investing.com/news/analyst-ratings/accion-de-avere-therapeutics-iniciada-en-compra-por-td-cowen-por-el-potencial-de-avr001-93CH-3965228",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-15T08:31:13Z",
+      "link": "https://es.investing.com/news/economic-indicators/la-inflacion-armonizada-de-espana-cae-al-41-en-noviembre-93CH-3965283",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
         "ADA-EUR"
       ],
       "summary": ""
     },
     {
-      "title": "Barclays rebaja Jack Henry por preocupaciones de ciberseguridad",
+      "title": "Sudáfrica registra salidas de IED de 1.240 millones de dólares en el tercer trimestre de 2026",
       "source": "Investing.com ES",
-      "published": "2026-12-15T08:21:17Z",
-      "link": "https://es.investing.com/news/analyst-ratings/barclays-rebaja-jack-henry-por-preocupaciones-de-ciberseguridad-93CH-3965227",
+      "published": "2026-12-15T08:31:13Z",
+      "link": "https://es.investing.com/news/economic-indicators/sudafrica-registra-salidas-de-ied-de-1240-millones-de-dolares-en-el-tercer-trimestre-de-2026-93CH-3965282",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Directivo de BillionToOne vende 246.427 dólares en acciones",
+      "title": "Puma cae tras la rebaja de RBC por el impacto de United Legwear",
       "source": "Investing.com ES",
-      "published": "2026-12-15T08:21:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-billiontoone-vende-246427-dolares-en-acciones-93CH-3965226",
+      "published": "2026-12-15T08:31:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/puma-cae-tras-la-rebaja-de-rbc-por-el-impacto-de-united-legwear-3965290",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Externalizar recursos humanos: una decisión estratégica que va mucho más allá del ahorro de costes",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T08:31:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/externalizar-recursos-humanos-una-decision-estrategica-que-va-mucho-mas-alla-del-ahorro-de-costes-3965281",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Directiva de Rimini Street vende acciones por valor de 227.381 dólares",
+      "title": "El presidente ejecutivo de OneWater Marina compra 90.144 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-15T08:21:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directiva-de-rimini-street-vende-acciones-por-valor-de-227381-dolares-93CH-3965225",
+      "published": "2026-12-15T08:31:13Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-presidente-ejecutivo-de-onewater-marina-compra-90144-dolares-en-acciones-93CH-3965274",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Director de Ibex John William Jones vende 648.536 dólares en acciones",
+      "title": "Director ejecutivo de TFS Financial vende 843.365 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-15T08:21:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-ibex-john-william-jones-vende-648536-dolares-en-acciones-93CH-3965223",
+      "published": "2026-12-15T08:31:13Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-tfs-financial-vende-843365-dolares-en-acciones-93CH-3965273",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ITX.MC",
-        "IBE.MC",
-        "BBVA.MC",
-        "CABK.MC",
-        "AMS.MC",
-        "TEF.MC",
-        "FER.MC"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "El crecimiento salarial en el Reino Unido se mantiene estable en el trimestre de octubre",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T08:21:17Z",
-      "link": "https://es.investing.com/news/economic-indicators/el-crecimiento-salarial-en-el-reino-unido-se-mantiene-estable-en-el-trimestre-de-octubre-3965224",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
       "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Cantor Fitzgerald reitera su precio objetivo de 207 dólares en Oracle por el fuerte crecimiento de IaaS",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T08:21:17Z",
-      "link": "https://es.investing.com/news/analyst-ratings/cantor-fitzgerald-reitera-su-precio-objetivo-de-207-dolares-en-oracle-por-el-fuerte-crecimiento-de-iaas-93CH-3965221",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "VNQ",
-        "ORCL"
-      ],
       "summary": ""
     },
     {

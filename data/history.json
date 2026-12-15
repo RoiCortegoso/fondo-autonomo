@@ -12319,6 +12319,14 @@
       "positions_value": 902.61,
       "benchmark_value": 1000.0,
       "return_pct": -4.82
+    },
+    {
+      "timestamp": "2026-12-15T08:31:13Z",
+      "total_value": 948.72,
+      "cash": 41.81,
+      "positions_value": 906.91,
+      "benchmark_value": 1000.0,
+      "return_pct": -5.13
     }
   ],
   "trades": [
@@ -12465,6 +12473,38 @@
       "realized_pnl_pct": null,
       "reason": "Señal alcista (+0.46 >= +0.28): precio > SMA20, RSI 54.4, mom. 5d +1.93%, sentimiento noticias -0.01.",
       "score": 0.462
+    },
+    {
+      "id": "TRD-0010",
+      "timestamp": "2026-12-15T08:31:13Z",
+      "type": "VENTA",
+      "ticker": "MC.PA",
+      "name": "LVMH Moët Hennessy",
+      "quantity": 0.43992,
+      "price": 376.45,
+      "gross_amount": 165.61,
+      "commission": 1.0,
+      "net_cash_flow": 164.61,
+      "realized_pnl_eur": -10.39,
+      "realized_pnl_pct": -5.94,
+      "reason": "Señal bajista (-0.26 <= -0.25): RSI 38.1, mom. 5d -5.65%, sentimiento noticias -0.04.",
+      "score": -0.259
+    },
+    {
+      "id": "TRD-0011",
+      "timestamp": "2026-12-15T08:31:13Z",
+      "type": "COMPRA",
+      "ticker": "TEF.MC",
+      "name": "Telefónica",
+      "quantity": 48.060163,
+      "price": 3.557,
+      "gross_amount": 170.95,
+      "commission": 1.0,
+      "net_cash_flow": -171.95,
+      "realized_pnl_eur": null,
+      "realized_pnl_pct": null,
+      "reason": "Señal alcista (+0.57 >= +0.28): precio > SMA20, RSI 61.8, mom. 5d +3.95%, sentimiento noticias +0.18.",
+      "score": 0.567
     }
   ]
 }
