@@ -1,108 +1,224 @@
 {
-  "last_updated": "2026-12-15T21:21:15Z",
-  "overall_sentiment": -0.176,
-  "overall_sentiment_label": "Negativo",
+  "last_updated": "2026-12-15T21:31:14Z",
+  "overall_sentiment": -0.057,
+  "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "El principal accionista de ATN International, Cornelius Prior Jr, vende acciones por 38.918 dólares",
+      "title": "Energy Fuels firma un MoU para ampliar la producción de imanes de tierras raras en Alemania",
       "source": "Investing.com ES",
-      "published": "2026-12-15T21:21:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-principal-accionista-de-atn-international-cornelius-prior-jr-vende-acciones-por-38918-dolares-93CH-3966430",
+      "published": "2026-12-15T21:31:14Z",
+      "link": "https://es.investing.com/news/company-news/energy-fuels-firma-un-mou-para-ampliar-la-produccion-de-imanes-de-tierras-raras-en-alemania-93CH-3966493",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "EXS1.DE"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Dave Inc. incorpora al veterano bancario Joseph DePaulo a su consejo",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T21:31:14Z",
+      "link": "https://es.investing.com/news/company-news/dave-inc-incorpora-al-veterano-bancario-joseph-depaulo-a-su-consejo-93CH-3966492",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SAN.MC",
+        "BBVA.MC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Excelerate Energy aprueba recompra de acciones por 75 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T21:31:14Z",
+      "link": "https://es.investing.com/news/company-news/excelerate-energy-aprueba-recompra-de-acciones-por-75-millones-de-dolares-93CH-3966491",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Macklem (BoC) pide cautela ante los riesgos de la IA y la ciberseguridad",
+      "title": "Tyler Technologies adopta un plan de recompra de acciones de 150 millones de dólares bajo la Norma 10b5-1",
       "source": "Investing.com ES",
-      "published": "2026-12-15T21:21:15Z",
-      "link": "https://es.investing.com/news/economy-news/macklem-boc-pide-cautela-ante-los-riesgos-de-la-ia-y-la-ciberseguridad-3966431",
+      "published": "2026-12-15T21:31:14Z",
+      "link": "https://es.investing.com/news/sec-filings/tyler-technologies-adopta-un-plan-de-recompra-de-acciones-de-150-millones-de-dolares-bajo-la-norma-10b51-93CH-3966486",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "La acción de Blue Owl Technology Finance Corp toca mínimos de 52 semanas en 8,38 dólares",
+      "title": "Goldman Sachs sube la calificación de Cleveland-Cliffs a Compra por perspectivas del acero",
       "source": "Investing.com ES",
-      "published": "2026-12-15T21:21:15Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-blue-owl-technology-finance-corp-toca-minimos-de-52-semanas-en-838-dolares-93CH-3966428",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
+      "published": "2026-12-15T21:31:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/goldman-sachs-sube-la-calificacion-de-clevelandcliffs-a-compra-por-perspectivas-del-acero-93CH-3966479",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "GLD",
+        "GS"
+      ],
       "summary": ""
     },
     {
-      "title": "La acción de Cabot Corp alcanza su mínimos de 52 semanas en 64,42 dólares",
+      "title": "Goldman Sachs rebaja la calificación de CMC por dificultades en construcción residencial",
       "source": "Investing.com ES",
-      "published": "2026-12-15T21:21:15Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-cabot-corp-alcanza-su-minimos-de-52-semanas-en-6442-dolares-93CH-3966427",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
+      "published": "2026-12-15T21:31:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/goldman-sachs-rebaja-la-calificacion-de-cmc-por-dificultades-en-construccion-residencial-93CH-3966478",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GLD",
+        "GS"
+      ],
       "summary": ""
     },
     {
-      "title": "Las acciones de Bank First Corp tocan mínimos de 52 semanas en 120,05 USD",
+      "title": "Jefferies rebaja Lithium Americas y recorta su precio objetivo a 1 dólar",
       "source": "Investing.com ES",
-      "published": "2026-12-15T21:21:15Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-bank-first-corp-tocan-minimos-de-52-semanas-en-12005-usd-93CH-3966426",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Expand Energy Corp toca mínimos de 52 semanas en 80,44 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T21:21:15Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-expand-energy-corp-toca-minimos-de-52-semanas-en-8044-dolares-93CH-3966425",
+      "published": "2026-12-15T21:31:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/jefferies-rebaja-lithium-americas-y-recorta-su-precio-objetivo-a-1-dolar-93CH-3966477",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Broadwind restaura el acceso al plan de jubilación 401K tras un apagón temporal",
+      "title": "Horizon Bancorp declara un dividendo de 0,16 dólares por acción pagadero en enero",
       "source": "Investing.com ES",
-      "published": "2026-12-15T21:21:15Z",
-      "link": "https://es.investing.com/news/sec-filings/broadwind-restaura-el-acceso-al-plan-de-jubilacion-401k-tras-un-apagon-temporal-93CH-3966424",
+      "published": "2026-12-15T21:31:14Z",
+      "link": "https://es.investing.com/news/sec-filings/horizon-bancorp-declara-un-dividendo-de-016-dolares-por-accion-pagadero-en-enero-93CH-3966476",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "La acción de Morgan Stanley Direct Lending toca mínimos de 52 semanas en 12,10 dólares",
+      "title": "Natera presenta datos de MRD en cáncer de sangre en la reunión ASH 2026",
       "source": "Investing.com ES",
-      "published": "2026-12-15T21:21:15Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-morgan-stanley-direct-lending-toca-minimos-de-52-semanas-en-1210-dolares-93CH-3966423",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
+      "published": "2026-12-15T21:31:14Z",
+      "link": "https://es.investing.com/news/company-news/natera-presenta-datos-de-mrd-en-cancer-de-sangre-en-la-reunion-ash-2026-93CH-3966467",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Las acciones de KB Home caen a mínimos de 52 semanas en 40,91 dólares",
+      "title": "Trimble vende su segmento de Transporte por 2.200 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-15T21:21:15Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-kb-home-caen-a-minimos-de-52-semanas-en-4091-dolares-93CH-3966422",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
+      "published": "2026-12-15T21:31:14Z",
+      "link": "https://es.investing.com/news/company-news/trimble-vende-su-segmento-de-transporte-por-2200-millones-de-dolares-93CH-3966466",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "La acción de Amkor Tecnología toca mínimos de 52 semanas en 29,20 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T21:21:15Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-amkor-tecnologia-toca-minimos-de-52-semanas-en-2920-dolares-93CH-3966421",
+      "title": "Trump talks up fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
+      "source": "MarketWatch",
+      "published": "2026-12-15T21:24:00Z",
+      "link": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "In a discussion with the president, Energy Secretary Chris Wright said the fusion industry is “going to be huge.”"
+    },
+    {
+      "title": "Microsoft Stock Called Oversold After Service Outages",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T21:18:56Z",
+      "link": "https://finance.yahoo.com/m/57501c44-f7b4-3111-b457-0a739dc95267/microsoft-stock-called.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "MSFT",
+        "JPM",
+        "BAC",
+        "SOL-EUR"
+      ],
+      "summary": "JPMorgan believes the pullback in Microsoft stock after its recent service outages offers an attractive entry point to the software giant."
+    },
+    {
+      "title": "Iberdrola supera a NextEra y se corona como la eléctrica de mayor valor en Bolsa del mundo",
+      "source": "Expansión Mercados",
+      "published": "2026-12-15T21:17:50Z",
+      "link": "https://www.expansion.com/empresas/energia/2026/12/15/iberdrola-supera-nextera-corona-electrica-mayor-valor-bolsa-mundo.html",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "GLD",
+        "IBE.MC",
+        "ADA-EUR"
+      ],
+      "summary": "La compañía, apoyada en un modelo de negocio centrado en las redes reguladas, la generación eléctrica y una estrategia de crecimiento a largo plazo, se revaloriza un 26% en lo que va de año. Leer"
+    },
+    {
+      "title": "Nvidia Stock Hits New Low On Relaxed Chip Financing",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T21:16:23Z",
+      "link": "https://finance.yahoo.com/m/9d106664-7d42-3dc8-8098-f3a237988a8e/nvidia-stock-hits-new-low-on.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "NVDA",
+        "AMZN",
+        "META",
+        "PLTR"
+      ],
+      "summary": "Nvidia stock slid on a report that the AI chipmaker is offering relaxed payment options to hyperscalers Amazon and Meta to keep them as customers."
+    },
+    {
+      "title": "How major US stock indexes fared Tuesday 12/15/2026",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T21:16:21Z",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html?.tsrc=rss",
+      "sentiment_score": -0.333,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "QQQ",
+        "DIA",
+        "XLK",
+        "PLTR",
+        "SIE.DE"
+      ],
+      "summary": "Stocks slumped again on Wall Street as trading for big technology companies remained unsteady amid worries about AI profits, inflation and interest rates. The Dow Jones Industrial Average fell 786 points, or 1."
+    },
+    {
+      "title": "Five Resilient Dow Jones Stocks Flash A Warning As Nvidia Hits New Low",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T21:16:12Z",
+      "link": "https://finance.yahoo.com/m/99ec9b08-e9e8-3c8b-a37d-90f2082aebf8/five-resilient-dow-jones.html?.tsrc=rss",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "DIA",
+        "NVDA",
+        "SIE.DE"
+      ],
+      "summary": "Even the resilient Dow stocks are starting to slip. The Dow Jones Industrial Average has reentered a correction, hitting an eight-month low. Take note."
+    },
+    {
+      "title": "Cloudflare Makes Strategic Pivot In $8.6 Billion AI Compute Deal. Here's What Investors Should Know.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T21:15:01Z",
+      "link": "https://finance.yahoo.com/m/689952d9-3096-3205-afff-279107ecb68e/cloudflare-makes-strategic.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "ORCL",
+        "PLTR",
+        "CAT"
+      ],
+      "summary": "Cloudflare stock climbed amid a seven-year, $8.6 billion deal to provide computing infrastructure to an unnamed AI model maker."
     },
     {
       "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
@@ -136,20 +252,6 @@
         "DIA"
       ],
       "summary": "“The bottom line is we are in a downtrend,” says Interactive Brokers’ Steve Sosnick."
-    },
-    {
-      "title": "Choosing the right gold ETF: cost, liquidity, and structure compared",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T21:03:48Z",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/choosing-gold-etf-cost-liquidity-210348502.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "DIA",
-        "GLD",
-        "META"
-      ],
-      "summary": "Investing.com -- The physical gold ETFs below track the same metal, so their returns are nearly identical. Over the past year they are down about 15%. Cost and structure are what separate them. Gold miners behave very..."
     },
     {
       "title": "Fear Keeps Gripping Markets. Stocks Fell Again and The Dow Wiped Its 2026 Gains.",
@@ -267,53 +369,6 @@
       "summary": "Morgan Stanley is staying upbeat on Micron’s stock, though Wall Street’s attitude has soured."
     },
     {
-      "title": "Five Resilient Dow Jones Stocks Flash A Warning As Nvidia Hits New Low",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T20:34:13Z",
-      "link": "https://finance.yahoo.com/m/99ec9b08-e9e8-3c8b-a37d-90f2082aebf8/five-resilient-dow-jones.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "DIA",
-        "NVDA",
-        "SIE.DE"
-      ],
-      "summary": "Even the resilient Dow stocks are starting to slip. The Dow Jones Industrial Average has reentered a correction, hitting an eight-month low. Take note."
-    },
-    {
-      "title": "TerraFlow pitches new blueprint for power-hungry AI data centers",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T20:30:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/terraflow-pitches-blueprint-power-hungry-203000035.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "TerraFlow CEO Jon Parella with rendering of AI Center of Excellence (TerraFlow, Goree, Getty)Katy-based TerraFlow Energy is partnering with Nvidia and Dell Technologies to build a small data center in an attempt to de..."
-    },
-    {
-      "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T20:26:28Z",
-      "link": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "LLY",
-        "TSM"
-      ],
-      "summary": "The chipmaker's retreat puts billions of dollars in potential sales in question, just days before Commerce Secretary Howard Lutnick faces lawmakers over Washington's handling of restrictions on advanced AI chips."
-    },
-    {
       "title": "Nasdaq-100 forms ‘death cross’ in worrying sign for tech stocks",
       "source": "MarketWatch",
       "published": "2026-12-15T20:23:00Z",
@@ -325,18 +380,6 @@
         "XLK"
       ],
       "summary": "The Nasdaq-100 has tallied its first “death cross” since the April 2025 tariff tantrum, as the stock market’s selloff intensifies."
-    },
-    {
-      "title": "Tesla CEO Elon Musk Eyes FSD Approval In UK By Q1 2027 After EU Greenlight",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T20:19:30Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/tesla-ceo-elon-musk-eyes-fsd-approval-in-uk-by-q1-2027-after-eu-greenlight/cN5yXA7RabD?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TSLA"
-      ],
-      "summary": "In a reply on X, Musk responded to a British customer expecting delivery of a new vehicle in late February or early March by stating that the system would “probably” be approved in the UK by then."
     },
     {
       "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
@@ -382,21 +425,6 @@
       "summary": "The final tally of his estate reads much like his investment decisions."
     },
     {
-      "title": "Tesla’s stock gains as investors cheer a big milestone in Europe",
-      "source": "MarketWatch",
-      "published": "2026-12-15T19:24:00Z",
-      "link": "https://www.marketwatch.com/story/europe-just-cleared-teslas-assisted-driving-software-with-a-few-notable-catches-f5d00c78?mod=mw_rss_topstories",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLF",
-        "XLK",
-        "TSLA",
-        "PLTR"
-      ],
-      "summary": "The approval of assisted-driving software in Europe could improve Tesla’s financials."
-    },
-    {
       "title": "Oracle se dispara un 10% en Bolsa por el crecimiento de su negocio en la nube",
       "source": "Expansión Mercados",
       "published": "2026-12-15T17:14:14Z",
@@ -407,19 +435,6 @@
         "ORCL"
       ],
       "summary": "La facturación del negocio en la nube sumó 14.328 millones de dólares en el trimestre, un 80% por encima del dato del ejercicio pasado. Leer"
-    },
-    {
-      "title": "La Eurocámara confirma su apoyo a Hernández de Cos como nuevo presidente del BCE",
-      "source": "Expansión Mercados",
-      "published": "2026-12-15T15:45:08Z",
-      "link": "https://www.expansion.com/mercados/2026/12/15/eurocamara-confirma-apoyo-hernandez-cos-nuevo-presidente-bce.html",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SAN.MC",
-        "BBVA.MC"
-      ],
-      "summary": "El nombramiento está previsto que sea confirmado en la reunión de los jefes de Estado y de Gobierno de la eurozona que se celebrará mañana en Bruselas. Leer"
     }
   ]
 }
