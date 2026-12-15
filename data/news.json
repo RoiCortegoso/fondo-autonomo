@@ -1,121 +1,136 @@
 {
-  "last_updated": "2026-12-15T11:21:14Z",
-  "overall_sentiment": 0.019,
+  "last_updated": "2026-12-15T11:31:09Z",
+  "overall_sentiment": 0.033,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "¿Por qué sube hoy la acción de Cabaletta Bio?",
+      "title": "BTIG eleva el precio objetivo de Cloudflare a 430 dólares por acuerdos de IA por 8.650 millones",
       "source": "Investing.com ES",
-      "published": "2026-12-15T11:21:14Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-cabaletta-bio-93CH-3965541",
+      "published": "2026-12-15T11:31:09Z",
+      "link": "https://es.investing.com/news/analyst-ratings/btig-eleva-el-precio-objetivo-de-cloudflare-a-430-dolares-por-acuerdos-de-ia-por-8650-millones-93CH-3965590",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ORCL"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "News Corp actualiza su programa de recompra de acciones por 1.000 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T11:31:09Z",
+      "link": "https://es.investing.com/news/sec-filings/news-corp-actualiza-su-programa-de-recompra-de-acciones-por-1000-millones-de-dolares-93CH-3965589",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Rabobank y Cognizant firman un acuerdo tecnológico hipotecario a 10 años",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T11:31:09Z",
+      "link": "https://es.investing.com/news/company-news/rabobank-y-cognizant-firman-un-acuerdo-tecnologico-hipotecario-a-10-anos-93CH-3965588",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Strive sube la tasa de dividendo preferente de SATA y declara dividendos para SATA y SATS",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T11:31:09Z",
+      "link": "https://es.investing.com/news/sec-filings/strive-sube-la-tasa-de-dividendo-preferente-de-sata-y-declara-dividendos-para-sata-y-sats-93CH-3965581",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "¿Por qué sube hoy la acción de HF Sinclair?",
+      "title": "Calificación de Cloudflare reiterada por Citizens tras acuerdo de IA por 8.600 millones",
       "source": "Investing.com ES",
-      "published": "2026-12-15T11:21:14Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-hf-sinclair-93CH-3965539",
+      "published": "2026-12-15T11:31:09Z",
+      "link": "https://es.investing.com/news/analyst-ratings/calificacion-de-cloudflare-reiterada-por-citizens-tras-acuerdo-de-ia-por-8600-millones-93CH-3965577",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ",
+        "ORCL",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Citizens reitera su calificación de CoreWeave en medio de preocupaciones por los rendimientos de bonos",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T11:31:09Z",
+      "link": "https://es.investing.com/news/analyst-ratings/citizens-reitera-su-calificacion-de-coreweave-en-medio-de-preocupaciones-por-los-rendimientos-de-bonos-93CH-3965576",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ",
+        "TLT"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Costamare logra un rendimiento del 62% tras la señal de infravaloración de InvestingPro",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T11:31:09Z",
+      "link": "https://es.investing.com/news/investment-ideas/costamare-logra-un-rendimiento-del-62-tras-la-senal-de-infravaloracion-de-investingpro-93CH-3965575",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué se dispara hoy la acción de Dave & Buster’s?",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T11:31:09Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-dave--busters-93CH-3965569",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Pueden las sobre la IA amenazar el rally de fin de año en Wall Street?",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T11:31:09Z",
+      "link": "https://es.investing.com/news/stock-market-news/pueden-las-sobre-la-ia-amenazar-el-rally-de-fin-de-ano-en-wall-street-3965568",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "LLY"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Relay Therapeutics: Citizens eleva el precio objetivo a 30 dólares por sólidos datos",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T11:31:09Z",
+      "link": "https://es.investing.com/news/analyst-ratings/relay-therapeutics-citizens-eleva-el-precio-objetivo-a-30-dolares-por-solidos-datos-93CH-3965559",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Barron’s Jack Hough Says Dividends Gave Rise to the Stock Market, Not the Other Way Around",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T11:17:56Z",
+      "link": "https://247wallst.com/investing/2026/12/15/barrons-jack-hough-says-dividends-gave-rise-to-the-stock-market-not-the-other-way-around/?.tsrc=rss",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
         "XLK",
-        "PLTR"
+        "PLTR",
+        "BAC",
+        "CAT"
       ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Zimmer Biomet?",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T11:21:14Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-zimmer-biomet-93CH-3965538",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "BofA recorta el precio objetivo de Werner Enterprises a 25 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T11:21:14Z",
-      "link": "https://es.investing.com/news/analyst-ratings/bofa-recorta-el-precio-objetivo-de-werner-enterprises-a-25-dolares-93CH-3965537",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "BAC"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "iRhythm es la mejor elección de Needham para 2027, reiteran compra",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T11:21:14Z",
-      "link": "https://es.investing.com/news/analyst-ratings/irhythm-es-la-mejor-eleccion-de-needham-para-2027-reiteran-compra-93CH-3965535",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "VNQ"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué caen hoy las acciones de NuScale Power?",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T11:21:14Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-nuscale-power-93CH-3965536",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "BofA eleva el precio objetivo de Relay Therapeutics a 30 dólares por los datos de zovega",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T11:21:14Z",
-      "link": "https://es.investing.com/news/analyst-ratings/bofa-eleva-el-precio-objetivo-de-relay-therapeutics-a-30-dolares-por-los-datos-de-zovega-93CH-3965534",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "BAC"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Wells Fargo eleva el precio objetivo de Kestra Medical a 29 dólares tras superar las previsiones del segundo trimestre fiscal",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T11:21:14Z",
-      "link": "https://es.investing.com/news/analyst-ratings/wells-fargo-eleva-el-precio-objetivo-de-kestra-medical-a-29-dolares-tras-superar-las-previsiones-del-segundo-trimestre-fiscal-93CH-3965505",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "BofA recorta el precio objetivo de Jabil a 380 dólares antes de resultados",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T11:21:14Z",
-      "link": "https://es.investing.com/news/analyst-ratings/bofa-recorta-el-precio-objetivo-de-jabil-a-380-dolares-antes-de-resultados-93CH-3965504",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "BAC"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "BofA recorta el precio objetivo de Sarepta Therapeutics a 16 dólares por riesgos de la FDA",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T11:21:14Z",
-      "link": "https://es.investing.com/news/analyst-ratings/bofa-recorta-el-precio-objetivo-de-sarepta-therapeutics-a-16-dolares-por-riesgos-de-la-fda-93CH-3965503",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "BAC"
-      ],
-      "summary": ""
+      "summary": "Buybacks now dominate how companies return cash, yet one Barron's columnist says the humble dividend is what investors should lean on when markets turn ugly. The history behind his claim, and the catch in it, might ch..."
     },
     {
       "title": "Europe just cleared Tesla’s assisted-driving software — with a few notable catches",
@@ -129,6 +144,22 @@
         "CAT"
       ],
       "summary": "Tesla’s stock got a boost in premarket trading on Tuesday after a European Union vote to allow assisted driving on the Continent."
+    },
+    {
+      "title": "You Own an S&P 500 Fund and a Nasdaq Fund. You Didn’t Diversify. You Doubled Down.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T11:13:28Z",
+      "link": "https://247wallst.com/investing/2026/12/15/you-own-an-sp-500-fund-and-a-nasdaq-fund-you-didnt-diversify-you-doubled-down/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "QQQ",
+        "DIA",
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "Two funds on your 401(k) menu look like separate bets, but a handful of megacaps quietly runs both. For retirees already holding more stock than planned, that hidden overlap raises a question few portfolios ever ask."
     },
     {
       "title": "Nvidia Extends AI Chip Payment Terms for Amazon and Meta, Financial Times Reports",
@@ -350,24 +381,6 @@
       "summary": "Key TakeawaysTesla (TSLA) launched Cybercab rides in Miami on December 10, with trips initially priced at a flat $5. General Motors (GM) could benefit if suburban households continue purchasing multiple vehicles rathe..."
     },
     {
-      "title": "Market Chatter: Alibaba Executive's Firm Accessed Restricted Nvidia Hopper Chips",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T09:44:45Z",
-      "link": "https://finance.yahoo.com/technology/articles/market-chatter-alibaba-executive-apos-094445271.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SMH",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "TSM",
-        "BABA",
-        "LINK-EUR"
-      ],
-      "summary": "Alibaba (BABA) had an executive-linked company that was a major customer of businesses affiliated wi"
-    },
-    {
       "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
       "source": "MarketWatch",
       "published": "2026-12-15T09:34:00Z",
@@ -380,22 +393,6 @@
         "PLTR"
       ],
       "summary": "Oracle’s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online"
-    },
-    {
-      "title": "Oracle cloud sales jump; PPI ahead; Bitcoin drops - what’s moving markets",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T09:32:00Z",
-      "link": "https://finance.yahoo.com/markets/articles/oracle-cloud-sales-jump-ppi-093200714.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA",
-        "AMZN",
-        "ORCL",
-        "INTC",
-        "BTC-EUR"
-      ],
-      "summary": "Investing.com - U.S. stock futures tick higher on Tuesday, buoyed by quarterly results from Oracle that exceeded expectations thanks largely to surging demand for artificial intelligence work. Nvidia offers Amazon a o..."
     },
     {
       "title": "Los fondos de capital riesgo portugués arrancan a cotizar en España",
