@@ -1,13 +1,55 @@
 {
-  "last_updated": "2026-12-15T20:21:13Z",
-  "overall_sentiment": -0.057,
+  "last_updated": "2026-12-15T20:31:16Z",
+  "overall_sentiment": -0.1,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Director de CrossAmerica compra 190.072 dólares en participaciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T20:31:16Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-crossamerica-compra-190072-dolares-en-participaciones-93CH-3966400",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Acción de Innovative Industrial Properties cae a mínimos de 52 semanas en 44,44 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T20:31:16Z",
+      "link": "https://es.investing.com/news/company-news/accion-de-innovative-industrial-properties-cae-a-minimos-de-52-semanas-en-4444-dolares-93CH-3966399",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SIE.DE"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Directivo de Priority Technology vende 80.000 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T20:31:16Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-priority-technology-vende-80000-dolares-en-acciones-93CH-3966398",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de CrossAmerica Partners compra 4.992 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T20:31:16Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-crossamerica-partners-compra-4992-dolares-en-acciones-93CH-3966397",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "¿Por qué las acciones de Veradermics se disparan hoy?",
       "source": "Investing.com ES",
-      "published": "2026-12-15T20:21:13Z",
+      "published": "2026-12-15T20:31:16Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-veradermics-se-disparan-hoy-93CH-3966396",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +59,7 @@
     {
       "title": "¿Por qué las acciones de American Express caen a mínimos de 52 semanas?",
       "source": "Investing.com ES",
-      "published": "2026-12-15T20:21:13Z",
+      "published": "2026-12-15T20:31:16Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-american-express-caen-a-minimos-de-52-semanas-93CH-3966393",
       "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
@@ -27,7 +69,7 @@
     {
       "title": "American Express cae un 2,8% por la debilidad en los valores financieros",
       "source": "Investing.com ES",
-      "published": "2026-12-15T20:21:13Z",
+      "published": "2026-12-15T20:31:16Z",
       "link": "https://es.investing.com/news/stock-market-news/american-express-cae-un-28-por-la-debilidad-en-los-valores-financieros-3966391",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -37,7 +79,7 @@
     {
       "title": "La inflación mensual de Argentina cae a su nivel más bajo desde Milei",
       "source": "Investing.com ES",
-      "published": "2026-12-15T20:21:13Z",
+      "published": "2026-12-15T20:31:16Z",
       "link": "https://es.investing.com/news/economy-news/la-inflacion-mensual-de-argentina-cae-a-su-nivel-mas-bajo-desde-milei-3966388",
       "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
@@ -47,7 +89,7 @@
     {
       "title": "Williams (Fed) advierte que los aranceles impactaron la inflación en EE.UU.",
       "source": "Investing.com ES",
-      "published": "2026-12-15T20:21:13Z",
+      "published": "2026-12-15T20:31:16Z",
       "link": "https://es.investing.com/news/economy-news/williams-fed-dice-que-los-aranceles-impactaron-la-inflacion-en-eeuu-3966384",
       "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
@@ -59,7 +101,7 @@
     {
       "title": "Rendimientos canadienses mixtos mientras los traders digieren datos del IPP de EE.UU.",
       "source": "Investing.com ES",
-      "published": "2026-12-15T20:21:13Z",
+      "published": "2026-12-15T20:31:16Z",
       "link": "https://es.investing.com/news/stock-market-news/rendimientos-canadienses-mixtos-mientras-los-traders-digieren-datos-del-ipp-de-eeuu-3966382",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -67,47 +109,17 @@
       "summary": ""
     },
     {
-      "title": "La acción de Hub Group alcanza un mínimos de 52 semanas en 19,56 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T20:21:13Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-hub-group-alcanza-un-minimos-de-52-semanas-en-1956-dolares-93CH-3966379",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de CeriBell Inc alcanza un máximo de 52 semanas en 30,41 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T20:21:13Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-ceribell-inc-alcanza-un-maximo-de-52-semanas-en-3041-dolares-93CH-3966378",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Core & Main alcanzan mínimos de 52 semanas en 37,81 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T20:21:13Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-core--main-alcanzan-minimos-de-52-semanas-en-3781-dolares-93CH-3966377",
-      "sentiment_score": -0.5,
+      "title": "Nasdaq-100 forms ‘death cross’ in worrying sign for tech stocks",
+      "source": "MarketWatch",
+      "published": "2026-12-15T20:23:00Z",
+      "link": "https://www.marketwatch.com/story/nasdaq-100-forms-death-cross-in-worrying-sign-for-tech-stocks-7309ae68?mod=mw_rss_topstories",
+      "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
       "matched_tickers": [
-        "XLK",
-        "PLTR"
+        "QQQ",
+        "XLK"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Nucor sube su dividendo trimestral a 0,58 dólares por acción",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T20:21:13Z",
-      "link": "https://es.investing.com/news/company-news/nucor-sube-su-dividendo-trimestral-a-058-dolares-por-accion-93CH-3966376",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "The Nasdaq-100 has tallied its first “death cross” since the April 2025 tariff tantrum, as the stock market’s selloff intensifies."
     },
     {
       "title": "General Motors Promotes Sterling Anderson to President",
@@ -405,19 +417,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "The drug company expects lower-than-expected sales next year. Its stock is sliding."
-    },
-    {
-      "title": "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
-      "source": "MarketWatch",
-      "published": "2026-12-15T15:47:00Z",
-      "link": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "PANW",
-        "BAC"
-      ],
-      "summary": "Retirement customers are now able to conduct transactions after a cybersecurity incident locked thousands out of their accounts."
     },
     {
       "title": "La Eurocámara confirma su apoyo a Hernández de Cos como nuevo presidente del BCE",
