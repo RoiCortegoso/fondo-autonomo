@@ -1,13 +1,81 @@
 {
-  "last_updated": "2026-12-15T18:21:12Z",
-  "overall_sentiment": -0.057,
+  "last_updated": "2026-12-15T18:31:15Z",
+  "overall_sentiment": 0.071,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Williams (Fed) pide más subidas de tipos para controlar la inflación",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T18:31:15Z",
+      "link": "https://es.investing.com/news/economy-news/williams-fed-pide-mas-subidas-de-tipos-para-controlar-la-inflacion-3966361",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Group 1 Automotive nombra vicepresidente de IA y Tecnología empresarial",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T18:31:15Z",
+      "link": "https://es.investing.com/news/company-news/group-1-automotive-nombra-vicepresidente-de-ia-y-tecnologia-empresarial-93CH-3966360",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "In Touch Insight en la conferencia virtual GeoInvesting y MS Microcaps: impulso al crecimiento",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T18:31:15Z",
+      "link": "https://es.investing.com/news/transcripts/in-touch-insight-en-la-conferencia-virtual-geoinvesting-y-ms-microcaps-impulso-al-crecimiento-93CH-3966359",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¡DISPARADA! Oracle sube +11% tras reporte: ¿conviene invertir? Aquí tienes un plan",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T18:31:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/disparada-oracle-sube-11-tras-reporte-conviene-invertir-aqui-tienes-un-plan-3966358",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "ORCL",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Unum Group alcanzan mínimos de 52 semanas en 19,03 USD",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T18:31:15Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-unum-group-alcanzan-minimos-de-52-semanas-en-1903-usd-93CH-3966357",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Keewatin Air gana contrato de ambulancia aérea en Nunavut por 10 años",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T18:31:15Z",
+      "link": "https://es.investing.com/news/company-news/keewatin-air-gana-contrato-de-ambulancia-aerea-en-nunavut-por-10-anos-93CH-3966355",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
       "title": "MXN, ARS, COP, CLP: ¿Que mueve los mercados de América Latina hoy 15 de diciembre?",
       "source": "Investing.com ES",
-      "published": "2026-12-15T18:21:12Z",
+      "published": "2026-12-15T18:31:15Z",
       "link": "https://es.investing.com/news/stock-market-news/mxn-ars-cop-clp-que-mueve-los-mercados-de-america-latina-hoy-15-de-diciembre-3966349",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +85,7 @@
     {
       "title": "¿Cuánto podría subir la Bolsa Mexicana en 2027? Descubre cómo batir al mercado",
       "source": "Investing.com ES",
-      "published": "2026-12-15T18:21:12Z",
+      "published": "2026-12-15T18:31:15Z",
       "link": "https://es.investing.com/news/stock-market-news/cuanto-podria-subir-la-bolsa-mexicana-en-2027-descubre-como-batir-al-mercado-3966350",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +95,7 @@
     {
       "title": "La acción de NAD alcanza su mínimos de 52 semanas en 9,65 USD",
       "source": "Investing.com ES",
-      "published": "2026-12-15T18:21:12Z",
+      "published": "2026-12-15T18:31:15Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-nad-alcanza-su-minimos-de-52-semanas-en-965-usd-93CH-3966347",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -37,7 +105,7 @@
     {
       "title": "Director de ChoiceOne Financial compra 160.653 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-15T18:21:12Z",
+      "published": "2026-12-15T18:31:15Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-choiceone-financial-compra-160653-dolares-en-acciones-93CH-3966346",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -45,71 +113,62 @@
       "summary": ""
     },
     {
-      "title": "La acción de Zions Bancorporation Pa ADR toca mínimos de 52 semanas en 15,7 USD",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T18:21:12Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-zions-bancorporation-pa-adr-toca-minimos-de-52-semanas-en-157-usd-93CH-3966345",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Origin Bancorp informa sobre la suspensión temporal de operaciones en planes de empleados",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T18:21:12Z",
-      "link": "https://es.investing.com/news/sec-filings/origin-bancorp-informa-sobre-la-suspension-temporal-de-operaciones-en-planes-de-empleados-93CH-3966344",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "FatPipe elige directores y ratifica auditor en su junta anual",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T18:21:12Z",
-      "link": "https://es.investing.com/news/sec-filings/fatpipe-elige-directores-y-ratifica-auditor-en-su-junta-anual-93CH-3966343",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "American Express publica tasas de morosidad y cancelaciones para otoño de 2026",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T18:21:12Z",
-      "link": "https://es.investing.com/news/sec-filings/american-express-publica-tasas-de-morosidad-y-cancelaciones-para-otono-de-2026-93CH-3966340",
+      "title": "Tesla Stocks Climb 3.51% After EU Member States Back Assisted Driving Bloc-Wide",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T18:24:03Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-climb-3-51-182403452.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "GLD"
+        "XLK",
+        "TSLA",
+        "PLTR",
+        "BAC"
       ],
-      "summary": ""
+      "summary": "A qualified majority approved the supervised system; rollout waits on the European Commission publishing the decision."
     },
     {
-      "title": "Imperial Brands rechaza la oferta de compra de Altria y Japan Tobacco",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T18:21:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/imperial-brands-rechaza-la-oferta-de-compra-de-altria-y-japan-tobacco-3966342",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "Nvidia Stock Erased Its Huang Rally. He Has a Plan to Revive It.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T18:19:00Z",
+      "link": "https://finance.yahoo.com/m/7d1d21cb-fe04-3fda-a05d-ee48a052a62c/nvidia-stock-erased-its-huang.html?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "EWJ",
-        "BAC",
-        "SONY",
-        "TM"
+        "XLK",
+        "NVDA",
+        "PLTR",
+        "LLY"
       ],
-      "summary": ""
+      "summary": "Nvidia stock wipes out the gains made when CEO Jensen Huang returned. But he still has an appetite for dealmaking."
     },
     {
-      "title": "Las acciones de Piper Sandler alcanzan mínimos de 52 semanas en 54,83 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T18:21:12Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-piper-sandler-alcanzan-minimos-de-52-semanas-en-5483-dolares-93CH-3966339",
-      "sentiment_score": -0.5,
+      "title": "Exchange-Traded Funds Fall as US Equities Decline After Midday",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T18:16:53Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-fall-us-181653315.html?.tsrc=rss",
+      "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "IWM",
+        "CAT"
+      ],
+      "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I"
+    },
+    {
+      "title": "Broadcom Just Jumped And Might Be The Market’s Best Buy",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T18:12:49Z",
+      "link": "https://247wallst.com/videos/broadcom-just-jumped-and-might-be-the-markets-best-buy/?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "DIA",
+        "XLK",
+        "AVGO",
+        "PLTR"
+      ],
+      "summary": "Broadcom is down roughly 16% over the past year despite posting blockbuster growth and raising its 2027 AI revenue forecast to $125 billion. 24/7 Wall St. Analysts Eric Bleeker and Austin Smith are unpacking what to m..."
     },
     {
       "title": "Urgent: 410,000 crypto keys exposed, is your crypto safe?",
@@ -129,6 +188,33 @@
       "summary": "Researchers recovered the private keys from public data alone, and no quantum computer was needed."
     },
     {
+      "title": "What Could Texas Lawmakers Taking Away Tesla (TSLA) Tax Breaks Mean?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T18:08:33Z",
+      "link": "https://finance.yahoo.com/economy/policy/articles/could-texas-lawmakers-taking-away-180833214.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "TSLA",
+        "BAC"
+      ],
+      "summary": "Texas lawmakers are weighing changes that could strip Tesla (NasdaqGS:TSLA) and SpaceX of several state level benefits. The potential rollback includes a reported US$115 million tax incentive tied to Tesla's planned s..."
+    },
+    {
+      "title": "What Is Apple (AAPL) Planning With Six IPhones, Smart Glasses And Houston Assembly?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T18:07:40Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-planning-six-iphones-180740240.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "AAPL"
+      ],
+      "summary": "Apple (NasdaqGS:AAPL) is planning a 2027 product cycle that includes six new iPhone models, its largest iPhone lineup so far. The 2027 roadmap also includes Apple's first smart glasses, marking the company's entry int..."
+    },
+    {
       "title": "Nvidia Stock Erases Its Comeback Rally and Hits a New Low For the Year. Some in Wall Street Still See a Big 86% Upside.",
       "source": "Yahoo Finance",
       "published": "2026-12-15T18:05:43Z",
@@ -145,16 +231,40 @@
       "summary": "The chipmaker's stock fell to its lowest level since May 2025 as Wall Street analysts cite competition, customer financing risks and growing scrutiny of the company's leadership and disclosures."
     },
     {
-      "title": "RoyaLand (RLNDF) Extends Its Mobile Lineup on Apple Devices With Regalia: Crazy 8 Card Game",
+      "title": "Nvidia Gives Amazon Almost a Year to Pay for AI Chips",
       "source": "Yahoo Finance",
-      "published": "2026-12-15T18:00:00Z",
-      "link": "https://finance.yahoo.com/technology/articles/royaland-rlndf-extends-mobile-lineup-180000790.html?.tsrc=rss",
+      "published": "2026-12-15T18:04:42Z",
+      "link": "http://videos.coindesk.com/previews/bUIt1Vg0?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "AAPL"
+        "XLK",
+        "SMH",
+        "NVDA",
+        "AMZN",
+        "META",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
       ],
-      "summary": "In-game image 1 In-game image 1 In-game image 2 In-game image 2 In-game image 3 In-game image 3 Naples, Italy and Hamilton, Bermuda, Dec. 15, 2026 (GLOBE NEWSWIRE) -- The RoyaLand Company Ltd. (the “Company” or “RoyaL..."
+      "summary": "Nvidia gave Amazon 364 days to pay for tens of billions of dollars of AI chips, while Meta got 90-day terms in a separate deal. The arrangements ease the cash burden of data center buildouts as Nvidia shares hit their..."
+    },
+    {
+      "title": "Oracle, Nvidia, Anthropic, Cloudflare, Pfizer, Grail, and More Stocks That Explain Today’s Market",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T18:01:00Z",
+      "link": "https://finance.yahoo.com/m/97a401b5-e9ba-3118-be24-f8310a8ba170/oracle%2C-nvidia%2C-anthropic%2C.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "NVDA",
+        "ORCL",
+        "PLTR"
+      ],
+      "summary": "Oracle rises after posting strong fiscal second-quarter earnings. It is lifting other AI stocks."
     },
     {
       "title": "Update: US Equity Indexes Fall as Financials Hit Bear Market Amid Hotter Core Producer Prices, Nvidia Weighs",
@@ -183,19 +293,6 @@
       "summary": "Tesla (NASDAQ:TSLA) has quietly removed China from its list of markets offering monthly Full Self-Driving (FSD) subscriptions, a day after Chinese media reported its inclusion. The change leaves Chinese drivers facing..."
     },
     {
-      "title": "Oracle Keeps Delivering Results Despite Stock Price Plunge, UBS Says",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T17:53:02Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-keeps-delivering-results-despite-175302702.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "DIA",
-        "ORCL"
-      ],
-      "summary": "Oracle (ORCL) keeps on executing and delivering results despite the company's stock being down 50% y"
-    },
-    {
       "title": "Trump talks up nuclear fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
       "source": "MarketWatch",
       "published": "2026-12-15T17:52:00Z",
@@ -207,103 +304,6 @@
         "PLTR"
       ],
       "summary": "In a discussion with the president, Energy Secretary Chris Wright said the fusion industry is “going to be huge.”"
-    },
-    {
-      "title": "Alphabet Has 53 Buy Ratings and No Sells. So Why Is the Stock Down 15% This Year?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T17:47:34Z",
-      "link": "https://247wallst.com/investing/2026/12/15/alphabet-has-53-buy-ratings-and-no-sells-so-why-is-the-stock-down-15-this-year/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "DIA",
-        "XLK",
-        "GOOGL",
-        "ORCL",
-        "PLTR"
-      ],
-      "summary": "Analysts agree on Alphabet, yet the shares keep sliding toward their 52-week low after a quarter that burned cash and missed earnings. One cloud number and one looming spending bill explain why the market and Wall Str..."
-    },
-    {
-      "title": "The Nvidia detail DeepSeek left out of its new model",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T17:47:00Z",
-      "link": "https://www.thestreet.com/technology/deepseek-new-model-nvidia-chip-question?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "The gap comes as Congress fights over Nvidia’s China sales, and it hands lawmakers one more question to ask the chipmaker."
-    },
-    {
-      "title": "Buy Broadcom Under $350: Anthropic and Alphabet Orders Are Pulling Share From Nvidia—Target $410",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T17:45:47Z",
-      "link": "https://247wallst.com/investing/2026/12/15/buy-broadcom-under-350-anthropic-and-alphabet-orders-are-pulling-share-from-nvidia-target-410/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "GOOGL",
-        "AVGO",
-        "PLTR",
-        "LLY"
-      ],
-      "summary": "Broadcom's AI chip business is booming, and frontier labs are quietly shifting compute spending away from Nvidia. But a growing pile of customer guarantees could turn the rally into a liability, and one number will de..."
-    },
-    {
-      "title": "As AI Hacks Hit About 80 U.S. Agencies Including NASA and Energy, Geoffrey Hinton Warns Banks Are Not Safe. FDIC Insurance Will Not Fix a Lockout.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T17:35:51Z",
-      "link": "https://247wallst.com/personal-finance/2026/12/15/as-ai-hacks-hit-about-80-u-s-agencies-including-nasa-and-energy-geoffrey-hinton-warns-banks-are-not-safe-fdic-insurance-will-not-fix-a-lockout/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLK",
-        "PLTR",
-        "ALV.DE"
-      ],
-      "summary": "Geoffrey Hinton splits his savings across three banks because he expects a cyberattack to take one down. Federal deposit insurance sounds like a safety net, but a locked checking account right before a year-end IRS de..."
-    },
-    {
-      "title": "Nvidia Stock Hits New Low On Relaxed Chip Financing",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T17:31:18Z",
-      "link": "https://finance.yahoo.com/m/9d106664-7d42-3dc8-8098-f3a237988a8e/nvidia-stock-hits-new-low-on.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "AMZN",
-        "META",
-        "PLTR"
-      ],
-      "summary": "Nvidia stock slid on a report that the AI chipmaker is offering relaxed payment options to hyperscalers Amazon and Meta to keep them as customers."
-    },
-    {
-      "title": "How bitcoin is being affected as hot PPI lifts Fed hike odds",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T17:30:00Z",
-      "link": "https://finance.yahoo.com/video/bitcoin-being-affected-hot-ppi-173000165.html?.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLK",
-        "PLTR",
-        "BTC-EUR"
-      ],
-      "summary": "Scott Melker discusses how inflation uncertainty is weighing on risk assets, with bitcoin (BTC-USD) falling alongside a broad market drawdown, including a decline in the S&P 500. (^GSPC) \"The Daily Wolf with Scott Mel..."
     },
     {
       "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
