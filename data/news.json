@@ -1,13 +1,102 @@
 {
-  "last_updated": "2026-12-15T20:41:16Z",
-  "overall_sentiment": -0.157,
-  "overall_sentiment_label": "Negativo",
+  "last_updated": "2026-12-15T20:51:14Z",
+  "overall_sentiment": -0.114,
+  "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Core & Main adquiere a Gajeske, distribuidor texano de tuberías HDPE",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T20:51:14Z",
+      "link": "https://es.investing.com/news/company-news/core--main-adquiere-a-gajeske-distribuidor-texano-de-tuberias-hdpe-93CH-3966414",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "UBER"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Minerals Technologies Inc tocan mínimos de 52 semanas en 54,24 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T20:51:14Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-minerals-technologies-inc-tocan-minimos-de-52-semanas-en-5424-dolares-93CH-3966413",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Warby Parker toca mínimos de 52 semanas en 19,78 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T20:51:14Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-warby-parker-toca-minimos-de-52-semanas-en-1978-dolares-93CH-3966411",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Mario Gabelli vende 9.760 dólares en acciones del Bancroft Fund",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T20:51:14Z",
+      "link": "https://es.investing.com/news/insider-trading-news/mario-gabelli-vende-9760-dolares-en-acciones-del-bancroft-fund-93CH-3966410",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de Urban One vende 10.309 dólares en acciones clase D",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T20:51:14Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-urban-one-vende-10309-dolares-en-acciones-clase-d-93CH-3966409",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Sixth Street Specialty Lending toca mínimos de 52 semanas en 16,04 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T20:51:14Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-sixth-street-specialty-lending-toca-minimos-de-52-semanas-en-1604-dolares-93CH-3966408",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Pony AI alcanza un mínimos de 52 semanas en 2,82 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T20:51:14Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-pony-ai-alcanza-un-minimos-de-52-semanas-en-282-dolares-93CH-3966404",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Freedom Broker recorta el precio objetivo de Oracle a 190 dólares por preocupaciones sobre la cartera de pedidos",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T20:51:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/freedom-broker-recorta-el-precio-objetivo-de-oracle-a-190-dolares-por-preocupaciones-sobre-la-cartera-de-pedidos-93CH-3966401",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ORCL"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Director de CrossAmerica compra 190.072 dólares en participaciones",
       "source": "Investing.com ES",
-      "published": "2026-12-15T20:41:16Z",
+      "published": "2026-12-15T20:51:14Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-crossamerica-compra-190072-dolares-en-participaciones-93CH-3966400",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +106,7 @@
     {
       "title": "Acción de Innovative Industrial Properties cae a mínimos de 52 semanas en 44,44 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-15T20:41:16Z",
+      "published": "2026-12-15T20:51:14Z",
       "link": "https://es.investing.com/news/company-news/accion-de-innovative-industrial-properties-cae-a-minimos-de-52-semanas-en-4444-dolares-93CH-3966399",
       "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
@@ -27,86 +116,14 @@
       "summary": ""
     },
     {
-      "title": "Directivo de Priority Technology vende 80.000 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T20:41:16Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-priority-technology-vende-80000-dolares-en-acciones-93CH-3966398",
+      "title": "What’s a smart way to ask for more severance pay? I’m scared they’ll retract the offer and just fire me.",
+      "source": "MarketWatch",
+      "published": "2026-12-15T20:40:00Z",
+      "link": "https://www.marketwatch.com/story/whats-a-smart-way-to-ask-for-more-severance-pay-im-scared-theyll-retract-the-offer-and-just-fire-me-eb252dc8?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de CrossAmerica Partners compra 4.992 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T20:41:16Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-crossamerica-partners-compra-4992-dolares-en-acciones-93CH-3966397",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué las acciones de Veradermics se disparan hoy?",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T20:41:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-veradermics-se-disparan-hoy-93CH-3966396",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué las acciones de American Express caen a mínimos de 52 semanas?",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T20:41:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-american-express-caen-a-minimos-de-52-semanas-93CH-3966393",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "American Express cae un 2,8% por la debilidad en los valores financieros",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T20:41:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/american-express-cae-un-28-por-la-debilidad-en-los-valores-financieros-3966391",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La inflación mensual de Argentina cae a su nivel más bajo desde Milei",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T20:41:16Z",
-      "link": "https://es.investing.com/news/economy-news/la-inflacion-mensual-de-argentina-cae-a-su-nivel-mas-bajo-desde-milei-3966388",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Williams (Fed) advierte que los aranceles impactaron la inflación en EE.UU.",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T20:41:16Z",
-      "link": "https://es.investing.com/news/economy-news/williams-fed-dice-que-los-aranceles-impactaron-la-inflacion-en-eeuu-3966384",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Rendimientos canadienses mixtos mientras los traders digieren datos del IPP de EE.UU.",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T20:41:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/rendimientos-canadienses-mixtos-mientras-los-traders-digieren-datos-del-ipp-de-eeuu-3966382",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "“I opted out of going through a formal PIP process, and that choice is saving everyone so much time and effort.”"
     },
     {
       "title": "Micron’s earnings will put a new memory-chip debate on display as downturn fears creep in",
@@ -395,19 +412,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time."
-    },
-    {
-      "title": "Trump talks up nuclear fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
-      "source": "MarketWatch",
-      "published": "2026-12-15T17:52:00Z",
-      "link": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "In a discussion with the president, Energy Secretary Chris Wright said the fusion industry is “going to be huge.”"
     },
     {
       "title": "Oracle se dispara un 10% en Bolsa por el crecimiento de su negocio en la nube",
