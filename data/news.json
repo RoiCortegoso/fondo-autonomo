@@ -1,13 +1,26 @@
 {
-  "last_updated": "2026-12-15T01:31:18Z",
-  "overall_sentiment": 0.143,
-  "overall_sentiment_label": "Neutral",
+  "last_updated": "2026-12-15T01:41:14Z",
+  "overall_sentiment": 0.157,
+  "overall_sentiment_label": "Positivo",
   "sources_checked": 4,
   "items": [
     {
+      "title": "ARK de Cathie Wood compra acciones de CRISPR y vende NVIDIA",
+      "source": "Investing.com ES",
+      "published": "2026-12-15T01:41:14Z",
+      "link": "https://es.investing.com/news/company-news/ark-de-cathie-wood-compra-acciones-de-crispr-y-vende-nvidia-93CH-3964967",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA",
+        "CAT"
+      ],
+      "summary": ""
+    },
+    {
       "title": "¿Por qué se desploma hoy la acción de Inghams?",
       "source": "Investing.com ES",
-      "published": "2026-12-15T01:31:18Z",
+      "published": "2026-12-15T01:41:14Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-inghams-93CH-3964966",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +30,7 @@
     {
       "title": "Los futuros de las acciones de EE.UU. avanzan tras las caídas tecnológicas; Oracle sube",
       "source": "Investing.com ES",
-      "published": "2026-12-15T01:31:18Z",
+      "published": "2026-12-15T01:41:14Z",
       "link": "https://es.investing.com/news/stock-market-news/los-futuros-de-las-acciones-de-eeuu-avanzan-tras-las-caidas-tecnologicas-oracle-sube-3964964",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -30,7 +43,7 @@
     {
       "title": "La confianza del consumidor en Australia sube en diciembre pero sigue siendo pesimista",
       "source": "Investing.com ES",
-      "published": "2026-12-15T01:31:18Z",
+      "published": "2026-12-15T01:41:14Z",
       "link": "https://es.investing.com/news/economic-indicators/la-confianza-del-consumidor-en-australia-sube-en-diciembre-pero-sigue-siendo-pesimista-3964961",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -40,7 +53,7 @@
     {
       "title": "Orange County Bancorp impone un período de bloqueo para ejecutivos tras una interrupción de su plan 401(k)",
       "source": "Investing.com ES",
-      "published": "2026-12-15T01:31:18Z",
+      "published": "2026-12-15T01:41:14Z",
       "link": "https://es.investing.com/news/sec-filings/orange-county-bancorp-impone-un-periodo-de-bloqueo-para-ejecutivos-tras-una-interrupcion-de-su-plan-401k-93CH-3964960",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -50,7 +63,7 @@
     {
       "title": "Genius Sports en conferencia Craig-Hallum: flujo de caja y ventaja en datos",
       "source": "Investing.com ES",
-      "published": "2026-12-15T01:31:18Z",
+      "published": "2026-12-15T01:41:14Z",
       "link": "https://es.investing.com/news/transcripts/genius-sports-en-conferencia-craighallum-flujo-de-caja-y-ventaja-en-datos-93CH-3964959",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -65,7 +78,7 @@
     {
       "title": "Preformed Line Products anuncia cambios ejecutivos tras la jubilación de su vicepresidente",
       "source": "Investing.com ES",
-      "published": "2026-12-15T01:31:18Z",
+      "published": "2026-12-15T01:41:14Z",
       "link": "https://es.investing.com/news/sec-filings/preformed-line-products-anuncia-cambios-ejecutivos-tras-la-jubilacion-de-su-vicepresidente-93CH-3964958",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -75,7 +88,7 @@
     {
       "title": "El Banco de la Reserva de Australia vendió 36 toneladas de oro en una reestructuración de reservas",
       "source": "Investing.com ES",
-      "published": "2026-12-15T01:31:18Z",
+      "published": "2026-12-15T01:41:14Z",
       "link": "https://es.investing.com/news/economy-news/el-banco-de-la-reserva-de-australia-vendio-36-toneladas-de-oro-en-una-reestructuracion-de-cartera-3964956",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -88,7 +101,7 @@
     {
       "title": "Equinix emite 750 millones de dólares en bonos sénior al 6,300% con vencimiento en 2034",
       "source": "Investing.com ES",
-      "published": "2026-12-15T01:31:18Z",
+      "published": "2026-12-15T01:41:14Z",
       "link": "https://es.investing.com/news/sec-filings/equinix-emite-750-millones-de-dolares-en-bonos-senior-al-6300-con-vencimiento-en-2034-93CH-3964955",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -100,7 +113,7 @@
     {
       "title": "New England Realty Associates recibe propuesta de compra de un grupo inversor",
       "source": "Investing.com ES",
-      "published": "2026-12-15T01:31:18Z",
+      "published": "2026-12-15T01:41:14Z",
       "link": "https://es.investing.com/news/sec-filings/new-england-realty-associates-recibe-propuesta-de-compra-de-un-grupo-inversor-93CH-3964954",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -108,16 +121,46 @@
       "summary": ""
     },
     {
-      "title": "Kyntra Bio obtiene una prórroga para recuperar el cumplimiento en Nasdaq",
-      "source": "Investing.com ES",
-      "published": "2026-12-15T01:31:18Z",
-      "link": "https://es.investing.com/news/sec-filings/kyntra-bio-obtiene-una-prorroga-para-recuperar-el-cumplimiento-en-nasdaq-93CH-3964953",
+      "title": "Nvidia Stock Is Down 46%. Is It a No-Brainer Buy at $127 or a Value Trap?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T01:20:02Z",
+      "link": "https://www.fool.com/investing/2026/12/14/nvidia-stock-is-down-46-is-it-a-no-brainer-buy-at-usd128-or-a-value-trap/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "DIA",
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Nvidia has shed trillions of dollars in market value amid a wave of negative headlines."
+    },
+    {
+      "title": "Anthropic vs SpaceX: Which IPO Is the One to Own in 2027 and Beyond",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T01:20:02Z",
+      "link": "https://www.fool.com/investing/2026/12/14/anthropic-vs-spacex-which-ipo-is-the-one-to-own-in-2027-and-beyond/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "QQQ"
+        "XLK",
+        "PLTR"
       ],
-      "summary": ""
+      "summary": "The two companies will spend huge amounts on AI over the next few years."
+    },
+    {
+      "title": "‘That Stock Could Go Down Considerably,’ Suze Orman Just Warned if Nvidia Breaks This Price. An S&P 500 Index Fund Has Fallen on Every One of the Stock’s 7 Worst Days Since October",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T01:17:00Z",
+      "link": "https://247wallst.com/investing/2026/12/14/that-stock-could-go-down-considerably-suze-orman-just-warned-if-nvidia-breaks-this-price-an-sp-500-index-fund-has-fallen-on-every-one-of-the-stocks-7-worst-days-since-october/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "NVDA"
+      ],
+      "summary": "Suze Orman says the stock market is following Nvidia and told listeners to watch $125 a share. The stock's seven worst days since October cost a $400,000 index fund about $54,000."
     },
     {
       "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
@@ -128,6 +171,24 @@
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": "“She makes $40,000 a year, and I make close to $150,000.”"
+    },
+    {
+      "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T01:06:42Z",
+      "link": "https://finance.yahoo.com/technology/articles/oracle-said-immediately-sold-microsoft-010642371.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIA",
+        "XLK",
+        "MSFT",
+        "NVDA",
+        "ORCL",
+        "PLTR",
+        "SOL-EUR"
+      ],
+      "summary": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh."
     },
     {
       "title": "AMD vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy for 2027?",
@@ -327,18 +388,6 @@
       "summary": "Rising interest rates are squeezing smaller AI computing players, but these three giants don't need capital markets to fund their build-outs."
     },
     {
-      "title": "Where Will XRP Be in 5 Years?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T00:01:02Z",
-      "link": "https://www.fool.com/investing/2026/12/14/where-will-xrp-be-in-5-years/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XRP-EUR"
-      ],
-      "summary": "Over the next five years, XRP could soar past the $10 mark, or it could drop all the way to zero."
-    },
-    {
       "title": "My late mother promised me her jewelry 10 years ago — now my sister wants ‘proof.’ What can I do?",
       "source": "MarketWatch",
       "published": "2026-12-14T23:45:00Z",
@@ -378,49 +427,6 @@
         "FER.MC"
       ],
       "summary": "Las constructoras dejan el farolillo rojo en el Ibex en 2026 y con un avance anual del 0,72% superan la ganancia del 3,78% de los bancos, que pierden un 18% desde máximos históricos. Leer"
-    },
-    {
-      "title": "Buried in Jensen Huang's Testimony: Nvidia Plans to Stop Selling Its Newest AI Systems to Some Customers",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T23:04:02Z",
-      "link": "https://www.fool.com/investing/2026/12/14/buried-in-jensen-huang-s-testimony-nvidia-plans-to-stop-selling-its-newest-ai-systems-to-some-customers/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Nvidia wants to rent some of its newest Vera Rubin instead of selling."
-    },
-    {
-      "title": "AI cloud firm Nscale weighed Ionic Digital merger before talks collapsed - Reuters",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T22:47:01Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/ai-cloud-firm-nscale-weighed-224701189.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "ORCL",
-        "INTC",
-        "PLTR"
-      ],
-      "summary": "Investing.com -- British artificial intelligence cloud provider Nscale recently weighed a reverse merger with Nasdaq-listed data-center partner Ionic Digital Inc (NASDAQ:IOND)) in a bid to secure an alternative public..."
-    },
-    {
-      "title": "Michael Burry Says US Firms ‘Very Much In Bed’ With China But Pay No Valuation Penalty; Shorts CRBG On AI Data Center Exposure",
-      "source": "Yahoo Finance",
-      "published": "2026-12-14T22:44:53Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-says-us-firms-very-much-in-bed-with-china-but-pay-no-valuation-penalty-shorts-crbg-on-ai-data-center-exposure/cN5wB0KR966?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "In a post on Substack, the investor highlighted what he called the “Big Bad China myth.”"
     },
     {
       "title": "A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’",
