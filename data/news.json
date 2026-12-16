@@ -1,13 +1,87 @@
 {
-  "last_updated": "2026-12-16T00:21:12Z",
-  "overall_sentiment": 0.014,
+  "last_updated": "2026-12-16T00:31:19Z",
+  "overall_sentiment": -0.038,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Gossan Resources cierra una colocación privada de 1,1 millones de dólares canadienses",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T00:31:19Z",
+      "link": "https://es.investing.com/news/company-news/gossan-resources-cierra-una-colocacion-privada-de-11-millones-de-dolares-canadienses-93CH-3966613",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Director de Fluence Energy Ricardo Manuel Falu compra 50.000 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T00:31:19Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-fluence-energy-ricardo-manuel-falu-compra-50000-dolares-en-acciones-93CH-3966612",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director ejecutivo de Stellus Capital compra 88.586 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T00:31:19Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-stellus-capital-compra-88586-dolares-en-acciones-93CH-3966611",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El director ejecutivo de Biglari Holdings compra casi 4.000.000 de dólares en acciones de la empresa",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T00:31:19Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-biglari-holdings-compra-casi-4000000-de-dolares-en-acciones-de-la-empresa-93CH-3966610",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La balanza comercial de Japón se reduce más de lo esperado en noviembre",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T00:31:19Z",
+      "link": "https://es.investing.com/news/economic-indicators/la-balanza-comercial-de-japon-se-reduce-mas-de-lo-esperado-en-noviembre-3966609",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "EWJ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Westpac?",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T00:31:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-westpac-93CH-3966606",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El presidente de Home Bancorp compra 27.012 dólares en acciones de la empresa",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T00:31:19Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-presidente-de-home-bancorp-compra-27012-dolares-en-acciones-de-la-empresa-93CH-3966605",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Westpac advierte de mayores cargos por deterioro crediticio en 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-16T00:21:12Z",
+      "published": "2026-12-16T00:31:19Z",
       "link": "https://es.investing.com/news/stock-market-news/westpac-advierte-de-mayores-cargos-por-deterioro-crediticio-en-2027-3966602",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -19,7 +93,7 @@
     {
       "title": "Director de Commercial Vehicle Group compra acciones por 74.100 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-16T00:21:12Z",
+      "published": "2026-12-16T00:31:19Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-commercial-vehicle-group-compra-acciones-por-74100-dolares-93CH-3966601",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -29,7 +103,7 @@
     {
       "title": "DeFi Development Corp. declara dividendo diario en efectivo para las acciones preferentes de la Serie C",
       "source": "Investing.com ES",
-      "published": "2026-12-16T00:21:12Z",
+      "published": "2026-12-16T00:31:19Z",
       "link": "https://es.investing.com/news/sec-filings/defi-development-corp-declara-dividendo-diario-en-efectivo-para-las-acciones-preferentes-de-la-serie-c-93CH-3966600",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,80 +113,39 @@
       "summary": ""
     },
     {
-      "title": "Zurn Elkay Water Solutions pone fin al período de bloqueo de su plan 401(k)",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T00:21:12Z",
-      "link": "https://es.investing.com/news/sec-filings/zurn-elkay-water-solutions-pone-fin-al-periodo-de-bloqueo-de-su-plan-401k-93CH-3966599",
+      "title": "¿Empieza el mercado a descontar una recesión en Estados Unidos?",
+      "source": "Expansión Mercados",
+      "published": "2026-12-16T00:19:33Z",
+      "link": "https://www.expansion.com/mercados/2026/12/16/empieza-mercado-descontar-recesion-estados-unidos.html",
+      "sentiment_score": -0.333,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "GLD",
+        "GS"
+      ],
+      "summary": "Goldman Sachs eleva a un 20% las probabilidades de crecimiento negativo y la curva de tipos da señales de alarma. Leer"
+    },
+    {
+      "title": "Tres valores españoles y siete internacionales con tirón en 2027",
+      "source": "Expansión Mercados",
+      "published": "2026-12-16T00:19:26Z",
+      "link": "https://www.expansion.com/inversion/2026/12/16/tres-valores-espanoles-siete-internacionales-tiron-2027.html",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "SOL-EUR"
+        "ADA-EUR"
       ],
-      "summary": ""
+      "summary": "Tres cotizadas españolas y siete internacionales destacan entre las apuestas para invertir el próximo año, según XTB. Leer"
     },
     {
-      "title": "El COO de Porch Group vende acciones por 1,3 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T00:21:12Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-coo-de-porch-group-vende-acciones-por-13-millones-de-dolares-93CH-3966598",
+      "title": "El último consejo de inversión que Buffett dejó en su testamento",
+      "source": "Expansión Mercados",
+      "published": "2026-12-16T00:16:46Z",
+      "link": "https://www.expansion.com/mercados/2026/12/16/ultimo-consejo-inversion-buffett-dejo-testamento.html",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Ejecutivo de IDEX vende 7.482 dólares en acciones ordinarias",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T00:21:12Z",
-      "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-idex-vende-7482-dolares-en-acciones-ordinarias-93CH-3966597",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Allarity Therapeutics destituye a su presidente y director de desarrollo",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T00:21:12Z",
-      "link": "https://es.investing.com/news/sec-filings/allarity-therapeutics-destituye-a-su-presidente-y-director-de-desarrollo-93CH-3966596",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "DeFi Capital Markets autoriza nuevas acciones preferentes y ordinarias Clase B",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T00:21:12Z",
-      "link": "https://es.investing.com/news/sec-filings/defi-capital-markets-autoriza-nuevas-acciones-preferentes-y-ordinarias-clase-b-93CH-3966595",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "LINK-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Allstate reporta ciberataque con IA e investiga interrupciones en su servicio",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T00:21:12Z",
-      "link": "https://es.investing.com/news/sec-filings/allstate-reporta-ciberataque-con-ia-e-investiga-interrupciones-en-su-servicio-93CH-3966594",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Bunker Hill Silver planea una oferta pública para el desarrollo de su mina",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T00:21:12Z",
-      "link": "https://es.investing.com/news/company-news/bunker-hill-silver-planea-una-oferta-publica-para-el-desarrollo-de-su-mina-93CH-3966593",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SLV"
-      ],
-      "summary": ""
+      "summary": "El mejor inversor del siglo XX, que donará la mayor parte de su patrimonio a fines benéficos, dejó instrucciones sobre cómo debía invertirse parte del dinero destinado a sus familiares y amigos. Leer"
     },
     {
       "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
@@ -414,40 +447,6 @@
         "PLTR"
       ],
       "summary": "In a discussion with the president, Energy Secretary Chris Wright said the fusion industry is “going to be huge.”"
-    },
-    {
-      "title": "Iberdrola supera a NextEra y se corona como la eléctrica de mayor valor en Bolsa del mundo",
-      "source": "Expansión Mercados",
-      "published": "2026-12-15T21:17:50Z",
-      "link": "https://www.expansion.com/empresas/energia/2026/12/15/iberdrola-supera-nextera-corona-electrica-mayor-valor-bolsa-mundo.html",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "GLD",
-        "IBE.MC",
-        "ADA-EUR"
-      ],
-      "summary": "La compañía, apoyada en un modelo de negocio centrado en las redes reguladas, la generación eléctrica y una estrategia de crecimiento a largo plazo, se revaloriza un 26% en lo que va de año. Leer"
-    },
-    {
-      "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
-      "source": "MarketWatch",
-      "published": "2026-12-15T21:08:00Z",
-      "link": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "The drug company expects lower-than-expected sales next year. Its stock is sliding."
-    },
-    {
-      "title": "A blood test that screens for several cancers could soon be covered by Medicare",
-      "source": "MarketWatch",
-      "published": "2026-12-15T21:07:00Z",
-      "link": "https://www.marketwatch.com/story/a-blood-test-that-screens-for-several-cancers-could-soon-be-covered-by-medicare-9d07cf44?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "The Galleri test just received approval from the Food and Drug Administration."
     }
   ]
 }
