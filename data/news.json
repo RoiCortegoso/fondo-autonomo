@@ -1,13 +1,74 @@
 {
-  "last_updated": "2026-12-16T04:41:18Z",
-  "overall_sentiment": -0.019,
+  "last_updated": "2026-12-16T04:51:18Z",
+  "overall_sentiment": -0.043,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "El CFO de CoreWeave, Nitin Agrawal, vende 2,74 millones de dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T04:51:18Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-coreweave-nitin-agrawal-vende-274-millones-de-dolares-en-acciones-93CH-3966678",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Gran accionista compra 10 millones de dólares en acciones de ProKidney",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T04:51:18Z",
+      "link": "https://es.investing.com/news/insider-trading-news/gran-accionista-compra-10-millones-de-dolares-en-acciones-de-prokidney-93CH-3966677",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de Home Bancorp Chris P. Rader compra 27.030 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T04:51:18Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-home-bancorp-chris-p-rader-compra-27030-dolares-en-acciones-93CH-3966676",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de Tarsus Pharmaceuticals vende acciones por 1,27 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T04:51:18Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-tarsus-pharmaceuticals-vende-acciones-por-127-millones-de-dolares-93CH-3966675",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV",
+        "JNJ",
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Lutnick defiende la aplicación de controles sobre chips de Nvidia ante el Senado",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T04:51:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/lutnick-defiende-la-aplicacion-de-controles-sobre-chips-de-nvidia-ante-el-senado-3966674",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "TSM",
+        "LINK-EUR"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Director de Trinity Capital compra acciones por 16.630 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-16T04:41:18Z",
+      "published": "2026-12-16T04:51:18Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-trinity-capital-compra-acciones-por-16630-dolares-93CH-3966671",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +78,7 @@
     {
       "title": "La directora de Trinity Capital Irma Lockridge compra casi 100.000 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-16T04:41:18Z",
+      "published": "2026-12-16T04:51:18Z",
       "link": "https://es.investing.com/news/insider-trading-news/la-directora-de-trinity-capital-irma-lockridge-compra-casi-100000-dolares-en-acciones-93CH-3966672",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +88,7 @@
     {
       "title": "Adam Portnoy compra acciones de Seven Hills Realty Trust por 504.785 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-16T04:41:18Z",
+      "published": "2026-12-16T04:51:18Z",
       "link": "https://es.investing.com/news/insider-trading-news/adam-portnoy-compra-acciones-de-seven-hills-realty-trust-por-504785-dolares-93CH-3966670",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,7 +100,7 @@
     {
       "title": "El COO de Arista Networks vende acciones por 187.330 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-16T04:41:18Z",
+      "published": "2026-12-16T04:51:18Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-coo-de-arista-networks-vende-acciones-por-187330-dolares-93CH-3966669",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -49,69 +110,13 @@
     {
       "title": "El director ejecutivo de Advanced Drainage Systems vende acciones por 171.649 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-16T04:41:18Z",
+      "published": "2026-12-16T04:51:18Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-advanced-drainage-systems-vende-acciones-por-171649-dolares-93CH-3966666",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "XLK",
         "PLTR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Directora de Faeth Therapeutics vende acciones por 12.315 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T04:41:18Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directora-de-faeth-therapeutics-vende-acciones-por-12315-dolares-93CH-3966664",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ETH-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Director de Expion Energy vende 9.063 dólares en acciones de la empresa",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T04:41:18Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-expion-energy-vende-9063-dolares-en-acciones-de-la-empresa-93CH-3966663",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Oruka Therapeutics fija su oferta de acciones en 100 dólares por título para recaudar 800 millones",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T04:41:18Z",
-      "link": "https://es.investing.com/news/company-news/oruka-therapeutics-fija-su-oferta-de-acciones-en-100-dolares-por-titulo-para-recaudar-800-millones-93CH-3966662",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Bitcoin se mantiene por debajo de los 45.000 dólares ante la presión de las subidas de tipos",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T04:41:18Z",
-      "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-mantiene-por-debajo-de-los-45000-dolares-ante-la-presion-de-las-subidas-de-tipos-3966660",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "BTC-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Las bolsas asiáticas caen por preocupaciones sobre la IA y la Fed",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T04:41:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-bolsas-asiaticas-caen-por-preocupaciones-sobre-la-ia-y-la-fed-3966659",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY"
       ],
       "summary": ""
     },
@@ -310,6 +315,22 @@
       "summary": "The final tally of his estate reads much like his investment decisions."
     },
     {
+      "title": "U.S. stock futures fall as rate hike fears, tech losses batter Wall St",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T01:45:53Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-rate-014553537.html?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLK",
+        "INTC",
+        "PLTR"
+      ],
+      "summary": "Investing.com-- U.S. stock index futures fell on Tuesday evening, remaining largely depressed as fears of rising interest rates and persistent losses in technology and artificial intelligence stocks battered Wall Street."
+    },
+    {
       "title": "Nueve oportunidades tácticas en Bolsa española para el cambio de año",
       "source": "Expansión Mercados",
       "published": "2026-12-16T01:45:14Z",
@@ -335,18 +356,6 @@
         "LLY"
       ],
       "summary": "Analysts recommend patience as Nvidia’s stock gets swept up in a tug-of-war between risks and business fundamentals."
-    },
-    {
-      "title": "The SpaceX and Tesla Merger Is No More. Which Is the Better Buy for 2027?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T01:11:02Z",
-      "link": "https://www.fool.com/investing/2026/12/15/the-spacex-and-tesla-merger-is-no-more-which-is-the-better-buy-for-2027/?.tsrc=rss",
-      "sentiment_score": 0.333,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "TSLA"
-      ],
-      "summary": "The stock movement after the merger deal fell apart gives investors insight into which is the better buy."
     },
     {
       "title": "El bitcoin pierde la mitad de su valor en 2026",
