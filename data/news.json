@@ -1,13 +1,68 @@
 {
-  "last_updated": "2026-12-16T20:01:34Z",
-  "overall_sentiment": 0.014,
+  "last_updated": "2026-12-16T20:11:13Z",
+  "overall_sentiment": -0.014,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Deutsche Bank prevé una caída del dólar a corto plazo pese a su optimismo para 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T20:11:13Z",
+      "link": "https://es.investing.com/news/forex-news/deutsche-bank-preve-una-caida-del-dolar-a-corto-plazo-pese-a-su-optimismo-para-2027-93CH-3968001",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Adaptive Biotechnologies alcanzan un máximo anual de 32,24 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T20:11:13Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-adaptive-biotechnologies-alcanzan-un-maximo-anual-de-3224-dolares-93CH-3968000",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El director ejecutivo de Ciena, Gary Smith, vende 743.187 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T20:11:13Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-ciena-gary-smith-vende-743187-dolares-en-acciones-93CH-3967999",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "RBC reitera calificación de bajo rendimiento para Whirlpool por pérdida de canal constructor",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T20:11:13Z",
+      "link": "https://es.investing.com/news/analyst-ratings/rbc-reitera-calificacion-de-bajo-rendimiento-para-whirlpool-por-perdida-de-canal-constructor-93CH-3967998",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "VNQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de Whirlpool?",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T20:11:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-whirlpool-93CH-3967997",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Las acciones de Trump Media alcanzan mínimos de 52 semanas en 1,28 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-16T20:01:34Z",
+      "published": "2026-12-16T20:11:13Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-trump-media-alcanzan-minimos-de-52-semanas-en-128-dolares-93CH-3967995",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -17,7 +72,7 @@
     {
       "title": "Los rendimientos canadienses suben ante las expectativas de alzas de tipos de la Fed",
       "source": "Investing.com ES",
-      "published": "2026-12-16T20:01:34Z",
+      "published": "2026-12-16T20:11:13Z",
       "link": "https://es.investing.com/news/stock-market-news/los-rendimientos-canadienses-suben-ante-las-expectativas-de-alzas-de-tipos-de-la-fed-3967993",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -29,7 +84,7 @@
     {
       "title": "Brandywine Realty declara un dividendo trimestral de 0,08 dólares por acción",
       "source": "Investing.com ES",
-      "published": "2026-12-16T20:01:34Z",
+      "published": "2026-12-16T20:11:13Z",
       "link": "https://es.investing.com/news/company-news/brandywine-realty-declara-un-dividendo-trimestral-de-008-dolares-por-accion-93CH-3967991",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,7 +94,7 @@
     {
       "title": "SBC Medical en conferencia de Noble Capital Markets: márgenes en expansión",
       "source": "Investing.com ES",
-      "published": "2026-12-16T20:01:34Z",
+      "published": "2026-12-16T20:11:13Z",
       "link": "https://es.investing.com/news/transcripts/sbc-medical-en-conferencia-de-noble-capital-markets-margenes-en-expansion-93CH-3967988",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -47,21 +102,9 @@
       "summary": ""
     },
     {
-      "title": "Las mejores apuestas biotecnológicas de Mizuho para 2027: seis acciones a seguir",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T20:01:34Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-mejores-apuestas-biotecnologicas-de-mizuho-para-2027-seis-acciones-a-seguir-3967989",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ"
-      ],
-      "summary": ""
-    },
-    {
       "title": "La junta de Albany Innovative Materials aprueba compensación adicional y nuevo plan de indemnización para ejecutivos",
       "source": "Investing.com ES",
-      "published": "2026-12-16T20:01:34Z",
+      "published": "2026-12-16T20:11:13Z",
       "link": "https://es.investing.com/news/sec-filings/la-junta-de-albany-innovative-materials-aprueba-compensacion-adicional-y-nuevo-plan-de-indemnizacion-para-ejecutivos-93CH-3967987",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -69,46 +112,14 @@
       "summary": ""
     },
     {
-      "title": "JAP & Asociados incorpora a un exinspector jefe de Grandes Contribuyentes a su equipo fiscal",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T20:01:34Z",
-      "link": "https://es.investing.com/news/stock-market-news/jap--asociados-incorpora-a-un-exinspector-jefe-de-grandes-contribuyentes-a-su-equipo-fiscal-3967986",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "EWJ"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Director de German American Bancorp compra acciones por 1.199 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T20:01:34Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-german-american-bancorp-compra-acciones-por-1199-dolares-93CH-3967985",
+      "title": "‘I cannot get my head around spending’: I retired at 45 with $5 million and no kids — yet I only splurge on business-class flights",
+      "source": "MarketWatch",
+      "published": "2026-12-16T20:00:00Z",
+      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directora de German American Bancorp compra 1.199 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T20:01:34Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directora-de-german-american-bancorp-compra-1199-dolares-en-acciones-93CH-3967984",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué se dispara hoy la acción de Flex?",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T20:01:34Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-flex-93CH-3967982",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "It’s not cheap to live without a care in the world."
     },
     {
       "title": "S&P Tech Is “Supposed to Grow 44%” in Earnings Next Year, per CNBC’s Closing Bell. Can Nvidia, Microsoft Deliver?",
@@ -265,7 +276,24 @@
       "summary": "Key TakeawaysTesla CEO Elon Musk said on Dec. 14 that EVs use less fuel than gasoline cars even if all their electricity comes from burning fossil fuels."
     },
     {
-      "title": "Missed RMDs cost Americans over $1 billion a year. Here’s an easy fix.",
+      "title": "Medline's Mpower™ demonstrates measurable impact across healthcare supply chains",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T19:14:00Z",
+      "link": "https://finance.yahoo.com/healthcare/articles/medlines-mpower-demonstrates-measurable-impact-191400314.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "XLV",
+        "PLTR",
+        "UNH",
+        "SOL-EUR"
+      ],
+      "summary": "Medline (Nasdaq: MLDN) today shared initial results from Mpower™, its AI-powered healthcare supply chain solution that combines Medline's extensive supply chain data and expertise to help address disruptions before th..."
+    },
+    {
+      "title": "Missed retirement withdrawals cost Americans over $1 billion a year. Here’s an easy fix.",
       "source": "MarketWatch",
       "published": "2026-12-16T19:12:00Z",
       "link": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
@@ -285,19 +313,6 @@
         "BAC"
       ],
       "summary": "U.S. worker engagement fell to 29% this year — the lowest it’s been since 2011."
-    },
-    {
-      "title": "Tesla Applies For California Robotaxi Permit. The EV Giant Will Have To Do This.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T19:00:59Z",
-      "link": "https://finance.yahoo.com/m/634d7e64-b065-3279-8882-4a01d71bc7b1/tesla-applies-for-california.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "TSLA",
-        "UBER"
-      ],
-      "summary": "Tesla took a big step to expand its robotaxi service beyond Texas and Florida. But the California robotaxi permit requires key disclosures."
     },
     {
       "title": "Bond-market warnings about an economic slowdown are growing louder by the day",
@@ -411,20 +426,6 @@
         "BAC"
       ],
       "summary": "Oracle, Snowflake and Twilio are among the software companies that don’t get enough credit from investors, according to Mizuho analysts."
-    },
-    {
-      "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
-      "source": "MarketWatch",
-      "published": "2026-12-16T17:16:00Z",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA",
-        "BAC",
-        "NVO"
-      ],
-      "summary": "Reports of a new investigation by the New York attorney general and of additional extramarital relationships involving Jensen Huang add to an “already heavy” backdrop for Nvidia investors."
     },
     {
       "title": "Las cotizadas españolas reparten 43.300 millones en dividendos marcan récord en 2026",
