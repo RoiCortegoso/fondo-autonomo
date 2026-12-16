@@ -1,110 +1,139 @@
 {
-  "last_updated": "2026-12-16T19:01:18Z",
-  "overall_sentiment": 0.105,
+  "last_updated": "2026-12-16T19:11:17Z",
+  "overall_sentiment": -0.01,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Ejecutivo de McKesson vende acciones por 1,24 millones de dólares",
+      "title": "Goldman Sachs mantiene su precio objetivo de 184 dólares en Oracle tras superar previsiones",
       "source": "Investing.com ES",
-      "published": "2026-12-16T19:01:18Z",
-      "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-mckesson-vende-acciones-por-124-millones-de-dolares-93CH-3967946",
+      "published": "2026-12-16T19:11:17Z",
+      "link": "https://es.investing.com/news/analyst-ratings/goldman-sachs-mantiene-su-precio-objetivo-de-184-dolares-en-oracle-tras-superar-previsiones-93CH-3967963",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Ciena suben un 9% tras la cobertura positiva de Susquehanna",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T19:01:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-ciena-suben-un-9-tras-la-cobertura-positiva-de-susquehanna-3967948",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Raymond James mantiene el precio objetivo de Jabil en 450 dólares por la demanda de IA",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T19:01:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/raymond-james-mantiene-el-precio-objetivo-de-jabil-en-450-dolares-por-la-demanda-de-ia-93CH-3967943",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Acción de Mineralys Therapeutics toca mínimos de 52 semanas a 13,07 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T19:01:18Z",
-      "link": "https://es.investing.com/news/company-news/accion-de-mineralys-therapeutics-toca-minimos-de-52-semanas-a-1307-dolares-93CH-3967942",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de DraftKings toca mínimos de 52 semanas en 15,42 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T19:01:18Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-draftkings-toca-minimos-de-52-semanas-en-1542-dolares-93CH-3967939",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El cofundador de Anthropic advierte: \"Descansen en Navidad\" ante la aceleración de la IA",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T19:01:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/el-cofundador-de-anthropic-advierte-descansen-en-navidad-ante-la-aceleracion-de-la-ia-3967940",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Royal Gold en roadshow virtual: la cartera de crecimiento se amplía",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T19:01:18Z",
-      "link": "https://es.investing.com/news/transcripts/royal-gold-en-roadshow-virtual-la-cartera-de-crecimiento-se-amplia-93CH-3967937",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "GLD"
+        "GLD",
+        "ORCL",
+        "GS"
       ],
       "summary": ""
     },
     {
-      "title": "Las acciones de CareDx suben tras inicio de cobertura alcista de TD Cowen",
+      "title": "UFP Industries informa de una suspensión temporal de transacciones en su plan 401(k)",
       "source": "Investing.com ES",
-      "published": "2026-12-16T19:01:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-caredx-suben-tras-inicio-de-cobertura-alcista-de-td-cowen-3967936",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
+      "published": "2026-12-16T19:11:17Z",
+      "link": "https://es.investing.com/news/sec-filings/ufp-industries-informa-de-una-suspension-temporal-de-transacciones-en-su-plan-401k-93CH-3967962",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Filial de InterGroup supera obstáculo de gestión de efectivo y paga 6,9 millones de dólares de deuda mezzanine",
+      "title": "Brett Icahn dimite de la empresa de su padre con 1.400 millones en deuda por vencer",
       "source": "Investing.com ES",
-      "published": "2026-12-16T19:01:18Z",
-      "link": "https://es.investing.com/news/company-news/filial-de-intergroup-supera-obstaculo-de-gestion-de-efectivo-y-paga-69-millones-de-dolares-de-deuda-mezzanine-93CH-3967934",
+      "published": "2026-12-16T19:11:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/brett-icahn-dimite-de-la-empresa-de-su-padre-con-1400-millones-en-deuda-por-vencer-3967959",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "EVI Industries elige seis directores en su junta anual de accionistas",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T19:11:17Z",
+      "link": "https://es.investing.com/news/sec-filings/evi-industries-elige-seis-directores-en-su-junta-anual-de-accionistas-93CH-3967955",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Icahn Enterprises alcanzan mínimos de 52 semanas en 1,97 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T19:11:17Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-icahn-enterprises-alcanzan-minimos-de-52-semanas-en-197-dolares-93CH-3967954",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué se dispara hoy la acción de CareDx?",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T19:11:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-caredx-93CH-3967953",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "S&P rebaja la calificación de Icahn Enterprises por pérdidas en su cartera",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T19:11:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/sp-rebaja-la-calificacion-de-icahn-enterprises-por-perdidas-en-su-cartera-3967957",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué se dispara hoy la acción de Agomab Therapeutics?",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T19:11:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-agomab-therapeutics-93CH-3967952",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Radware alcanza máximos históricos en 44,64 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T19:11:17Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-radware-alcanza-maximos-historicos-en-4464-dolares-93CH-3967951",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Kwality Wall’s adquirirá una participación de control en Go Zero",
+      "title": "QCR Holdings pone fin al período de bloqueo para participantes del plan 401(k)",
       "source": "Investing.com ES",
-      "published": "2026-12-16T19:01:18Z",
-      "link": "https://es.investing.com/news/company-news/kwality-walls-adquirira-una-participacion-de-control-en-go-zero-93CH-3967932",
+      "published": "2026-12-16T19:11:17Z",
+      "link": "https://es.investing.com/news/sec-filings/qcr-holdings-pone-fin-al-periodo-de-bloqueo-para-participantes-del-plan-401k-93CH-3967950",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
+    },
+    {
+      "title": "Here’s how to get your spark back at work",
+      "source": "MarketWatch",
+      "published": "2026-12-16T19:04:00Z",
+      "link": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "BAC"
+      ],
+      "summary": "U.S. worker engagement fell to 29% this year — the lowest it’s been since 2011."
+    },
+    {
+      "title": "Michael Burry Flips On Nvidia With Long Calls While Doubling Down On Beaten-Down Value Stocks",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T18:58:45Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-flips-on-nvidia-with-long-calls-while-doubling-down-on-beaten-down-value-stocks/cNdG1YuRaTC?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIA",
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Investor Michael Burry closed out his remaining Nvidia put options and bought into several discounted consumer discretionary stocks."
     },
     {
       "title": "Nvidia's $200 Million Chip Heist Exposes Growing AI Risk",
@@ -211,6 +240,25 @@
       "summary": "Los rendimientos se repartirán trimestralmente. La compañía prevé que el proyecto tenga una duración de 48 meses y el activo se venda en enero de 2031. Leer"
     },
     {
+      "title": "Forget Nvidia: Super Micro Has More to Lose From Bloomberg’s Report on an Alibaba Executive’s Firm",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T18:36:21Z",
+      "link": "https://www.tikr.com/blog/forget-nvidia-super-micro-has-more-to-lose-from-bloombergs-report-on-an-alibaba-executives-firm?ref=yahoofinance&tlnk=yf-261216-9j9jpjh4&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM",
+        "BABA"
+      ],
+      "summary": "Key TakeawaysBloomberg reported that a Shanghai firm half-owned by an Alibaba executive rented 188 Super Micro servers with Nvidia H200 chips in 2025, when those chips were restricted from China. Nvidia’s guidance alr..."
+    },
+    {
       "title": "Elon Musk Once Laughed At BYD. Now It Could Outsell Tesla 2-To-1 This Quarter",
       "source": "Yahoo Finance",
       "published": "2026-12-16T18:35:50Z",
@@ -310,36 +358,6 @@
       "summary": "Is bitcoin’s slump an AI-driven existential threat or just normal market noise?"
     },
     {
-      "title": "Inside a $115.8 Billion Quarter: The Vera Rubin Ramp and the Partners Building Around It",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T18:23:00Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/inside-115-8-billion-quarter-182300543.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Market Updates News Commentary - NVIDIA closed its fiscal third quarter with revenue of $115.8 billion, up 103% from a year ago, and called its Vera Rubin NVL72 ramp the fastest product ramp in the company's history...."
-    },
-    {
-      "title": "Chips Price in “Almost No Forward Earnings Growth,” per Morgan Stanley’s Mike Wilson. That’s a Gap Nvidia Can Close",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T18:20:30Z",
-      "link": "https://www.tikr.com/blog/chips-price-in-almost-no-forward-earnings-growth-per-morgan-stanleys-mike-wilson-thats-a-gap-nvidia-can-close?ref=yahoofinance&tlnk=yf-261216-w3xvmcwm&.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": "Key TakeawaysMorgan Stanley’s Mike Wilson says chip stocks recently priced in almost no earnings growth, a 65% gap against analysts’ estimates. Nvidia shows that gap most clearly: it trades at 8."
-    },
-    {
       "title": "Don’t blame your doctor for being burned out and distracted. Take these steps instead to make sure you’re heard.",
       "source": "MarketWatch",
       "published": "2026-12-16T18:19:00Z",
@@ -423,16 +441,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "“My career was in finance, so I am savvier than many about money.”"
-    },
-    {
-      "title": "‘We want to avoid costly mistakes’: My son will receive a $300,000 settlement. How does he protect it from the IRS?",
-      "source": "MarketWatch",
-      "published": "2026-12-16T17:15:00Z",
-      "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”"
     },
     {
       "title": "Las cotizadas españolas reparten 43.300 millones en dividendos marcan récord en 2026",
