@@ -1,146 +1,129 @@
 {
-  "last_updated": "2026-12-16T12:21:11Z",
-  "overall_sentiment": 0.105,
+  "last_updated": "2026-12-16T12:31:15Z",
+  "overall_sentiment": 0.09,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "AECOM se incorpora al panel de servicios de ingeniería de Transpower NZ",
+      "title": "UL Solutions certifica el transformador NeoCore de Eaton para centros de datos de IA",
       "source": "Investing.com ES",
-      "published": "2026-12-16T12:21:11Z",
-      "link": "https://es.investing.com/news/company-news/aecom-se-incorpora-al-panel-de-servicios-de-ingenieria-de-transpower-nz-93CH-3967256",
+      "published": "2026-12-16T12:31:15Z",
+      "link": "https://es.investing.com/news/company-news/ul-solutions-certifica-el-transformador-neocore-de-eaton-para-centros-de-datos-de-ia-93CH-3967342",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SOL-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Acciones de Praxis caen un 14% tras rechazo de la FDA a su fármaco",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T12:31:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/acciones-de-praxis-caen-un-14-tras-rechazo-de-la-fda-a-su-farmaco-3967340",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Deutsche Bank eleva el precio objetivo de New York Times por acuerdo de IA con Google",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T12:31:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/deutsche-bank-eleva-el-precio-objetivo-de-new-york-times-por-acuerdo-de-ia-con-google-93CH-3967335",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GOOGL"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Director ejecutivo interino de AppTech Payments compra 1.800 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T12:31:15Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-interino-de-apptech-payments-compra-1800-dolares-en-acciones-93CH-3967334",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "V",
+        "MA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El dividendo de este fabricante de chips podría triplicar al de ExxonMobil en 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T12:31:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/el-dividendo-de-este-fabricante-de-chips-podria-triplicar-al-de-exxonmobil-en-2027-3967343",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SMH",
+        "QCOM",
+        "INTC",
+        "XOM",
+        "TSM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Aura Biosciences nombra a Michael H. Goldstein para su consejo tras una renuncia",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T12:31:15Z",
+      "link": "https://es.investing.com/news/sec-filings/aura-biosciences-nombra-a-michael-h-goldstein-para-su-consejo-tras-una-renuncia-93CH-3967321",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GLD"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La refinería de cobalto de Electra Battery Materials se mantiene dentro del presupuesto",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T12:31:15Z",
+      "link": "https://es.investing.com/news/company-news/la-refineria-de-cobalto-de-electra-battery-materials-se-mantiene-dentro-del-presupuesto-93CH-3967320",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Calificación de Absci reafirmada por H.C. Wainwright tras datos de ABS-201",
+      "title": "NOAA certifica la solicitud de minería submarina de TMC, afectando a la regalía de TMCR",
       "source": "Investing.com ES",
-      "published": "2026-12-16T12:21:11Z",
-      "link": "https://es.investing.com/news/analyst-ratings/calificacion-de-absci-reafirmada-por-hc-wainwright-tras-datos-de-abs201-93CH-3967251",
+      "published": "2026-12-16T12:31:15Z",
+      "link": "https://es.investing.com/news/company-news/noaa-certifica-la-solicitud-de-mineria-submarina-de-tmc-afectando-a-la-regalia-de-tmcr-93CH-3967319",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "ADA-EUR"
+        "SOL-EUR"
       ],
       "summary": ""
     },
     {
-      "title": "Calificación de Praxis Precision reiterada por H.C. Wainwright tras la CRL de relutrigine",
+      "title": "Krystal Biotech reporta datos positivos de KB111 en estudio de Hailey-Hailey",
       "source": "Investing.com ES",
-      "published": "2026-12-16T12:21:11Z",
-      "link": "https://es.investing.com/news/analyst-ratings/calificacion-de-praxis-precision-reiterada-por-hc-wainwright-tras-la-crl-de-relutrigine-93CH-3967250",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "VNQ",
-        "PLTR",
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "H.C. Wainwright recorta el precio objetivo de Annexon a 14 dólares desde 25",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T12:21:11Z",
-      "link": "https://es.investing.com/news/analyst-ratings/hc-wainwright-recorta-el-precio-objetivo-de-annexon-a-14-dolares-desde-25-93CH-3967249",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "H.C. Wainwright mantiene el precio objetivo de Disc Medicine en 127 dólares tras acuerdo con la FDA para el programa de Fase 3",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T12:21:11Z",
-      "link": "https://es.investing.com/news/analyst-ratings/hc-wainwright-mantiene-el-precio-objetivo-de-disc-medicine-en-127-dolares-tras-acuerdo-con-la-fda-para-el-programa-de-fase-3-93CH-3967248",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "H.C. Wainwright reitera su recomendación de compra en Satellos Bioscience tras acuerdo de deuda de 60 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T12:21:11Z",
-      "link": "https://es.investing.com/news/analyst-ratings/hc-wainwright-reitera-su-recomendacion-de-compra-en-satellos-bioscience-tras-acuerdo-de-deuda-de-60-millones-de-dolares-93CH-3967247",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "VNQ",
-        "PLTR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "H.C. Wainwright reitera su recomendación de compra en Pyxis Oncology tras datos de Fase 1/2",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T12:21:11Z",
-      "link": "https://es.investing.com/news/analyst-ratings/hc-wainwright-reitera-su-recomendacion-de-compra-en-pyxis-oncology-tras-datos-de-fase-12-93CH-3967245",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "VNQ",
-        "PLTR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Calificación de Lyell Immunopharma reiterada por H.C. Wainwright tras datos de ASH",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T12:21:11Z",
-      "link": "https://es.investing.com/news/analyst-ratings/calificacion-de-lyell-immunopharma-reiterada-por-hc-wainwright-tras-datos-de-ash-93CH-3967246",
+      "published": "2026-12-16T12:31:15Z",
+      "link": "https://es.investing.com/news/company-news/krystal-biotech-reporta-datos-positivos-de-kb111-en-estudio-de-haileyhailey-93CH-3967318",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "XLK",
         "XLV",
-        "VNQ",
-        "PLTR",
-        "JNJ",
-        "SAN.PA",
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "H.C. Wainwright reitera su calificación de compra en Kura Oncology tras datos del ASH",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T12:21:11Z",
-      "link": "https://es.investing.com/news/analyst-ratings/hc-wainwright-reitera-su-calificacion-de-compra-en-kura-oncology-tras-datos-del-ash-93CH-3967244",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "VNQ",
         "PLTR"
       ],
       "summary": ""
     },
     {
-      "title": "H.C. Wainwright reitera su recomendación de compra en Emergent BioSolutions por sus registros en Arabia Saudí",
+      "title": "BioStem elimina el pago de 10.000 millones de dólares a Catalyze en acuerdo con BioTissue",
       "source": "Investing.com ES",
-      "published": "2026-12-16T12:21:11Z",
-      "link": "https://es.investing.com/news/analyst-ratings/hc-wainwright-reitera-su-recomendacion-de-compra-en-emergent-biosolutions-por-sus-registros-en-arabia-saudi-93CH-3967243",
+      "published": "2026-12-16T12:31:15Z",
+      "link": "https://es.investing.com/news/company-news/biostem-elimina-el-pago-de-10000-millones-de-dolares-a-catalyze-en-acuerdo-con-biotissue-93CH-3967316",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "XLK",
-        "VNQ",
-        "PLTR",
-        "SOL-EUR"
+        "CAT"
       ],
       "summary": ""
     },
@@ -402,7 +385,7 @@
         "NVDA",
         "BRK-B"
       ],
-      "summary": "Todd Combs, former one-time Berkshire Hathaway heir appointee, reflects on what he learned from Warren Buffett."
+      "summary": "Todd Combs, former Berkshire Hathaway heir appointee, reflects on what he learned from Warren Buffett."
     },
     {
       "title": "‘We want to avoid any costly mistakes’: My son will receive $300,000 from a lawsuit. How can he minimize his taxes?",
@@ -429,7 +412,7 @@
         "BAC",
         "LLY"
       ],
-      "summary": "Traders’ worries regarding the artificial-intelligence trade and a hawkish Federal Reserve are overstated, according to Yardeni Research."
+      "summary": "Traders’ worries about the artificial-intelligence trade and a hawkish Federal Reserve are overstated, according to Yardeni Research."
     },
     {
       "title": "The 2027 market surprises that could catch investors off guard: $50 oil, surging silver and a Japanese bond boom",
