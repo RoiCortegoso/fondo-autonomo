@@ -1,13 +1,98 @@
 {
-  "last_updated": "2026-12-16T09:21:15Z",
-  "overall_sentiment": 0.148,
+  "last_updated": "2026-12-16T09:31:20Z",
+  "overall_sentiment": -0.029,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "El director ejecutivo de Wayfair, Niraj Shah, vende 2,72 millones de dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T09:31:20Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-wayfair-niraj-shah-vende-272-millones-de-dolares-en-acciones-93CH-3966954",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de HELLA?",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T09:31:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-hella-93CH-3966953",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Forvia?",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T09:31:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-forvia-93CH-3966952",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La inflación IPCA de Italia se mantiene en el 5,6% en noviembre, confirma el ISTAT",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T09:31:20Z",
+      "link": "https://es.investing.com/news/economic-indicators/la-inflacion-ipca-de-italia-se-mantiene-en-el-56-en-noviembre-confirma-el-istat-93CH-3966949",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Los futuros suben por el rebote de la IA; el Bitcoin cae",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T09:31:20Z",
+      "link": "https://es.investing.com/news/economy-news/los-futuros-suben-por-el-rebote-de-la-ia-el-bitcoin-cae-3966947",
+      "sentiment_score": 0.333,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "BTC-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El PMI de la eurozona cae a mínimos de 6 meses en diciembre",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T09:31:20Z",
+      "link": "https://es.investing.com/news/economic-indicators/el-pmi-de-la-eurozona-cae-a-minimos-de-6-meses-en-diciembre-93CH-3966946",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Piper Sandler inicia cobertura de Anthropic con Sobreponderación y objetivo de 170 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T09:31:20Z",
+      "link": "https://es.investing.com/news/analyst-ratings/piper-sandler-inicia-cobertura-de-anthropic-con-sobreponderacion-y-objetivo-de-170-dolares-93CH-3966943",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Forvia recorta previsión de margen por costes en Hella y cae en bolsa",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T09:31:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/forvia-recorta-prevision-de-margen-por-costes-en-hella-y-cae-en-bolsa-3966944",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Baird sube Werner Enterprises a Mejor Rendimiento por valoración",
       "source": "Investing.com ES",
-      "published": "2026-12-16T09:21:15Z",
+      "published": "2026-12-16T09:31:20Z",
       "link": "https://es.investing.com/news/analyst-ratings/baird-sube-werner-enterprises-a-mejor-rendimiento-por-valoracion-93CH-3966934",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -20,7 +105,7 @@
     {
       "title": "Baird mejora Werner Enterprises a Mejor Rendimiento por valoración",
       "source": "Investing.com ES",
-      "published": "2026-12-16T09:21:15Z",
+      "published": "2026-12-16T09:31:20Z",
       "link": "https://es.investing.com/news/analyst-ratings/baird-mejora-werner-enterprises-a-mejor-rendimiento-por-valoracion-93CH-3966933",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -31,88 +116,21 @@
       "summary": ""
     },
     {
-      "title": "¿Por qué se dispara hoy la acción de Gerresheimer?",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T09:21:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-gerresheimer-93CH-3966924",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director de GE Vernova, Stephen Angel, compra 1,04 millones de dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T09:21:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-ge-vernova-stephen-angel-compra-104-millones-de-dolares-en-acciones-93CH-3966913",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Smith & Wesson vende acciones por 166.096 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T09:21:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-smith--wesson-vende-acciones-por-166096-dolares-93CH-3966912",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El CFO de QuickLogic compra acciones por 11.025 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T09:21:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-quicklogic-compra-acciones-por-11025-dolares-93CH-3966911",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "+66%, +59%, +53% de potencial alcista: estas gangas seleccionadas por IA son rentables máquinas de generar caja",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T09:21:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/66-59-53-de-potencial-alcista-estas-gangas-seleccionadas-por-ia-son-rentables-maquinas-de-generar-caja-3966940",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Puede el mundo reducir su dependencia del Estrecho de Ormuz?",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T09:21:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/puede-el-mundo-reducir-su-dependencia-del-estrecho-de-ormuz-3966923",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El banco central de Georgia sube su tasa clave al 8,5%",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T09:21:15Z",
-      "link": "https://es.investing.com/news/economic-indicators/el-banco-central-de-georgia-sube-su-tasa-clave-al-85-93CH-3966903",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Tribunal de la UE falla a favor de Nvidia en caso antimonopolio",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T09:21:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/tribunal-de-la-ue-falla-a-favor-de-nvidia-en-caso-antimonopolio-93CH-3966902",
+      "title": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
+      "source": "MarketWatch",
+      "published": "2026-12-16T09:23:00Z",
+      "link": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "NVDA"
+        "SPY",
+        "DIA",
+        "XLK",
+        "GLD",
+        "PLTR",
+        "GS"
       ],
-      "summary": ""
+      "summary": "The Goldman Sachs economics team stood nearly alone among its Wall Street rivals in insisting the Federal Reserve would raise interest rates just once more next year, even as the central bank’s own members projected t..."
     },
     {
       "title": "Los inversores buscan bonos que se beneficien de los recortes de tipos previstos para 2027",
@@ -125,6 +143,38 @@
         "TLT"
       ],
       "summary": "Los bonos de Australia y Noruega repuntan mientras los operadores buscan economías que sufren la presión del aumento de los costes de financiación registrado este año Leer"
+    },
+    {
+      "title": "Microsoft Stock Has Finished Lower in Only 10 Calendar Years. With 2026 Set to Be the 11th, History Says What Usually Came Next.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T09:07:02Z",
+      "link": "https://www.fool.com/investing/2026/12/16/microsoft-stock-has-finished-lower-in-only-10-calendar-years-with-2026-set-to-be-the-11th-history-says-what-usually-came-next/?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "MSFT",
+        "LLY"
+      ],
+      "summary": "This year's loss looks a lot more like 2010's than 2022's, and what followed those two years was very different."
+    },
+    {
+      "title": "Tom Lee Says Wall Street Is ‘Over-Correcting’ On Fed Rate Hike Fears — He Is Still ‘Buying The AI Dip’",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T09:07:02Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/tom-lee-wall-street-over-correcting-fed-rate-hike-fears-still-buying-ai-dip/cNdG2zBRaRu?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLE",
+        "XLK",
+        "PLTR",
+        "XOM",
+        "CVX",
+        "TTE.PA"
+      ],
+      "summary": "Lee believes oil holding around $75 a barrel and fading tariff effects could help bring inflation closer to 2% in 2027."
     },
     {
       "title": "AMZN, GOOGL, ORCL, Other Cloud Stocks In Focus As Pentagon Reportedly Seeks $50B Infusion To Expand Compute Capacity",
@@ -256,24 +306,6 @@
       "summary": "Our 24/7 Wall St. Analysts Lee Jackson and Doug McIntyre analyze whether or not Anthropic can live up to Wall Street’s massive new price targets following its historic IPO quiet period. Lee walks through major institu..."
     },
     {
-      "title": "Bill Gates Just Made A Bold Prediction About Bitcoin",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T08:00:09Z",
-      "link": "https://247wallst.com/videos/bill-gates-just-made-a-bold-prediction-about-bitcoin/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "INTC",
-        "BTC-EUR",
-        "ETH-EUR",
-        "SOL-EUR",
-        "XRP-EUR",
-        "ADA-EUR",
-        "LINK-EUR"
-      ],
-      "summary": "Could artificial intelligence and quantum computing crack Bitcoin’s encryption and send crypto tumbling toward zero? Two of our 24/7 Wall St. Analysts Lee Jackson and Doug McIntyre discussed that very possibility foll..."
-    },
-    {
       "title": "Zacks Investment Ideas feature highlights: Anthropic, Google, Meta, Microsoft, Amazon and Oracle",
       "source": "Yahoo Finance",
       "published": "2026-12-16T07:50:00Z",
@@ -306,21 +338,6 @@
         "BAC"
       ],
       "summary": "Micron made BofA’s top five alongside Marvell, Coherent and Synopsys despite a price target cut ahead of Thursday’s earnings."
-    },
-    {
-      "title": "The Zacks Analyst Blog Highlights NVIDIA, AMD, Micron Technology and Sandisk",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T07:36:00Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-nvidia-073600464.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "AMD",
-        "PLTR"
-      ],
-      "summary": "MU and SNDK could emerge as the next AI success stories in 2027, fueled by surging memory demand, tight supply and robust earnings growth prospects."
     },
     {
       "title": "¿Qué fondos son los más rentables del momento?",
@@ -452,16 +469,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "El mejor inversor del siglo XX, que donará la mayor parte de su patrimonio a fines benéficos, dejó instrucciones sobre cómo debía invertirse parte del dinero destinado a sus familiares y amigos. Leer"
-    },
-    {
-      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-      "source": "MarketWatch",
-      "published": "2026-12-16T00:15:00Z",
-      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": "“She makes $40,000 a year, and I make close to $150,000.”"
     }
   ]
 }
