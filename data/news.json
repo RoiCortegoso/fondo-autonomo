@@ -1,115 +1,162 @@
 {
-  "last_updated": "2026-12-16T16:21:19Z",
-  "overall_sentiment": 0.1,
+  "last_updated": "2026-12-16T16:31:18Z",
+  "overall_sentiment": 0.114,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "¿Por qué las acciones de Strategy caen a un nuevo mínimos de 52 semanas?",
+      "title": "Director de Myers Industries compra acciones por valor de 51.820 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-16T16:21:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-strategy-caen-a-un-nuevo-minimos-de-52-semanas-93CH-3967848",
+      "published": "2026-12-16T16:31:18Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-myers-industries-compra-acciones-por-valor-de-51820-dolares-93CH-3967876",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de MP Materials toca mínimos de 52 semanas en 31,87 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T16:31:18Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-mp-materials-toca-minimos-de-52-semanas-en-3187-dolares-93CH-3967874",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Cleanspark alcanza su mínimos de 52 semanas en 4,09 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T16:31:18Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-cleanspark-alcanza-su-minimos-de-52-semanas-en-409-dolares-93CH-3967872",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "HPE Morpheus Software impulsa la nueva plataforma cloud gestionada de I-NET Corp",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T16:31:18Z",
+      "link": "https://es.investing.com/news/company-news/hpe-morpheus-software-impulsa-la-nueva-plataforma-cloud-gestionada-de-inet-corp-93CH-3967871",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SLV",
+        "ORCL",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Ventas de e-commerce en Reino Unido de Cosmos Health superan 2,5 millones de dólares en 2026",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T16:31:18Z",
+      "link": "https://es.investing.com/news/company-news/ventas-de-ecommerce-en-reino-unido-de-cosmos-health-superan-25-millones-de-dolares-en-2026-93CH-3967870",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "MELI",
+        "SHOP"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Ondas toca mínimos de 52 semanas en 3,48 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T16:31:18Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-ondas-toca-minimos-de-52-semanas-en-348-dolares-93CH-3967868",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de Klx Energy compra acciones comunes por 166.000 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T16:31:18Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-klx-energy-compra-acciones-comunes-por-166000-dolares-93CH-3967866",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "ÚLTIMAS 24 HORAS: No pierdas el 55% de descuento en InvestingPro",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T16:31:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/ultimas-24-horas-no-pierdas-el-55-de-descuento-en-investingpro-3962234",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones del Nuveen Muni. H Income Opp. Fund caen a mínimos de 52 semanas",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T16:31:18Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-del-nuveen-muni-h-income-opp-fund-caen-a-minimos-de-52-semanas-93CH-3967863",
       "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "La acción de Apollo Global Management toca mínimos de 52 semanas en 24,12 USD",
+      "title": "Chemung Financial reducirá su consejo de administración a doce miembros el 31 de diciembre",
       "source": "Investing.com ES",
-      "published": "2026-12-16T16:21:19Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-apollo-global-management-toca-minimos-de-52-semanas-en-2412-usd-93CH-3967844",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Joby Aviation toca mínimos de 52 semanas en 3,25 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T16:21:19Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-joby-aviation-toca-minimos-de-52-semanas-en-325-dolares-93CH-3967843",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "BA",
-        "GE",
-        "AIR.PA"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "BTIG recorta el precio objetivo de Praxis Precision Medicine tras el rechazo de la FDA",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T16:21:19Z",
-      "link": "https://es.investing.com/news/analyst-ratings/btig-recorta-el-precio-objetivo-de-praxis-precision-medicine-tras-el-rechazo-de-la-fda-93CH-3967841",
+      "published": "2026-12-16T16:31:18Z",
+      "link": "https://es.investing.com/news/sec-filings/chemung-financial-reducira-su-consejo-de-administracion-a-doce-miembros-el-31-de-diciembre-93CH-3967858",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "La acción de Ftaim alcanza un mínimos de 52 semanas en 26,0 USD",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T16:21:19Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-ftaim-alcanza-un-minimos-de-52-semanas-en-260-usd-93CH-3967836",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
+      "title": "Your doctor is probably distracted. How to make them listen to you anyway.",
+      "source": "MarketWatch",
+      "published": "2026-12-16T16:23:00Z",
+      "link": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": "I’m an ER doctor. When I needed care, I felt gaslit in the exam room."
+    },
+    {
+      "title": "Micron Stock Jumps On $8.5 Billion Apple Supply Deal",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T16:21:01Z",
+      "link": "https://finance.yahoo.com/m/e68b2754-b72d-3a04-8eb8-e2749c93cf6b/micron-stock-jumps-on-%248.5.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
+        "SMH",
+        "AAPL",
+        "QCOM",
+        "INTC",
+        "TSM"
+      ],
+      "summary": "Micron Technology announced a major deal to supply Apple with memory chips produced in the U.S."
+    },
+    {
+      "title": "Coinbase gives Wall St. the crypto treatment, Bank of England puts stablecoins on a leash",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T16:18:43Z",
+      "link": "https://finance.yahoo.com/video/coinbase-gives-wall-st-the-crypto-treatment-bank-of-england-puts-stablecoins-on-a-leash-161843088.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIA",
         "XLK",
-        "PLTR"
+        "PLTR",
+        "CAT",
+        "BTC-EUR",
+        "ETH-EUR",
+        "SOL-EUR",
+        "XRP-EUR",
+        "ADA-EUR",
+        "LINK-EUR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Director de Brady Corp Bradley C. Richardson vende acciones por 157.140 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T16:21:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-brady-corp-bradley-c-richardson-vende-acciones-por-157140-dolares-93CH-3967834",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Exclusiva: CEO de Netlist ve oportunidades de memoria IA en general tras los acuerdos de licencias",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T16:21:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/exclusiva-ceo-de-netlist-ve-oportunidades-de-memoria-ia-en-general-tras-los-acuerdos-de-licencias-3967838",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "BMO Capital inicia cobertura de Hershey con calificación de Rendimiento de Mercado",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T16:21:19Z",
-      "link": "https://es.investing.com/news/analyst-ratings/bmo-capital-inicia-cobertura-de-hershey-con-calificacion-de-rendimiento-de-mercado-93CH-3967831",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "BMO Capital inicia cobertura de Post Holdings con precio objetivo de 85 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T16:21:19Z",
-      "link": "https://es.investing.com/news/analyst-ratings/bmo-capital-inicia-cobertura-de-post-holdings-con-precio-objetivo-de-85-dolares-93CH-3967830",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "BMO Capital inicia cobertura de General Mills con precio objetivo de 32 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T16:21:19Z",
-      "link": "https://es.investing.com/news/analyst-ratings/bmo-capital-inicia-cobertura-de-general-mills-con-precio-objetivo-de-32-dolares-93CH-3967829",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "The Daily Wolf host Scott Melker breaks down the latest headlines in the world of cryptocurrency, including two quiet catalysts getting lost in the chaos: Coinbase (COIN) launching crypto-style perpetual futures on 57..."
     },
     {
       "title": "Tesla applies for driverless testing permit in California",
@@ -123,6 +170,22 @@
         "CAT"
       ],
       "summary": "Investing.com -- Tesla Inc. has submitted an application to California’s Department of Motor Vehicles for a permit to test driverless vehicles in the state, Bloomberg reported Wednesday, citing a statement provided by..."
+    },
+    {
+      "title": "Nvidia Stock Is Down 43% Since The Fed's First Hike. Tech Spending Survived The Last Six",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T16:10:52Z",
+      "link": "https://www.trefis.com/stock/nvda/articles/635129/nvidia-stock-is-down-43-since-the-fed-s-first-hike-tech-spending-survived-the-last-six/2026-12-16?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "EWJ",
+        "NVDA",
+        "ORCL"
+      ],
+      "summary": "Today's big story: 3 Things To Watch This Week: Oracle's $1.61, Micron's 57% And The Yen At 160."
     },
     {
       "title": "Thrive Investigates More Than 70,000 Endpoints in Three Days to Protect Customers During NemesIIS Attacks",
@@ -156,6 +219,36 @@
       "summary": "Google’s latest cybersecurity model is capable of finding software vulnerabilities much faster than its other Gemini offerings, the company says."
     },
     {
+      "title": "Tesla Won Europe's Vote. A Million Subscribers Could Lift Free Cash By A Third. Buy At $366?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T16:03:11Z",
+      "link": "https://www.trefis.com/stock/tsla/articles/635127/tesla-won-europe-s-vote-a-million-subscribers-could-lift-free-cash-by-a-third-buy-at-366/2026-12-16?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "EWJ",
+        "TSLA",
+        "ORCL"
+      ],
+      "summary": "Today's big story: 3 Things To Watch This Week: Oracle's $1.61, Micron's 57% And The Yen At 160."
+    },
+    {
+      "title": "Nvidia Shifts Some Responsibilities of Healthcare VP in Huang Scandal Fallout",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T15:56:19Z",
+      "link": "https://finance.yahoo.com/video/nvidia-shifts-responsibilities-healthcare-vp-155619400.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "XLV",
+        "NVDA",
+        "PLTR",
+        "UNH"
+      ],
+      "summary": "Nvidia Corp. has given some of healthcare Vice President Kimberly Powell's responsibilities to another executive on an interim basis. Powell is out on voluntary leave after reportedly having an affair with CEO Jensen..."
+    },
+    {
       "title": "Nvidia’s stock rallies, but the company’s challenges are mounting",
       "source": "MarketWatch",
       "published": "2026-12-16T15:55:00Z",
@@ -170,19 +263,6 @@
       "summary": "Reports of a new investigation by the New York attorney general and of additional extramarital relationships involving Jensen Huang add to an “already heavy” backdrop for Nvidia investors."
     },
     {
-      "title": "Oracle Stock Jumped 10% To $108. Its Last 10 Big Jumps All Faded. Will This One?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T15:54:47Z",
-      "link": "https://www.trefis.com/stock/orcl/articles/635097/oracle-stock-jumped-10-to-108-its-last-10-big-jumps-all-faded-will-this-one/2026-12-16?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "EWJ",
-        "ORCL"
-      ],
-      "summary": "Today's big story: 3 Things To Watch This Week: Oracle's $1.61, Micron's 57% And The Yen At 160."
-    },
-    {
       "title": "Nvidia Stock Faces Latest Ugly CEO Revelations",
       "source": "Yahoo Finance",
       "published": "2026-12-16T15:52:03Z",
@@ -193,6 +273,23 @@
         "NVDA"
       ],
       "summary": "Nvidia stock continues to face negative headlines stemming from the conduct of Chief Executive Jensen Huang."
+    },
+    {
+      "title": "Oracle Resold Microsoft’s Returned GPUs at a “12% Premium.” Oracle’s OpenAI Risk Just Got Smaller",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T15:50:43Z",
+      "link": "https://www.tikr.com/blog/oracle-resold-microsofts-returned-gpus-at-a-12-premium-oracles-openai-risk-just-got-smaller?ref=yahoofinance&tlnk=yf-261216-vwf9r3cq&.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "NVDA",
+        "ORCL",
+        "PLTR",
+        "SOL-EUR"
+      ],
+      "summary": "Key TakeawaysOracle resold a GPU cluster Microsoft didn’t renew at a 12% premium, before the GPUs were even returned. It also replaced most of the contracts it removed under new U."
     },
     {
       "title": "Micron and Apple Expand Memory Partnership With $8.5 Billion in Financial Commitments and Virginia Manufacturing Investment",
@@ -251,53 +348,6 @@
       "summary": "Berkshire's cash pile gives its CEO options that most investors, and most companies, don't have."
     },
     {
-      "title": "Did Oracle Just Save the AI Trade?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T15:35:02Z",
-      "link": "https://www.fool.com/investing/2026/12/16/did-oracle-just-save-the-ai-trade/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "ORCL",
-        "PLTR"
-      ],
-      "summary": "Oracle put several AI fears to bed, even though the market remains skeptical."
-    },
-    {
-      "title": "Stock Market Today: Dow Falls, Salesforce Slides; Micron, Anthropic, Nvidia Rally (Live Coverage)",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T15:34:54Z",
-      "link": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "DIA",
-        "XLK",
-        "NVDA",
-        "CRM",
-        "PLTR",
-        "LLY",
-        "WMT",
-        "COST",
-        "HD"
-      ],
-      "summary": "The Dow Jones index drops Wednesday after November retail sales. AI giants Anthropic and Nvidia rally."
-    },
-    {
-      "title": "Tesla Stock Wavers As Elon Musk Endorses Optimus Cleaning Crews For Cybercabs",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T15:34:51Z",
-      "link": "https://finance.yahoo.com/m/c0632a02-aefa-360b-9357-7bb8a459f716/tesla-stock-wavers-as-elon.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "TSLA",
-        "UBER"
-      ],
-      "summary": "Tesla stock fell about 0.5% on Wednesday, as CEO Elon Musk expounded on his ambition to have Optimus robots service Cybercab robotaxis."
-    },
-    {
       "title": "Rand Paul’s new proposal: No Social Security for the children of rich people",
       "source": "MarketWatch",
       "published": "2026-12-16T15:32:00Z",
@@ -309,36 +359,6 @@
         "PLTR"
       ],
       "summary": "The Kentucky senator said some children, such as those from low-income households or who have disabilities, would be exempt."
-    },
-    {
-      "title": "Barron’s just gave up on Nvidia. Is this the ultimate contrarian buy signal?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T15:30:51Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/barron-just-gave-nvidia-ultimate-153051481.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "QQQ",
-        "DIA",
-        "NVDA",
-        "CAT"
-      ],
-      "summary": "Investing.com -- For investors looking for a sign that the worst may be over for NVIDIA (NASDAQ:NVDA), it may have arrived Tuesday courtesy of one of Wall Street’s most respected financial publications."
-    },
-    {
-      "title": "Musk Says FSD Is “Probably Approved in the UK” by Early March. Tesla’s Software Revenue Could Get a New Market",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T15:30:29Z",
-      "link": "https://www.tikr.com/blog/musk-says-fsd-is-probably-approved-in-the-uk-by-early-march-teslas-software-revenue-could-get-a-new-market?ref=yahoofinance&tlnk=yf-261216-8cjchq26&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysTesla CEO Elon Musk said FSD will “probably” be approved in the UK by late February or early March. He said it the same day EU member states voted to approve it."
     },
     {
       "title": "Not-so-merry Christmas? U.S. economy appears to stumble at the end of the year.",
@@ -407,16 +427,6 @@
         "PLTR"
       ],
       "summary": "“The world has changed, and Big Tech dividend policy should change with it,” notes an analyst at DataTrek."
-    },
-    {
-      "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
-      "source": "MarketWatch",
-      "published": "2026-12-16T14:18:00Z",
-      "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "‘I left the jewelry box at my father’s house for personal reasons’"
     },
     {
       "title": "Las cotizadas españolas reparten 43.300 millones en dividendos marcan récord en 2026",
