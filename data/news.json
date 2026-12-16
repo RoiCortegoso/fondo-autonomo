@@ -1,13 +1,85 @@
 {
-  "last_updated": "2026-12-16T18:41:13Z",
-  "overall_sentiment": 0.129,
+  "last_updated": "2026-12-16T18:51:44Z",
+  "overall_sentiment": 0.1,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Ejecutivo de McKesson vende acciones por 1,24 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T18:51:44Z",
+      "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-mckesson-vende-acciones-por-124-millones-de-dolares-93CH-3967946",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Ciena suben un 9% tras la cobertura positiva de Susquehanna",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T18:51:44Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-ciena-suben-un-9-tras-la-cobertura-positiva-de-susquehanna-3967948",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Raymond James mantiene el precio objetivo de Jabil en 450 dólares por la demanda de IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T18:51:44Z",
+      "link": "https://es.investing.com/news/analyst-ratings/raymond-james-mantiene-el-precio-objetivo-de-jabil-en-450-dolares-por-la-demanda-de-ia-93CH-3967943",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Acción de Mineralys Therapeutics toca mínimos de 52 semanas a 13,07 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T18:51:44Z",
+      "link": "https://es.investing.com/news/company-news/accion-de-mineralys-therapeutics-toca-minimos-de-52-semanas-a-1307-dolares-93CH-3967942",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de DraftKings toca mínimos de 52 semanas en 15,42 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T18:51:44Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-draftkings-toca-minimos-de-52-semanas-en-1542-dolares-93CH-3967939",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El cofundador de Anthropic advierte: \"Descansen en Navidad\" ante la aceleración de la IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T18:51:44Z",
+      "link": "https://es.investing.com/news/stock-market-news/el-cofundador-de-anthropic-advierte-descansen-en-navidad-ante-la-aceleracion-de-la-ia-3967940",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Royal Gold en roadshow virtual: la cartera de crecimiento se amplía",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T18:51:44Z",
+      "link": "https://es.investing.com/news/transcripts/royal-gold-en-roadshow-virtual-la-cartera-de-crecimiento-se-amplia-93CH-3967937",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "GLD"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Las acciones de CareDx suben tras inicio de cobertura alcista de TD Cowen",
       "source": "Investing.com ES",
-      "published": "2026-12-16T18:41:13Z",
+      "published": "2026-12-16T18:51:44Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-caredx-suben-tras-inicio-de-cobertura-alcista-de-td-cowen-3967936",
       "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
@@ -17,7 +89,7 @@
     {
       "title": "Filial de InterGroup supera obstáculo de gestión de efectivo y paga 6,9 millones de dólares de deuda mezzanine",
       "source": "Investing.com ES",
-      "published": "2026-12-16T18:41:13Z",
+      "published": "2026-12-16T18:51:44Z",
       "link": "https://es.investing.com/news/company-news/filial-de-intergroup-supera-obstaculo-de-gestion-de-efectivo-y-paga-69-millones-de-dolares-de-deuda-mezzanine-93CH-3967934",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -27,7 +99,7 @@
     {
       "title": "Kwality Wall’s adquirirá una participación de control en Go Zero",
       "source": "Investing.com ES",
-      "published": "2026-12-16T18:41:13Z",
+      "published": "2026-12-16T18:51:44Z",
       "link": "https://es.investing.com/news/company-news/kwality-walls-adquirira-una-participacion-de-control-en-go-zero-93CH-3967932",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -35,76 +107,17 @@
       "summary": ""
     },
     {
-      "title": "Las acciones de Agomab Therapeutics suben un 11% tras la cobertura de Guggenheim",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T18:41:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-agomab-therapeutics-suben-un-11-tras-la-cobertura-de-guggenheim-3967930",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "JetBlue amplía su programa en LaGuardia un 50% con rutas a Florida",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T18:41:13Z",
-      "link": "https://es.investing.com/news/company-news/jetblue-amplia-su-programa-en-laguardia-un-50-con-rutas-a-florida-93CH-3967925",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "L’Oréal y EssilorLuxottica compran una participación del 12% en Giorgio Armani",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T18:41:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/loreal-y-essilorluxottica-compran-una-participacion-del-12-en-giorgio-armani-3967926",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Sigip alcanza su mínimos de 52 semanas en 13,86 USD",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T18:41:13Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-sigip-alcanza-su-minimos-de-52-semanas-en-1386-usd-93CH-3967923",
+      "title": "Best’s Special Report: Scrutiny on Nvidia Illustrates the Importance of Enterprise Risk Management Practices",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T18:45:00Z",
+      "link": "https://finance.yahoo.com/technology/articles/best-special-report-scrutiny-nvidia-184500127.html?.tsrc=rss",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director de Esquire Financial, Anthony Coelho, vende acciones por 393.949 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T18:41:13Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-esquire-financial-anthony-coelho-vende-acciones-por-393949-dolares-93CH-3967922",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Agilyx en Noble Capital Markets: el giro hacia Europa gana impulso",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T18:41:13Z",
-      "link": "https://es.investing.com/news/transcripts/agilyx-en-noble-capital-markets-el-giro-hacia-europa-gana-impulso-93CH-3967921",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Kuya Silver en la conferencia de Noble Capital Markets: el plan de crecimiento toma forma",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T18:41:13Z",
-      "link": "https://es.investing.com/news/transcripts/kuya-silver-en-la-conferencia-de-noble-capital-markets-el-plan-de-crecimiento-toma-forma-93CH-3967920",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "SLV"
+        "NVDA",
+        "ALV.DE"
       ],
-      "summary": ""
+      "summary": "OLDWICK, N.J., December 16, 2026--The potential exposure from the ongoing scrutiny of Nvidia to lines of insurance coverage such as directors & officers (D&O) liability, errors and omissions, and employment practices..."
     },
     {
       "title": "Reental tokeniza un hotel de la cadena Marriott y espera rentabilidades del 14%",
@@ -115,6 +128,33 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "Los rendimientos se repartirán trimestralmente. La compañía prevé que el proyecto tenga una duración de 48 meses y el activo se venda en enero de 2031. Leer"
+    },
+    {
+      "title": "Elon Musk Once Laughed At BYD. Now It Could Outsell Tesla 2-To-1 This Quarter",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T18:35:50Z",
+      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64221301/byd-tesla-sales-this-quarter?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "TSLA",
+        "LLY"
+      ],
+      "summary": "Elon Musk’s Tesla (NASDAQ:TSLA) could have its best year ever for deliveries. Yet Chinese rival BYD (OTC:BYDDY) could sell nearly two fully electric cars for every one Tesla delivers this quarter. Tesla led by nearly..."
+    },
+    {
+      "title": "Is FBCG ETF A Buy 19% Below Its Record?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T18:34:46Z",
+      "link": "https://www.trefis.com/stock/fbcg/articles/635392/fbcg-etf-is-19-below-its-record-time-to-buy/2026-12-16?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "DIA"
+      ],
+      "summary": "The Fidelity Blue Chip Growth ETF (FBCG) has fallen about 19% from its October 6 record, and a lower price makes it tempting. An S&P 500 fund, which holds about 500 of the largest US companies, is down about 12% from..."
     },
     {
       "title": "Nvidia stock is down 42%: Can it stage a comeback?",
@@ -143,6 +183,23 @@
         "ADA-EUR"
       ],
       "summary": "A veces, una bocanada de aire fresco es justo lo que hace falta para aliviar los quebraderos de cabeza de una empresa. Leer"
+    },
+    {
+      "title": "Billionaire Tom James’s Raymond James Has $378 Billion Invested. These Are Its 3 Biggest Stocks",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T18:31:13Z",
+      "link": "https://247wallst.com/investing/2026/12/16/billionaire-tom-jamess-raymond-james-has-378-billion-invested-these-are-its-3-biggest-stocks/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "AAPL",
+        "MSFT",
+        "NVDA",
+        "PLTR",
+        "LLY"
+      ],
+      "summary": "A $378 billion filing carries a famous billionaire's name, yet it says almost nothing about his own picks. Here is what a brokerage 13F really reveals, and why Apple, Microsoft and Nvidia look so different today."
     },
     {
       "title": "Sector Update: Tech Stocks Gain Wednesday Afternoon",
@@ -284,60 +341,6 @@
         "BTC-EUR"
       ],
       "summary": "Spot bitcoin ETFs for a fourth straight day, while the Fed keeps talking about more rate hikes."
-    },
-    {
-      "title": "Exchange-Traded Funds Higher as US Equities Advance After Midday",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T18:10:26Z",
-      "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-higher-us-181026417.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "IWM",
-        "CAT"
-      ],
-      "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV rose. Actively traded I"
-    },
-    {
-      "title": "Tesla’s US Sales Set To Fall 10% In 2026, Toyota To Close Gap On GM, Cox Automotive Says",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T18:09:54Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/tesla-s-us-sales-set-to-fall-10-in-2026-toyota-to-close-gap-on-gm-cox-automotive-says/cNdGKLyRaTM?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "TSLA",
-        "TM"
-      ],
-      "summary": "Cox Automotive sees Tesla’s market share declining to 3.3% from 3.6% last year."
-    },
-    {
-      "title": "Micron Stock Soars After Apple Deal Promises Billions in Memory Chip Orders",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T18:08:04Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-soars-apple-deal-180804930.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SMH",
-        "AAPL",
-        "QCOM",
-        "INTC",
-        "TSM"
-      ],
-      "summary": "Micron Lands Massive $8.5 Billion Apple Deal for American-Made Memory Chips"
-    },
-    {
-      "title": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T18:06:52Z",
-      "link": "https://finance.yahoo.com/markets/stocks/article/micron-stock-surges-on-expanded-deal-with-apple-ahead-of-highly-anticipated-earnings-180652688.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "AAPL"
-      ],
-      "summary": "Micron shares jumped ahead of tomorrow's earnings report as the memory chipmaker also announced a new deal with Apple."
     },
     {
       "title": "How AI helped us plan a trip to Italy on our Social Security budget — and save hundreds of dollars",
