@@ -1,13 +1,93 @@
 {
-  "last_updated": "2026-12-16T17:21:21Z",
-  "overall_sentiment": -0.029,
+  "last_updated": "2026-12-16T17:31:08Z",
+  "overall_sentiment": -0.024,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "La acción de NAC toca su mínimos de 52 semanas en 9,15 USD",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T17:31:08Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-nac-toca-su-minimos-de-52-semanas-en-915-usd-93CH-3967917",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director ejecutivo de Teradyne vende acciones por 894.520 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T17:31:08Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-teradyne-vende-acciones-por-894520-dolares-93CH-3967916",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "OpenAI estudia una OPI en primavera tras el exitoso debut de Anthropic",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T17:31:08Z",
+      "link": "https://es.investing.com/news/stock-market-news/openai-estudia-una-opi-en-primavera-tras-el-exitoso-debut-de-anthropic-3967908",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Adocia firma un acuerdo para evaluar su plataforma BioChaperone®",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T17:31:08Z",
+      "link": "https://es.investing.com/news/company-news/adocia-firma-un-acuerdo-para-evaluar-su-plataforma-biochaperonea-93CH-3967905",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SLV"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Truist mantiene su calificación de Hold en Harmony Bio ante la competencia en narcolepsia",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T17:31:08Z",
+      "link": "https://es.investing.com/news/analyst-ratings/truist-mantiene-su-calificacion-de-hold-en-harmony-bio-ante-la-competencia-en-narcolepsia-93CH-3967903",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "H.C. Wainwright eleva el precio objetivo de Krystal Biotech a 404 dólares por la inclusión de KB111",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T17:31:08Z",
+      "link": "https://es.investing.com/news/analyst-ratings/hc-wainwright-eleva-el-precio-objetivo-de-krystal-biotech-a-404-dolares-por-la-inclusion-de-kb111-93CH-3967902",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "XLV",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Las Vegas Sands alcanza su un mínimo anual en 34,81 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T17:31:08Z",
+      "link": "https://es.investing.com/news/company-news/las-vegas-sands-alcanza-su-un-minimo-anual-en-3481-dolares-93CH-3967899",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Algonquin Power Utilities Corp cae a mínimos de 52 semanas en 24,87 USD",
       "source": "Investing.com ES",
-      "published": "2026-12-16T17:21:21Z",
+      "published": "2026-12-16T17:31:08Z",
       "link": "https://es.investing.com/news/company-news/algonquin-power-utilities-corp-cae-a-minimos-de-52-semanas-en-2487-usd-93CH-3967893",
       "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
@@ -17,7 +97,7 @@
     {
       "title": "Goldman restablece cobertura de Fox con compra y Skydance en neutral",
       "source": "Investing.com ES",
-      "published": "2026-12-16T17:21:21Z",
+      "published": "2026-12-16T17:31:08Z",
       "link": "https://es.investing.com/news/stock-market-news/goldman-restablece-cobertura-de-fox-con-compra-y-skydance-en-neutral-3967890",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -29,7 +109,7 @@
     {
       "title": "El presidente de Nutex Health, Warren Hosseinion, compra acciones por 19.841 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-16T17:21:21Z",
+      "published": "2026-12-16T17:31:08Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-presidente-de-nutex-health-warren-hosseinion-compra-acciones-por-19841-dolares-93CH-3967888",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,81 +117,42 @@
       "summary": ""
     },
     {
-      "title": "Director de Willamette Valley negocia 4.032 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T17:21:21Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-willamette-valley-negocia-4032-dolares-en-acciones-93CH-3967887",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Teamworks supera los 2.000 millones de dólares tras ronda de 390 millones",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T17:21:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/teamworks-supera-los-2000-millones-de-dolares-tras-ronda-de-390-millones-93CH-3967886",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Zillow Group alcanzan mínimos de 52 semanas en 27,24 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T17:21:21Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-zillow-group-alcanzan-minimos-de-52-semanas-en-2724-dolares-93CH-3967885",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de QXO toca mínimos de 52 semanas en 10,03 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T17:21:21Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-qxo-toca-minimos-de-52-semanas-en-1003-dolares-93CH-3967884",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Samsung eleva su inversión en chips en Texas a 133.000 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T17:21:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/samsung-eleva-su-inversion-en-chips-en-texas-a-133000-millones-de-dolares-3967881",
+      "title": "3 reasons Apple's $8.5 billion Micron deal is great news for Apple stock",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T17:26:36Z",
+      "link": "https://finance.yahoo.com/markets/article/3-reasons-apples-85-billion-micron-deal-is-great-news-for-apple-stock-172636622.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "SMH",
-        "QCOM",
-        "INTC",
-        "TSM"
+        "XLK",
+        "AAPL",
+        "PLTR"
       ],
-      "summary": ""
+      "summary": "Apple scores a big year-end win on the supply chain front."
     },
     {
-      "title": "Prospectiva Resources cierra una colocación privada de 3,7 millones de dólares canadienses",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T17:21:21Z",
-      "link": "https://es.investing.com/news/company-news/prospectiva-resources-cierra-una-colocacion-privada-de-37-millones-de-dolares-canadienses-93CH-3967879",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "C&F Financial anuncia programa de recompra de acciones por 10.000 millones de dólares para 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T17:21:21Z",
-      "link": "https://es.investing.com/news/sec-filings/cf-financial-anuncia-programa-de-recompra-de-acciones-por-10000-millones-de-dolares-para-2027-93CH-3967878",
+      "title": "Update: US Equity Indexes Rise in Choppy Midday Trading as Chipmakers Attempt to Bounce",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T17:25:30Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-choppy-172530881.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
-      "summary": ""
+      "summary": "(Updates with index/price moves, macroeconomic data, and company news from the first paragraph.)"
+    },
+    {
+      "title": "Top Midday Stories: Nvidia CEO Huang Discloses Additional Affairs With Foreign Nationals in House Hearing; Stellantis Suppliers Facing Payment Delays",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T17:17:50Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-nvidia-ceo-171750590.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "All three major US stock indexes were up in late-morning trading Wednesday, as recent reports detail"
     },
     {
       "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
@@ -177,6 +218,25 @@
         "TSM"
       ],
       "summary": "Anthropic is reportedly in talks to purchase some $17 billion worth of Nvidia chips."
+    },
+    {
+      "title": "Stock Market Today: Dow Edges Up After Sell-Off; Nvidia Faces New Probe (Live Coverage)",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T17:12:27Z",
+      "link": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow-edges.html?.tsrc=rss",
+      "sentiment_score": -0.333,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "DIA",
+        "XLK",
+        "NVDA",
+        "PLTR",
+        "LLY",
+        "WMT",
+        "COST",
+        "HD"
+      ],
+      "summary": "The Dow Jones index drops Wednesday after November retail sales. AI giants Anthropic and Nvidia rally."
     },
     {
       "title": "Tesla Seeks California’s Approval To Test Fully Driverless Robotaxis: Willing To Face Same ‘Public Scrutiny’ As Waymo, Says Analyst",
@@ -286,49 +346,6 @@
       "summary": "Trump signed a law that attacks one of the AI build-out's biggest bottlenecks."
     },
     {
-      "title": "Michael Burry switches Nvidia bearish bets for calls as AI rebound hedge",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T16:50:00Z",
-      "link": "https://www.proactiveinvestors.com/companies/news/1103691/michael-burry-switches-nvidia-bearish-bets-for-calls-as-ai-rebound-hedge-1103691.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "NVDA",
-        "INTC",
-        "PLTR"
-      ],
-      "summary": "Investor Michael Burry has closed his remaining bearish options bets on Nvidia Corp (NASDAQ:NVDA, XETRA:NVD) and bought long-dated call options, positioning for a potential rebound in artificial intelligence stocks. B..."
-    },
-    {
-      "title": "Why Sandisk Stock Popped Again Today",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T16:48:40Z",
-      "link": "https://www.fool.com/investing/2026/12/16/why-sandisk-stock-popped-again-today/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Sandisk investors cheer Micron's good news early."
-    },
-    {
-      "title": "Cathie Wood Sold $42 Million of Nvidia at Its Lowest P/E in 5 Years. I Think She’s Wrong",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T16:45:21Z",
-      "link": "https://www.tikr.com/blog/cathie-wood-just-sold-42-million-of-nvidia?ref=yahoofinance&tlnk=yf-261216-5h8m4r3v&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA",
-        "CAT",
-        "SOL-EUR"
-      ],
-      "summary": "Key TakeawaysCathie Wood’s ARK Invest sold 353,619 Nvidia shares from its ARK Innovation ETF on Tuesday, about $42 million at that day’s close. Nvidia trades at 8."
-    },
-    {
       "title": "‘I cannot get my head around spending’: I retired at 45 with $5 million and no kids — yet I only splurge on business-class flights",
       "source": "MarketWatch",
       "published": "2026-12-16T16:45:00Z",
@@ -337,18 +354,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "It’s not cheap to live without a care in the world."
-    },
-    {
-      "title": "NVDA valuation, technicals, and the risks keeping the stock under pressure",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T16:44:30Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvda-valuation-technicals-risks-keeping-164430379.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Investing.com -- NVIDIA Corporation (NVDA) looks cheap because earnings are still growing. The stock is falling because the market is repricing risk, not demand. A low multiple only helps once the risks stop widening."
     },
     {
       "title": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
