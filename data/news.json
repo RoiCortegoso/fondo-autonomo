@@ -1,13 +1,65 @@
 {
-  "last_updated": "2026-12-16T20:41:25Z",
-  "overall_sentiment": -0.048,
+  "last_updated": "2026-12-16T20:51:16Z",
+  "overall_sentiment": -0.057,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Northrop Grumman cae tras el retraso de cinco años del programa Sentinel",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T20:51:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/northrop-grumman-cae-tras-el-retraso-de-cinco-anos-del-programa-sentinel-3968018",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Bessent advierte de que la Fed podría endurecer demasiado su política monetaria",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T20:51:16Z",
+      "link": "https://es.investing.com/news/economy-news/bessent-advierte-de-que-la-fed-podria-endurecer-demasiado-su-politica-monetaria-3968016",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Los 10 temas del sector internet que BMO seguirá en 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T20:51:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/los-10-temas-del-sector-internet-que-bmo-seguira-en-2027-3968015",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "SKYX Platforms en conferencia Noble: fusión y avances regulatorios",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T20:51:16Z",
+      "link": "https://es.investing.com/news/transcripts/skyx-platforms-en-conferencia-noble-fusion-y-avances-regulatorios-93CH-3968010",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Amtech Systems en conferencia virtual: impulso del crecimiento con IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T20:51:16Z",
+      "link": "https://es.investing.com/news/transcripts/amtech-systems-en-conferencia-virtual-impulso-del-crecimiento-con-ia-93CH-3968009",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "La acción de ZIM alcanza un máximo de 52 semanas en 32,84 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-16T20:41:25Z",
+      "published": "2026-12-16T20:51:16Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-zim-alcanza-un-maximo-de-52-semanas-en-3284-dolares-93CH-3968008",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +69,7 @@
     {
       "title": "Elauwit en conferencia virtual de GeoInvesting y MS Microcaps: crecimiento y dilución",
       "source": "Investing.com ES",
-      "published": "2026-12-16T20:41:25Z",
+      "published": "2026-12-16T20:51:16Z",
       "link": "https://es.investing.com/news/transcripts/elauwit-en-conferencia-virtual-de-geoinvesting-y-ms-microcaps-crecimiento-y-dilucion-93CH-3968007",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -27,7 +79,7 @@
     {
       "title": "La acción de AT&T alcanza su mínimos de 52 semanas en 17,45 USD",
       "source": "Investing.com ES",
-      "published": "2026-12-16T20:41:25Z",
+      "published": "2026-12-16T20:51:16Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-att-alcanza-su-minimos-de-52-semanas-en-1745-usd-93CH-3968006",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -37,7 +89,7 @@
     {
       "title": "AST SpaceMobile y AT&T demuestran transferencias de llamadas al satélite FirstNet",
       "source": "Investing.com ES",
-      "published": "2026-12-16T20:41:25Z",
+      "published": "2026-12-16T20:51:16Z",
       "link": "https://es.investing.com/news/company-news/ast-spacemobile-y-att-demuestran-transferencias-de-llamadas-al-satelite-firstnet-93CH-3968005",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -49,7 +101,7 @@
     {
       "title": "Directivo de Old Republic vende acciones por 960.769 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-16T20:41:25Z",
+      "published": "2026-12-16T20:51:16Z",
       "link": "https://es.investing.com/news/insider-trading-news/directivo-de-old-republic-vende-acciones-por-960769-dolares-93CH-3968002",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -57,59 +109,14 @@
       "summary": ""
     },
     {
-      "title": "Deutsche Bank prevé una caída del dólar a corto plazo pese a su optimismo para 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T20:41:25Z",
-      "link": "https://es.investing.com/news/forex-news/deutsche-bank-preve-una-caida-del-dolar-a-corto-plazo-pese-a-su-optimismo-para-2027-93CH-3968001",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Adaptive Biotechnologies alcanzan un máximo anual de 32,24 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T20:41:25Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-adaptive-biotechnologies-alcanzan-un-maximo-anual-de-3224-dolares-93CH-3968000",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLV",
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "El director ejecutivo de Ciena, Gary Smith, vende 743.187 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T20:41:25Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-ciena-gary-smith-vende-743187-dolares-en-acciones-93CH-3967999",
+      "title": "‘We want to avoid costly mistakes’: My son will receive a $300,000 settlement. How does he protect it from the IRS?",
+      "source": "MarketWatch",
+      "published": "2026-12-16T20:46:00Z",
+      "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "RBC reitera calificación de bajo rendimiento para Whirlpool por pérdida de canal constructor",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T20:41:25Z",
-      "link": "https://es.investing.com/news/analyst-ratings/rbc-reitera-calificacion-de-bajo-rendimiento-para-whirlpool-por-perdida-de-canal-constructor-93CH-3967998",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "VNQ"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Whirlpool?",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T20:41:25Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-whirlpool-93CH-3967997",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”"
     },
     {
       "title": "Cantor Fitzgerald releases 'fact sheet' defending its deals ahead of Lutnick's testimony",
@@ -122,6 +129,20 @@
       "summary": "Cantor Fitzgerald, the financial services empire that Commerce Secretary Howard Lutnick ran for nearly three decades, is expected to feature prominently when he testifies before the Senate Banking Committee on Thursday."
     },
     {
+      "title": "Billionaire Mark Walter’s Guggenheim: The Top Stock Is Down 37%, the No. 3 Stock Is Up 159%",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T20:26:15Z",
+      "link": "https://247wallst.com/investing/2026/12/16/billionaire-mark-walters-guggenheim-the-top-stock-is-down-37-the-no-3-stock-is-up-159/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIA",
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "Guggenheim's filing spans more than 1,630 holdings, yet it captures only a sliver of the firm. Three tech giants sit at the top, and their stocks tell wildly different stories this year. What does the portfolio actual..."
+    },
+    {
       "title": "I’m an ER doctor. Here’s what to do if your doctor is distracted and your symptoms get brushed off.",
       "source": "MarketWatch",
       "published": "2026-12-16T20:23:00Z",
@@ -132,6 +153,27 @@
       "summary": "When I needed care, I felt gaslit in the exam room. Here’s what I’ll do next time."
     },
     {
+      "title": "Stock Market Today: Nasdaq Climbs As Micron Pops; Bitcoin Slide Weighs On Crypto Names (Live Coverage)",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T20:22:07Z",
+      "link": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-nasdaq.html?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "QQQ",
+        "DIA",
+        "XLK",
+        "PLTR",
+        "BTC-EUR",
+        "ETH-EUR",
+        "SOL-EUR",
+        "XRP-EUR",
+        "ADA-EUR",
+        "LINK-EUR"
+      ],
+      "summary": "The Dow Jones index rises after an inflation and AI-driven sell-off a day earlier. Crypto stocks are on the move."
+    },
+    {
       "title": "Tesla Is Down 19% This Year Even as Its Chair Kept Every Share From Her Final Option Exercise. What Will It Take to Get TSLA Stock Back to $475?",
       "source": "Yahoo Finance",
       "published": "2026-12-16T20:17:47Z",
@@ -139,14 +181,29 @@
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "QQQ",
         "DIA",
         "XLK",
         "TSLA",
         "PLTR",
+        "BAC",
+        "LLY",
+        "ETH-EUR"
+      ],
+      "summary": "Tesla's board chair just did something she has never done with her stock options, while shares slid and a SpaceX deal collapsed. Why is she betting more on the company now, and can Europe finally change the story?"
+    },
+    {
+      "title": "Strategy Slides 5% a Day After Hitting a 52-Week Low as Its Investor Relations Chief Admits, ‘We Did Over-Issue STRC’",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T20:17:45Z",
+      "link": "https://247wallst.com/investing/2026/12/16/strategy-slides-5-a-day-after-hitting-a-52-week-low-as-its-investor-relations-chief-admits-we-did-over-issue-strc/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
         "BAC"
       ],
-      "summary": "Board chair Robyn Denholm of Tesla (NASDAQ:TSLA) broke her habit of exercising stock options and selling right away, keeping every share from her final batch in a rough year for the company. Tesla stock is down 19% ye..."
+      "summary": "Strategy raised billions with a high-yield preferred stock, and now one of its own executives concedes the company went too far. The fallout is hitting common shareholders in a way the buyback plan may only make worse."
     },
     {
       "title": "/C O R R E C T I O N - LG Electronics USA/",
@@ -161,6 +218,16 @@
         "PLTR"
       ],
       "summary": "LG Electronics today announced official U.S. pricing and availability for the first products from its lineup of smart home accessories designed in collaboration with Apple for the Apple Home Collection. Beginning toda..."
+    },
+    {
+      "title": "Energy watchdog Ofgem targeted by cyber attack",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T20:15:40Z",
+      "link": "https://uk.finance.yahoo.com/news/energy-watchdog-ofgem-targeted-cyber-201540161.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": "Ofgem, the energy watchdog, was forced to take some of its systems offline earlier this week after it was hit by a cyber attack."
     },
     {
       "title": "Nvidia shareholders face their next big test on Dec. 17",
@@ -238,59 +305,6 @@
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": "Retirees often treat VYM as the calm corner of their portfolio, but its biggest holding isn't a bank or a utility. Before you trust the dividend label, check what one volatile position could quietly do to your income..."
-    },
-    {
-      "title": "No China Truce Extension at G20 Summit. What Comes Next for Trade.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T19:54:00Z",
-      "link": "https://finance.yahoo.com/m/46718452-119b-3eee-9e81-b7c39df7ee59/no-china-truce-extension-at.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "The United States touted deals with India and Vietnam at the G20, but there was no extension of a trade truce with China that is set to end Jan. 10."
-    },
-    {
-      "title": "S&P 500 Faces a Shocking Reality as 2026 Gains Shrink to Just 1%",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T19:52:43Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-faces-shocking-reality-195243100.html?.tsrc=rss",
-      "sentiment_score": 0.333,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Wall Street's 2027 Bullish Bets Face a Major Test as AI Fears Hit Stocks"
-    },
-    {
-      "title": "Dan Ives Says Apple-Micron Deal Shows Multi-Year Supply Management, Not A Near-Term Fix: ‘What We Want To See…’",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T19:48:03Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-says-apple-micron-deal-shows-multi-year-supply-management-not-a-near-term-fix-what-we-want-to-see/cNdGkRORacG?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "AAPL",
-        "PLTR"
-      ],
-      "summary": "Ives framed the announcement as “another building block” in the broader Apple story, with the company using its scale to control more of its silicon and supply chain."
-    },
-    {
-      "title": "Oracle Is Rising After Earnings. Is the Worst Over for a Stock Down 46% This Year?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T19:47:39Z",
-      "link": "https://247wallst.com/investing/2026/12/16/oracle-is-rising-after-earnings-is-the-worst-over-for-a-stock-down-46-this-year/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "DIA",
-        "ORCL",
-        "ETH-EUR"
-      ],
-      "summary": "Oracle is outgrowing every major hyperscaler, yet it trades cheaper than two of them while burning billions in cash. Whether the market fears the financing more than it values the growth could decide where this batter..."
     },
     {
       "title": "Missed retirement withdrawals cost Americans over $1 billion a year. Here’s an easy fix.",
@@ -403,19 +417,6 @@
         "MCD"
       ],
       "summary": "Using AI to hammer out accommodations, transportation, activities, tours and restaurants."
-    },
-    {
-      "title": "Software stocks could stage a comeback next year — and these 6 were just named top picks",
-      "source": "MarketWatch",
-      "published": "2026-12-16T17:35:00Z",
-      "link": "https://www.marketwatch.com/story/software-stocks-could-stage-a-comeback-next-year-and-these-6-were-just-named-top-picks-6aa632b5?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ORCL",
-        "BAC"
-      ],
-      "summary": "Oracle, Snowflake and Twilio are among the software companies that don’t get enough credit from investors, according to Mizuho analysts."
     },
     {
       "title": "Las cotizadas españolas reparten 43.300 millones en dividendos marcan récord en 2026",
