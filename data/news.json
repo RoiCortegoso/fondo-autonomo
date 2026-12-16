@@ -1,13 +1,65 @@
 {
-  "last_updated": "2026-12-16T20:21:14Z",
-  "overall_sentiment": 0.01,
+  "last_updated": "2026-12-16T20:31:16Z",
+  "overall_sentiment": -0.048,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "La acción de ZIM alcanza un máximo de 52 semanas en 32,84 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T20:31:16Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-zim-alcanza-un-maximo-de-52-semanas-en-3284-dolares-93CH-3968008",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Elauwit en conferencia virtual de GeoInvesting y MS Microcaps: crecimiento y dilución",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T20:31:16Z",
+      "link": "https://es.investing.com/news/transcripts/elauwit-en-conferencia-virtual-de-geoinvesting-y-ms-microcaps-crecimiento-y-dilucion-93CH-3968007",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de AT&T alcanza su mínimos de 52 semanas en 17,45 USD",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T20:31:16Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-att-alcanza-su-minimos-de-52-semanas-en-1745-usd-93CH-3968006",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "AST SpaceMobile y AT&T demuestran transferencias de llamadas al satélite FirstNet",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T20:31:16Z",
+      "link": "https://es.investing.com/news/company-news/ast-spacemobile-y-att-demuestran-transferencias-de-llamadas-al-satelite-firstnet-93CH-3968005",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Directivo de Old Republic vende acciones por 960.769 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T20:31:16Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-old-republic-vende-acciones-por-960769-dolares-93CH-3968002",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Deutsche Bank prevé una caída del dólar a corto plazo pese a su optimismo para 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-16T20:21:14Z",
+      "published": "2026-12-16T20:31:16Z",
       "link": "https://es.investing.com/news/forex-news/deutsche-bank-preve-una-caida-del-dolar-a-corto-plazo-pese-a-su-optimismo-para-2027-93CH-3968001",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -17,7 +69,7 @@
     {
       "title": "Las acciones de Adaptive Biotechnologies alcanzan un máximo anual de 32,24 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-16T20:21:14Z",
+      "published": "2026-12-16T20:31:16Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-adaptive-biotechnologies-alcanzan-un-maximo-anual-de-3224-dolares-93CH-3968000",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -30,7 +82,7 @@
     {
       "title": "El director ejecutivo de Ciena, Gary Smith, vende 743.187 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-16T20:21:14Z",
+      "published": "2026-12-16T20:31:16Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-ciena-gary-smith-vende-743187-dolares-en-acciones-93CH-3967999",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -40,7 +92,7 @@
     {
       "title": "RBC reitera calificación de bajo rendimiento para Whirlpool por pérdida de canal constructor",
       "source": "Investing.com ES",
-      "published": "2026-12-16T20:21:14Z",
+      "published": "2026-12-16T20:31:16Z",
       "link": "https://es.investing.com/news/analyst-ratings/rbc-reitera-calificacion-de-bajo-rendimiento-para-whirlpool-por-perdida-de-canal-constructor-93CH-3967998",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -52,7 +104,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Whirlpool?",
       "source": "Investing.com ES",
-      "published": "2026-12-16T20:21:14Z",
+      "published": "2026-12-16T20:31:16Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-whirlpool-93CH-3967997",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -60,66 +112,112 @@
       "summary": ""
     },
     {
-      "title": "Las acciones de Trump Media alcanzan mínimos de 52 semanas en 1,28 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T20:21:14Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-trump-media-alcanzan-minimos-de-52-semanas-en-128-dolares-93CH-3967995",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Los rendimientos canadienses suben ante las expectativas de alzas de tipos de la Fed",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T20:21:14Z",
-      "link": "https://es.investing.com/news/stock-market-news/los-rendimientos-canadienses-suben-ante-las-expectativas-de-alzas-de-tipos-de-la-fed-3967993",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Brandywine Realty declara un dividendo trimestral de 0,08 dólares por acción",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T20:21:14Z",
-      "link": "https://es.investing.com/news/company-news/brandywine-realty-declara-un-dividendo-trimestral-de-008-dolares-por-accion-93CH-3967991",
+      "title": "Cantor Fitzgerald releases 'fact sheet' defending its deals ahead of Lutnick's testimony",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T20:28:08Z",
+      "link": "https://finance.yahoo.com/markets/article/cantor-fitzgerald-releases-fact-sheet-defending-its-deals-ahead-of-lutnicks-testimony-202808988.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
-      "summary": ""
+      "summary": "Cantor Fitzgerald, the financial services empire that Commerce Secretary Howard Lutnick ran for nearly three decades, is expected to feature prominently when he testifies before the Senate Banking Committee on Thursday."
     },
     {
-      "title": "SBC Medical en conferencia de Noble Capital Markets: márgenes en expansión",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T20:21:14Z",
-      "link": "https://es.investing.com/news/transcripts/sbc-medical-en-conferencia-de-noble-capital-markets-margenes-en-expansion-93CH-3967988",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La junta de Albany Innovative Materials aprueba compensación adicional y nuevo plan de indemnización para ejecutivos",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T20:21:14Z",
-      "link": "https://es.investing.com/news/sec-filings/la-junta-de-albany-innovative-materials-aprueba-compensacion-adicional-y-nuevo-plan-de-indemnizacion-para-ejecutivos-93CH-3967987",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "I’m an ER doctor. Here’s what to do if your doctor is distracted and your symptoms get brushed off",
+      "title": "I’m an ER doctor. Here’s what to do if your doctor is distracted and your symptoms get brushed off.",
       "source": "MarketWatch",
-      "published": "2026-12-16T20:19:00Z",
+      "published": "2026-12-16T20:23:00Z",
       "link": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "When I needed care, I felt gaslit in the exam room. Here’s what I’ll do next time."
+    },
+    {
+      "title": "Tesla Is Down 19% This Year Even as Its Chair Kept Every Share From Her Final Option Exercise. What Will It Take to Get TSLA Stock Back to $475?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T20:17:47Z",
+      "link": "https://247wallst.com/investing/2026/12/16/tesla-is-down-19-this-year-even-as-its-chair-kept-every-share-from-her-final-option-exercise-what-will-it-take-to-get-tsla-stock-back-to-475/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "DIA",
+        "XLK",
+        "TSLA",
+        "PLTR",
+        "BAC"
+      ],
+      "summary": "Board chair Robyn Denholm of Tesla (NASDAQ:TSLA) broke her habit of exercising stock options and selling right away, keeping every share from her final batch in a rough year for the company. Tesla stock is down 19% ye..."
+    },
+    {
+      "title": "/C O R R E C T I O N - LG Electronics USA/",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T20:16:00Z",
+      "link": "https://finance.yahoo.com/technology/articles/c-o-r-r-e-201600081.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "AAPL",
+        "PLTR"
+      ],
+      "summary": "LG Electronics today announced official U.S. pricing and availability for the first products from its lineup of smart home accessories designed in collaboration with Apple for the Apple Home Collection. Beginning toda..."
+    },
+    {
+      "title": "Nvidia shareholders face their next big test on Dec. 17",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T20:13:00Z",
+      "link": "https://www.thestreet.com/investing/stocks/nvidia-shareholders-face-their-next-big-test-on-dec-17?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA",
+        "BAC"
+      ],
+      "summary": "Bank of America sees the stock doubling. The path there runs through a Senate hearing room first."
+    },
+    {
+      "title": "Jim Cramer Just Called Nvidia and Micron “Bears Disguised as Bulls.” Their Dirt-Cheap Valuations Are the Tell.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T20:10:56Z",
+      "link": "https://247wallst.com/investing/2026/12/16/jim-cramer-just-called-nvidia-and-micron-bears-disguised-as-bulls-their-dirt-cheap-valuations-are-the-tell/?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR",
+        "ETH-EUR"
+      ],
+      "summary": "Jim Cramer once named his dog after Nvidia, and now he says rock-bottom multiples on the chip leaders are a warning, not a bargain. Micron's earnings this week could prove whether he has spotted a trap or missed the b..."
+    },
+    {
+      "title": "Microsoft’s Satya Nadella Just Poked a Hole in Wall Street’s Trillion-Dollar AI Spending Spree",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T20:10:21Z",
+      "link": "https://247wallst.com/investing/2026/12/16/microsofts-satya-nadella-just-poked-a-hole-in-wall-streets-trillion-dollar-ai-spending-spree/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLK",
+        "MSFT",
+        "ORCL",
+        "PLTR"
+      ],
+      "summary": "Microsoft's CEO says more computing power is not always the answer, yet his company keeps pouring billions into it. Why Nadella's new essay could unsettle the chipmakers and cloud giants that Wall Street is counting on."
+    },
+    {
+      "title": "India and the EU Sign “The Mother of All Deals”",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T20:06:22Z",
+      "link": "https://app.moby.co/home/news/news-india-and-the-eu-sign-the-mother-of-all-deals?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "EEM"
+      ],
+      "summary": "New Delhi’s on a roll. This is the third trade agreement it’s signed in three days with major economies."
     },
     {
       "title": "‘I cannot get my head around spending’: I retired at 45 with $5 million and no kids — yet I only splurge on business-class flights",
@@ -130,6 +228,26 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "It’s not cheap to live without a care in the world."
+    },
+    {
+      "title": "The “Safe” VYM Dividend Fund Retirees Love Has 6% of Its Money in One Chip Stock That’s Already Fallen 27%",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T19:58:41Z",
+      "link": "https://247wallst.com/investing/2026/12/16/the-safe-vym-dividend-fund-retirees-love-has-6-of-its-money-in-one-chip-stock-thats-already-fallen-27/?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": "Retirees often treat VYM as the calm corner of their portfolio, but its biggest holding isn't a bank or a utility. Before you trust the dividend label, check what one volatile position could quietly do to your income..."
+    },
+    {
+      "title": "No China Truce Extension at G20 Summit. What Comes Next for Trade.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T19:54:00Z",
+      "link": "https://finance.yahoo.com/m/46718452-119b-3eee-9e81-b7c39df7ee59/no-china-truce-extension-at.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": "The United States touted deals with India and Vietnam at the G20, but there was no extension of a trade truce with China that is set to end Jan. 10."
     },
     {
       "title": "S&P 500 Faces a Shocking Reality as 2026 Gains Shrink to Just 1%",
@@ -161,145 +279,18 @@
       "summary": "Ives framed the announcement as “another building block” in the broader Apple story, with the company using its scale to control more of its silicon and supply chain."
     },
     {
-      "title": "S&P Tech Is “Supposed to Grow 44%” in Earnings Next Year, per CNBC’s Closing Bell. Can Nvidia, Microsoft Deliver?",
+      "title": "Oracle Is Rising After Earnings. Is the Worst Over for a Stock Down 46% This Year?",
       "source": "Yahoo Finance",
-      "published": "2026-12-16T19:47:34Z",
-      "link": "https://www.tikr.com/blog/sp-tech-is-supposed-to-grow-44-in-earnings-next-year-per-cnbcs-closing-bell-can-nvidia-microsoft-deliver?ref=yahoofinance&tlnk=yf-261216-qm95qh9j&.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "XLK",
-        "MSFT",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysThe bottom-up consensus has S&P 500 tech earnings growing 44% next year, a guest on CNBC’s Closing Bell said last week. Most of that growth has to come from Nvidia, whose consensus EPS rises 72% in its fi..."
-    },
-    {
-      "title": "This might be your last chance to buy a Vision Pro — one of Apple's biggest flops",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T19:45:54Z",
-      "link": "https://finance.yahoo.com/technology/article/this-might-be-your-last-chance-to-buy-a-vision-pro--one-of-apples-biggest-flops-194554208.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "AAPL"
-      ],
-      "summary": "Now, just a year after its release, it looks like Apple's M5 Vision Pro on the way out, too. Bloomberg found that only three of Apple's 269 US stores offered the M5 headset for online order and pickup, and even those..."
-    },
-    {
-      "title": "Apple Stocks Move Lower as First Houston-Built Mac Minis Ship to Customers",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T19:39:59Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-move-lower-first-193959922.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "AAPL"
-      ],
-      "summary": "Final assembly has begun in Texas under Apple's $600 billion U.S. commitment; the share of output made there is undisclosed."
-    },
-    {
-      "title": "Nvidia's board faces growing scrutiny over the decision to reinstate Jensen Huang",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T19:36:41Z",
-      "link": "https://finance.yahoo.com/technology/article/nvidias-board-faces-growing-scrutiny-over-the-decision-to-reinstate-jensen-huang-193641996.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Nvidia's board has come under increasing scrutiny over their handling of Jensen Huang's removal and reinstatement as CEO."
-    },
-    {
-      "title": "2 Dividend Stocks With Decades of Raises to Buy for 2027",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T19:35:02Z",
-      "link": "https://www.fool.com/investing/2026/12/16/2-dividend-stocks-with-decades-of-raises-to-buy-for-2027/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "PEP"
-      ],
-      "summary": "Realty Income yields 5.6% and PepsiCo yields 4.3%, but only one of them will pay a new buyer in January."
-    },
-    {
-      "title": "Will Nvidia Be a $5 Trillion Stock Again in 2027?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T19:25:01Z",
-      "link": "https://www.fool.com/investing/2026/12/16/will-nvidia-be-a-usd5-trillion-stock-again-in-2027/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "The odds are in its favor, even as the stock continues to sink in late 2026."
-    },
-    {
-      "title": "56% of Fund Managers Now Expect Big Tech to Cut AI Spending",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T19:20:24Z",
-      "link": "https://247wallst.com/investing/2026/12/16/56-of-fund-managers-now-expect-big-tech-to-cut-ai-spending/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "PLTR",
-        "LINK-EUR"
-      ],
-      "summary": "Fund managers are piling into stocks while betting the biggest AI spenders will blink. For anyone holding QQQ, that contradiction raises one question about the next earnings call, and a single price level could settle..."
-    },
-    {
-      "title": "Musk: Agents Will Use “1000X More Tokens Than Humans” Within 2 to 3 Years. That’s Great News for Nvidia",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T19:18:31Z",
-      "link": "https://www.tikr.com/blog/musk-agents-will-use-1000x-more-tokens-than-humans-within-2-to-3-years-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-261216-jrrj2xmv&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "TSLA",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysElon Musk said on Dec. 11 that AI agents will use 1,000x more tokens than humans within two to three years, against a16z data showing agents use close to 10x as many today."
-    },
-    {
-      "title": "Neocloud Capex Forecast Cut “From $1.2 Trillion Down to $700 Billion,” per George Noble. CoreWeave’s Landlords Feel It First",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T19:17:25Z",
-      "link": "https://www.tikr.com/blog/neocloud-capex-forecast-cut-from-1-2-trillion-down-to-700-billion-per-george-noble-coreweaves-landlords-feel-it-first?ref=yahoofinance&tlnk=yf-261216-28q436f4&.tsrc=rss",
+      "published": "2026-12-16T19:47:39Z",
+      "link": "https://247wallst.com/investing/2026/12/16/oracle-is-rising-after-earnings-is-the-worst-over-for-a-stock-down-46-this-year/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "DIA",
         "ORCL",
-        "INTC"
+        "ETH-EUR"
       ],
-      "summary": "Key TakeawaysBloomberg Intelligence cut its 2027-2030 forecast for neocloud spending by about $515 billion, to $754. 8 billion."
-    },
-    {
-      "title": "Musk: EVs Win on Efficiency “Even if the Whole Grid Is Powered by Hydrocarbons.” Bad News for Exxon and Chevron",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T19:15:14Z",
-      "link": "https://www.tikr.com/blog/musk-evs-win-on-efficiency-even-if-the-whole-grid-is-powered-by-hydrocarbons-bad-news-for-exxon-and-chevron?ref=yahoofinance&tlnk=yf-261216-fhp4f65m&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "PLTR",
-        "XOM",
-        "CVX",
-        "SOL-EUR"
-      ],
-      "summary": "Key TakeawaysTesla CEO Elon Musk said on Dec. 14 that EVs use less fuel than gasoline cars even if all their electricity comes from burning fossil fuels."
+      "summary": "Oracle is outgrowing every major hyperscaler, yet it trades cheaper than two of them while burning billions in cash. Whether the market fears the financing more than it values the growth could decide where this batter..."
     },
     {
       "title": "Missed retirement withdrawals cost Americans over $1 billion a year. Here’s an easy fix.",
