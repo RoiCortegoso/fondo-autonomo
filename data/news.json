@@ -1,116 +1,131 @@
 {
-  "last_updated": "2026-12-16T15:41:12Z",
-  "overall_sentiment": 0.167,
-  "overall_sentiment_label": "Positivo",
+  "last_updated": "2026-12-16T15:51:15Z",
+  "overall_sentiment": 0.071,
+  "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "La acción de SEALSQ cae un 25% tras una oferta de acciones por 150 millones de dólares",
+      "title": "¿Por qué las acciones de Strategy caen a un nuevo mínimos de 52 semanas?",
       "source": "Investing.com ES",
-      "published": "2026-12-16T15:41:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/la-accion-de-sealsq-cae-un-25-tras-una-oferta-de-acciones-por-150-millones-de-dolares-3967816",
+      "published": "2026-12-16T15:51:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-strategy-caen-a-un-nuevo-minimos-de-52-semanas-93CH-3967848",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Apollo Global Management toca mínimos de 52 semanas en 24,12 USD",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T15:51:15Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-apollo-global-management-toca-minimos-de-52-semanas-en-2412-usd-93CH-3967844",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Goldman sube la recomendación de Cleveland-Cliffs y ve más recorrido en el ciclo del acero",
+      "title": "La acción de Joby Aviation toca mínimos de 52 semanas en 3,25 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-16T15:41:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/goldman-sube-la-recomendacion-de-clevelandcliffs-y-ve-mas-recorrido-en-el-ciclo-del-acero-3967811",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
+      "published": "2026-12-16T15:51:15Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-joby-aviation-toca-minimos-de-52-semanas-en-325-dolares-93CH-3967843",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
-        "GLD"
+        "BA",
+        "GE",
+        "AIR.PA"
       ],
       "summary": ""
     },
     {
-      "title": "BMO Capital inicia cobertura de Simply Good Foods con calificación de bajo rendimiento",
+      "title": "BTIG recorta el precio objetivo de Praxis Precision Medicine tras el rechazo de la FDA",
       "source": "Investing.com ES",
-      "published": "2026-12-16T15:41:12Z",
-      "link": "https://es.investing.com/news/analyst-ratings/bmo-capital-inicia-cobertura-de-simply-good-foods-con-calificacion-de-bajo-rendimiento-93CH-3967809",
+      "published": "2026-12-16T15:51:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/btig-recorta-el-precio-objetivo-de-praxis-precision-medicine-tras-el-rechazo-de-la-fda-93CH-3967841",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "BellRing Brands recibe calificación de bajo rendimiento de BMO Capital por riesgos competitivos",
+      "title": "La acción de Ftaim alcanza un mínimos de 52 semanas en 26,0 USD",
       "source": "Investing.com ES",
-      "published": "2026-12-16T15:41:12Z",
-      "link": "https://es.investing.com/news/analyst-ratings/bellring-brands-recibe-calificacion-de-bajo-rendimiento-de-bmo-capital-por-riesgos-competitivos-93CH-3967808",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "BMO Capital inicia cobertura de Freshpet con Mejor Rendimiento y objetivo de 80 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T15:41:12Z",
-      "link": "https://es.investing.com/news/analyst-ratings/bmo-capital-inicia-cobertura-de-freshpet-con-mejor-rendimiento-y-objetivo-de-80-dolares-93CH-3967807",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Se informa que OpenAI enfrenta resistencia bancaria para ampliar su crédito",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T15:41:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/se-informa-que-openai-enfrenta-resistencia-bancaria-para-ampliar-su-credito-3967803",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-16T15:51:15Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-ftaim-alcanza-un-minimos-de-52-semanas-en-260-usd-93CH-3967836",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
         "XLK",
-        "MSFT",
-        "PLTR",
-        "SAN.MC",
-        "BBVA.MC"
+        "PLTR"
       ],
       "summary": ""
     },
     {
-      "title": "Virtuix en Noble Mercados de Capitales: el impulso en defensa gana fuerza",
+      "title": "Director de Brady Corp Bradley C. Richardson vende acciones por 157.140 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-16T15:41:12Z",
-      "link": "https://es.investing.com/news/transcripts/virtuix-en-noble-mercados-de-capitales-el-impulso-en-defensa-gana-fuerza-93CH-3967799",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Bristow Group toca mínimos de 52 semanas en 35,65 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T15:41:12Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-bristow-group-toca-minimos-de-52-semanas-en-3565-dolares-93CH-3967798",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué las acciones de Lam Research se disparan hoy?",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T15:41:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-lam-research-se-disparan-hoy-93CH-3967797",
+      "published": "2026-12-16T15:51:15Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-brady-corp-bradley-c-richardson-vende-acciones-por-157140-dolares-93CH-3967834",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "¿Por qué se dispara hoy la acción de Western Digital?",
+      "title": "Exclusiva: CEO de Netlist ve oportunidades de memoria IA en general tras los acuerdos de licencias",
       "source": "Investing.com ES",
-      "published": "2026-12-16T15:41:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-western-digital-93CH-3967796",
+      "published": "2026-12-16T15:51:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/exclusiva-ceo-de-netlist-ve-oportunidades-de-memoria-ia-en-general-tras-los-acuerdos-de-licencias-3967838",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
+    },
+    {
+      "title": "BMO Capital inicia cobertura de Hershey con calificación de Rendimiento de Mercado",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T15:51:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/bmo-capital-inicia-cobertura-de-hershey-con-calificacion-de-rendimiento-de-mercado-93CH-3967831",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "BMO Capital inicia cobertura de Post Holdings con precio objetivo de 85 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T15:51:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/bmo-capital-inicia-cobertura-de-post-holdings-con-precio-objetivo-de-85-dolares-93CH-3967830",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "BMO Capital inicia cobertura de General Mills con precio objetivo de 32 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T15:51:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/bmo-capital-inicia-cobertura-de-general-mills-con-precio-objetivo-de-32-dolares-93CH-3967829",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Global central banks are poised for a rare wave of synchronized rate hikes. Here is what markets expect.",
+      "source": "MarketWatch",
+      "published": "2026-12-16T15:41:00Z",
+      "link": "https://www.marketwatch.com/story/global-central-banks-are-poised-for-a-rare-wave-of-synchronized-rate-hikes-here-is-what-markets-expect-7bd13d3b?mod=mw_rss_topstories",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "EWJ",
+        "XLK",
+        "PLTR",
+        "SONY",
+        "TM"
+      ],
+      "summary": "The European Central Bank, Bank of England and Bank of Japan are all expected to raise interest rates this week."
     },
     {
       "title": "Rand Paul’s new proposal: No Social Security for the children of rich people",
@@ -397,23 +412,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”"
-    },
-    {
-      "title": "Plunging gas prices give shoppers a boost. Retail sales rose sharply and pointed to a strong economy.",
-      "source": "MarketWatch",
-      "published": "2026-12-16T13:46:00Z",
-      "link": "https://www.marketwatch.com/story/plunging-gas-prices-give-shoppers-a-boost-retail-sales-rose-sharply-in-november-ac52c185?mod=mw_rss_topstories",
-      "sentiment_score": 0.333,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "WMT",
-        "COST",
-        "HD",
-        "SOL-EUR"
-      ],
-      "summary": "Sales at most U.S. retailers rose sharply in November as the holiday shopping season kicked into full gear — and as Americans got an unexpected gift from a plunge in gasoline prices."
     },
     {
       "title": "Las cotizadas españolas reparten 43.300 millones en dividendos marcan récord en 2026",
