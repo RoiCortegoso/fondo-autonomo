@@ -1,13 +1,38 @@
 {
-  "last_updated": "2026-12-16T02:41:13Z",
-  "overall_sentiment": 0.014,
+  "last_updated": "2026-12-16T02:51:20Z",
+  "overall_sentiment": -0.014,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "El CFO de Verisk Analytics vende 84.852 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T02:51:20Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-verisk-analytics-vende-84852-dolares-en-acciones-93CH-3966647",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "OpenAI pide al Congreso de EE.UU. revisar ventas de datos de IA a China",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T02:51:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/openai-pide-al-congreso-de-eeuu-revisar-ventas-de-datos-de-ia-a-china-3966645",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "PLTR",
+        "V"
+      ],
+      "summary": ""
+    },
+    {
       "title": "SEALSQ recauda 150 millones de dólares en una oferta de acciones a 3,00 dólares por acción",
       "source": "Investing.com ES",
-      "published": "2026-12-16T02:41:13Z",
+      "published": "2026-12-16T02:51:20Z",
       "link": "https://es.investing.com/news/company-news/sealsq-recauda-150-millones-de-dolares-en-una-oferta-de-acciones-a-300-dolares-por-accion-93CH-3966644",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +42,7 @@
     {
       "title": "Directiva de Rimini Street vende acciones por 629.015 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-16T02:41:13Z",
+      "published": "2026-12-16T02:51:20Z",
       "link": "https://es.investing.com/news/insider-trading-news/directiva-de-rimini-street-vende-acciones-por-629015-dolares-93CH-3966643",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +52,7 @@
     {
       "title": "El CFO de 1stdibs.com, Thomas J. Etergino, vende acciones por 130.902 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-16T02:41:13Z",
+      "published": "2026-12-16T02:51:20Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-1stdibscom-thomas-j-etergino-vende-acciones-por-130902-dolares-93CH-3966642",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +62,7 @@
     {
       "title": "El presidente ejecutivo de OneWater Marina compra acciones por 206.598 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-16T02:41:13Z",
+      "published": "2026-12-16T02:51:20Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-presidente-ejecutivo-de-onewater-marina-compra-acciones-por-206598-dolares-93CH-3966641",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,7 +72,7 @@
     {
       "title": "+213% de ganancias en 2026: Las próximas acciones ganadoras de IA te esperan",
       "source": "Investing.com ES",
-      "published": "2026-12-16T02:41:13Z",
+      "published": "2026-12-16T02:51:20Z",
       "link": "https://es.investing.com/news/stock-market-news/213-de-ganancias-en-2026-las-proximas-acciones-ganadoras-de-ia-te-esperan-3966640",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -57,7 +82,7 @@
     {
       "title": "El petróleo se mantiene cerca de mínimos de 4 meses ante exceso de oferta",
       "source": "Investing.com ES",
-      "published": "2026-12-16T02:41:13Z",
+      "published": "2026-12-16T02:51:20Z",
       "link": "https://es.investing.com/news/commodities-news/el-petroleo-se-mantiene-cerca-de-minimos-de-4-meses-ante-exceso-de-oferta-3966638",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -73,7 +98,7 @@
     {
       "title": "RBC completa la adquisición de Yarra Capital Management en Australia",
       "source": "Investing.com ES",
-      "published": "2026-12-16T02:41:13Z",
+      "published": "2026-12-16T02:51:20Z",
       "link": "https://es.investing.com/news/company-news/rbc-completa-la-adquisicion-de-yarra-capital-management-en-australia-93CH-3966637",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -83,7 +108,7 @@
     {
       "title": "Director de Natera Rowan Chapman vende 99.739 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-16T02:41:13Z",
+      "published": "2026-12-16T02:51:20Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-natera-rowan-chapman-vende-99739-dolares-en-acciones-93CH-3966635",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -91,24 +116,22 @@
       "summary": ""
     },
     {
-      "title": "Director de AXT Jesse Chen vende 114.880 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T02:41:13Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-axt-jesse-chen-vende-114880-dolares-en-acciones-93CH-3966634",
+      "title": "Asian stocks extend selling as traders eye more rate hikes",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T02:37:57Z",
+      "link": "https://finance.yahoo.com/economy/policy/articles/asian-stocks-extend-selling-traders-023757545.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El consejero general de NextNav vende acciones por 16.376 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T02:41:13Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-consejero-general-de-nextnav-vende-acciones-por-16376-dolares-93CH-3966633",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "EWJ",
+        "XLK",
+        "INTC",
+        "PLTR",
+        "CAT",
+        "SONY",
+        "TM"
+      ],
+      "summary": "Asian stocks suffered another painful day of selling Wednesday as investors contemplated more interest rate hikes that could complicate already shaky confidence in the artificial intelligence boom.The Bank of Japan, B..."
     },
     {
       "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
@@ -119,6 +142,21 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "‘I left the jewelry box at my father’s house for personal reasons’"
+    },
+    {
+      "title": "Dow Jones Futures Fall After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T02:29:45Z",
+      "link": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures-fall-after.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "DIA",
+        "NVDA",
+        "ORCL",
+        "SOL-EUR"
+      ],
+      "summary": "Another solid open fizzled, with the Dow Jones and Nvidia setting fresh lows. Anthropic and Cloudflare were winners."
     },
     {
       "title": "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028",
@@ -133,21 +171,6 @@
         "BAC"
       ],
       "summary": "Nvidia's business is firing on every cylinder, but I think the stock only gets its record back once the company fixes the six things that sent it down 47%."
-    },
-    {
-      "title": "Dow Jones Futures Fall After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T02:16:17Z",
-      "link": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures-fall-after.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "DIA",
-        "NVDA",
-        "ORCL",
-        "SOL-EUR"
-      ],
-      "summary": "Another solid open fizzled, with the Dow Jones and Nvidia setting fresh lows. Anthropic and Cloudflare were winners."
     },
     {
       "title": "NVDA Stock Drops To 20-Month Low: CEO Jensen Huang Reportedly Revealed More Affairs Than Previously Disclosed",
@@ -241,6 +264,20 @@
         "LLY"
       ],
       "summary": "Analysts recommend patience as Nvidia’s stock gets swept up in a tug-of-war between risks and business fundamentals."
+    },
+    {
+      "title": "The AI Boom Has an Unexpected Casualty: Affordable Smartphones",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T01:30:04Z",
+      "link": "https://finance.yahoo.com/technology/articles/ai-boom-unexpected-casualty-affordable-013004652.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "QCOM",
+        "PLTR"
+      ],
+      "summary": "Quick Read The AI Boom Is Driving Up Smartphone Chip and Memory Costs, Threatening to Make Affordable Phones Harder to Find. Global Smartphone Chip Shipments Could Fall 20% in 2026 as Qualcomm, MediaTek and Other Supp..."
     },
     {
       "title": "53% Upside for Coherent? JPMorgan Thinks So, and Here’s How",
@@ -378,36 +415,6 @@
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": "“She makes $40,000 a year, and I make close to $150,000.”"
-    },
-    {
-      "title": "Michael Burry Said Gold ‘Will Serve Its Purpose. It Always Has.’ $100,000 in Gold the Day of His 2021 Post Grew to $210,976 by Dec. 11, Beating the S&P 500",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T23:53:00Z",
-      "link": "https://247wallst.com/personal-finance/2026/12/15/michael-burry-said-gold-will-serve-its-purpose-it-always-has-100000-in-gold-the-day-of-his-2021-post-grew-to-210976-by-dec-11-beating-the-sp-500/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "XLK",
-        "GLD",
-        "PLTR"
-      ],
-      "summary": "Michael Burry wrote on March 1, 2021 that gold \"will serve its purpose. It always has.\" $100,000 in the biggest gold fund that day grew to about $210,976 through the Dec. 11, 2026 close, ahead of the S&P 500 and infla..."
-    },
-    {
-      "title": "Nvidia Reportedly Sweetens Payment, Financing Terms For Major US Cloud Buyers Amid Chip Export Shifts",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T23:48:10Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-reportedly-sweetens-payment-financing-terms-for-major-us-cloud-buyers-amid-chip-export-shifts/cN5ySalRab6?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "DIA",
-        "NVDA",
-        "AMZN",
-        "ORCL"
-      ],
-      "summary": "Nvidia is offering generous financing and extended payment windows to U.S. tech giants like Oracle and Amazon to bolster demand as shifting export rules threaten overseas sales, Semafor reported."
     },
     {
       "title": "El BCE subirá mañana los tipos al 2,75% y entrará en fase restrictiva",
