@@ -1,127 +1,129 @@
 {
-  "last_updated": "2026-12-16T15:21:16Z",
-  "overall_sentiment": 0.21,
+  "last_updated": "2026-12-16T15:31:19Z",
+  "overall_sentiment": 0.181,
   "overall_sentiment_label": "Positivo",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Japón Post vende acciones de Aflac por 1,18 millones de dólares",
+      "title": "La acción de SEALSQ cae un 25% tras una oferta de acciones por 150 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-16T15:21:16Z",
-      "link": "https://es.investing.com/news/insider-trading-news/japon-post-vende-acciones-de-aflac-por-118-millones-de-dolares-93CH-3967775",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "EWJ"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Taiwan Semiconductor Manufacturing?",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T15:21:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-taiwan-semiconductor-manufacturing-93CH-3967773",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "AVGO",
-        "TXN",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Cullen/Frost Bankers alcanzan mínimos de 52 semanas en 125,01 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T15:21:16Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-cullenfrost-bankers-alcanzan-minimos-de-52-semanas-en-12501-dolares-93CH-3967772",
+      "published": "2026-12-16T15:31:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/la-accion-de-sealsq-cae-un-25-tras-una-oferta-de-acciones-por-150-millones-de-dolares-3967816",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "¿Barron’s se rinde con Nvidia? ¿Es la señal de compra contraria definitiva?",
+      "title": "Goldman sube la recomendación de Cleveland-Cliffs y ve más recorrido en el ciclo del acero",
       "source": "Investing.com ES",
-      "published": "2026-12-16T15:21:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/barrons-se-rinde-con-nvidia-es-la-senal-de-compra-contraria-definitiva-3967774",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-16T15:31:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/goldman-sube-la-recomendacion-de-clevelandcliffs-y-ve-mas-recorrido-en-el-ciclo-del-acero-3967811",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "NVDA",
-        "LINK-EUR"
+        "GLD"
       ],
       "summary": ""
     },
     {
-      "title": "¿Por qué sube hoy la acción de Bloom Energy?",
+      "title": "BMO Capital inicia cobertura de Simply Good Foods con calificación de bajo rendimiento",
       "source": "Investing.com ES",
-      "published": "2026-12-16T15:21:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-bloom-energy-93CH-3967771",
-      "sentiment_score": 0.5,
+      "published": "2026-12-16T15:31:19Z",
+      "link": "https://es.investing.com/news/analyst-ratings/bmo-capital-inicia-cobertura-de-simply-good-foods-con-calificacion-de-bajo-rendimiento-93CH-3967809",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "BellRing Brands recibe calificación de bajo rendimiento de BMO Capital por riesgos competitivos",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T15:31:19Z",
+      "link": "https://es.investing.com/news/analyst-ratings/bellring-brands-recibe-calificacion-de-bajo-rendimiento-de-bmo-capital-por-riesgos-competitivos-93CH-3967808",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "BMO Capital inicia cobertura de Freshpet con Mejor Rendimiento y objetivo de 80 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T15:31:19Z",
+      "link": "https://es.investing.com/news/analyst-ratings/bmo-capital-inicia-cobertura-de-freshpet-con-mejor-rendimiento-y-objetivo-de-80-dolares-93CH-3967807",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Se informa que OpenAI enfrenta resistencia bancaria para ampliar su crédito",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T15:31:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/se-informa-que-openai-enfrenta-resistencia-bancaria-para-ampliar-su-credito-3967803",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "PLTR",
+        "SAN.MC",
+        "BBVA.MC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Virtuix en Noble Mercados de Capitales: el impulso en defensa gana fuerza",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T15:31:19Z",
+      "link": "https://es.investing.com/news/transcripts/virtuix-en-noble-mercados-de-capitales-el-impulso-en-defensa-gana-fuerza-93CH-3967799",
+      "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "¿Por qué sube hoy la acción de ASML NV ADR?",
+      "title": "La acción de Bristow Group toca mínimos de 52 semanas en 35,65 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-16T15:21:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-asml-nv-adr-93CH-3967770",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "ASML.AS"
-      ],
+      "published": "2026-12-16T15:31:19Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-bristow-group-toca-minimos-de-52-semanas-en-3565-dolares-93CH-3967798",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "TD Cowen mantiene su calificación de \"mantener\" en Disney por preocupaciones sobre Marvel",
+      "title": "¿Por qué las acciones de Lam Research se disparan hoy?",
       "source": "Investing.com ES",
-      "published": "2026-12-16T15:21:16Z",
-      "link": "https://es.investing.com/news/analyst-ratings/td-cowen-mantiene-su-calificacion-de-mantener-en-disney-por-preocupaciones-sobre-marvel-93CH-3967769",
+      "published": "2026-12-16T15:31:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-lam-research-se-disparan-hoy-93CH-3967797",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "DIS"
-      ],
+      "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "TD Cowen recorta el precio objetivo de GRAIL a 150 dólares tras rebaja de previsiones",
+      "title": "¿Por qué se dispara hoy la acción de Western Digital?",
       "source": "Investing.com ES",
-      "published": "2026-12-16T15:21:16Z",
-      "link": "https://es.investing.com/news/analyst-ratings/td-cowen-recorta-el-precio-objetivo-de-grail-a-150-dolares-tras-rebaja-de-previsiones-93CH-3967767",
+      "published": "2026-12-16T15:31:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-western-digital-93CH-3967796",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Not-so-merry Christmas? U.S. economy appears to stumble at the end of the year.",
+      "source": "MarketWatch",
+      "published": "2026-12-16T15:28:00Z",
+      "link": "https://www.marketwatch.com/story/not-so-merry-christmas-u-s-economy-appears-to-stumble-at-the-end-of-the-year-db55f113?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "XLK",
         "PLTR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Veralto recibe el respaldo de BMO Capital como favorita de \"crecimiento defensivo\"",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T15:21:16Z",
-      "link": "https://es.investing.com/news/analyst-ratings/veralto-recibe-el-respaldo-de-bmo-capital-como-favorita-de-crecimiento-defensivo-93CH-3967768",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "RBC recorta el precio objetivo de Praxis Precision Medicines tras la CRL de la FDA",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T15:21:16Z",
-      "link": "https://es.investing.com/news/analyst-ratings/rbc-recorta-el-precio-objetivo-de-praxis-precision-medicines-tras-la-crl-de-la-fda-93CH-3967766",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "Did the U.S. economy just suffer a big hiccup in the final month of 2026? A pair of new surveys of top business executives found a glum mood at the end of the year."
     },
     {
       "title": "Off-peak power: British firm trains giant AI model on off peak GPU capacity",
@@ -408,19 +410,6 @@
         "DIA"
       ],
       "summary": "Cyberattacks are on the rise and investors are worried, even as companies try to play down the events."
-    },
-    {
-      "title": "Rand Paul’s new proposal: No Social Security for the children of rich people",
-      "source": "MarketWatch",
-      "published": "2026-12-16T13:33:00Z",
-      "link": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "The Kentucky senator said some children, such as those from low-income households or who have disabilities, would be exempt."
     },
     {
       "title": "Las cotizadas españolas reparten 43.300 millones en dividendos marcan récord en 2026",
