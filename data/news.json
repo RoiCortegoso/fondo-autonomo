@@ -1,13 +1,47 @@
 {
-  "last_updated": "2026-12-16T03:41:18Z",
-  "overall_sentiment": -0.014,
+  "last_updated": "2026-12-16T03:51:18Z",
+  "overall_sentiment": -0.043,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Bitcoin se mantiene por debajo de los 45.000 dólares ante la presión de las subidas de tipos",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T03:51:18Z",
+      "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-mantiene-por-debajo-de-los-45000-dolares-ante-la-presion-de-las-subidas-de-tipos-3966660",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "BTC-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Las bolsas asiáticas caen por preocupaciones sobre la IA y la Fed",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T03:51:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-bolsas-asiaticas-caen-por-preocupaciones-sobre-la-ia-y-la-fed-3966659",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Director de Guidewire Karl Alexander Vollert vende acciones por 23.899 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T03:51:18Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-guidewire-karl-alexander-vollert-vende-acciones-por-23899-dolares-93CH-3966657",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "El director financiero de Unity Software vende acciones por 2,53 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-16T03:41:18Z",
+      "published": "2026-12-16T03:51:18Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-financiero-de-unity-software-vende-acciones-por-253-millones-de-dolares-93CH-3966654",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +51,7 @@
     {
       "title": "TSMC elige Texas para una planta de chips de 22.600 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-16T03:41:18Z",
+      "published": "2026-12-16T03:51:18Z",
       "link": "https://es.investing.com/news/stock-market-news/tsmc-elige-texas-para-una-planta-de-chips-de-22600-millones-de-dolares-93CH-3966653",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -32,7 +66,7 @@
     {
       "title": "Director ejecutivo de AXT vende acciones familiares por 8,05 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-16T03:41:18Z",
+      "published": "2026-12-16T03:51:18Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-axt-vende-acciones-familiares-por-805-millones-de-dolares-93CH-3966652",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -42,7 +76,7 @@
     {
       "title": "¿Por qué cae la acción de NVIDIA en el mercado fuera de hora?",
       "source": "Investing.com ES",
-      "published": "2026-12-16T03:41:18Z",
+      "published": "2026-12-16T03:51:18Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-cae-la-accion-de-nvidia-en-el-mercado-fuera-de-hora-93CH-3966651",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -54,7 +88,7 @@
     {
       "title": "Director de Commercial Vehicle Group compra acciones por 49.000 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-16T03:41:18Z",
+      "published": "2026-12-16T03:51:18Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-commercial-vehicle-group-compra-acciones-por-49000-dolares-93CH-3966650",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -64,7 +98,7 @@
     {
       "title": "Director ejecutivo de Canton Strategic Holdings compra 88.403 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-16T03:41:18Z",
+      "published": "2026-12-16T03:51:18Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-canton-strategic-holdings-compra-88403-dolares-en-acciones-93CH-3966649",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -74,7 +108,7 @@
     {
       "title": "La COO de Canton Strategic Holdings compra 23.966 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-16T03:41:18Z",
+      "published": "2026-12-16T03:51:18Z",
       "link": "https://es.investing.com/news/insider-trading-news/la-coo-de-canton-strategic-holdings-compra-23966-dolares-en-acciones-93CH-3966648",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -82,47 +116,12 @@
       "summary": ""
     },
     {
-      "title": "El CFO de Verisk Analytics vende 84.852 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T03:41:18Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-verisk-analytics-vende-84852-dolares-en-acciones-93CH-3966647",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "OpenAI pide al Congreso de EE.UU. revisar ventas de datos de IA a China",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T03:41:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/openai-pide-al-congreso-de-eeuu-revisar-ventas-de-datos-de-ia-a-china-3966645",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "PLTR",
-        "V"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "SEALSQ recauda 150 millones de dólares en una oferta de acciones a 3,00 dólares por acción",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T03:41:18Z",
-      "link": "https://es.investing.com/news/company-news/sealsq-recauda-150-millones-de-dolares-en-una-oferta-de-acciones-a-300-dolares-por-accion-93CH-3966644",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Dow Jones Futures Rise After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
+      "title": "Dow Jones Futures Rise, Techs Jump After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Lead",
       "source": "Yahoo Finance",
-      "published": "2026-12-16T03:24:47Z",
-      "link": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures-rise-after.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-16T03:37:16Z",
+      "link": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures-rise%2C-techs.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
         "DIA",
         "NVDA",
@@ -263,6 +262,22 @@
       "summary": "The final tally of his estate reads much like his investment decisions."
     },
     {
+      "title": "U.S. stock futures fall as rate hike fears, tech losses batter Wall St",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T01:45:53Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-rate-014553537.html?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLK",
+        "INTC",
+        "PLTR"
+      ],
+      "summary": "Investing.com-- U.S. stock index futures fell on Tuesday evening, remaining largely depressed as fears of rising interest rates and persistent losses in technology and artificial intelligence stocks battered Wall Street."
+    },
+    {
       "title": "Nueve oportunidades tácticas en Bolsa española para el cambio de año",
       "source": "Expansión Mercados",
       "published": "2026-12-16T01:45:14Z",
@@ -340,22 +355,6 @@
         "BTC-EUR"
       ],
       "summary": "Las alertas sobre la criptografía cuántica, la política monetaria y las dudas en torno a la IA pesan sobre la principal cripto. Leer"
-    },
-    {
-      "title": "Buy Alphabet & Micron? 5 stocks to watch after the AI sell-off",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T00:31:54Z",
-      "link": "https://www.thestreet.com/investing/buy-alphabet-micron-5-stocks-to-consider-after-the-ai-sell-off?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "DIA",
-        "XLK",
-        "GOOGL",
-        "PLTR"
-      ],
-      "summary": "Mark Gibbens, CIO of Gibbens Capital Management, sees opportunity in beaten-down AI stocks, though his choices carry different risks."
     },
     {
       "title": "Trump: “No aposté por el caballo equivocado con Huang. No quería otro Lehman Brothers”",
