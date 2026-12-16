@@ -1,13 +1,56 @@
 {
-  "last_updated": "2026-12-16T21:01:13Z",
-  "overall_sentiment": -0.06,
+  "last_updated": "2026-12-16T21:11:37Z",
+  "overall_sentiment": -0.029,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "El CFO de UMH Properties, Kevin S. Miller, compra acciones por 1.000 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T21:11:37Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-umh-properties-kevin-s-miller-compra-acciones-por-1000-dolares-93CH-3968023",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de UMH Properties compra 1.000 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T21:11:37Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-umh-properties-compra-1000-dolares-en-acciones-93CH-3968022",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "BranchOut Food en la conferencia virtual GeoInvesting y MS Microcaps: escalando operaciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T21:11:37Z",
+      "link": "https://es.investing.com/news/transcripts/branchout-food-en-la-conferencia-virtual-geoinvesting-y-ms-microcaps-escalando-operaciones-93CH-3968021",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Armour Residential REIT en conferencia de Noble Capital Markets: los tipos de interés ponen a prueba la estrategia",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T21:11:37Z",
+      "link": "https://es.investing.com/news/transcripts/armour-residential-reit-en-conferencia-de-noble-capital-markets-los-tipos-de-interes-ponen-a-prueba-la-estrategia-93CH-3968020",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ",
+        "TLT"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Northrop Grumman cae tras el retraso de cinco años del programa Sentinel",
       "source": "Investing.com ES",
-      "published": "2026-12-16T21:01:13Z",
+      "published": "2026-12-16T21:11:37Z",
       "link": "https://es.investing.com/news/stock-market-news/northrop-grumman-cae-tras-el-retraso-de-cinco-anos-del-programa-sentinel-3968018",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -17,7 +60,7 @@
     {
       "title": "Bessent advierte de que la Fed podría endurecer demasiado su política monetaria",
       "source": "Investing.com ES",
-      "published": "2026-12-16T21:01:13Z",
+      "published": "2026-12-16T21:11:37Z",
       "link": "https://es.investing.com/news/economy-news/bessent-advierte-de-que-la-fed-podria-endurecer-demasiado-su-politica-monetaria-3968016",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -29,7 +72,7 @@
     {
       "title": "Los 10 temas del sector internet que BMO seguirá en 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-16T21:01:13Z",
+      "published": "2026-12-16T21:11:37Z",
       "link": "https://es.investing.com/news/stock-market-news/los-10-temas-del-sector-internet-que-bmo-seguira-en-2027-3968015",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,7 +82,7 @@
     {
       "title": "SKYX Platforms en conferencia Noble: fusión y avances regulatorios",
       "source": "Investing.com ES",
-      "published": "2026-12-16T21:01:13Z",
+      "published": "2026-12-16T21:11:37Z",
       "link": "https://es.investing.com/news/transcripts/skyx-platforms-en-conferencia-noble-fusion-y-avances-regulatorios-93CH-3968010",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -49,7 +92,7 @@
     {
       "title": "Amtech Systems en conferencia virtual: impulso del crecimiento con IA",
       "source": "Investing.com ES",
-      "published": "2026-12-16T21:01:13Z",
+      "published": "2026-12-16T21:11:37Z",
       "link": "https://es.investing.com/news/transcripts/amtech-systems-en-conferencia-virtual-impulso-del-crecimiento-con-ia-93CH-3968009",
       "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
@@ -59,7 +102,7 @@
     {
       "title": "La acción de ZIM alcanza un máximo de 52 semanas en 32,84 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-16T21:01:13Z",
+      "published": "2026-12-16T21:11:37Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-zim-alcanza-un-maximo-de-52-semanas-en-3284-dolares-93CH-3968008",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -67,46 +110,14 @@
       "summary": ""
     },
     {
-      "title": "Elauwit en conferencia virtual de GeoInvesting y MS Microcaps: crecimiento y dilución",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T21:01:13Z",
-      "link": "https://es.investing.com/news/transcripts/elauwit-en-conferencia-virtual-de-geoinvesting-y-ms-microcaps-crecimiento-y-dilucion-93CH-3968007",
+      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+      "source": "MarketWatch",
+      "published": "2026-12-16T21:00:00Z",
+      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de AT&T alcanza su mínimos de 52 semanas en 17,45 USD",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T21:01:13Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-att-alcanza-su-minimos-de-52-semanas-en-1745-usd-93CH-3968006",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "AST SpaceMobile y AT&T demuestran transferencias de llamadas al satélite FirstNet",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T21:01:13Z",
-      "link": "https://es.investing.com/news/company-news/ast-spacemobile-y-att-demuestran-transferencias-de-llamadas-al-satelite-firstnet-93CH-3968005",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Old Republic vende acciones por 960.769 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T21:01:13Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-old-republic-vende-acciones-por-960769-dolares-93CH-3968002",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "“She makes $40,000 a year, and I make close to $150,000.”"
     },
     {
       "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
@@ -134,6 +145,36 @@
       "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”"
     },
     {
+      "title": "Anthropic Is in Talks to Borrow $17 Billion for Nvidia Chips. That’s Good News for Nvidia’s Cash Flow",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T20:45:30Z",
+      "link": "https://www.tikr.com/blog/anthropic-is-in-talks-to-borrow-17-billion-for-nvidia-chips-thats-good-news-for-nvidias-cash-flow?ref=yahoofinance&tlnk=yf-261216-qhrw8vc6&.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SMH",
+        "GLD",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "GS",
+        "TSM"
+      ],
+      "summary": "Key TakeawaysAnthropic is reportedly in early talks to borrow about $17 billion to buy Nvidia chips, with Goldman Sachs, Apollo and Blackstone arranging the debt. That’s good news for Nvidia’s cash flow, since outside..."
+    },
+    {
+      "title": "Apple Commits $8.5 Billion to Micron Memory Running Past 2030. The Bear Case Needed Prices to Fall in 2028",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T20:44:30Z",
+      "link": "https://www.tikr.com/blog/apple-commits-8-5-billion-to-micron-memory-running-past-2030-the-bear-case-needed-prices-to-fall-in-2028?ref=yahoofinance&tlnk=yf-261216-grrgj84f&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "AAPL"
+      ],
+      "summary": "Key TakeawaysMicron rose 8% today after Apple committed about $8. 5 billion to buy US-made Micron memory for its own 5G modems, with production running from 2028 to past 2030."
+    },
+    {
       "title": "Sector Update: Tech Stocks Gain Late Afternoon",
       "source": "Yahoo Finance",
       "published": "2026-12-16T20:44:28Z",
@@ -151,15 +192,17 @@
       "source": "Yahoo Finance",
       "published": "2026-12-16T20:40:52Z",
       "link": "https://247wallst.com/investing/2026/12/16/michael-burry-swapped-his-last-nvidia-puts-for-long-dated-calls-today-nvda-stock-is-up-4-even-as-burry-warns-of-an-extended-bear-market/?.tsrc=rss",
-      "sentiment_score": -0.6,
+      "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [
-        "QQQ",
+        "DIA",
         "XLK",
+        "VNQ",
         "NVDA",
-        "PLTR"
+        "PLTR",
+        "HD"
       ],
-      "summary": "\"Big Short\" investor Michael Burry has switched his last bearish options on NVIDIA (NASDAQ:NVDA) for long-dated bullish ones. He's also warning that the AI selloff could have much further to run. NVIDIA stock is at $1..."
+      "summary": "The investor famous for betting against the housing bubble just dumped his last NVIDIA puts, yet he still sees a long AI downturn ahead. His reasoning, plus a Senate hearing looming over China chip sales, makes the ne..."
     },
     {
       "title": "Off-Grid Power System Market Forecast to Grow from $8.06 Billion (2026) to $12.13 Billion by 2032, Profiling Schneider Electric, Tesla, SMA Solar & 21 Other Key Players",
@@ -294,30 +337,6 @@
       "summary": "Tesla's board chair just did something she has never done with her stock options, while shares slid and a SpaceX deal collapsed. Why is she betting more on the company now, and can Europe finally change the story?"
     },
     {
-      "title": "/C O R R E C T I O N - LG Electronics USA/",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T20:16:00Z",
-      "link": "https://finance.yahoo.com/technology/articles/c-o-r-r-e-201600081.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "AAPL",
-        "PLTR"
-      ],
-      "summary": "LG Electronics today announced official U.S. pricing and availability for the first products from its lineup of smart home accessories designed in collaboration with Apple for the Apple Home Collection. Beginning toda..."
-    },
-    {
-      "title": "Energy watchdog Ofgem targeted by cyber attack",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T20:15:40Z",
-      "link": "https://uk.finance.yahoo.com/news/energy-watchdog-ofgem-targeted-cyber-201540161.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "Ofgem, the energy watchdog, was forced to take some of its systems offline earlier this week after it was hit by a cyber attack."
-    },
-    {
       "title": "‘I cannot get my head around spending’: I retired at 45 with $5 million and no kids — yet I only splurge on business-class flights",
       "source": "MarketWatch",
       "published": "2026-12-16T20:00:00Z",
@@ -412,18 +431,6 @@
         "NVDA"
       ],
       "summary": "The Commerce Secretary is widely seen as being at risk of getting pushed out of his post."
-    },
-    {
-      "title": "My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.",
-      "source": "MarketWatch",
-      "published": "2026-12-16T18:14:00Z",
-      "link": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY"
-      ],
-      "summary": "We know it’s scary, but recent changes to federal loans mean now is the time to check on your repayment plan — no matter how long it’s been"
     },
     {
       "title": "Las cotizadas españolas reparten 43.300 millones en dividendos marcan récord en 2026",
