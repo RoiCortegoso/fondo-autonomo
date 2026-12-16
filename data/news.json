@@ -1,13 +1,90 @@
 {
-  "last_updated": "2026-12-16T23:01:16Z",
+  "last_updated": "2026-12-16T23:06:12Z",
   "overall_sentiment": -0.014,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Seaport Global rebaja la calificación de TKO Group por potencial alcista limitado",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T23:06:12Z",
+      "link": "https://es.investing.com/news/analyst-ratings/seaport-global-rebaja-la-calificacion-de-tko-group-por-potencial-alcista-limitado-93CH-3968176",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Regency Centers finaliza el período de bloqueo para los partícipes de su plan 401(k)",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T23:06:12Z",
+      "link": "https://es.investing.com/news/sec-filings/regency-centers-finaliza-el-periodo-de-bloqueo-para-los-participes-de-su-plan-401k-93CH-3968174",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Regency Centers pone fin al período de bloqueo para partícipes del plan de beneficios",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T23:06:12Z",
+      "link": "https://es.investing.com/news/sec-filings/regency-centers-pone-fin-al-periodo-de-bloqueo-para-participes-del-plan-de-beneficios-93CH-3968173",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Elite Pharmaceuticals convoca una junta extraordinaria de accionistas para marzo de 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T23:06:12Z",
+      "link": "https://es.investing.com/news/sec-filings/elite-pharmaceuticals-convoca-una-junta-extraordinaria-de-accionistas-para-marzo-de-2027-93CH-3968172",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV",
+        "JNJ",
+        "SAN.PA",
+        "NVO"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El director ejecutivo de Verisign, D. James Bidzos, vende acciones por 1,08 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T23:06:12Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-verisign-d-james-bidzos-vende-acciones-por-108-millones-de-dolares-93CH-3968171",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "TinOne Resources planea una colocación privada de hasta 4,25 millones de dólares canadienses",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T23:06:12Z",
+      "link": "https://es.investing.com/news/company-news/tinone-resources-planea-una-colocacion-privada-de-hasta-425-millones-de-dolares-canadienses-93CH-3968170",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Ovintiv levanta la suspensión de operaciones del plan de empleados tras restaurar sus sistemas",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T23:06:12Z",
+      "link": "https://es.investing.com/news/sec-filings/ovintiv-levanta-la-suspension-de-operaciones-del-plan-de-empleados-tras-restaurar-sus-sistemas-93CH-3968169",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Cytosorbents recupera el cumplimiento de los requisitos de acciones de Nasdaq",
       "source": "Investing.com ES",
-      "published": "2026-12-16T23:01:16Z",
+      "published": "2026-12-16T23:06:12Z",
       "link": "https://es.investing.com/news/sec-filings/cytosorbents-recupera-el-cumplimiento-de-los-requisitos-de-acciones-de-nasdaq-93CH-3968168",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -19,7 +96,7 @@
     {
       "title": "SLR Investment Corp. emite 135 millones de dólares en bonos no garantizados con vencimiento en 2030",
       "source": "Investing.com ES",
-      "published": "2026-12-16T23:01:16Z",
+      "published": "2026-12-16T23:06:12Z",
       "link": "https://es.investing.com/news/sec-filings/slr-investment-corp-emite-135-millones-de-dolares-en-bonos-no-garantizados-con-vencimiento-en-2030-93CH-3968166",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -31,88 +108,11 @@
     {
       "title": "Las acciones de HBT Financial suben tras aprobar recompra de 30 millones",
       "source": "Investing.com ES",
-      "published": "2026-12-16T23:01:16Z",
+      "published": "2026-12-16T23:06:12Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-hbt-financial-suben-tras-aprobar-recompra-de-30-millones-3968165",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Hecla Mining cambia de auditor y modifica sus estatutos tras decisiones del consejo",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T23:01:16Z",
-      "link": "https://es.investing.com/news/sec-filings/hecla-mining-cambia-de-auditor-y-modifica-sus-estatutos-tras-decisiones-del-consejo-93CH-3968160",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Zeta Global suben tras programa de recompra de 400 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T23:01:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-zeta-global-suben-tras-programa-de-recompra-de-400-millones-de-dolares-3968161",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Rezolute suben tras éxito de ersodetug en Fase 3",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T23:01:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-rezolute-suben-tras-exito-de-ersodetug-en-fase-3-3968158",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Fluor suben tras ganar contrato de refinería en Azerbaiyán",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T23:01:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-fluor-suben-tras-ganar-contrato-de-refineria-en-azerbaiyan-3968157",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "International Media Acquisition amplía el plazo para completar su combinación de negocios 18 meses",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T23:01:16Z",
-      "link": "https://es.investing.com/news/sec-filings/international-media-acquisition-amplia-el-plazo-para-completar-su-combinacion-de-negocios-18-meses-93CH-3968153",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Protara Therapeutics caen tras anuncio de oferta pública",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T23:01:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-protara-therapeutics-caen-tras-anuncio-de-oferta-publica-3968154",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Metals Creek busca aprobación para colocación privada de 1.050.000 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T23:01:16Z",
-      "link": "https://es.investing.com/news/company-news/metals-creek-busca-aprobacion-para-colocacion-privada-de-1050000-dolares-93CH-3968152",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "META",
-        "BAC",
-        "ADA-EUR"
-      ],
       "summary": ""
     },
     {
@@ -301,6 +301,20 @@
       "summary": "Key TakeawaysElon Musk told Tim Pool that “traffic will get much worse with autonomous vehicles,” just as Tesla opened $5 Cybercab rides in Miami. People travel more once driving stops being a chore, and every extra t..."
     },
     {
+      "title": "Forget the keyboard: OpenAI wants you to talk to your computer",
+      "source": "Yahoo Finance",
+      "published": "2026-12-16T21:57:24Z",
+      "link": "https://finance.yahoo.com/video/forget-the-keyboard-openai-wants-you-to-talk-to-your-computer-215724808.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "PLTR"
+      ],
+      "summary": "OpenAI Frontier Interfaces Manager Ari Weinstein joins Deirdre Bosa to discuss Skydive, OpenAI's (OPAI.PVT) latest tool, which aims to reimagine personal computing by freeing users from traditional physical interfaces..."
+    },
+    {
       "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
       "source": "MarketWatch",
       "published": "2026-12-16T21:54:00Z",
@@ -332,18 +346,6 @@
         "LINK-EUR"
       ],
       "summary": "The Dow Jones index rises after an inflation and AI-driven sell-off a day earlier. Crypto stocks are on the move."
-    },
-    {
-      "title": "The Toro Company Q4 2026 Earnings Call Summary",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T21:50:00Z",
-      "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-the-toro-company-q4-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "GLD"
-      ],
-      "summary": "Moby summary of The Toro Company's Q4 2026 earnings call"
     },
     {
       "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
