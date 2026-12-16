@@ -1,13 +1,80 @@
 {
-  "last_updated": "2026-12-16T16:41:17Z",
-  "overall_sentiment": 0.086,
+  "last_updated": "2026-12-16T16:51:13Z",
+  "overall_sentiment": 0.057,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Teamworks supera los 2.000 millones de dólares tras ronda de 390 millones",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T16:51:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/teamworks-supera-los-2000-millones-de-dolares-tras-ronda-de-390-millones-93CH-3967886",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Zillow Group alcanzan mínimos de 52 semanas en 27,24 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T16:51:13Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-zillow-group-alcanzan-minimos-de-52-semanas-en-2724-dolares-93CH-3967885",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de QXO toca mínimos de 52 semanas en 10,03 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T16:51:13Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-qxo-toca-minimos-de-52-semanas-en-1003-dolares-93CH-3967884",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Samsung eleva su inversión en chips en Texas a 133.000 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T16:51:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/samsung-eleva-su-inversion-en-chips-en-texas-a-133000-millones-de-dolares-3967881",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SMH",
+        "QCOM",
+        "INTC",
+        "TSM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Prospectiva Resources cierra una colocación privada de 3,7 millones de dólares canadienses",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T16:51:13Z",
+      "link": "https://es.investing.com/news/company-news/prospectiva-resources-cierra-una-colocacion-privada-de-37-millones-de-dolares-canadienses-93CH-3967879",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "C&F Financial anuncia programa de recompra de acciones por 10.000 millones de dólares para 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-16T16:51:13Z",
+      "link": "https://es.investing.com/news/sec-filings/cf-financial-anuncia-programa-de-recompra-de-acciones-por-10000-millones-de-dolares-para-2027-93CH-3967878",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Director de Myers Industries compra acciones por valor de 51.820 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-16T16:41:17Z",
+      "published": "2026-12-16T16:51:13Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-myers-industries-compra-acciones-por-valor-de-51820-dolares-93CH-3967876",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +84,7 @@
     {
       "title": "La acción de MP Materials toca mínimos de 52 semanas en 31,87 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-16T16:41:17Z",
+      "published": "2026-12-16T16:51:13Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-mp-materials-toca-minimos-de-52-semanas-en-3187-dolares-93CH-3967874",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -27,7 +94,7 @@
     {
       "title": "La acción de Cleanspark alcanza su mínimos de 52 semanas en 4,09 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-16T16:41:17Z",
+      "published": "2026-12-16T16:51:13Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-cleanspark-alcanza-su-minimos-de-52-semanas-en-409-dolares-93CH-3967872",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -37,7 +104,7 @@
     {
       "title": "HPE Morpheus Software impulsa la nueva plataforma cloud gestionada de I-NET Corp",
       "source": "Investing.com ES",
-      "published": "2026-12-16T16:41:17Z",
+      "published": "2026-12-16T16:51:13Z",
       "link": "https://es.investing.com/news/company-news/hpe-morpheus-software-impulsa-la-nueva-plataforma-cloud-gestionada-de-inet-corp-93CH-3967871",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -49,67 +116,42 @@
       "summary": ""
     },
     {
-      "title": "Ventas de e-commerce en Reino Unido de Cosmos Health superan 2,5 millones de dólares en 2026",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T16:41:17Z",
-      "link": "https://es.investing.com/news/company-news/ventas-de-ecommerce-en-reino-unido-de-cosmos-health-superan-25-millones-de-dolares-en-2026-93CH-3967870",
+      "title": "‘I cannot get my head around spending’: I retired at 45 with $5 million and no kids — yet I only splurge on business-class flights",
+      "source": "MarketWatch",
+      "published": "2026-12-16T16:45:00Z",
+      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "MELI",
-        "SHOP"
-      ],
-      "summary": ""
+      "matched_tickers": [],
+      "summary": "It’s not cheap to live without a care in the world."
     },
     {
-      "title": "La acción de Ondas toca mínimos de 52 semanas en 3,48 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T16:41:17Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-ondas-toca-minimos-de-52-semanas-en-348-dolares-93CH-3967868",
+      "title": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
+      "source": "MarketWatch",
+      "published": "2026-12-16T16:42:00Z",
+      "link": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "SPY",
+        "DIA"
+      ],
+      "summary": "The policy cannot act on the supply factors — military conflicts, trade wars, resource shortages — behind inflationary pressures."
     },
     {
-      "title": "Director de Klx Energy compra acciones comunes por 166.000 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T16:41:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-klx-energy-compra-acciones-comunes-por-166000-dolares-93CH-3967866",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "ÚLTIMAS 24 HORAS: No pierdas el 55% de descuento en InvestingPro",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T16:41:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/ultimas-24-horas-no-pierdas-el-55-de-descuento-en-investingpro-3962234",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones del Nuveen Muni. H Income Opp. Fund caen a mínimos de 52 semanas",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T16:41:17Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-del-nuveen-muni-h-income-opp-fund-caen-a-minimos-de-52-semanas-93CH-3967863",
-      "sentiment_score": -1.0,
+      "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+      "source": "MarketWatch",
+      "published": "2026-12-16T16:41:00Z",
+      "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+      "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Chemung Financial reducirá su consejo de administración a doce miembros el 31 de diciembre",
-      "source": "Investing.com ES",
-      "published": "2026-12-16T16:41:17Z",
-      "link": "https://es.investing.com/news/sec-filings/chemung-financial-reducira-su-consejo-de-administracion-a-doce-miembros-el-31-de-diciembre-93CH-3967858",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "XLK",
+        "CRM",
+        "PLTR",
+        "PANW"
+      ],
+      "summary": "An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs."
     },
     {
       "title": "LG ELECTRONICS ANNOUNCES U.S. PRICING AND AVAILABILITY FOR NEW SMART HOME ACCESSORIES DESIGNED IN COLLABORATION WITH APPLE",
@@ -386,47 +428,6 @@
         "META"
       ],
       "summary": "One of the world’s largest silver miners set plans to combine with another top-ten producer in a deal worth around $2.6 billion, after a year in which the stock prices of both have tumbled."
-    },
-    {
-      "title": "Micron’s stock zooms as the company reveals an $8.5 billion chip deal with Apple",
-      "source": "MarketWatch",
-      "published": "2026-12-16T14:43:00Z",
-      "link": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "AAPL",
-        "PLTR"
-      ],
-      "summary": "The iPhone maker has said that rising memory-chip costs have weighed on profitability."
-    },
-    {
-      "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
-      "source": "MarketWatch",
-      "published": "2026-12-16T14:38:00Z",
-      "link": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time."
-    },
-    {
-      "title": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
-      "source": "MarketWatch",
-      "published": "2026-12-16T14:32:00Z",
-      "link": "https://www.marketwatch.com/story/microsoft-apple-and-alphabet-need-new-dividend-playbooks-for-the-ai-age-analyst-says-932ab67c?mod=mw_rss_topstories",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "AAPL",
-        "MSFT",
-        "GOOGL",
-        "PLTR"
-      ],
-      "summary": "“The world has changed, and Big Tech dividend policy should change with it,” notes an analyst at DataTrek."
     },
     {
       "title": "Las cotizadas españolas reparten 43.300 millones en dividendos marcan récord en 2026",
