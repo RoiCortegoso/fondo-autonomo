@@ -1,13 +1,87 @@
 {
-  "last_updated": "2026-12-17T16:01:21Z",
-  "overall_sentiment": 0.143,
-  "overall_sentiment_label": "Neutral",
+  "last_updated": "2026-12-17T16:11:10Z",
+  "overall_sentiment": 0.157,
+  "overall_sentiment_label": "Positivo",
   "sources_checked": 4,
   "items": [
     {
+      "title": "¿Cómo lograr cumplir el presupuesto de ventas en LATAM?",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T16:11:10Z",
+      "link": "https://es.investing.com/news/stock-market-news/como-lograr-cumplir-el-presupuesto-de-ventas-en-latam-3969203",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "MELI"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¡ÚLTIMA HORA! Consigue un 55% de descuento en InvestingPro",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T16:11:10Z",
+      "link": "https://es.investing.com/news/stock-market-news/consigue-un-55-de-descuento-en-investingpro-antes-de-que-acabe-nuestra-oferta-extendida-del-cyber-monday-3962293",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Brand Engagement Network suben tras obtener patente de IA en EE.UU.",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T16:11:10Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-brand-engagement-network-suben-tras-obtener-patente-de-ia-en-eeuu-3969199",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Moderna alcanza un máximo de 52 semanas en 281,21 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T16:11:10Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-moderna-alcanza-un-maximo-de-52-semanas-en-28121-dolares-93CH-3969192",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Directivo de Kewaunee Scientific vende acciones por 137.501 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T16:11:10Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-kewaunee-scientific-vende-acciones-por-137501-dolares-93CH-3969190",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Opus Genetics sube tras dosificar al primer paciente en su ensayo de fase 3",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T16:11:10Z",
+      "link": "https://es.investing.com/news/stock-market-news/opus-genetics-sube-tras-dosificar-al-primer-paciente-en-su-ensayo-de-fase-3-3969188",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "AMZN"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Investar Holding suben tras plan de recompra de 685.000 acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T16:11:10Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-investar-holding-suben-tras-plan-de-recompra-de-685000-acciones-3969187",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Aramark adquiere la empresa española de compras Coperama",
       "source": "Investing.com ES",
-      "published": "2026-12-17T16:01:21Z",
+      "published": "2026-12-17T16:11:10Z",
       "link": "https://es.investing.com/news/company-news/aramark-adquiere-la-empresa-espanola-de-compras-coperama-93CH-3969185",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +91,7 @@
     {
       "title": "Fitch confirma la calificación ’A’ de Japón: la inflación ayuda a reducir la deuda",
       "source": "Investing.com ES",
-      "published": "2026-12-17T16:01:21Z",
+      "published": "2026-12-17T16:11:10Z",
       "link": "https://es.investing.com/news/world-news/fitch-confirma-la-calificacion-a-de-japon-la-inflacion-ayuda-a-reducir-la-deuda-3969184",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -29,7 +103,7 @@
     {
       "title": "Goolsbee (Fed) advierte que la IA alimenta riesgos inflacionistas",
       "source": "Investing.com ES",
-      "published": "2026-12-17T16:01:21Z",
+      "published": "2026-12-17T16:11:10Z",
       "link": "https://es.investing.com/news/economy-news/goolsbee-fed-advierte-que-la-ia-alimenta-riesgos-inflacionistas-3969179",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,88 +113,71 @@
       "summary": ""
     },
     {
-      "title": "Los traders de Schwab se desesperan por la caída de thinkorswim",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T16:01:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/los-traders-de-schwab-se-desesperan-por-la-caida-de-thinkorswim-3969178",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Carmelo Anaya explica cómo el escrow puede reducir los riesgos en las operaciones inmobiliarias",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T16:01:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/carmelo-anaya-explica-como-el-escrow-puede-reducir-los-riesgos-en-las-operaciones-inmobiliarias-3969174",
+      "title": "Lutnick testifies that US sold, licensed 127K Nvidia H200 chips to China",
+      "source": "Yahoo Finance",
+      "published": "2026-12-17T16:04:35Z",
+      "link": "https://finance.yahoo.com/video/lutnick-testifies-that-us-sold-licensed-127k-nvidia-h200-chips-to-china-160435293.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube el ETF Vanguard S&P 500 hoy?",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T16:01:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-el-etf-vanguard-sp-500-hoy-93CH-3969173",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "SPY"
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "TSM",
+        "SOL-EUR"
       ],
-      "summary": ""
+      "summary": "On Thursday, US Secretary of Commerce Howard Lutnick testified before the Senate Banking Committee that the US sold and licensed 127,000 of Nvidia's H200 chips (NVDA) to China."
     },
     {
-      "title": "¿Por qué se dispara hoy Direxion Daily Semiconductor Bull 3X Shares?",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T16:01:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-direxion-daily-semiconductor-bull-3x-shares-93CH-3969169",
+      "title": "Gen Z and millennials are saving in their 401(k)s earlier than any generation before them. So why are they raiding them?",
+      "source": "MarketWatch",
+      "published": "2026-12-17T16:00:00Z",
+      "link": "https://www.marketwatch.com/story/gen-z-and-millennials-are-saving-in-their-401-k-s-earlier-than-any-generation-before-them-so-why-are-they-raiding-them-ab4a207e?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "XLK",
-        "SMH",
-        "AVGO",
-        "TXN",
         "PLTR"
       ],
-      "summary": ""
+      "summary": "Everyday costs and shorter-term goals make saving for the future difficult for Gen Z and millennials"
     },
     {
-      "title": "¿Por qué está subiendo hoy el SPDR S&P 500 ETF Trust?",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T16:01:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-esta-subiendo-hoy-el-spdr-sp-500-etf-trust-93CH-3969168",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "Cerebras Soars 9% as AI Chip Rally Extends on Anthropic’s $17 Billion Nvidia Chip Push",
+      "source": "Yahoo Finance",
+      "published": "2026-12-17T15:58:49Z",
+      "link": "https://www.tikr.com/blog/cerebras-soars-9-as-ai-chip-rally-extends-on-anthropics-17-billion-nvidia-chip-push?ref=yahoofinance&tlnk=yf-261217-9h3hrfvm&.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "SPY"
+        "XLK",
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "LLY",
+        "TSM"
       ],
-      "summary": ""
+      "summary": "Key TakeawaysCerebras shares rose 9% today as AI chip stocks rallied for a second day, after Bloomberg reported that Anthropic is in talks to borrow about $17 billion to buy Nvidia chips. Cerebras had no news of its o..."
     },
     {
-      "title": "¿Por qué está subiendo el Invesco QQQ hoy?",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T16:01:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-esta-subiendo-el-invesco-qqq-hoy-93CH-3969166",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "SK hynix Stocks Climb 4.08% as Apple-Micron Deal Spotlights Tight Memory Supply",
+      "source": "Yahoo Finance",
+      "published": "2026-12-17T15:57:40Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stocks-climb-4-155740933.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "QQQ"
+        "XLK",
+        "SMH",
+        "AAPL",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Velocity Financial completa la adquisición de la plataforma Toorak Capital",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T16:01:21Z",
-      "link": "https://es.investing.com/news/company-news/velocity-financial-completa-la-adquisicion-de-la-plataforma-toorak-capital-93CH-3969163",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SLV"
-      ],
-      "summary": ""
+      "summary": "The Korean memory leader rallies as an $8.5 billion U.S. supply pact shows how scarce memory chips remain."
     },
     {
       "title": "Lutnick Defends Handling of Nvidia Chip-Smuggling Oversight in Senate Banking Testimony",
@@ -153,16 +210,34 @@
       "summary": "The roots of the current inflation surge trace back to the Trump administration tariffs in 2025 and a spike in oil prices last spring after the start of the war with Iran. Now a historic investment boom in artificial..."
     },
     {
-      "title": "Rigetti Soars 6% as Quantum Stocks Ride Chip Rally",
+      "title": "Why Nvidia Stock Just Popped",
       "source": "Yahoo Finance",
-      "published": "2026-12-17T15:52:39Z",
-      "link": "https://www.tikr.com/blog/rigetti-soars-6-as-quantum-stocks-ride-chip-rally?ref=yahoofinance&tlnk=yf-261217-hqr648h2&.tsrc=rss",
+      "published": "2026-12-17T15:56:59Z",
+      "link": "https://www.fool.com/investing/2026/12/17/why-nvidia-stock-just-popped/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "TSM"
+      ],
+      "summary": "Nvidia may score a $17 billion chips sale to Anthropic."
+    },
+    {
+      "title": "Predictive and Prescriptive Analytics Market Size, Share, and Growth Forecast 2026-2035 | Generative AI and Cloud Adoption Drive 14.5% CAGR Towards USD 50 Billion",
+      "source": "Yahoo Finance",
+      "published": "2026-12-17T15:54:00Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/predictive-prescriptive-analytics-market-size-155400303.html?.tsrc=rss",
       "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
       "matched_tickers": [
-        "LLY"
+        "XLK",
+        "ORCL",
+        "PLTR"
       ],
-      "summary": "Key TakeawaysRigetti Computing stock rose 6% today with no news of its own, as a chip rally carried into a second session. Quantum Computing Inc."
+      "summary": "Dublin, Dec. 17, 2026 (GLOBE NEWSWIRE) -- \"Predictive and Prescriptive Analytics Market Size and Share - Growth Analysis Report and Forecast Trends (2026-2035)\" has been added to ResearchAndMarkets.com's offering. The..."
     },
     {
       "title": "Lutnick on Jensen Huang Relationship: ‘I Wanted to Make Him Feel Good’",
@@ -175,6 +250,23 @@
         "NVDA"
       ],
       "summary": "Multiple senators grilled Commerce Secretary Howard Lutnick about close ties between both the White House and Nvidia CEO Jensen Huang."
+    },
+    {
+      "title": "Nvidia vs. Broadcom: One Hits a 52-Week Low While the Other Sweeps All 5 AI Labs",
+      "source": "Yahoo Finance",
+      "published": "2026-12-17T15:51:16Z",
+      "link": "https://247wallst.com/investing/2026/12/17/nvidia-vs-broadcom-one-hits-a-52-week-low-while-the-other-sweeps-all-5-ai-labs/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLK",
+        "NVDA",
+        "AVGO",
+        "PLTR"
+      ],
+      "summary": "Both chipmakers delivered blowout AI quarters, yet Wall Street treated them like opposites. One sells to everyone, the other builds for a handful of labs, and the real fight may be over who controls the next wave of A..."
     },
     {
       "title": "Sen. Kennedy presses Lutnick on China's reliance on Nvidia chips",
@@ -193,6 +285,20 @@
         "TSM"
       ],
       "summary": "Sen. John Kennedy (R-La.) challenges Commerce Secretary Howard Lutnick during a Senate Banking Committee hearing on Capitol Hill, citing figures that suggest Nvidia (NVDA) accounts for 50% of China's AI computing power."
+    },
+    {
+      "title": "Tesla’s Energy Business Could Become a Much Bigger Part of Its Valuation",
+      "source": "Yahoo Finance",
+      "published": "2026-12-17T15:47:42Z",
+      "link": "https://247wallst.com/investing/2026/12/17/teslas-energy-business-could-become-a-much-bigger-part-of-its-valuation/?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "TSLA",
+        "CAT",
+        "SOL-EUR"
+      ],
+      "summary": "Megapacks are nearly sold out through 2027, yet Tesla's stock keeps sliding. Before betting on a grid-infrastructure rerating, weigh what tariff refunds, shaky data center financing, and a sky-high premium over Ford a..."
     },
     {
       "title": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing",
@@ -239,49 +345,6 @@
       "summary": "Ark Invest has sold Nvidia shares in recent weeks. Here is why a contrarian might not follow Wood's lead."
     },
     {
-      "title": "GM Joins the Nasdaq-100 on Monday. Here’s Why I’m Still Buying in 2027.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-17T15:37:02Z",
-      "link": "https://www.fool.com/investing/2026/12/17/gm-joins-the-nasdaq-100-on-monday-here-s-why-i-m-still-buying-in-2027/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ"
-      ],
-      "summary": "Nasdaq-100 index funds are about to become GM shareholders, but the reasons I own the stock have nothing to do with that."
-    },
-    {
-      "title": "If the AI Boom Holds, 2028 Capex Gets “Revised to 2 Trillion,” per Sonu Varghese. Nvidia Needs That Case",
-      "source": "Yahoo Finance",
-      "published": "2026-12-17T15:36:48Z",
-      "link": "https://www.tikr.com/blog/if-the-ai-boom-holds-2028-capex-gets-revised-to-2-trillion-per-sonu-varghese-nvidia-needs-that-case?ref=yahoofinance&tlnk=yf-261217-68hqxvpv&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysCarson Group’s Sonu Varghese said the six biggest AI spenders’ expected $1. 5 trillion of 2028 capex gets revised to $2 trillion if the boom continues."
-    },
-    {
-      "title": "Sen. Kennedy: ‘So President Biden Ate Your Homework?’",
-      "source": "Yahoo Finance",
-      "published": "2026-12-17T15:35:00Z",
-      "link": "https://finance.yahoo.com/video/sen-kennedy-president-biden-ate-153500925.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": "Sen. John Kennedy confronted Commerce Secretary Howard Lutnick about China’s access to advanced AI chips for its military and tech sectors."
-    },
-    {
       "title": "Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return",
       "source": "MarketWatch",
       "published": "2026-12-17T15:35:00Z",
@@ -299,24 +362,6 @@
       "summary": "Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm."
     },
     {
-      "title": "Super Micro Soars 7%, Dell Up 7% as Anthropic Eyes $17 Billion for Nvidia Chips",
-      "source": "Yahoo Finance",
-      "published": "2026-12-17T15:31:25Z",
-      "link": "https://www.tikr.com/blog/super-micro-soars-7-dell-up-7-as-anthropic-eyes-17-billion-for-nvidia-chips?ref=yahoofinance&tlnk=yf-261217-hprmfmxf&.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": "Key TakeawaysSuper Micro, Dell and HPE rallied after Bloomberg reported that Anthropic is in talks to raise $17 billion to buy Nvidia chips. Every Nvidia chip needs a server, but Dell and HPE look better placed than S..."
-    },
-    {
       "title": "We planned a trip to Italy on our Social Security budget — and saved hundreds of dollars by using AI",
       "source": "MarketWatch",
       "published": "2026-12-17T15:30:00Z",
@@ -330,32 +375,6 @@
         "MCD"
       ],
       "summary": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants"
-    },
-    {
-      "title": "Personal Health Records Software Market Forecast to Grow from $10.56 Billion (2026) to $16.47 Billion by 2031, Profiling Epic Systems, Oracle Health, Apple & 15 Other Key Players",
-      "source": "Yahoo Finance",
-      "published": "2026-12-17T15:29:00Z",
-      "link": "https://finance.yahoo.com/healthcare/articles/personal-health-records-software-market-152900205.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "AAPL",
-        "ORCL"
-      ],
-      "summary": "Patient-access API mandates and mobile health adoption are driving growth, with North America holding 53.3% of the market and Asia-Pacific growing fastest.Dublin, Dec. 17, 2026 (GLOBE NEWSWIRE) -- \"Global Personal Hea..."
-    },
-    {
-      "title": "Nvidia Soars 8% as Chip Stocks Rally Before Lutnick Hearing: Trump Reportedly Says Huang Is “Ten Years Ahead”",
-      "source": "Yahoo Finance",
-      "published": "2026-12-17T15:27:00Z",
-      "link": "https://www.tikr.com/blog/nvidia-soars-8-as-chip-stocks-rally-before-lutnick-hearing-trump-reportedly-says-huang-is-ten-years-ahead?ref=yahoofinance&tlnk=yf-261217-5cj6ghm3&.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "NVDA",
-        "LLY"
-      ],
-      "summary": "Key TakeawaysNvidia shares jumped 8% this morning as chip stocks rallied ahead of Commerce Secretary Howard Lutnick’s Senate hearing on chip exports, with MARA Holdings rising alongside it. Anthropic’s reported $17 bi..."
     },
     {
       "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
@@ -408,18 +427,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "Tech has made it easy to apply to hundreds of jobs. But it’s a mistake to approach the process as a numbers game, recent hires say. Here’s what they did instead."
-    },
-    {
-      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-      "source": "MarketWatch",
-      "published": "2026-12-17T15:00:00Z",
-      "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "AMZN"
-      ],
-      "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”"
     },
     {
       "title": "Bankinter da un potencial del 30% a la Bolsa americana y del 18% a España",
