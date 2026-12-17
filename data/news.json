@@ -1,13 +1,65 @@
 {
-  "last_updated": "2026-12-17T01:01:11Z",
-  "overall_sentiment": 0.095,
+  "last_updated": "2026-12-17T01:11:17Z",
+  "overall_sentiment": 0.067,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "El COO de Arista Networks vende 243.750 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T01:11:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-coo-de-arista-networks-vende-243750-dolares-en-acciones-93CH-3968236",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Empleo en Australia sube menos de lo previsto en noviembre; paro cae al 4,8%",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T01:11:17Z",
+      "link": "https://es.investing.com/news/economic-indicators/empleo-en-australia-sube-menos-de-lo-previsto-en-noviembre-paro-cae-al-48-3968234",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El director ejecutivo de Snowflake vende acciones por valor de 139.601 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T01:11:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-snowflake-vende-acciones-por-valor-de-139601-dolares-93CH-3968233",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El vicepresidente de Tesla Xiaotong Zhu vende acciones por 12.000 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T01:11:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-vicepresidente-de-tesla-xiaotong-zhu-vende-acciones-por-12000-millones-de-dolares-93CH-3968232",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "TSLA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Ejecutiva de Hilton Laura Fuentes vende acciones por 2,0 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T01:11:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/ejecutiva-de-hilton-laura-fuentes-vende-acciones-por-20-millones-de-dolares-93CH-3968231",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Resource Group International vende acciones de IBEX por 6 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-17T01:01:11Z",
+      "published": "2026-12-17T01:11:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/resource-group-international-vende-acciones-de-ibex-por-6-millones-de-dolares-93CH-3968229",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -25,7 +77,7 @@
     {
       "title": "Directivo de Solid Power vende acciones por valor de 6.277 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-17T01:01:11Z",
+      "published": "2026-12-17T01:11:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/directivo-de-solid-power-vende-acciones-por-valor-de-6277-dolares-93CH-3968228",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +89,7 @@
     {
       "title": "El director legal de Procore Technologies vende 249.805 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-17T01:01:11Z",
+      "published": "2026-12-17T01:11:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-legal-de-procore-technologies-vende-249805-dolares-en-acciones-93CH-3968227",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,7 +99,7 @@
     {
       "title": "Directivo de NexPoint Real Estate Finance compra 202.375 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-17T01:01:11Z",
+      "published": "2026-12-17T01:11:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/directivo-de-nexpoint-real-estate-finance-compra-202375-dolares-en-acciones-93CH-3968226",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -59,7 +111,7 @@
     {
       "title": "Director de Cryoport vende 185.000 dólares en acciones de la empresa",
       "source": "Investing.com ES",
-      "published": "2026-12-17T01:01:11Z",
+      "published": "2026-12-17T01:11:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-cryoport-vende-185000-dolares-en-acciones-de-la-empresa-93CH-3968225",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -67,75 +119,21 @@
       "summary": ""
     },
     {
-      "title": "El petróleo sube por ataques iraníes y caída sorpresa de reservas en EE.UU.",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T01:01:11Z",
-      "link": "https://es.investing.com/news/commodities-news/el-petroleo-sube-por-ataques-iranies-y-caida-sorpresa-de-reservas-en-eeuu-3968224",
+      "title": "iPhone 18 shoppers have a Jan. 8 problem with Apple",
+      "source": "Yahoo Finance",
+      "published": "2026-12-17T01:03:00Z",
+      "link": "https://www.thestreet.com/retail/iphone-18-shoppers-have-a-jan-8-problem-with-apple?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "XLE",
-        "USO",
-        "XOM",
-        "CVX",
-        "TTE.PA"
+        "AAPL"
       ],
-      "summary": ""
-    },
-    {
-      "title": "La directora de personas de EchoStar vende acciones por 812.822 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T01:01:11Z",
-      "link": "https://es.investing.com/news/insider-trading-news/la-directora-de-personas-de-echostar-vende-acciones-por-812822-dolares-93CH-3968221",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Los futuros de las acciones de EE.UU. suben tras el rebote tecnológico",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T01:01:11Z",
-      "link": "https://es.investing.com/news/stock-market-news/los-futuros-de-las-acciones-de-eeuu-suben-tras-el-rebote-tecnologico-3968222",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Ejecutivo de Jack in the Box vende acciones por 42.852 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T01:01:11Z",
-      "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-jack-in-the-box-vende-acciones-por-42852-dolares-93CH-3968218",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directiva de Capital One Lia Dean vende acciones por 439.375 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T01:01:11Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directiva-de-capital-one-lia-dean-vende-acciones-por-439375-dolares-93CH-3968217",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El consejero delegado de Panza Capital, Gustavo Trillo, sale de la gestora",
-      "source": "Expansión Mercados",
-      "published": "2026-12-17T00:47:10Z",
-      "link": "https://www.expansion.com/mercados/2026/12/17/consejero-delegado-panza-capital-gustavo-trillo-sale-gestora.html",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "Gustavo Trillo, fundador y CEO de Panza Capital, deja la gestora de fondos, que administra un patrimonio valorado en 220 millones de euros. Leer"
+      "summary": "Buying now and swapping later sounds like a safe bet. The return dates say otherwise, with one exception."
     },
     {
       "title": "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
       "source": "Yahoo Finance",
-      "published": "2026-12-17T00:47:09Z",
+      "published": "2026-12-17T00:57:39Z",
       "link": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures%3A-ai-leads.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -147,6 +145,16 @@
         "PLTR"
       ],
       "summary": "AI stocks fueled a market bounce with Micron earnings and Commerce Secretary Lutnick's testimony ahead. F5 Networks, 10X Genomics led new buys."
+    },
+    {
+      "title": "El consejero delegado de Panza Capital, Gustavo Trillo, sale de la gestora",
+      "source": "Expansión Mercados",
+      "published": "2026-12-17T00:47:10Z",
+      "link": "https://www.expansion.com/mercados/2026/12/17/consejero-delegado-panza-capital-gustavo-trillo-sale-gestora.html",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": "Gustavo Trillo, fundador y CEO de Panza Capital, deja la gestora de fondos, que administra un patrimonio valorado en 220 millones de euros. Leer"
     },
     {
       "title": "U.S. stock futures upbeat after tech rebound boosts Wall St",
@@ -382,20 +390,6 @@
         "HD"
       ],
       "summary": "Recent updates around Uber Technologies focus on partnerships in autonomous driving and retail, including fully driverless rides in Las Vegas through Motional and long-term robotaxi plans with Rivian, while Tesla and..."
-    },
-    {
-      "title": "Wall Street is scrambling to influence lawmakers with Howard Lutnick caught in the middle as Nvidia saga unwinds on Capitol Hill: sources",
-      "source": "Yahoo Finance",
-      "published": "2026-12-16T22:57:04Z",
-      "link": "https://nypost.com/2026/12/16/business/wall-street-is-scrambling-to-influence-lawmakers-as-nvidia-saga-unwinds-on-capitol-hill-sources/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "NVDA"
-      ],
-      "summary": "These \"Nvidia market influencers\" could have a major impact on how Lutnick fares during the hearings."
     },
     {
       "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
