@@ -1,13 +1,33 @@
 {
-  "last_updated": "2026-12-17T20:52:16Z",
-  "overall_sentiment": 0.157,
-  "overall_sentiment_label": "Positivo",
+  "last_updated": "2026-12-17T21:01:25Z",
+  "overall_sentiment": 0.129,
+  "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Director de Equity Bancshares compra 62.114 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T21:01:25Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-equity-bancshares-compra-62114-dolares-en-acciones-93CH-3969356",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Banxico mantiene los tipos en 6,25% en votación 4-1 y eleva previsión de inflación",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T21:01:25Z",
+      "link": "https://es.investing.com/news/economy-news/banxico-mantiene-los-tipos-en-625-en-votacion-41-y-eleva-prevision-de-inflacion-3969355",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "La acción de Globalstar alcanza un máximo de 52 semanas en 87,33 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-17T20:52:16Z",
+      "published": "2026-12-17T21:01:25Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-globalstar-alcanza-un-maximo-de-52-semanas-en-8733-dolares-93CH-3969348",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +37,7 @@
     {
       "title": "La acción de Pubmatic Inc alcanza un máximo de 52 semanas en 23,50 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-17T20:52:16Z",
+      "published": "2026-12-17T21:01:25Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-pubmatic-inc-alcanza-un-maximo-de-52-semanas-en-2350-dolares-93CH-3969347",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +47,7 @@
     {
       "title": "Mizuho reitera su calificación de Axsome Therapeutics tras la salida del CCO",
       "source": "Investing.com ES",
-      "published": "2026-12-17T20:52:16Z",
+      "published": "2026-12-17T21:01:25Z",
       "link": "https://es.investing.com/news/analyst-ratings/mizuho-reitera-su-calificacion-de-axsome-therapeutics-tras-la-salida-del-cco-93CH-3969346",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,7 +59,7 @@
     {
       "title": "El director ejecutivo de Ziff Davis, Vivek Shah, vende 129.214 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-17T20:52:16Z",
+      "published": "2026-12-17T21:01:25Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-ziff-davis-vivek-shah-vende-129214-dolares-en-acciones-93CH-3969345",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -49,7 +69,7 @@
     {
       "title": "NVIDIA en la serie NewStreet Big Idea: la IA física gana terreno",
       "source": "Investing.com ES",
-      "published": "2026-12-17T20:52:16Z",
+      "published": "2026-12-17T21:01:25Z",
       "link": "https://es.investing.com/news/transcripts/nvidia-en-la-serie-newstreet-big-idea-la-ia-fisica-gana-terreno-93CH-3969344",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -61,7 +81,7 @@
     {
       "title": "Needham reitera su calificación de T1 Energy tras ampliación de acciones y posible financiación G2",
       "source": "Investing.com ES",
-      "published": "2026-12-17T20:52:16Z",
+      "published": "2026-12-17T21:01:25Z",
       "link": "https://es.investing.com/news/analyst-ratings/needham-reitera-su-calificacion-de-t1-energy-tras-ampliacion-de-acciones-y-posible-financiacion-g2-93CH-3969342",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -73,7 +93,7 @@
     {
       "title": "TD Cowen eleva el precio objetivo de Ceribell a 37 dólares por confianza en caso de patentes",
       "source": "Investing.com ES",
-      "published": "2026-12-17T20:52:16Z",
+      "published": "2026-12-17T21:01:25Z",
       "link": "https://es.investing.com/news/analyst-ratings/td-cowen-eleva-el-precio-objetivo-de-ceribell-a-37-dolares-por-confianza-en-caso-de-patentes-93CH-3969340",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -83,7 +103,7 @@
     {
       "title": "Freedom Broker eleva el precio objetivo de Frequency Electronics a 102 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-17T20:52:16Z",
+      "published": "2026-12-17T21:01:25Z",
       "link": "https://es.investing.com/news/analyst-ratings/freedom-broker-eleva-el-precio-objetivo-de-frequency-electronics-a-102-dolares-93CH-3969334",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -91,28 +111,18 @@
       "summary": ""
     },
     {
-      "title": "Needham eleva el precio objetivo de Fervo Energy a 22 dólares por el compromiso de financiación del DOE",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T20:52:16Z",
-      "link": "https://es.investing.com/news/analyst-ratings/needham-eleva-el-precio-objetivo-de-fervo-energy-a-22-dolares-por-el-compromiso-de-financiacion-del-doe-93CH-3969333",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "NECB declara dividendos especial y trimestral de 0,25 dólares cada uno",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T20:52:16Z",
-      "link": "https://es.investing.com/news/company-news/necb-declara-dividendos-especial-y-trimestral-de-025-dolares-cada-uno-93CH-3969331",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "Worried About a Stock Market Crash in 2027? Here's the Battle-Tested Stock I Just Bought More Of.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-17T20:48:01Z",
+      "link": "https://www.fool.com/investing/2026/12/17/worried-about-a-stock-market-crash-in-2027-here-s-the-battle-tested-stock-i-just-bought-more-of/?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
-        "SAN.MC",
-        "BBVA.MC",
-        "ADA-EUR"
+        "XLK",
+        "PLTR",
+        "PEP"
       ],
-      "summary": ""
+      "summary": "PepsiCo's history of durability, turnaround opportunity, and current valuation make it a compelling investment in today's uncertain market."
     },
     {
       "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
@@ -150,20 +160,6 @@
         "LLY"
       ],
       "summary": "Options dealers are primed to help push stocks higher."
-    },
-    {
-      "title": "IonQ vs. SoundHound AI: Is the Quantum Computing or Artificial Intelligence Stock the Better Buy for 2027?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-17T20:38:35Z",
-      "link": "https://www.fool.com/coverage/better-buy/2026/12/17/ionq-vs-soundhound-ai-is-the-quantum-computing-or-artificial-intelligence-stock-the-better-buy-for-2027/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "INTC",
-        "PLTR"
-      ],
-      "summary": "IonQ's revenue grew by triple digits last year, while SoundHound's net loss narrowed, leaving two very different bets on unproven technology."
     },
     {
       "title": "Nvidia or Anthropic? Here's Which Stock Analysts Expect to Perform Better by the End of 2027.",
