@@ -1,13 +1,89 @@
 {
-  "last_updated": "2026-12-17T20:31:13Z",
-  "overall_sentiment": 0.114,
+  "last_updated": "2026-12-17T20:41:15Z",
+  "overall_sentiment": 0.129,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "La acción de Globalstar alcanza un máximo de 52 semanas en 87,33 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T20:41:15Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-globalstar-alcanza-un-maximo-de-52-semanas-en-8733-dolares-93CH-3969348",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Pubmatic Inc alcanza un máximo de 52 semanas en 23,50 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T20:41:15Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-pubmatic-inc-alcanza-un-maximo-de-52-semanas-en-2350-dolares-93CH-3969347",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Mizuho reitera su calificación de Axsome Therapeutics tras la salida del CCO",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T20:41:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/mizuho-reitera-su-calificacion-de-axsome-therapeutics-tras-la-salida-del-cco-93CH-3969346",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El director ejecutivo de Ziff Davis, Vivek Shah, vende 129.214 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T20:41:15Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-ziff-davis-vivek-shah-vende-129214-dolares-en-acciones-93CH-3969345",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "NVIDIA en la serie NewStreet Big Idea: la IA física gana terreno",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T20:41:15Z",
+      "link": "https://es.investing.com/news/transcripts/nvidia-en-la-serie-newstreet-big-idea-la-ia-fisica-gana-terreno-93CH-3969344",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Needham reitera su calificación de T1 Energy tras ampliación de acciones y posible financiación G2",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T20:41:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/needham-reitera-su-calificacion-de-t1-energy-tras-ampliacion-de-acciones-y-posible-financiacion-g2-93CH-3969342",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "TD Cowen eleva el precio objetivo de Ceribell a 37 dólares por confianza en caso de patentes",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T20:41:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/td-cowen-eleva-el-precio-objetivo-de-ceribell-a-37-dolares-por-confianza-en-caso-de-patentes-93CH-3969340",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Freedom Broker eleva el precio objetivo de Frequency Electronics a 102 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-17T20:31:13Z",
+      "published": "2026-12-17T20:41:15Z",
       "link": "https://es.investing.com/news/analyst-ratings/freedom-broker-eleva-el-precio-objetivo-de-frequency-electronics-a-102-dolares-93CH-3969334",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +93,7 @@
     {
       "title": "Needham eleva el precio objetivo de Fervo Energy a 22 dólares por el compromiso de financiación del DOE",
       "source": "Investing.com ES",
-      "published": "2026-12-17T20:31:13Z",
+      "published": "2026-12-17T20:41:15Z",
       "link": "https://es.investing.com/news/analyst-ratings/needham-eleva-el-precio-objetivo-de-fervo-energy-a-22-dolares-por-el-compromiso-de-financiacion-del-doe-93CH-3969333",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +103,7 @@
     {
       "title": "NECB declara dividendos especial y trimestral de 0,25 dólares cada uno",
       "source": "Investing.com ES",
-      "published": "2026-12-17T20:31:13Z",
+      "published": "2026-12-17T20:41:15Z",
       "link": "https://es.investing.com/news/company-news/necb-declara-dividendos-especial-y-trimestral-de-025-dolares-cada-uno-93CH-3969331",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,76 +115,37 @@
       "summary": ""
     },
     {
-      "title": "Plumas Bancorp amplía su programa de recompra de 25 millones de dólares hasta 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T20:31:13Z",
-      "link": "https://es.investing.com/news/company-news/plumas-bancorp-amplia-su-programa-de-recompra-de-25-millones-de-dolares-hasta-2027-93CH-3969330",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Donegal Group declara dividendo trimestral para acciones Clase A y B",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T20:31:13Z",
-      "link": "https://es.investing.com/news/company-news/donegal-group-declara-dividendo-trimestral-para-acciones-clase-a-y-b-93CH-3969329",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Los rendimientos canadienses se disparan mientras los traders abandonan los bonos",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T20:31:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/los-rendimientos-canadienses-se-disparan-mientras-los-traders-abandonan-los-bonos-3969328",
+      "title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+      "source": "MarketWatch",
+      "published": "2026-12-17T20:34:00Z",
+      "link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "TLT"
+        "XLE",
+        "XLK",
+        "PLTR",
+        "BAC",
+        "XOM",
+        "CVX",
+        "TTE.PA"
       ],
-      "summary": ""
+      "summary": "The roots of the current inflation surge trace back to the Trump administration tariffs in 2025 and a spike in oil prices last spring after the start of the war with Iran. Now a historic investment boom in artificial..."
     },
     {
-      "title": "El dólar canadiense, camino de su mejor día en más de dos semanas",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T20:31:13Z",
-      "link": "https://es.investing.com/news/forex-news/el-dolar-canadiense-camino-de-su-mejor-dia-en-mas-de-dos-semanas-3969323",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director de Norwood Financial Ralph Matergia compra 30.570 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T20:31:13Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-norwood-financial-ralph-matergia-compra-30570-dolares-en-acciones-93CH-3969321",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Geo Group alcanza un máximo de 52 semanas en 35,02 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T20:31:13Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-geo-group-alcanza-un-maximo-de-52-semanas-en-3502-dolares-93CH-3969320",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué caen hoy las acciones de Spotify?",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T20:31:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-spotify-93CH-3969318",
+      "title": "Warren Buffett Said to Be Greedy When Others Are Fearful. Is Nvidia the Ultimate Test?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-17T20:20:02Z",
+      "link": "https://www.fool.com/investing/2026/12/17/warren-buffett-says-to-be-greedy-when-others-are-fearful-is-nvidia-the-ultimate-test/?.tsrc=rss",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR",
+        "BRK-B"
+      ],
+      "summary": "Nvidia's historic sell-off may represent the ultimate test of Warren Buffett's investing philosophy."
     },
     {
       "title": "Musk: “Tesla Has Superhuman Vision.” A Robotaxi Crash in Round Rock Gives Tesla Bears an Opening",
@@ -281,31 +318,6 @@
       "summary": "The company is reportedly in talks to raise $17 billion through the debt market to buy Nvidia chips."
     },
     {
-      "title": "Here's Where I Think Procter & Gamble Stock Will Be in 5 Years",
-      "source": "Yahoo Finance",
-      "published": "2026-12-17T19:49:01Z",
-      "link": "https://www.fool.com/investing/2026/12/17/here-s-where-i-think-procter-and-gamble-stock-will-be-in-5-years/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "PG"
-      ],
-      "summary": "The Tide maker's earnings have grown faster than its stock price for five years, and I expect that to continue."
-    },
-    {
-      "title": "Why Microsoft could be the 'best cybersecurity company in the world'",
-      "source": "Yahoo Finance",
-      "published": "2026-12-17T19:48:27Z",
-      "link": "https://finance.yahoo.com/video/why-microsoft-could-be-the-best-cybersecurity-company-in-the-world-194827189.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "MSFT",
-        "PANW"
-      ],
-      "summary": "Host Kenny Polcari, SlateStone Wealth Chief Market Strategist, and his panel of experts weigh in on Microsoft (MSFT) after its stock got hammered, arguing the stock looks undervalued and that its cybersecurity strengt..."
-    },
-    {
       "title": "Microsoft is one of the best software stocks to own heading into next year, Morgan Stanley says",
       "source": "MarketWatch",
       "published": "2026-12-17T19:42:00Z",
@@ -346,6 +358,20 @@
         "MCD"
       ],
       "summary": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants"
+    },
+    {
+      "title": "Nvidia catapults US stocks after Lutnick hearing provides ‘no smoking gun’",
+      "source": "Yahoo Finance",
+      "published": "2026-12-17T18:25:25Z",
+      "link": "https://www.cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA",
+        "BAC",
+        "CAT"
+      ],
+      "summary": "US stocks raced back to life Thursday as traders concluded the bipartisan grilling of Commerce Secretary Howard Lutnick did not intensify the Nvidia scandal."
     },
     {
       "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
@@ -419,16 +445,6 @@
         "AMD"
       ],
       "summary": "Broadcom has an opportunity to reverse its severe underperformance, according to an analyst."
-    },
-    {
-      "title": "Why the E.U. just fined TikTok $2 billion for acting like a ‘slot machine’ — and ordered it to kill infinite scroll",
-      "source": "MarketWatch",
-      "published": "2026-12-17T16:11:00Z",
-      "link": "https://www.marketwatch.com/story/why-the-e-u-just-fined-tiktok-2-billion-for-acting-like-a-slot-machine-and-ordered-it-to-kill-infinite-scroll-a0166743?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "The social-media platform has been ordered to pay the largest fine ever under the European Union’s Digital Services Act."
     },
     {
       "title": "Bankinter da un potencial del 30% a la Bolsa americana y del 18% a España",
