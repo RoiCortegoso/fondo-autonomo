@@ -1,13 +1,59 @@
 {
-  "last_updated": "2026-12-17T03:41:24Z",
-  "overall_sentiment": 0.029,
+  "last_updated": "2026-12-17T03:51:25Z",
+  "overall_sentiment": 0.043,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "¿Por qué sube hoy la acción de Samsung Electronics?",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T03:51:25Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-samsung-electronics-93CH-3968282",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Un gigante de la memoria reporta hoy: ¿es esta acción elegida por IA una forma más discreta de aprovecharlo?",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T03:51:25Z",
+      "link": "https://es.investing.com/news/stock-market-news/un-gigante-de-la-memoria-reporta-hoy-es-esta-accion-elegida-por-ia-una-forma-mas-discreta-de-aprovecharlo-3968281",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El director ejecutivo de Mbx Biosciences vende 1.241.400 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T03:51:25Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-mbx-biosciences-vende-1241400-dolares-en-acciones-93CH-3968280",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las bolsas asiáticas suben impulsadas por los fabricantes de chips",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T03:51:25Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-bolsas-asiaticas-suben-impulsadas-por-los-fabricantes-de-chips-3968277",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SMH",
+        "QCOM",
+        "INTC",
+        "TSM",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Director de Marqeta vende acciones por 4,88 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-17T03:41:24Z",
+      "published": "2026-12-17T03:51:25Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-marqeta-vende-acciones-por-488-millones-de-dolares-93CH-3968276",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +63,7 @@
     {
       "title": "El director ejecutivo de Zoom vende casi 2 millones de dólares en acciones de la empresa",
       "source": "Investing.com ES",
-      "published": "2026-12-17T03:41:24Z",
+      "published": "2026-12-17T03:51:25Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-zoom-vende-casi-2-millones-de-dolares-en-acciones-de-la-empresa-93CH-3968275",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +73,7 @@
     {
       "title": "El director ejecutivo de Ring Energy compra 45.635 dólares en acciones de la empresa",
       "source": "Investing.com ES",
-      "published": "2026-12-17T03:41:24Z",
+      "published": "2026-12-17T03:51:25Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-ring-energy-compra-45635-dolares-en-acciones-de-la-empresa-93CH-3968274",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +83,7 @@
     {
       "title": "La directora ejecutiva de Lumexa Imaging vende acciones por 107.573 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-17T03:41:24Z",
+      "published": "2026-12-17T03:51:25Z",
       "link": "https://es.investing.com/news/insider-trading-news/la-directora-ejecutiva-de-lumexa-imaging-vende-acciones-por-107573-dolares-93CH-3968273",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,7 +93,7 @@
     {
       "title": "Directivo de Lumexa Imaging vende 6.087 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-17T03:41:24Z",
+      "published": "2026-12-17T03:51:25Z",
       "link": "https://es.investing.com/news/insider-trading-news/directivo-de-lumexa-imaging-vende-6087-dolares-en-acciones-93CH-3968272",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -57,53 +103,11 @@
     {
       "title": "El CFO de Lumexa Imaging vende acciones por 33.286 dólares para cubrir impuestos",
       "source": "Investing.com ES",
-      "published": "2026-12-17T03:41:24Z",
+      "published": "2026-12-17T03:51:25Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-lumexa-imaging-vende-acciones-por-33286-dolares-para-cubrir-impuestos-93CH-3968271",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director de TKO Nick Khan vende 2,08 millones de dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T03:41:24Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-tko-nick-khan-vende-208-millones-de-dolares-en-acciones-93CH-3968270",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Lumexa Imaging vende 7.698 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T03:41:24Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-lumexa-imaging-vende-7698-dolares-en-acciones-93CH-3968269",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Marqeta vende acciones por valor de 20.412 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T03:41:24Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-marqeta-vende-acciones-por-valor-de-20412-dolares-93CH-3968268",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Vista previa del Banco de Japón en diciembre: subida de tipos de 25 pb",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T03:41:24Z",
-      "link": "https://es.investing.com/news/economy-news/vista-previa-del-banco-de-japon-en-diciembre-subida-de-tipos-de-25-pb-3968267",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "EWJ"
-      ],
       "summary": ""
     },
     {
