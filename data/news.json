@@ -1,13 +1,56 @@
 {
-  "last_updated": "2026-12-17T05:41:17Z",
-  "overall_sentiment": 0.052,
+  "last_updated": "2026-12-17T05:51:24Z",
+  "overall_sentiment": 0.095,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "¿Por qué las acciones de Nidec se disparan hoy?",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T05:51:24Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-nidec-se-disparan-hoy-93CH-3968328",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El director de Tecnología de Ouster vende acciones por 502.632 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T05:51:24Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-tecnologia-de-ouster-vende-acciones-por-502632-dolares-93CH-3968327",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El CFO de Kodiak AI vende 6.558 dólares en acciones ordinarias",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T05:51:24Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-kodiak-ai-vende-6558-dolares-en-acciones-ordinarias-93CH-3968326",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de IHI?",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T05:51:24Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-ihi-93CH-3968323",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Las acciones de Nidec suben tras mejorar sus perspectivas anuales",
       "source": "Investing.com ES",
-      "published": "2026-12-17T05:41:17Z",
+      "published": "2026-12-17T05:51:24Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-nidec-suben-tras-mejorar-sus-perspectivas-anuales-3968321",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -17,7 +60,7 @@
     {
       "title": "El director de operaciones de Meta vende más de 1 millón de dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-17T05:41:17Z",
+      "published": "2026-12-17T05:51:24Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-de-operaciones-de-meta-vende-mas-de-1-millon-de-dolares-en-acciones-93CH-3968320",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -29,7 +72,7 @@
     {
       "title": "El CFO de Tyler Technologies vende acciones por 801.836 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-17T05:41:17Z",
+      "published": "2026-12-17T05:51:24Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-tyler-technologies-vende-acciones-por-801836-dolares-93CH-3968319",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,7 +82,7 @@
     {
       "title": "El director ejecutivo de Ouster vende 813.333 dólares en acciones ordinarias",
       "source": "Investing.com ES",
-      "published": "2026-12-17T05:41:17Z",
+      "published": "2026-12-17T05:51:24Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-ouster-vende-813333-dolares-en-acciones-ordinarias-93CH-3968318",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -49,7 +92,7 @@
     {
       "title": "Anthropic negocia la compra de chips de Nvidia por 17.000 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-17T05:41:17Z",
+      "published": "2026-12-17T05:51:24Z",
       "link": "https://es.investing.com/news/stock-market-news/anthropic-negocia-la-compra-de-chips-de-nvidia-por-17000-millones-de-dolares-3968316",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -65,48 +108,8 @@
     {
       "title": "Director de PACS Group Mark Hancock vende acciones por 14,13 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-17T05:41:17Z",
+      "published": "2026-12-17T05:51:24Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-pacs-group-mark-hancock-vende-acciones-por-1413-millones-de-dolares-93CH-3968315",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Citi elige sus valores favoritos en juegos e internet en Europa para 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T05:41:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/citi-elige-sus-valores-favoritos-en-juegos-e-internet-en-europa-para-2027-3968313",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La directora de Exodus Movement Carol MacKinlay vende 15.972 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T05:41:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/la-directora-de-exodus-movement-carol-mackinlay-vende-15972-dolares-en-acciones-93CH-3968311",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Jack in the Box vende acciones por 18.924 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T05:41:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-jack-in-the-box-vende-acciones-por-18924-dolares-93CH-3968310",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directora de contabilidad de BlackLine vende 19.503 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T05:41:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directora-de-contabilidad-de-blackline-vende-19503-dolares-en-acciones-93CH-3968309",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
@@ -140,6 +143,40 @@
         "PLTR"
       ],
       "summary": "The world's leading AI chipmaker is now relatively cheap."
+    },
+    {
+      "title": "SanDisk (SNDK) Is Turning Heads Again. Here’s Why",
+      "source": "Yahoo Finance",
+      "published": "2026-12-17T04:41:06Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-turning-heads-again-044106420.html?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "PLTR",
+        "BAC",
+        "LLY"
+      ],
+      "summary": "SanDisk Corp. (NASDAQ:SNDK) is one of the 10 Stocks Racking Up Double-Digit Gains. SanDisk bounced back by 11.87 percent on Wednesday to finish at $92.01 apiece, mirroring a broader market rally over potential improve..."
+    },
+    {
+      "title": "EXCLUSIVE: China's AI Chips Are 2 Years Behind Nvidia, but Its Models Trail the US by Just 2-4 Months: Counterpoint",
+      "source": "Yahoo Finance",
+      "published": "2026-12-17T04:30:04Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/exclusive-chinas-ai-chips-2-043004294.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
+      ],
+      "summary": "Quick Read Counterpoint Research says China’s AI chips are about two years behind Nvidia, but its AI models trail U.S. rivals by only two to four months. Polymarket traders give Nvidia a 17% chance of resuming AI chip..."
     },
     {
       "title": "NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility As New Generations Emerge",
@@ -269,39 +306,6 @@
         "CAT"
       ],
       "summary": "On Wednesday, ARK Investment Management purchased 1,121,299 shares in Absci worth approximately $8.8 million across two exchange-traded funds."
-    },
-    {
-      "title": "Apple Just Picked Micron to Make Memory Chips in Virginia. Here's What the Deal Is Actually Worth to Micron Stock.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-17T03:03:02Z",
-      "link": "https://www.fool.com/investing/2026/12/16/apple-just-picked-micron-to-make-memory-chips-in-virginia-here-s-what-the-deal-is-actually-worth-to-micron-stock/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SMH",
-        "AAPL",
-        "QCOM",
-        "INTC",
-        "LLY",
-        "TSM"
-      ],
-      "summary": "The iPhone maker's $8.5 billion commitment equals less than two weeks of sales for the memory chipmaker."
-    },
-    {
-      "title": "Tim Cook Promised to Put Apple’s Tariff Refunds Into American Manufacturing. Now, Apple Is Committing $8.5 Billion to Micron for Memory Made in Virginia",
-      "source": "Yahoo Finance",
-      "published": "2026-12-17T02:35:24Z",
-      "link": "https://247wallst.com/investing/2026/12/16/tim-cook-promised-to-put-apples-tariff-refunds-into-american-manufacturing-now-apple-is-committing-8-5-billion-to-micron-for-memory-made-in-virginia/?.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "AAPL",
-        "PLTR",
-        "BAC",
-        "LLY"
-      ],
-      "summary": "Apple vowed to funnel its tariff refunds back into American factories, and a Virginia chip plant now holds the first receipt. But the fine print raises a question about who really benefits, and when shoppers will see..."
     },
     {
       "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
