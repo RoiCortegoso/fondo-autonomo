@@ -1,13 +1,79 @@
 {
-  "last_updated": "2026-12-17T20:11:21Z",
-  "overall_sentiment": 0.086,
-  "overall_sentiment_label": "Neutral",
+  "last_updated": "2026-12-17T20:21:36Z",
+  "overall_sentiment": 0.157,
+  "overall_sentiment_label": "Positivo",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Freedom Broker eleva el precio objetivo de Frequency Electronics a 102 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T20:21:36Z",
+      "link": "https://es.investing.com/news/analyst-ratings/freedom-broker-eleva-el-precio-objetivo-de-frequency-electronics-a-102-dolares-93CH-3969334",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Needham eleva el precio objetivo de Fervo Energy a 22 dólares por el compromiso de financiación del DOE",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T20:21:36Z",
+      "link": "https://es.investing.com/news/analyst-ratings/needham-eleva-el-precio-objetivo-de-fervo-energy-a-22-dolares-por-el-compromiso-de-financiacion-del-doe-93CH-3969333",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "NECB declara dividendos especial y trimestral de 0,25 dólares cada uno",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T20:21:36Z",
+      "link": "https://es.investing.com/news/company-news/necb-declara-dividendos-especial-y-trimestral-de-025-dolares-cada-uno-93CH-3969331",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SAN.MC",
+        "BBVA.MC",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Plumas Bancorp amplía su programa de recompra de 25 millones de dólares hasta 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T20:21:36Z",
+      "link": "https://es.investing.com/news/company-news/plumas-bancorp-amplia-su-programa-de-recompra-de-25-millones-de-dolares-hasta-2027-93CH-3969330",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Donegal Group declara dividendo trimestral para acciones Clase A y B",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T20:21:36Z",
+      "link": "https://es.investing.com/news/company-news/donegal-group-declara-dividendo-trimestral-para-acciones-clase-a-y-b-93CH-3969329",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Los rendimientos canadienses se disparan mientras los traders abandonan los bonos",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T20:21:36Z",
+      "link": "https://es.investing.com/news/stock-market-news/los-rendimientos-canadienses-se-disparan-mientras-los-traders-abandonan-los-bonos-3969328",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "TLT"
+      ],
+      "summary": ""
+    },
+    {
       "title": "El dólar canadiense, camino de su mejor día en más de dos semanas",
       "source": "Investing.com ES",
-      "published": "2026-12-17T20:11:21Z",
+      "published": "2026-12-17T20:21:36Z",
       "link": "https://es.investing.com/news/forex-news/el-dolar-canadiense-camino-de-su-mejor-dia-en-mas-de-dos-semanas-3969323",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +83,7 @@
     {
       "title": "El director de Norwood Financial Ralph Matergia compra 30.570 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-17T20:11:21Z",
+      "published": "2026-12-17T20:21:36Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-de-norwood-financial-ralph-matergia-compra-30570-dolares-en-acciones-93CH-3969321",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +93,7 @@
     {
       "title": "La acción de Geo Group alcanza un máximo de 52 semanas en 35,02 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-17T20:11:21Z",
+      "published": "2026-12-17T20:21:36Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-geo-group-alcanza-un-maximo-de-52-semanas-en-3502-dolares-93CH-3969320",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +103,7 @@
     {
       "title": "¿Por qué caen hoy las acciones de Spotify?",
       "source": "Investing.com ES",
-      "published": "2026-12-17T20:11:21Z",
+      "published": "2026-12-17T20:21:36Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-spotify-93CH-3969318",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -45,67 +111,70 @@
       "summary": ""
     },
     {
-      "title": "Twenty-Six Defense nombra al exjefe de adquisiciones del Ejército para su junta",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T20:11:21Z",
-      "link": "https://es.investing.com/news/company-news/twentysix-defense-nombra-al-exjefe-de-adquisiciones-del-ejercito-para-su-junta-93CH-3969316",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "NVDA vs AMD: valuation comparison after NVDA’s 37% pullback",
+      "source": "Yahoo Finance",
+      "published": "2026-12-17T20:15:28Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvda-vs-amd-valuation-comparison-201528625.html?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "NVDA",
+        "AMD",
+        "BAC",
+        "LLY"
+      ],
+      "summary": "Investing.com -- NVIDIA (NVDA) trades at a fraction of AMD’s (AMD) valuation despite generating substantially higher profit margins, highlighting just how much future growth investors are pricing into AMD. NVIDIA trad..."
     },
     {
-      "title": "La junta de Vail Resorts busca contabilizar votos disputados para Chapek",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T20:11:21Z",
-      "link": "https://es.investing.com/news/company-news/la-junta-de-vail-resorts-busca-contabilizar-votos-disputados-para-chapek-93CH-3969315",
+      "title": "Alphabet Soars 5% in AI Rally as Its TPU Delivers “Up to 3.24x” the Tokens per Dollar of Nvidia’s GB300",
+      "source": "Yahoo Finance",
+      "published": "2026-12-17T20:09:23Z",
+      "link": "https://www.tikr.com/blog/alphabet-soars-5-in-ai-rally-as-its-tpu-delivers-up-to-3-24x-the-tokens-per-dollar-of-nvidias-gb300?ref=yahoofinance&tlnk=yf-261217-g49w673j&.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "GOOGL",
+        "PLTR",
+        "LLY"
+      ],
+      "summary": "Key TakeawaysAlphabet shares rose 5% today as AI and chip stocks rallied again, with SiTime, Arm and Monolithic Power Systems up even more. SemiAnalysis found Google’s TPU7x delivers up to 3."
+    },
+    {
+      "title": "Nvidia Stock Rises As Commerce Secretary Decries 'Fake News'",
+      "source": "Yahoo Finance",
+      "published": "2026-12-17T20:08:31Z",
+      "link": "https://finance.yahoo.com/m/477829d5-def7-3ed2-9657-17b1c438662d/nvidia-stock-rises-as.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "XLK",
-        "PLTR"
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
       ],
-      "summary": ""
+      "summary": "Nvidia stock rose after U.S. Commerce Secretary Howard Lutnick testified that his agency is committed to enforcing export controls on AI chips."
     },
     {
-      "title": "¿Por qué se dispara hoy la acción de Galaxy Digital?",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T20:11:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-galaxy-digital-93CH-3969313",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué las acciones de Agility Robotics se disparan hoy?",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T20:11:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-agility-robotics-se-disparan-hoy-93CH-3969311",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Renasant Corp nombra a Christian Bockhop director de contabilidad",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T20:11:21Z",
-      "link": "https://es.investing.com/news/sec-filings/renasant-corp-nombra-a-christian-bockhop-director-de-contabilidad-93CH-3969308",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El cobre rebota desde mínimos de un año por temores de suministro",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T20:11:21Z",
-      "link": "https://es.investing.com/news/commodities-news/el-cobre-rebota-desde-minimos-de-un-ano-por-temores-de-suministro-93CH-3969307",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "Oracle Soars 7% as Chip Export Relief Revives AI Trade and Stargate Pipeline Wins Approval",
+      "source": "Yahoo Finance",
+      "published": "2026-12-17T20:08:30Z",
+      "link": "https://www.tikr.com/blog/oracle-soars-7-as-chip-export-relief-revives-ai-trade-and-stargate-pipeline-wins-approval?ref=yahoofinance&tlnk=yf-261217-c28rjv6p&.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "XLK",
+        "NVDA",
+        "ORCL",
+        "PLTR",
+        "LLY"
+      ],
+      "summary": "Key TakeawaysOracle stock jumped 7% today in an Nvidia-led rally that also lifted Arm Holdings, Applied Digital, Vertiv and Sandisk. Federal regulators approved a gas pipeline for Oracle’s Project Jupiter campus in Ne..."
     },
     {
       "title": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing",
@@ -123,6 +192,31 @@
         "TSM"
       ],
       "summary": "Commerce secretary says an indictment is coming “very soon” for former Megaspeed executive Alice Huang."
+    },
+    {
+      "title": "Amazon Leo Could Be Its Next Big Bet. But Is It Worth the Risk?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-17T20:05:01Z",
+      "link": "https://www.fool.com/investing/2026/12/17/amazon-leo-could-be-its-next-big-bet-but-is-it-worth-the-risk/?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "AMZN",
+        "LINK-EUR"
+      ],
+      "summary": "Amazon is spending billions to challenge Starlink with its Leo satellite network. But success is not guaranteed."
+    },
+    {
+      "title": "Why GE Vernova Stock Keeps Climbing",
+      "source": "Yahoo Finance",
+      "published": "2026-12-17T20:03:50Z",
+      "link": "https://www.fool.com/investing/2026/12/17/why-ge-vernova-stock-keeps-climbing/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": "Investors should have GE Vernova on their radar for 2027. Here's why."
     },
     {
       "title": "The Nasdaq Is Back in the Green for 2026, but Tech Stocks Are Still 22% Off Their High",
@@ -154,16 +248,22 @@
       "summary": "Space Exploration Technologies Corp. (SPCX), or SpaceX, has a Colossus 3 project that may be generating excitement, but the cash flow burden behind it raises serious questions about the stock’s valuation. The tech com..."
     },
     {
-      "title": "Here's Where I Think Procter & Gamble Stock Will Be in 5 Years",
+      "title": "Why Anthropic Wants $17 Billion in Debt When It Has a $250 Billion Cash Stockpile",
       "source": "Yahoo Finance",
-      "published": "2026-12-17T19:49:01Z",
-      "link": "https://www.fool.com/investing/2026/12/17/here-s-where-i-think-procter-and-gamble-stock-will-be-in-5-years/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-17T19:55:00Z",
+      "link": "https://finance.yahoo.com/m/d3a16b19-9fd0-3df5-8169-4e6734c13e78/why-anthropic-wants-%2417.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "PG"
+        "XLK",
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
       ],
-      "summary": "The Tide maker's earnings have grown faster than its stock price for five years, and I expect that to continue."
+      "summary": "The company is reportedly in talks to raise $17 billion through the debt market to buy Nvidia chips."
     },
     {
       "title": "Why Microsoft could be the 'best cybersecurity company in the world'",
@@ -223,96 +323,6 @@
         "NVDA"
       ],
       "summary": "Nvidia could make big announcements next month that could boost investor confidence in the stock."
-    },
-    {
-      "title": "Is The AI Boom Over?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-17T19:34:53Z",
-      "link": "https://247wallst.com/videos/is-the-ai-boom-over/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Cracks are continuing to emerge in the AI trade; most recently thanks. to the growing opposition to data centers. 24/7 Wall St. Analysts Lee Jackson and Doug McIntyre examine some of the questions that are being raise..."
-    },
-    {
-      "title": "Pathway Software Makes the Core Math Behind AI Over 20% Faster on Chips Already in Data Centers",
-      "source": "Yahoo Finance",
-      "published": "2026-12-17T19:33:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/pathway-software-makes-core-math-140000634.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "CAT",
-        "TSM",
-        "ETH-EUR"
-      ],
-      "summary": "PALO ALTO, Calif., December 17, 2026--Pathway today announced a software method that speeds up matrix multiplication, the most important calculation in training and running large AI models, by 20% to 37% on flagship A..."
-    },
-    {
-      "title": "Nvidia Stock Is Still Down 43% From Its High, but Analysts See 60% Upside. Should a $17 Billion Financing Deal Worry Investors?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-17T19:23:08Z",
-      "link": "https://www.fool.com/investing/2026/12/17/nvidia-stock-is-still-down-43-from-its-high-but-analysts-see-60-upside-should-a-usd17-billion-financing-deal-worry-investors/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "DIA",
-        "SMH",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "TSM"
-      ],
-      "summary": "Nvidia is helping set up the financing its customers use to buy its chips. Here's what that means for one of the market's most-watched stocks."
-    },
-    {
-      "title": "US Senators Warren And Scott Summon Nvidia Board For A Public Hearing",
-      "source": "Yahoo Finance",
-      "published": "2026-12-17T19:23:00Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/us-senators-warren-and-scott-summon-nvidia-board-for-a-public-hearing/cNdcpjCRa2u?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Senate Banking Committee leaders called on Nvidia board members and its top lawyer to testify publicly within six weeks, or face subpoenas"
-    },
-    {
-      "title": "How Power Plant Approval At Chevron (CVX) Has Changed Its Investment Story",
-      "source": "Yahoo Finance",
-      "published": "2026-12-17T19:22:57Z",
-      "link": "https://finance.yahoo.com/energy/articles/power-plant-approval-chevron-cvx-192257858.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "MSFT",
-        "BAC",
-        "CVX"
-      ],
-      "summary": "Chevron and partner Joulent have secured Texas environmental approvals for the 2.7 gigawatt Project Kilby gas plant in the Permian Basin, backed by a 20 year power contract to supply electricity to a Microsoft data ce..."
-    },
-    {
-      "title": "Nvidia mulls rev-sharing for non-US data centers to avoid chip diversions",
-      "source": "Yahoo Finance",
-      "published": "2026-12-17T19:21:12Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-mulls-rev-sharing-non-192112006.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "ORCL",
-        "PLTR"
-      ],
-      "summary": "Investing.com -- Nvidia has begun presenting pricing terms for a new business model in which it would retain ownership of data center servers outside the United States and share revenue with cloud computing companies,..."
     },
     {
       "title": "Cybersecurity stocks could see another huge year in 2027 — and these three are favored picks",
