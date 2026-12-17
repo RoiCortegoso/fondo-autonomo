@@ -1,121 +1,159 @@
 {
-  "last_updated": "2026-12-17T06:41:12Z",
-  "overall_sentiment": 0.152,
-  "overall_sentiment_label": "Positivo",
+  "last_updated": "2026-12-17T06:51:20Z",
+  "overall_sentiment": 0.11,
+  "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "El CFO de Gilead Sciences, Andrew Dickinson, vende acciones por 623.576 dólares",
+      "title": "La bolsa hoy: IBEX 35, Euro Dólar, BCE, Oro y acuerdo Anthropic-Nvidia",
       "source": "Investing.com ES",
-      "published": "2026-12-17T06:41:12Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-gilead-sciences-andrew-dickinson-vende-acciones-por-623576-dolares-93CH-3968347",
+      "published": "2026-12-17T06:51:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/la-bolsa-hoy-ibex-35-euro-dolar-bce-oro-y-acuerdo-anthropicnvidia-3968357",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GLD",
+        "NVDA",
+        "ITX.MC",
+        "IBE.MC",
+        "SAN.MC",
+        "BBVA.MC",
+        "CABK.MC",
+        "AMS.MC",
+        "TEF.MC",
+        "FER.MC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Trump veta el proyecto de ley para publicar más registros del Departamento de Justicia sobre Epstein",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T06:51:20Z",
+      "link": "https://es.investing.com/news/world-news/trump-veta-el-proyecto-de-ley-para-publicar-mas-registros-del-departamento-de-justicia-sobre-epstein-93CH-3968356",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "El director de Precipio David Seth Cohen compra acciones por 115.895 dólares",
+      "title": "Directiva de Restaurant Brands vende acciones por 194.610 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-17T06:41:12Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-precipio-david-seth-cohen-compra-acciones-por-115895-dolares-93CH-3968346",
+      "published": "2026-12-17T06:51:20Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directiva-de-restaurant-brands-vende-acciones-por-194610-dolares-93CH-3968355",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de Keurig Dr Pepper compra acciones por 323.300 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T06:51:20Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-keurig-dr-pepper-compra-acciones-por-323300-dolares-93CH-3968354",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El director ejecutivo de Northrim BanCorp compra 40.699 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T06:51:20Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-northrim-bancorp-compra-40699-dolares-en-acciones-93CH-3968353",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de Agilon Health vende 518.109 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T06:51:20Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-agilon-health-vende-518109-dolares-en-acciones-93CH-3968352",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Directiva de Gilead Sciences vende acciones por 472.828 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T06:51:20Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directiva-de-gilead-sciences-vende-acciones-por-472828-dolares-93CH-3968351",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Nestlé Malasia vende su negocio de helados a Froneri por 431 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T06:51:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/nestle-malasia-vende-su-negocio-de-helados-a-froneri-por-431-millones-de-dolares-93CH-3968350",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director ejecutivo interino de Jack in the Box vende acciones por 106.655 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T06:51:20Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-interino-de-jack-in-the-box-vende-acciones-por-106655-dolares-93CH-3968349",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El COO de Ouster, Darien Spencer, vende acciones por 342.828 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T06:51:20Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-coo-de-ouster-darien-spencer-vende-acciones-por-342828-dolares-93CH-3968348",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Should You Buy Rocket Lab Stock Now That Its Iridium Deal Has Cleared Its Last Regulatory Hurdle?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-17T06:28:02Z",
+      "link": "https://www.fool.com/investing/2026/12/17/should-you-buy-rocket-lab-stock-now-that-its-iridium-deal-has-cleared-its-last-regulatory-hurdle/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": "The space company's satellite deal is set to close about six months early, and its shares fell anyway."
+    },
+    {
+      "title": "Micron (MU) Stock Could Trade At A Discount On Cash Flow",
+      "source": "Yahoo Finance",
+      "published": "2026-12-17T06:15:13Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-stock-could-trade-061513430.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "ETH-EUR"
       ],
-      "summary": ""
+      "summary": "Micron Technology has delivered one of the market’s strongest multi year runs, and with the stock recently closing at US$801.79 the key issue is whether the company’s cash flows can carry that price. After such a shar..."
     },
     {
-      "title": "La AIE prevé una demanda récord de carbón en 2026 de 8.900 millones de toneladas",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T06:41:12Z",
-      "link": "https://es.investing.com/news/commodities-news/la-aie-preve-una-demanda-record-de-carbon-en-2026-de-8900-millones-de-toneladas-93CH-3968345",
+      "title": "Nvidia chip deal beneficiaries: TSMC, SK Hynix and memory suppliers",
+      "source": "Yahoo Finance",
+      "published": "2026-12-17T05:51:58Z",
+      "link": "https://finance.yahoo.com/technology/articles/nvidia-chip-deal-beneficiaries-tsmc-055158994.html?.tsrc=rss",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
         "XLK",
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
         "PLTR",
-        "ADA-EUR"
+        "TSM"
       ],
-      "summary": ""
-    },
-    {
-      "title": "El controlador de Intuitive Surgical vende acciones por 2,37 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T06:41:12Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-controlador-de-intuitive-surgical-vende-acciones-por-237-millones-de-dolares-93CH-3968344",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de Ingresos de Ouster vende acciones por 238.101 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T06:41:12Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-ingresos-de-ouster-vende-acciones-por-238101-dolares-93CH-3968343",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de Absci compra 356.500 dólares en acciones ordinarias",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T06:41:12Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-absci-compra-356500-dolares-en-acciones-ordinarias-93CH-3968342",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "GRAIL fija su oferta de acciones en 91 dólares por título para recaudar 350 millones",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T06:41:12Z",
-      "link": "https://es.investing.com/news/company-news/grail-fija-su-oferta-de-acciones-en-91-dolares-por-titulo-para-recaudar-350-millones-93CH-3968340",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Jack in the Box vende acciones por 22.157 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T06:41:12Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-jack-in-the-box-vende-acciones-por-22157-dolares-93CH-3968339",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El CFO de Ouster, Kenneth Gianella, vende 419.868 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T06:41:12Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-ouster-kenneth-gianella-vende-419868-dolares-en-acciones-93CH-3968338",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ETH-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Ejecutivo de Costco Pierre Riel vende acciones por 3,97 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T06:41:12Z",
-      "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-costco-pierre-riel-vende-acciones-por-397-millones-de-dolares-93CH-3968337",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "COST"
-      ],
-      "summary": ""
+      "summary": "Investing.com -- Bloomberg reported that Anthropic was seeking to raise $17 billion to buy more Nvidia chips. While the report entails a financing arrangement, not a purchase order sent to TSMC, every Nvidia GPU Anthr..."
     },
     {
       "title": "Prediction: This Will Be the Worst-Performing Magnificent Seven Stock in 2027",
@@ -251,54 +289,6 @@
         "PLTR"
       ],
       "summary": "AI stocks fueled a market bounce with Micron earnings and Commerce Secretary Lutnick's testimony ahead. F5 Networks, 10X Genomics led new buys."
-    },
-    {
-      "title": "Asia stocks rise on chipmaker gains; central bank decisions loom",
-      "source": "Yahoo Finance",
-      "published": "2026-12-17T03:52:05Z",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-rise-chipmaker-gains-035205001.html?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLK",
-        "SMH",
-        "AVGO",
-        "INTC",
-        "TXN",
-        "PLTR",
-        "LLY"
-      ],
-      "summary": "Investing.com-- Asian shares rose on Thursday with semiconductor stocks tracking a technology-driven rally on Wall Street, although lingering doubts over artificial intelligence investment and a series of upcoming cen..."
-    },
-    {
-      "title": "Nvidia's Best Quarter Ever Came With a List of Warnings. Here Are 3 Worth Reading.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-17T03:50:01Z",
-      "link": "https://www.fool.com/investing/2026/12/16/nvidia-s-best-quarter-ever-came-with-a-list-of-warnings-here-are-3-worth-reading/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLF",
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Nvidia's financials remain strong, but risks remain elevated."
-    },
-    {
-      "title": "Why AI Agents Making Money Is Scarier Than You Think",
-      "source": "Yahoo Finance",
-      "published": "2026-12-17T03:34:45Z",
-      "link": "https://myfirstmillion.videonest.co/videos/2682075/why-ai-agents-making-money-is-scarier-than-you-thi-99Ti3vPtgu?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Why AI Agents Making Money Is Scarier Than You Think"
     },
     {
       "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
