@@ -1,13 +1,48 @@
 {
-  "last_updated": "2026-12-17T04:01:15Z",
-  "overall_sentiment": 0.029,
+  "last_updated": "2026-12-17T04:11:17Z",
+  "overall_sentiment": 0.057,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "El director ejecutivo de Airbnb vende acciones por valor de 45.450 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T04:11:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-airbnb-vende-acciones-por-valor-de-45450-millones-de-dolares-93CH-3968284",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Directora de Erasca vende acciones por valor de 199.540 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T04:11:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directora-de-erasca-vende-acciones-por-valor-de-199540-dolares-93CH-3968283",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Bitcoin se mantiene plano por debajo de los 45.000 dólares antes de reuniones de bancos centrales",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T04:11:17Z",
+      "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-mantiene-plano-por-debajo-de-los-45000-dolares-antes-de-reuniones-de-bancos-centrales-3968285",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "BTC-EUR"
+      ],
+      "summary": ""
+    },
+    {
       "title": "¿Por qué sube hoy la acción de Samsung Electronics?",
       "source": "Investing.com ES",
-      "published": "2026-12-17T04:01:15Z",
+      "published": "2026-12-17T04:11:17Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-samsung-electronics-93CH-3968282",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -17,7 +52,7 @@
     {
       "title": "Un gigante de la memoria reporta hoy: ¿es esta acción elegida por IA una forma más discreta de aprovecharlo?",
       "source": "Investing.com ES",
-      "published": "2026-12-17T04:01:15Z",
+      "published": "2026-12-17T04:11:17Z",
       "link": "https://es.investing.com/news/stock-market-news/un-gigante-de-la-memoria-reporta-hoy-es-esta-accion-elegida-por-ia-una-forma-mas-discreta-de-aprovecharlo-3968281",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +62,7 @@
     {
       "title": "El director ejecutivo de Mbx Biosciences vende 1.241.400 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-17T04:01:15Z",
+      "published": "2026-12-17T04:11:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-mbx-biosciences-vende-1241400-dolares-en-acciones-93CH-3968280",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +72,7 @@
     {
       "title": "Las bolsas asiáticas suben impulsadas por los fabricantes de chips",
       "source": "Investing.com ES",
-      "published": "2026-12-17T04:01:15Z",
+      "published": "2026-12-17T04:11:17Z",
       "link": "https://es.investing.com/news/stock-market-news/las-bolsas-asiaticas-suben-impulsadas-por-los-fabricantes-de-chips-3968277",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -53,7 +88,7 @@
     {
       "title": "Director de Marqeta vende acciones por 4,88 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-17T04:01:15Z",
+      "published": "2026-12-17T04:11:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-marqeta-vende-acciones-por-488-millones-de-dolares-93CH-3968276",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -63,7 +98,7 @@
     {
       "title": "El director ejecutivo de Zoom vende casi 2 millones de dólares en acciones de la empresa",
       "source": "Investing.com ES",
-      "published": "2026-12-17T04:01:15Z",
+      "published": "2026-12-17T04:11:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-zoom-vende-casi-2-millones-de-dolares-en-acciones-de-la-empresa-93CH-3968275",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -73,7 +108,7 @@
     {
       "title": "El director ejecutivo de Ring Energy compra 45.635 dólares en acciones de la empresa",
       "source": "Investing.com ES",
-      "published": "2026-12-17T04:01:15Z",
+      "published": "2026-12-17T04:11:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-ring-energy-compra-45635-dolares-en-acciones-de-la-empresa-93CH-3968274",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -81,34 +116,39 @@
       "summary": ""
     },
     {
-      "title": "La directora ejecutiva de Lumexa Imaging vende acciones por 107.573 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T04:01:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/la-directora-ejecutiva-de-lumexa-imaging-vende-acciones-por-107573-dolares-93CH-3968273",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "Asia stocks rise on chipmaker gains; central bank decisions loom",
+      "source": "Yahoo Finance",
+      "published": "2026-12-17T03:52:05Z",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-rise-chipmaker-gains-035205001.html?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLK",
+        "SMH",
+        "AVGO",
+        "INTC",
+        "TXN",
+        "PLTR",
+        "LLY"
+      ],
+      "summary": "Investing.com-- Asian shares rose on Thursday with semiconductor stocks tracking a technology-driven rally on Wall Street, although lingering doubts over artificial intelligence investment and a series of upcoming cen..."
     },
     {
-      "title": "Directivo de Lumexa Imaging vende 6.087 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T04:01:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-lumexa-imaging-vende-6087-dolares-en-acciones-93CH-3968272",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El CFO de Lumexa Imaging vende acciones por 33.286 dólares para cubrir impuestos",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T04:01:15Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-lumexa-imaging-vende-acciones-por-33286-dolares-para-cubrir-impuestos-93CH-3968271",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "Nvidia's Best Quarter Ever Came With a List of Warnings. Here Are 3 Worth Reading.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-17T03:50:01Z",
+      "link": "https://www.fool.com/investing/2026/12/16/nvidia-s-best-quarter-ever-came-with-a-list-of-warnings-here-are-3-worth-reading/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLF",
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Nvidia's financials remain strong, but risks remain elevated."
     },
     {
       "title": "Why AI Agents Making Money Is Scarier Than You Think",
@@ -271,32 +311,6 @@
         "TSM"
       ],
       "summary": "A scandal at Nvidia could now hurt the company that helps make its chips."
-    },
-    {
-      "title": "Chevron (CVX) Gets Texas Approval For 2.7 Gigawatt Power Plant In Permian Basin",
-      "source": "Yahoo Finance",
-      "published": "2026-12-17T02:16:47Z",
-      "link": "https://finance.yahoo.com/energy/articles/chevron-cvx-gets-texas-approval-021647108.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "MSFT",
-        "CVX"
-      ],
-      "summary": "Chevron (NYSE: CVX) and a partner have received Texas approval for a 2.7 gigawatt power plant tied to a Microsoft data center in the Permian Basin. The permitted facility is described as one of the largest proposed po..."
-    },
-    {
-      "title": "Micron Stock Jumps 8% on Apple Deal, but Will Earnings Extend Rally or Sink It?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-17T02:11:00Z",
-      "link": "https://beincrypto.com/micron-earnings-rally-or-sink-stock/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "AAPL",
-        "LLY"
-      ],
-      "summary": "Micron stock jumped on an $8.5 billion Apple deal. Can Thursday's earnings report keep the rally going after a few green days?"
     },
     {
       "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
