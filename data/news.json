@@ -1,13 +1,43 @@
 {
-  "last_updated": "2026-12-17T01:21:10Z",
-  "overall_sentiment": 0.052,
+  "last_updated": "2026-12-17T01:31:16Z",
+  "overall_sentiment": 0.024,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Director ejecutivo de Cricut vende acciones por valor de 2.033.000 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T01:31:16Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-cricut-vende-acciones-por-valor-de-2033000-dolares-93CH-3968241",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El director de RRHH de Ryan Specialty vende acciones por 124.000 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T01:31:16Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-rrhh-de-ryan-specialty-vende-acciones-por-124000-dolares-93CH-3968240",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Ejecutivo de MannKind vende 156.104 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T01:31:16Z",
+      "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-mannkind-vende-156104-dolares-en-acciones-93CH-3968237",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "El COO de Arista Networks vende 243.750 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-17T01:21:10Z",
+      "published": "2026-12-17T01:31:16Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-coo-de-arista-networks-vende-243750-dolares-en-acciones-93CH-3968236",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -15,9 +45,22 @@
       "summary": ""
     },
     {
+      "title": "Trump anuncia que Microsoft y Amazon se unen al acuerdo de IA de la Casa Blanca",
+      "source": "Investing.com ES",
+      "published": "2026-12-17T01:31:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/trump-anuncia-que-microsoft-y-amazon-se-unen-al-acuerdo-de-ia-de-la-casa-blanca-3968239",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "MSFT",
+        "AMZN"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Empleo en Australia sube menos de lo previsto en noviembre; paro cae al 4,8%",
       "source": "Investing.com ES",
-      "published": "2026-12-17T01:21:10Z",
+      "published": "2026-12-17T01:31:16Z",
       "link": "https://es.investing.com/news/economic-indicators/empleo-en-australia-sube-menos-de-lo-previsto-en-noviembre-paro-cae-al-48-3968234",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +70,7 @@
     {
       "title": "El director ejecutivo de Snowflake vende acciones por valor de 139.601 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-17T01:21:10Z",
+      "published": "2026-12-17T01:31:16Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-snowflake-vende-acciones-por-valor-de-139601-dolares-93CH-3968233",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +80,7 @@
     {
       "title": "El vicepresidente de Tesla Xiaotong Zhu vende acciones por 12.000 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-17T01:21:10Z",
+      "published": "2026-12-17T01:31:16Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-vicepresidente-de-tesla-xiaotong-zhu-vende-acciones-por-12000-millones-de-dolares-93CH-3968232",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -49,7 +92,7 @@
     {
       "title": "Ejecutiva de Hilton Laura Fuentes vende acciones por 2,0 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-17T01:21:10Z",
+      "published": "2026-12-17T01:31:16Z",
       "link": "https://es.investing.com/news/insider-trading-news/ejecutiva-de-hilton-laura-fuentes-vende-acciones-por-20-millones-de-dolares-93CH-3968231",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -59,7 +102,7 @@
     {
       "title": "Resource Group International vende acciones de IBEX por 6 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-17T01:21:10Z",
+      "published": "2026-12-17T01:31:16Z",
       "link": "https://es.investing.com/news/insider-trading-news/resource-group-international-vende-acciones-de-ibex-por-6-millones-de-dolares-93CH-3968229",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -72,50 +115,6 @@
         "TEF.MC",
         "FER.MC"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Solid Power vende acciones por valor de 6.277 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T01:21:10Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-solid-power-vende-acciones-por-valor-de-6277-dolares-93CH-3968228",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SOL-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "El director legal de Procore Technologies vende 249.805 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T01:21:10Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-legal-de-procore-technologies-vende-249805-dolares-en-acciones-93CH-3968227",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de NexPoint Real Estate Finance compra 202.375 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T01:21:10Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-nexpoint-real-estate-finance-compra-202375-dolares-en-acciones-93CH-3968226",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "VNQ"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Director de Cryoport vende 185.000 dólares en acciones de la empresa",
-      "source": "Investing.com ES",
-      "published": "2026-12-17T01:21:10Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-cryoport-vende-185000-dolares-en-acciones-de-la-empresa-93CH-3968225",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
       "summary": ""
     },
     {
@@ -139,6 +138,18 @@
         "AMZN"
       ],
       "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”"
+    },
+    {
+      "title": "BTIG's Krinsky Says No S&P 500 Bottom Yet, Eyes 6,600",
+      "source": "Yahoo Finance",
+      "published": "2026-12-17T01:05:00Z",
+      "link": "https://beincrypto.com/sp-500-bottom-krinsky-6600-target/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY"
+      ],
+      "summary": "BTIG's Jonathan Krinsky says an S&P 500 bottom is not in yet, with an April price gap near 6,600 still to be filled."
     },
     {
       "title": "iPhone 18 shoppers have a Jan. 8 problem with Apple",
@@ -177,20 +188,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "Gustavo Trillo, fundador y CEO de Panza Capital, deja la gestora de fondos, que administra un patrimonio valorado en 220 millones de euros. Leer"
-    },
-    {
-      "title": "U.S. stock futures upbeat after tech rebound boosts Wall St",
-      "source": "Yahoo Finance",
-      "published": "2026-12-17T00:45:48Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-upbeat-tech-004548022.html?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "INTC"
-      ],
-      "summary": "Investing.com-- U.S. stock index futures rose on Wednesday evening after a sharp rebound in artificial intelligence stocks helped lift Wall Street from near eight-month lows."
     },
     {
       "title": "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks — META, ANT, NVDA, AVGO In Focus",
