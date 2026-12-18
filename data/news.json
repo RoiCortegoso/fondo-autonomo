@@ -1,114 +1,123 @@
 {
-  "last_updated": "2026-12-18T09:51:19Z",
+  "last_updated": "2026-12-18T10:01:15Z",
   "overall_sentiment": 0.052,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Banco de Finlandia eleva previsión de crecimiento para 2027",
+      "title": "BTIG inicia cobertura de KDP con recomendación de compra y objetivo de 41 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-18T09:51:19Z",
-      "link": "https://es.investing.com/news/economic-indicators/banco-de-finlandia-eleva-prevision-de-crecimiento-para-2027-93CH-3969786",
+      "published": "2026-12-18T10:01:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/btig-inicia-cobertura-de-kdp-con-recomendacion-de-compra-y-objetivo-de-41-dolares-93CH-3969839",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "BTIG inicia cobertura de Vita Coco con recomendación de compra",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T10:01:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/btig-inicia-cobertura-de-vita-coco-con-recomendacion-de-compra-93CH-3969838",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Calificación de NVIDIA reiterada por Raymond James ante investigación de chips en China",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T10:01:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/calificacion-de-nvidia-reiterada-por-raymond-james-ante-investigacion-de-chips-en-china-93CH-3969837",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SMH",
+        "VNQ",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "TSM",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Suja Life inicia cobertura con recomendación de compra y precio objetivo de 13 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T10:01:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/suja-life-inicia-cobertura-con-recomendacion-de-compra-y-precio-objetivo-de-13-dolares-93CH-3969836",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Truist sube el precio objetivo de CarMax a 61 dólares tras superar previsiones",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T10:01:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/truist-sube-el-precio-objetivo-de-carmax-a-61-dolares-tras-superar-previsiones-93CH-3969835",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Kocher: posible subida de tipos del BCE en 2027",
+      "title": "Coca-Cola recibe calificación neutral de BTIG por valoración elevada",
       "source": "Investing.com ES",
-      "published": "2026-12-18T09:51:19Z",
-      "link": "https://es.investing.com/news/economy-news/kocher-posible-subida-de-tipos-del-bce-en-2027-93CH-3969785",
+      "published": "2026-12-18T10:01:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/cocacola-recibe-calificacion-neutral-de-btig-por-valoracion-elevada-93CH-3969834",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "KO",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de Accenture?",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T10:01:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-accenture-93CH-3969833",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El CFO de Pasithea Therapeutics compra acciones por 13.455 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T10:01:15Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-pasithea-therapeutics-compra-acciones-por-13455-dolares-93CH-3969827",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las bolsas europeas, estables tras la aprobación del fármaco de Novo y la decisión del BCE",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T10:01:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-bolsas-europeas-estables-tras-la-aprobacion-del-farmaco-de-novo-y-la-decision-del-bce-3969828",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [
+        "BAC",
         "SAN.MC",
         "BBVA.MC"
       ],
       "summary": ""
     },
     {
-      "title": "El presidente ejecutivo de Adobe, Shantanu Narayen, vende acciones por 19,8 millones de dólares",
+      "title": "Mizuho rebaja la calificación de XPLR Infrastructure por valoración",
       "source": "Investing.com ES",
-      "published": "2026-12-18T09:51:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-presidente-ejecutivo-de-adobe-shantanu-narayen-vende-acciones-por-198-millones-de-dolares-93CH-3969759",
+      "published": "2026-12-18T10:01:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/mizuho-rebaja-la-calificacion-de-xplr-infrastructure-por-valoracion-93CH-3969823",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "EWJ",
-        "ADBE"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "El director ejecutivo de Kingsway compra 2.500 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T09:51:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-kingsway-compra-2500-dolares-en-acciones-93CH-3969758",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Ejecutivo de NB Bancorp compra acciones por 9.912 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T09:51:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-nb-bancorp-compra-acciones-por-9912-dolares-93CH-3969757",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Bolsas europeas: rebote del viernes frente a semana en rojo; cómo operar hoy",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T09:51:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/bolsas-europeas-rebote-del-viernes-frente-a-semana-en-rojo-como-operar-hoy-3969756",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El consejero general de Globalstar vende 708.242 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T09:51:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-consejero-general-de-globalstar-vende-708242-dolares-en-acciones-93CH-3969755",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Nike?",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T09:51:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-nike-93CH-3969754",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Micron Technology?",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T09:51:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-micron-technology-93CH-3969753",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las previsiones de Micron decepcionan; el Banco de Japón sube los tipos",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T09:51:19Z",
-      "link": "https://es.investing.com/news/economy-news/las-previsiones-de-micron-decepcionan-el-banco-de-japon-sube-los-tipos-3969746",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "EWJ"
+        "CAT"
       ],
       "summary": ""
     },
@@ -297,20 +306,6 @@
       "summary": "Sen. John Kennedy (R-La.) said Thursday that China’s access to “advanced” Nvidia Corp. (NASDAQ:NVDA) chips is already far beyond Washington’s control, while cryptocurrency punters bet on the stock’s swings. Kennedy Ma..."
     },
     {
-      "title": "Tesla and SpaceX Aren't Merging. What Does That Mean for Investors?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T08:05:02Z",
-      "link": "https://www.fool.com/investing/2026/12/18/tesla-and-spacex-aren-t-merging-what-does-that-mean-for-investors/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "PLTR"
-      ],
-      "summary": "Tesla and SpaceX aren't merging after failing to agree on valuation and other terms. But does that change their investment cases?"
-    },
-    {
       "title": "Prediction: The Next Phase of the AI Boom Will Produce a New Set of Winners. Here's What I'd Buy Now.",
       "source": "Yahoo Finance",
       "published": "2026-12-18T08:05:02Z",
@@ -326,6 +321,20 @@
         "TSM"
       ],
       "summary": "AI chips need a building and the power to run on. Three ETFs offer a way to own that part of the boom."
+    },
+    {
+      "title": "Tesla and SpaceX Aren't Merging. What Does That Mean for Investors?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T08:05:02Z",
+      "link": "https://www.fool.com/investing/2026/12/18/tesla-and-spacex-aren-t-merging-what-does-that-mean-for-investors/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "TSLA",
+        "PLTR"
+      ],
+      "summary": "Tesla and SpaceX aren't merging after failing to agree on valuation and other terms. But does that change their investment cases?"
     },
     {
       "title": "Nvidia Reportedly Hired Lobbyists And PR Firms To Shape Chip Export Policy, As Howard Lutnick Defends Jensen Huang",
