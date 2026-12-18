@@ -1,115 +1,126 @@
 {
-  "last_updated": "2026-12-18T15:31:23Z",
-  "overall_sentiment": -0.017,
+  "last_updated": "2026-12-18T15:41:33Z",
+  "overall_sentiment": -0.022,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "¿Por qué se dispara hoy la acción de Palo Alto Networks?",
+      "title": "¿Por qué las acciones de Norwegian Cruise Line suben hoy?",
       "source": "Investing.com ES",
-      "published": "2026-12-18T15:31:23Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-palo-alto-networks-93CH-3970303",
+      "published": "2026-12-18T15:41:33Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-norwegian-cruise-line-suben-hoy-93CH-3970340",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de AvePoint alcanza un máximo de 52 semanas en 19,3 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T15:41:33Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-avepoint-alcanza-un-maximo-de-52-semanas-en-193-dolares-93CH-3970338",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Eledon Pharmaceuticals?",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T15:41:33Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-eledon-pharmaceuticals-93CH-3970337",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
-        "PANW"
+        "XLV",
+        "JNJ",
+        "SAN.PA"
       ],
       "summary": ""
     },
     {
-      "title": "Texas Capital reitera su calificación de compra para Ionic Digital por la vía ERCOT",
+      "title": "¿Por qué se dispara hoy la acción de Rigetti Computing?",
       "source": "Investing.com ES",
-      "published": "2026-12-18T15:31:23Z",
-      "link": "https://es.investing.com/news/analyst-ratings/texas-capital-reitera-su-calificacion-de-compra-para-ionic-digital-por-la-via-ercot-93CH-3970302",
+      "published": "2026-12-18T15:41:33Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-rigetti-computing-93CH-3970336",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "GordonMD adquiere 244.928 dólares en acciones de Pyxis Oncology",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T15:41:33Z",
+      "link": "https://es.investing.com/news/insider-trading-news/gordonmd-adquiere-244928-dolares-en-acciones-de-pyxis-oncology-93CH-3970335",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Truist recorta el precio objetivo de Nike a 24 dólares por caídas en ingresos y presión en márgenes",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T15:41:33Z",
+      "link": "https://es.investing.com/news/analyst-ratings/truist-recorta-el-precio-objetivo-de-nike-a-24-dolares-por-caidas-en-ingresos-y-presion-en-margenes-93CH-3970333",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Truist reitera su recomendación de compra en Clean Harbors por perspectivas de crecimiento para 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T15:41:33Z",
+      "link": "https://es.investing.com/news/analyst-ratings/truist-reitera-su-recomendacion-de-compra-en-clean-harbors-por-perspectivas-de-crecimiento-para-2027-93CH-3970331",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
         "VNQ"
       ],
       "summary": ""
     },
     {
-      "title": "La acción de BlackBerry alcanza un máximo de 52 semanas en 13,61 dólares",
+      "title": "Truist Securities eleva el precio objetivo de Universal Technical Institute a 30 dólares tras visita al campus",
       "source": "Investing.com ES",
-      "published": "2026-12-18T15:31:23Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-blackberry-alcanza-un-maximo-de-52-semanas-en-1361-dolares-93CH-3970300",
+      "published": "2026-12-18T15:41:33Z",
+      "link": "https://es.investing.com/news/analyst-ratings/truist-securities-eleva-el-precio-objetivo-de-universal-technical-institute-a-30-dolares-tras-visita-al-campus-93CH-3970329",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "La acción de Extreme Networks alcanza un máximo de 52 semanas en 33,74 dólares",
+      "title": "Keefe, Bruyette & Woods mantiene el precio objetivo de Progressive en 264 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-18T15:31:23Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-extreme-networks-alcanza-un-maximo-de-52-semanas-en-3374-dolares-93CH-3970299",
+      "published": "2026-12-18T15:41:33Z",
+      "link": "https://es.investing.com/news/analyst-ratings/keefe-bruyette--woods-mantiene-el-precio-objetivo-de-progressive-en-264-dolares-93CH-3970328",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "La acción de JFrog alcanza máximos históricos de 122,67 dólares",
+      "title": "Truist recorta el precio objetivo de Lennar a 60 dólares por resultados débiles",
       "source": "Investing.com ES",
-      "published": "2026-12-18T15:31:23Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-jfrog-alcanza-maximos-historicos-de-12267-dolares-93CH-3970298",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de SentinelOne alcanza un máximo de 52 semanas en 34,2 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T15:31:23Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-sentinelone-alcanza-un-maximo-de-52-semanas-en-342-dolares-93CH-3970297",
+      "published": "2026-12-18T15:41:33Z",
+      "link": "https://es.investing.com/news/analyst-ratings/truist-recorta-el-precio-objetivo-de-lennar-a-60-dolares-por-resultados-debiles-93CH-3970327",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "La acción de Nike cae a su mínimos de 52 semanas en 31,96 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T15:31:23Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-nike-cae-a-su-minimos-de-52-semanas-en-3196-dolares-93CH-3970295",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Ondas suben tras ganar contrato de drones del Ejército",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T15:31:23Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-ondas-suben-tras-ganar-contrato-de-drones-del-ejercito-93CH-3970294",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Jefferies reitera su recomendación de mantener Kennametal por ajuste en precios del tungsteno",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T15:31:23Z",
-      "link": "https://es.investing.com/news/analyst-ratings/jefferies-reitera-su-recomendacion-de-mantener-kennametal-por-ajuste-en-precios-del-tungsteno-93CH-3970293",
+      "title": "Nvidia reportedly upping chip compliance controls amid smuggling scandal",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T15:22:03Z",
+      "link": "https://finance.yahoo.com/technology/article/nvidia-reportedly-upping-chip-compliance-controls-amid-smuggling-scandal-152203156.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "VNQ",
-        "META"
+        "NVDA"
       ],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Rapid7 alcanza un máximo de 52 semanas en 20,33 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T15:31:23Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-rapid7-alcanza-un-maximo-de-52-semanas-en-2033-dolares-93CH-3970291",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "Nvidia is increasing its export control efforts."
     },
     {
       "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
@@ -149,6 +160,47 @@
         "PLTR"
       ],
       "summary": "Everyday costs and shorter-term goals make saving for the future difficult for Gen Z and millennials"
+    },
+    {
+      "title": "VIX Today: What Wall Street’s Fear Gauge Is Telling Investors at the Opening Bell",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T15:11:28Z",
+      "link": "https://247wallst.com/investing/2026/12/18/vix-today-what-wall-streets-fear-gauge-is-telling-investors-at-the-opening-bell-2/?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "DIA"
+      ],
+      "summary": "The Cboe Volatility Index (VIX), the market's key measure of expected swings, closed at 20.4 on December 17, down 14% from the prior session. That drop pulled the gauge to the edge of its normal range after weeks of e..."
+    },
+    {
+      "title": "S&P 500 Today: What Investors Need to Know at the Stock Market’s Open",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T15:09:52Z",
+      "link": "https://247wallst.com/investing/2026/12/18/sp-500-today-what-investors-need-to-know-at-the-stock-markets-open/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "DIA"
+      ],
+      "summary": "The S&P 500 Index slipped at Friday's open. The SPDR S&P 500 ETF Trust (NYSEARCA:SPY), which tracks it, was down about 0.3% minutes into trading. The S&P 500 is losing ground because of one report from last night. Wal..."
+    },
+    {
+      "title": "Oracle Stock Has Risen for 5 Straight Days. Buy or Take Profits?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T15:08:36Z",
+      "link": "https://247wallst.com/investing/2026/12/18/oracle-stock-has-risen-for-5-straight-days-buy-or-take-profits/?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "ORCL",
+        "PLTR",
+        "BAC"
+      ],
+      "summary": "Oracle just posted triple-digit cloud growth and a $638 billion backlog, yet its cash burn and one giant customer keep one analyst on the sidelines. A cheaper AI rival may offer a safer way to play the rebound."
     },
     {
       "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
@@ -271,49 +323,6 @@
       "summary": "The Dow Jones index rises Friday ahead of a key inflation survey. Micron stock dives on earnings just after the market open."
     },
     {
-      "title": "Elon Musk Wants Tesla Robotaxis Nationwide, but a Texas Crash Has Disrupted Expansion",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T14:40:09Z",
-      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64289648/tesla-robotaxi-expansion-texas-crash?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-      "sentiment_score": -0.333,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "QQQ",
-        "TSLA",
-        "UBER"
-      ],
-      "summary": "Elon Musk wants to take Tesla (NASDAQ:TSLA) robotaxis nationwide. But following a Cybercab crash in Texas this week, Tesla’s cars appear to be avoiding faster roads, splitting its Austin service area in two. At Davos..."
-    },
-    {
-      "title": "System-on-a-Chip (SoC) - Global Strategic Business Report 2026: Secure Share of a $126.6B Revenue Surge by 2032 with Apple, NVIDIA, Qualcomm, Samsung, and Intel",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T14:40:00Z",
-      "link": "https://finance.yahoo.com/technology/articles/system-chip-soc-global-strategic-144000723.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "AAPL",
-        "NVDA",
-        "QCOM",
-        "INTC"
-      ],
-      "summary": "Dublin, Dec. 18, 2026 (GLOBE NEWSWIRE) -- \"System-on-a-Chip (SoC) - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global System-on-a-Chip (SoC) market was valued at US..."
-    },
-    {
-      "title": "Trump's Impeachment Odds Top 50% After Epstein Veto Defeat: The Last 3 Times, Stocks Did Something Surprising",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T14:39:36Z",
-      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64289590/trump-impeachment-odds-stock-market-epstein-files-veto?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "ETH-EUR"
-      ],
-      "summary": "Donald Trump suffered one of the heaviest defeats of his presidency in Congress on Thursday. Wall Street celebrated one of its best days of the year. The House voted 415-5 to override his veto of a bill forcing the re..."
-    },
-    {
       "title": "Micron’s days of blowout earnings forecasts may be in the past",
       "source": "MarketWatch",
       "published": "2026-12-18T14:32:00Z",
@@ -322,24 +331,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant."
-    },
-    {
-      "title": "Global AI Content Generation Market Opportunities and Strategies to 2035 | Capitalize on Cloud, Video and SME Growth with OpenAI, Google, Microsoft and Adobe",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T14:25:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/global-ai-content-generation-market-142500513.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "GOOGL",
-        "ORCL",
-        "ADBE",
-        "INTC",
-        "PLTR"
-      ],
-      "summary": "Dublin, Dec. 18, 2026 (GLOBE NEWSWIRE) -- \"AI Content Generation Global Market Opportunities and Strategies to 2035\" has been added to ResearchAndMarkets.com's offering. The global artificial intelligence (AI) content..."
     },
     {
       "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
