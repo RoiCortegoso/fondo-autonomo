@@ -1,13 +1,85 @@
 {
-  "last_updated": "2026-12-18T08:51:12Z",
-  "overall_sentiment": 0.005,
+  "last_updated": "2026-12-18T09:01:39Z",
+  "overall_sentiment": 0.048,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "¿Por qué sube hoy la acción de Nexans?",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T09:01:39Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-nexans-93CH-3969740",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué se dispara hoy la acción de Euroapi?",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T09:01:39Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-euroapi-93CH-3969739",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de XP Power caen un 7% tras acuerdo de 59 millones de dólares con Comet",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T09:01:39Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-xp-power-caen-un-7-tras-acuerdo-de-59-millones-de-dolares-con-comet-93CH-3969738",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "FTSE 100: Las acciones abren al alza tras la decisión del Banco de Inglaterra",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T09:01:39Z",
+      "link": "https://es.investing.com/news/stock-market-news/ftse-100-las-acciones-abren-al-alza-tras-la-decision-del-banco-de-inglaterra-3969737",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El CFO de Kodiak Sciences vende acciones por 3,79 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T09:01:39Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-kodiak-sciences-vende-acciones-por-379-millones-de-dolares-93CH-3969735",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director ejecutivo de Definium Therapeutics vende 321.514 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T09:01:39Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-definium-therapeutics-vende-321514-dolares-en-acciones-93CH-3969734",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "LINK-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El director ejecutivo de a.k.a. Brands compra casi 50.000 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T09:01:39Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-aka-brands-compra-casi-50000-dolares-en-acciones-93CH-3969733",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Las acciones de Nexans suben tras reducir su ampliación de capital para Viakable",
       "source": "Investing.com ES",
-      "published": "2026-12-18T08:51:12Z",
+      "published": "2026-12-18T09:01:39Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-nexans-suben-tras-reducir-su-ampliacion-de-capital-para-viakable-93CH-3969731",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -17,7 +89,7 @@
     {
       "title": "Las bolsas europeas rebotan desde mínimos de tres semanas",
       "source": "Investing.com ES",
-      "published": "2026-12-18T08:51:12Z",
+      "published": "2026-12-18T09:01:39Z",
       "link": "https://es.investing.com/news/stock-market-news/las-bolsas-europeas-rebotan-desde-minimos-de-tres-semanas-3969732",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -27,7 +99,7 @@
     {
       "title": "EUROAPI se dispara tras el acuerdo de suministro con Sanofi y la extensión del bloqueo de acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-18T08:51:12Z",
+      "published": "2026-12-18T09:01:39Z",
       "link": "https://es.investing.com/news/stock-market-news/euroapi-se-dispara-tras-el-acuerdo-de-suministro-con-sanofi-y-la-extension-del-bloqueo-de-acciones-93CH-3969729",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,83 +109,30 @@
       "summary": ""
     },
     {
-      "title": "Directiva de ZipRecruiter Amy Garefis vende 26.823 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T08:51:12Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directiva-de-ziprecruiter-amy-garefis-vende-26823-dolares-en-acciones-93CH-3969728",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director ejecutivo de FS Credit Opportunities compra 638.389 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T08:51:12Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-fs-credit-opportunities-compra-638389-dolares-en-acciones-93CH-3969727",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Ha terminado el BCE de subir tipos? Deutsche Bank ve más obstáculos para marzo",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T08:51:12Z",
-      "link": "https://es.investing.com/news/economy-news/ha-terminado-el-bce-de-subir-tipos-deutsche-bank-ve-mas-obstaculos-para-marzo-3969724",
+      "title": "El precio del Bitcoin hoy, 18 de diciembre: el Bitcoin no logra mantener los 45.000 dólares",
+      "source": "Expansión Mercados",
+      "published": "2026-12-18T08:49:20Z",
+      "link": "https://www.expansion.com/mercados/bitcoin/2026/12/18/precio-bitcoin-hoy-18-diciembre-bitcoin-logra-mantener-45-000-dolares.html",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "SAN.MC",
-        "BBVA.MC"
+        "BTC-EUR"
       ],
-      "summary": ""
+      "summary": "Desciende el precio del bitcoin hoy 18 de diciembre y se queda en 44.747,07 dólares. Leer"
     },
     {
-      "title": "Ejecutivo de Walt Disney Brent Woodford vende 268.440 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T08:51:12Z",
-      "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-walt-disney-brent-woodford-vende-268440-dolares-en-acciones-93CH-3969721",
+      "title": "Apple Emerged As The Unexpected Big Tech Winner — It Now Has Big Plans For 2027",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T08:36:13Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/apple-emerged-as-the-unexpected-big-tech-winner-it-now-has-big-plans-for-2027/cNdd0W6RaPY?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "USO",
-        "DIS"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Invertir con IA? Mira estas carteras que baten su índice de referencia",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T08:51:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/invertir-con-ia-mira-estas-carteras-que-baten-su-indice-de-referencia-3969719",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de HF Sinclair vende acciones por 86.101 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T08:51:12Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-hf-sinclair-vende-acciones-por-86101-dolares-93CH-3969717",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
+        "QQQ",
         "XLK",
-        "PLTR"
+        "AAPL"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Cadence Design Systems vende acciones por 614.120 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T08:51:12Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-cadence-design-systems-vende-acciones-por-614120-dolares-93CH-3969718",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "Apple is planning a product bonanza for iPhone’s 20th anniversary year."
     },
     {
       "title": "Asian stock markets head into weekend on AI-backed rally",
@@ -204,6 +223,25 @@
       "summary": "Tesla and SpaceX aren't merging after failing to agree on valuation and other terms. But does that change their investment cases?"
     },
     {
+      "title": "Nvidia Reportedly Hired Lobbyists And PR Firms To Shape Chip Export Policy, As Howard Lutnick Defends Jensen Huang",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T07:50:07Z",
+      "link": "https://finance.yahoo.com/technology/articles/nvidia-reportedly-hired-lobbyists-pr-075007421.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
+      ],
+      "summary": "Nvidia Corp. (NASDAQ:NVDA) reportedly ran a years-long campaign that used lobbyists, outside firms, and pressure on critics to loosen U.S. export controls on its chips. Nvidia Spends Big on Washington The effort rampe..."
+    },
+    {
       "title": "SPY, QQQ Hold Up Amid Tech Rally, But This Asian Market Has Come Out On Top",
       "source": "Yahoo Finance",
       "published": "2026-12-18T07:22:39Z",
@@ -288,37 +326,6 @@
         "PLTR"
       ],
       "summary": "Claiming the loss means going a month without a stock that jumped 31% in one day in November."
-    },
-    {
-      "title": "Chamath Palihapitiya Warns AI ‘Downward Spiral’ Risks Recession — But Nvidia’s Chip Demand Defies Dot-Com Fears",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T04:51:13Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/chamath-palihapitiya-ai-downward-spiral-risks-recession-nvidia-chip-demand-defies-dot-com-fears/cNddaWbRaPJ?.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "DIA",
-        "XLK",
-        "NVDA",
-        "GOOGL",
-        "AMZN",
-        "PLTR",
-        "LINK-EUR"
-      ],
-      "summary": "He cautioned against abandoning AI too soon, highlighting how Google and Amazon shares averaged 146 times their August 2004 prices at their respective 2026 peaks."
-    },
-    {
-      "title": "Nvidia Options Went Wild During Howard Lutnick’s Senate Grilling and One Seller Collected $13 Million: Report",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T04:35:46Z",
-      "link": "https://finance.yahoo.com/markets/options/articles/nvidia-options-went-wild-during-043546698.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "NVDA"
-      ],
-      "summary": "Nvidia Corp. (NASDAQ:NVDA) options volume reportedly jumped during Commerce Secretary Howard Lutnick‘s Senate testimony on Thursday, well above the subdued session when CEO Jensen Huang testified. A Tale of Two Hearin..."
     },
     {
       "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
@@ -472,16 +479,6 @@
         "ADA-EUR"
       ],
       "summary": "La firma fundada en 2019 por Borja Oyarzábal y Borja Pérez Arauna cuenta con unos activos bajo gestión de 4.000 millones de euros entre sus tres estrategias: fondos de ‘private equity’, de deuda privada y de fondos. Leer"
-    },
-    {
-      "title": "Las subidas de tipos dejan en pérdidas al fondo de Diego Megía, dueño de Estudiantes",
-      "source": "Expansión Mercados",
-      "published": "2026-12-17T23:08:55Z",
-      "link": "https://www.expansion.com/mercados/2026/12/18/subidas-tipos-dejan-perdidas-fondo-diego-megia-dueno-estudiantes.html",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": "Leer"
     }
   ]
 }
