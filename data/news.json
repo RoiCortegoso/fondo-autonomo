@@ -1,119 +1,221 @@
 {
-  "last_updated": "2026-12-18T16:31:22Z",
-  "overall_sentiment": 0.186,
-  "overall_sentiment_label": "Positivo",
+  "last_updated": "2026-12-18T16:41:19Z",
+  "overall_sentiment": 0.143,
+  "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Exclusiva: El director ejecutivo de NCR Voyix detalla sus ambiciones de crecimiento",
+      "title": "La acción de Impinj alcanza un máximo de 52 semanas en 215,85 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-18T16:31:22Z",
-      "link": "https://es.investing.com/news/stock-market-news/exclusiva-el-director-ejecutivo-de-ncr-voyix-detalla-sus-ambiciones-de-crecimiento-3970354",
+      "published": "2026-12-18T16:41:19Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-impinj-alcanza-un-maximo-de-52-semanas-en-21585-dolares-93CH-3970384",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de CDW alcanza un máximo de 52 semanas en 188,95 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T16:41:19Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-cdw-alcanza-un-maximo-de-52-semanas-en-18895-dolares-93CH-3970383",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Informe de resultados: Carnival bate récords en el Q4 de 2026 y sus acciones suben",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T16:41:19Z",
+      "link": "https://es.investing.com/news/transcripts/informe-de-resultados-carnival-bate-records-en-el-q4-de-2026-y-sus-acciones-suben-93CH-3970382",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Los accionistas de Vail Resorts eligen directores y aprueban plan de incentivos",
+      "title": "La acción BPYPO alcanza su mínimos de 52 semanas en 13,3 USD",
       "source": "Investing.com ES",
-      "published": "2026-12-18T16:31:22Z",
-      "link": "https://es.investing.com/news/sec-filings/los-accionistas-de-vail-resorts-eligen-directores-y-aprueban-plan-de-incentivos-93CH-3970351",
+      "published": "2026-12-18T16:41:19Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-bpypo-alcanza-su-minimos-de-52-semanas-en-133-usd-93CH-3970381",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Nvidia podría ganar más alquilando sus chips de IA que vendiéndolos",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T16:41:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/nvidia-podria-ganar-mas-alquilando-sus-chips-de-ia-que-vendiendolos-3970380",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "TSM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Williams (Fed de NY) anticipa subidas de tipos por el gasto en IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T16:41:19Z",
+      "link": "https://es.investing.com/news/economy-news/williams-fed-de-ny-anticipa-subidas-de-tipos-por-el-gasto-en-ia-3970377",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El auge de la IA probablemente impulsará los tipos de interés al alza",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T16:41:19Z",
+      "link": "https://es.investing.com/news/economic-indicators/el-auge-de-la-ia-probablemente-impulsara-los-tipos-de-interes-al-alza-3970375",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "TLT"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Aspire-Lakewood Holdings aclara la fecha de su junta anual tras un error en el documento de representación",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T16:41:19Z",
+      "link": "https://es.investing.com/news/sec-filings/aspirelakewood-holdings-aclara-la-fecha-de-su-junta-anual-tras-un-error-en-el-documento-de-representacion-93CH-3970372",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de Esquire Financial vende acciones por 56.335 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T16:41:19Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-esquire-financial-vende-acciones-por-56335-dolares-93CH-3970371",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Tenet Healthcare alcanza máximos históricos en 301,54 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T16:41:19Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-tenet-healthcare-alcanza-maximos-historicos-en-30154-dolares-93CH-3970369",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLV",
+        "UNH"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
+      "source": "MarketWatch",
+      "published": "2026-12-18T16:38:00Z",
+      "link": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "XLK",
-        "PLTR"
+        "PLTR",
+        "ETH-EUR"
       ],
-      "summary": ""
+      "summary": "A new breed of apps in China is helping consumers resist the temptation to spend money, whether on a pair of pants or a takeout coffee. Now they’re working out how to make money doing it."
     },
     {
-      "title": "La acción de Vericel alcanza un máximo de 52 semanas en 63,84 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T16:31:22Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-vericel-alcanza-un-maximo-de-52-semanas-en-6384-dolares-93CH-3970350",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "10 Tips for Harvesting Investment Losses",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T16:24:22Z",
+      "link": "https://www.fool.com/investing/2026/12/18/10-tips-for-harvesting-investment-losses/?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [],
-      "summary": ""
+      "summary": "You can lower your tax bill with these savvy strategies -- provided you follow the rules."
     },
     {
-      "title": "Las acciones de Surgery Partners alcanzan un máximo de 52 semanas en 27,23 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T16:31:22Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-surgery-partners-alcanzan-un-maximo-de-52-semanas-en-2723-dolares-93CH-3970349",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "MTU Aero Engines estudia una oferta rival por Melrose Industries",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T16:31:22Z",
-      "link": "https://es.investing.com/news/stock-market-news/mtu-aero-engines-estudia-una-oferta-rival-por-melrose-industries-3970348",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Cisco alcanza máximos históricos en 130,37 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T16:31:22Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-cisco-alcanza-maximos-historicos-en-13037-dolares-93CH-3970344",
-      "sentiment_score": 0.5,
+      "title": "Is Micron Stock a Buy for 2027 After Another Record Quarter?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T16:22:01Z",
+      "link": "https://www.fool.com/investing/2026/12/18/is-micron-stock-a-buy-for-2027-after-another-record-quarter/?.tsrc=rss",
+      "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
-      "summary": ""
+      "summary": "The memory chipmaker's revenue more than quadrupled, but its profit margin has stopped climbing."
     },
     {
-      "title": "¿Por qué se dispara hoy la acción de Palantir?",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T16:31:22Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-palantir-93CH-3970342",
+      "title": "The 5 Best Vanguard Bond ETFs for 2027",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T16:20:02Z",
+      "link": "https://www.fool.com/investing/2026/12/18/5-best-vanguard-bond-etfs-for-2027/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "PLTR"
+        "DIA"
       ],
-      "summary": ""
+      "summary": "These five Vanguard bond ETFs could offer attractive income, downside protection, and capital appreciation potential in 2027."
     },
     {
-      "title": "Mizuho presenta sus valores favoritos de petróleo y gas para 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T16:31:22Z",
-      "link": "https://es.investing.com/news/stock-market-news/mizuho-presenta-sus-valores-favoritos-de-petroleo-y-gas-para-2027-3970343",
+      "title": "Nike's China Revenue Fell 29% and Sportswear Dropped 16%. Here's Where Nike's Turnaround Stands.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T16:20:02Z",
+      "link": "https://www.fool.com/investing/2026/12/18/nikes-china-revenue-fell-29-and-sportswear-dropped-16-heres-where-nikes-turnaround-stands/?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "ADS.DE"
+      ],
+      "summary": "The company has been running on two years of turnaround plans."
+    },
+    {
+      "title": "Huang Safety as Nvidia CEO Holds, For Now, Says Ives",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T16:08:25Z",
+      "link": "https://finance.yahoo.com/video/huang-safety-nvidia-ceo-holds-160825590.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "XLE",
-        "USO",
-        "XOM",
-        "CVX",
-        "TTE.PA"
+        "XLK",
+        "TLT",
+        "NVDA",
+        "PLTR"
       ],
-      "summary": ""
+      "summary": "Commerce Secretary Howard Lutnick blamed Treasury Secretary Scott Bessent and other Trump administration officials for gaps in US export controls, in a combative defense against accusations that his department had all..."
     },
     {
-      "title": "¿Por qué las acciones de Norwegian Cruise Line suben hoy?",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T16:31:22Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-norwegian-cruise-line-suben-hoy-93CH-3970340",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de AvePoint alcanza un máximo de 52 semanas en 19,3 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T16:31:22Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-avepoint-alcanza-un-maximo-de-52-semanas-en-193-dolares-93CH-3970338",
+      "title": "Bill Ackman Says Stocks Are “Stupid Cheap.” Wall Street’s AI Panic Has Created the Best Buying Opportunity in 6 Years.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T16:06:55Z",
+      "link": "https://247wallst.com/?p=1736962&.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "While the market bleeds through a losing streak not seen since 1941, Bill Ackman is quietly shopping. His list includes a few AI giants, but one chip darling at a bargain price gets a firm pass. Here's why."
+    },
+    {
+      "title": "10 Big Funds Bought SK hynix Last Quarter. It’s Down 31% Since. Time to Buy?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T16:06:36Z",
+      "link": "https://www.tikr.com/blog/10-big-funds-bought-sk-hynix-last-quarter-its-down-33-since-time-to-buy?ref=yahoofinance&tlnk=yf-261218-3pfr338x&.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "DIA"
+      ],
+      "summary": "Key TakeawaysTen big funds, led by Dragoneer and Coatue, bought SK hynix’s US shares in the third quarter, and the stock is down 31% since Sept. 30."
     },
     {
       "title": "Nike Just Didn’t Do It in Latest Earnings",
@@ -155,19 +257,6 @@
         "CAT"
       ],
       "summary": "A Wall Street strategist reveals his favorite AI stocks for 2027 as the industry shifts from building infrastructure to putting the technology to work."
-    },
-    {
-      "title": "Why Did Oracle Stock Jump?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T15:54:42Z",
-      "link": "https://www.trefis.com/stock/orcl/articles/636811/why-did-oracle-stock-jump/2026-12-18?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "TSLA",
-        "ORCL"
-      ],
-      "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer."
     },
     {
       "title": "Short Covering, Year-End Positioning May Be Amplifying Chip Stock Rally, Says UBS — Urges Caution On Rebound",
@@ -225,91 +314,6 @@
         "PLTR"
       ],
       "summary": "The stock market started the week poorly but staged big, AI-led rebounds. Oracle, Micron and Tesla were big movers on news."
-    },
-    {
-      "title": "Neither MSFO nor MSFU Holds Microsoft the Way Most Investors Assume",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T15:43:15Z",
-      "link": "https://247wallst.com/investing/etf/2026/12/18/neither-msfo-nor-msfu-holds-microsoft-the-way-most-investors-assume/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "PLTR"
-      ],
-      "summary": "One Microsoft fund pays weekly and the other chases double the daily move, yet both stumbled when the stock slid. Each carries a hidden flaw that could quietly drain a retirement-minded investor's portfolio."
-    },
-    {
-      "title": "Another Threat to Its Future, Tesla Robotaxi Crash",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T15:38:37Z",
-      "link": "https://247wallst.com/investing/2026/12/18/another-threat-to-its-future-tesla-robotaxi-crash/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "TSLA",
-        "UBER"
-      ],
-      "summary": "A robotaxi swerved in suburban Austin, and police called it an evasive maneuver. The real damage may come after the wreckage clears, when local officials and regulators take control of a story Tesla and Waymo can neve..."
-    },
-    {
-      "title": "Most of the Market Is Climbing. Chip Stocks Aren't.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T15:37:52Z",
-      "link": "https://finance.yahoo.com/m/1597d950-5096-36a1-96fb-98f763fa5bf4/most-of-the-market-is.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "The major indexes are on track for a third straight day of gains, and most stocks are taking part in the rise."
-    },
-    {
-      "title": "Nvidia reportedly upping chip compliance controls amid smuggling scandal",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T15:22:03Z",
-      "link": "https://finance.yahoo.com/technology/article/nvidia-reportedly-upping-chip-compliance-controls-amid-smuggling-scandal-152203156.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Nvidia is increasing its export control efforts."
-    },
-    {
-      "title": "TSMC’s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T15:20:02Z",
-      "link": "https://www.fool.com/investing/2026/12/18/tsmc-s-november-revenue-surged-once-again-is-this-a-signal-to-buy-nvidia-stock/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "INTC",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": "Nvidia is TSMC's largest customer, and the foundry giant's impressive growth suggests that the AI chip designer's impressive momentum is sustainable."
-    },
-    {
-      "title": "Micron, Sandisk, Nvidia, Palo Alto, Nike, Carnival, and More Stocks That Explain Today’s Market",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T15:19:00Z",
-      "link": "https://finance.yahoo.com/m/b91280d7-f1ee-3c88-b0d9-853263d2e8c9/micron%2C-sandisk%2C-nvidia%2C-palo.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Micron’s earnings reignite concerns on Wall Street that demand fueled by AI may have peaked."
     },
     {
       "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
@@ -391,21 +395,6 @@
         "LLY"
       ],
       "summary": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”"
-    },
-    {
-      "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
-      "source": "MarketWatch",
-      "published": "2026-12-18T14:03:00Z",
-      "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Revenue drops again, with particular weakness in Greater China."
     },
     {
       "title": "Euríbor hoy, 18 de diciembre: cuarta subida seguida hasta el 3,348%",
