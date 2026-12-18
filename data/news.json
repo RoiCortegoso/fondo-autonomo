@@ -1,13 +1,39 @@
 {
-  "last_updated": "2026-12-18T02:51:12Z",
-  "overall_sentiment": 0.019,
+  "last_updated": "2026-12-18T03:01:22Z",
+  "overall_sentiment": 0.01,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Director de Cypherpunk Technologies vende 949.895 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T03:01:22Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-cypherpunk-technologies-vende-949895-dolares-en-acciones-93CH-3969606",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Truist selecciona seis acciones energéticas para 2027 ante la volatilidad del petróleo",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T03:01:22Z",
+      "link": "https://es.investing.com/news/stock-market-news/truist-selecciona-seis-acciones-energeticas-para-2027-ante-la-volatilidad-del-petroleo-3969604",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLE",
+        "USO",
+        "XOM",
+        "CVX",
+        "TTE.PA"
+      ],
+      "summary": ""
+    },
+    {
       "title": "¿Por qué sube hoy la acción de AUB?",
       "source": "Investing.com ES",
-      "published": "2026-12-18T02:51:12Z",
+      "published": "2026-12-18T03:01:22Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-aub-93CH-3969602",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -15,9 +41,19 @@
       "summary": ""
     },
     {
+      "title": "+503% desde mayo: esta selección de IA siguió subiendo en diciembre. ¿Está lista tu lista para 2027?",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T03:01:22Z",
+      "link": "https://es.investing.com/news/stock-market-news/503-desde-mayo-esta-seleccion-de-ia-siguio-subiendo-en-diciembre-esta-lista-tu-lista-para-2027-3969603",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "El director ejecutivo de CrowdStrike vende acciones por 4.660 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-18T02:51:12Z",
+      "published": "2026-12-18T03:01:22Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-crowdstrike-vende-acciones-por-4660-millones-de-dolares-93CH-3969601",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +63,7 @@
     {
       "title": "Director de Affirm Noel Bertram Watson vende 229.329 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-18T02:51:12Z",
+      "published": "2026-12-18T03:01:22Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-affirm-noel-bertram-watson-vende-229329-dolares-en-acciones-93CH-3969600",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +73,7 @@
     {
       "title": "El petróleo se estabiliza tras dos días de subidas por ataques de Irán",
       "source": "Investing.com ES",
-      "published": "2026-12-18T02:51:12Z",
+      "published": "2026-12-18T03:01:22Z",
       "link": "https://es.investing.com/news/commodities-news/el-petroleo-se-estabiliza-tras-dos-dias-de-subidas-por-ataques-de-iran-3969597",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -53,7 +89,7 @@
     {
       "title": "El presidente y director ejecutivo de RH, Gary Friedman, vende acciones por 25.624.017 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-18T02:51:12Z",
+      "published": "2026-12-18T03:01:22Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-presidente-y-director-ejecutivo-de-rh-gary-friedman-vende-acciones-por-25624017-dolares-93CH-3969596",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -63,7 +99,7 @@
     {
       "title": "Las acciones de Reddit caen mientras el acuerdo con Google entra en su período final de 120 días",
       "source": "Investing.com ES",
-      "published": "2026-12-18T02:51:12Z",
+      "published": "2026-12-18T03:01:22Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-reddit-caen-mientras-el-acuerdo-con-google-entra-en-su-periodo-final-de-120-dias-3969594",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -75,42 +111,8 @@
     {
       "title": "El presidente de Guidewire Software vende 516.282 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-18T02:51:12Z",
+      "published": "2026-12-18T03:01:22Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-presidente-de-guidewire-software-vende-516282-dolares-en-acciones-93CH-3969593",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director ejecutivo de Guidewire Software vende 722.848 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T02:51:12Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-guidewire-software-vende-722848-dolares-en-acciones-93CH-3969592",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El oro mantiene ganancias mientras el dólar frena su rally y las tecnológicas reavivan el interés por el riesgo",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T02:51:12Z",
-      "link": "https://es.investing.com/news/commodities-news/el-oro-mantiene-ganancias-mientras-el-dolar-frena-su-rally-y-las-tecnologicas-reavivan-el-interes-por-el-riesgo-3969591",
-      "sentiment_score": 0.333,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "QQQ",
-        "GLD",
-        "LLY"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Director de Snowflake Frank Slootman vende 2,35 millones de dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T02:51:12Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-snowflake-frank-slootman-vende-235-millones-de-dolares-en-acciones-93CH-3969589",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
