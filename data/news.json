@@ -1,101 +1,60 @@
 {
-  "last_updated": "2026-12-18T10:51:19Z",
-  "overall_sentiment": -0.019,
+  "last_updated": "2026-12-18T11:01:13Z",
+  "overall_sentiment": 0.024,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Por qué UBS sigue apostando por la libra tras la sorpresa del BoE",
+      "title": "Morgan Stanley recorta el precio objetivo de Micron a 1.000 dólares por demanda mixta",
       "source": "Investing.com ES",
-      "published": "2026-12-18T10:51:19Z",
-      "link": "https://es.investing.com/news/economy-news/por-que-ubs-sigue-apostando-por-la-libra-tras-la-sorpresa-del-boe-3969873",
+      "published": "2026-12-18T11:01:13Z",
+      "link": "https://es.investing.com/news/analyst-ratings/morgan-stanley-recorta-el-precio-objetivo-de-micron-a-1000-dolares-por-demanda-mixta-93CH-3969928",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "William Blair mejora la calificación de Accenture por recuperación de pedidos e IA",
+      "title": "BofA eleva el precio objetivo de Micron a 1.100 dólares por el crecimiento de HBM impulsado por la IA",
       "source": "Investing.com ES",
-      "published": "2026-12-18T10:51:19Z",
-      "link": "https://es.investing.com/news/analyst-ratings/william-blair-mejora-la-calificacion-de-accenture-por-recuperacion-de-pedidos-e-ia-93CH-3969871",
+      "published": "2026-12-18T11:01:13Z",
+      "link": "https://es.investing.com/news/analyst-ratings/bofa-eleva-el-precio-objetivo-de-micron-a-1100-dolares-por-el-crecimiento-de-hbm-impulsado-por-la-ia-93CH-3969925",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
-        "XLK",
-        "PLTR"
+        "BAC"
       ],
       "summary": ""
     },
     {
-      "title": "BMO Capital inicia cobertura de California Resources con calificación de Mejor Rendimiento",
+      "title": "BofA eleva el precio objetivo de AppLovin a 455 dólares por el acuerdo con Criteo",
       "source": "Investing.com ES",
-      "published": "2026-12-18T10:51:19Z",
-      "link": "https://es.investing.com/news/analyst-ratings/bmo-capital-inicia-cobertura-de-california-resources-con-calificacion-de-mejor-rendimiento-93CH-3969870",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Alexandria Real Estate vende acciones por 286.752 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T10:51:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-alexandria-real-estate-vende-acciones-por-286752-dolares-93CH-3969866",
+      "published": "2026-12-18T11:01:13Z",
+      "link": "https://es.investing.com/news/analyst-ratings/bofa-eleva-el-precio-objetivo-de-applovin-a-455-dolares-por-el-acuerdo-con-criteo-93CH-3969923",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "VNQ"
+        "BAC"
       ],
       "summary": ""
     },
     {
-      "title": "Mann (BoE) defiende subidas de tipos tempranas para combatir la inflación",
+      "title": "BofA Securities recorta el precio objetivo de XPO a 227 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-18T10:51:19Z",
-      "link": "https://es.investing.com/news/economic-indicators/mann-boe-defiende-subidas-de-tipos-tempranas-para-combatir-la-inflacion-93CH-3969862",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
+      "published": "2026-12-18T11:01:13Z",
+      "link": "https://es.investing.com/news/analyst-ratings/bofa-securities-recorta-el-precio-objetivo-de-xpo-a-227-dolares-93CH-3969921",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [
-        "LINK-EUR"
+        "BAC"
       ],
       "summary": ""
     },
     {
-      "title": "Jefferies inicia cobertura de Ametek con compra por récord de pedidos",
+      "title": "El banco central de Rusia mantiene los tipos de interés en el 14%",
       "source": "Investing.com ES",
-      "published": "2026-12-18T10:51:19Z",
-      "link": "https://es.investing.com/news/analyst-ratings/jefferies-inicia-cobertura-de-ametek-con-compra-por-record-de-pedidos-93CH-3969859",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Mizuho mantiene Blue Owl Capital en Mejor Rendimiento por oportunidad de dislocación",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T10:51:19Z",
-      "link": "https://es.investing.com/news/analyst-ratings/mizuho-mantiene-blue-owl-capital-en-mejor-rendimiento-por-oportunidad-de-dislocacion-93CH-3969858",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Jefferies rebaja Alliant Energy y recorta el precio objetivo a 76 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T10:51:19Z",
-      "link": "https://es.investing.com/news/analyst-ratings/jefferies-rebaja-alliant-energy-y-recorta-el-precio-objetivo-a-76-dolares-93CH-3969856",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Rendimientos de bonos de la eurozona camino de subir en la semana",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T10:51:19Z",
-      "link": "https://es.investing.com/news/economy-news/rendimientos-de-bonos-de-la-eurozona-camino-de-subir-en-la-semana-3969861",
+      "published": "2026-12-18T11:01:13Z",
+      "link": "https://es.investing.com/news/economic-indicators/el-banco-central-de-rusia-mantiene-los-tipos-de-interes-en-el-14-93CH-3969919",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
@@ -104,14 +63,84 @@
       "summary": ""
     },
     {
-      "title": "Ejecutivo de Plug Power Gerard L Conway Jr vende 33.166 dólares en acciones",
+      "title": "Morgan Stanley eleva el precio objetivo de CarMax a 56 dólares por mejoras internas",
       "source": "Investing.com ES",
-      "published": "2026-12-18T10:51:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-plug-power-gerard-l-conway-jr-vende-33166-dolares-en-acciones-93CH-3969849",
+      "published": "2026-12-18T11:01:13Z",
+      "link": "https://es.investing.com/news/analyst-ratings/morgan-stanley-eleva-el-precio-objetivo-de-carmax-a-56-dolares-por-mejoras-internas-93CH-3969918",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
+    },
+    {
+      "title": "Precio objetivo de CarMax elevado a 70 dólares por BofA tras sólidos resultados",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T11:01:13Z",
+      "link": "https://es.investing.com/news/analyst-ratings/precio-objetivo-de-carmax-elevado-a-70-dolares-por-bofa-tras-solidos-resultados-93CH-3969917",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "BAC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "BofA recorta el precio objetivo de Lennar a 48 dólares por márgenes débiles",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T11:01:13Z",
+      "link": "https://es.investing.com/news/analyst-ratings/bofa-recorta-el-precio-objetivo-de-lennar-a-48-dolares-por-margenes-debiles-93CH-3969916",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "BAC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "BofA sube el precio objetivo de Leidos a 145 dólares tras superar las estimaciones de BPA",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T11:01:13Z",
+      "link": "https://es.investing.com/news/analyst-ratings/bofa-sube-el-precio-objetivo-de-leidos-a-145-dolares-tras-superar-las-estimaciones-de-bpa-93CH-3969915",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "BAC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Morgan Stanley eleva el precio objetivo de FactSet a 353 dólares por el crecimiento del ASV",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T11:01:13Z",
+      "link": "https://es.investing.com/news/analyst-ratings/morgan-stanley-eleva-el-precio-objetivo-de-factset-a-353-dolares-por-el-crecimiento-del-asv-93CH-3969910",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Chip stocks' blistering $1.6 trillion rally has a dot-com echo — here's what history says comes next: Chart of the Day",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T11:00:00Z",
+      "link": "https://finance.yahoo.com/technology/article/chip-stocks-blistering-16-trillion-rally-has-a-dot-com-echo--heres-what-history-says-comes-next-chart-of-the-day-110000159.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "LLY"
+      ],
+      "summary": "Big swing days have been the norm for chip stocks in 2026."
+    },
+    {
+      "title": "The stock market just staged a monster rally. Don't believe the hype",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T10:49:26Z",
+      "link": "https://finance.yahoo.com/markets/article/the-stock-market-just-staged-a-monster-rally-dont-believe-the-hype-104926888.html?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "LLY"
+      ],
+      "summary": "Be wary of sharp market rallies right now."
     },
     {
       "title": "UTM vs Parallels on Apple Silicon (2026): Comparing x86 App Compatibility, Windows Setup and File Sharing by Software Experts",
@@ -284,37 +313,6 @@
         "PLTR"
       ],
       "summary": "Key TakeawaysPresident Donald Trump said Jensen Huang should be allowed to “create another $5 trillion in value” at Nvidia (NVDA). Another $5 trillion from Nvidia’s current valuation would take its market capitalizati..."
-    },
-    {
-      "title": "Micron guidance underwhelms; Bank of Japan lifts rates - what’s moving markets",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T09:34:23Z",
-      "link": "https://finance.yahoo.com/markets/articles/micron-guidance-underwhelms-bank-japan-093423379.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "EWJ",
-        "INTC",
-        "SONY",
-        "TM"
-      ],
-      "summary": "Investing.com - U.S. stock futures inch lower on Friday, after underwhelming -- albeit blowout -- earnings from chip giant Micron tempered resurgent enthusiasm for the artificial intelligence trade. Traders are monito..."
-    },
-    {
-      "title": "Not Nvidia. Not Alphabet. This Is the AI Stock I'd Buy With $5,000 Before 2027.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T09:26:01Z",
-      "link": "https://www.fool.com/investing/2026/12/18/not-nvidia-not-alphabet-ai-stock-buy-with-usd5000-before-2027-broadcom/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "GOOGL",
-        "AVGO",
-        "PLTR"
-      ],
-      "summary": "Broadcom is a genius stock to buy right now."
     },
     {
       "title": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
