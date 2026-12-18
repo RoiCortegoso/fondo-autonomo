@@ -1,13 +1,104 @@
 {
-  "last_updated": "2026-12-18T15:51:18Z",
-  "overall_sentiment": 0.086,
+  "last_updated": "2026-12-18T16:01:22Z",
+  "overall_sentiment": 0.114,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Exclusiva: El director ejecutivo de NCR Voyix detalla sus ambiciones de crecimiento",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T16:01:22Z",
+      "link": "https://es.investing.com/news/stock-market-news/exclusiva-el-director-ejecutivo-de-ncr-voyix-detalla-sus-ambiciones-de-crecimiento-3970354",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Los accionistas de Vail Resorts eligen directores y aprueban plan de incentivos",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T16:01:22Z",
+      "link": "https://es.investing.com/news/sec-filings/los-accionistas-de-vail-resorts-eligen-directores-y-aprueban-plan-de-incentivos-93CH-3970351",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Vericel alcanza un máximo de 52 semanas en 63,84 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T16:01:22Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-vericel-alcanza-un-maximo-de-52-semanas-en-6384-dolares-93CH-3970350",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Surgery Partners alcanzan un máximo de 52 semanas en 27,23 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T16:01:22Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-surgery-partners-alcanzan-un-maximo-de-52-semanas-en-2723-dolares-93CH-3970349",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "MTU Aero Engines estudia una oferta rival por Melrose Industries",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T16:01:22Z",
+      "link": "https://es.investing.com/news/stock-market-news/mtu-aero-engines-estudia-una-oferta-rival-por-melrose-industries-3970348",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Cisco alcanza máximos históricos en 130,37 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T16:01:22Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-cisco-alcanza-maximos-historicos-en-13037-dolares-93CH-3970344",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué se dispara hoy la acción de Palantir?",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T16:01:22Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-palantir-93CH-3970342",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Mizuho presenta sus valores favoritos de petróleo y gas para 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T16:01:22Z",
+      "link": "https://es.investing.com/news/stock-market-news/mizuho-presenta-sus-valores-favoritos-de-petroleo-y-gas-para-2027-3970343",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLE",
+        "USO",
+        "XOM",
+        "CVX",
+        "TTE.PA"
+      ],
+      "summary": ""
+    },
+    {
       "title": "¿Por qué las acciones de Norwegian Cruise Line suben hoy?",
       "source": "Investing.com ES",
-      "published": "2026-12-18T15:51:18Z",
+      "published": "2026-12-18T16:01:22Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-norwegian-cruise-line-suben-hoy-93CH-3970340",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -17,7 +108,7 @@
     {
       "title": "La acción de AvePoint alcanza un máximo de 52 semanas en 19,3 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-18T15:51:18Z",
+      "published": "2026-12-18T16:01:22Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-avepoint-alcanza-un-maximo-de-52-semanas-en-193-dolares-93CH-3970338",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -25,90 +116,19 @@
       "summary": ""
     },
     {
-      "title": "¿Por qué cae hoy la acción de Eledon Pharmaceuticals?",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T15:51:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-eledon-pharmaceuticals-93CH-3970337",
+      "title": "Why Micron’s stock is sliding after earnings — and weighing down the broader AI trade",
+      "source": "MarketWatch",
+      "published": "2026-12-18T15:51:00Z",
+      "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [
-        "XLV",
-        "JNJ",
-        "SAN.PA"
+        "SPY",
+        "DIA",
+        "XLK",
+        "PLTR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué se dispara hoy la acción de Rigetti Computing?",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T15:51:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-rigetti-computing-93CH-3970336",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "GordonMD adquiere 244.928 dólares en acciones de Pyxis Oncology",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T15:51:18Z",
-      "link": "https://es.investing.com/news/insider-trading-news/gordonmd-adquiere-244928-dolares-en-acciones-de-pyxis-oncology-93CH-3970335",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Truist recorta el precio objetivo de Nike a 24 dólares por caídas en ingresos y presión en márgenes",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T15:51:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/truist-recorta-el-precio-objetivo-de-nike-a-24-dolares-por-caidas-en-ingresos-y-presion-en-margenes-93CH-3970333",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Truist reitera su recomendación de compra en Clean Harbors por perspectivas de crecimiento para 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T15:51:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/truist-reitera-su-recomendacion-de-compra-en-clean-harbors-por-perspectivas-de-crecimiento-para-2027-93CH-3970331",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "VNQ"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Truist Securities eleva el precio objetivo de Universal Technical Institute a 30 dólares tras visita al campus",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T15:51:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/truist-securities-eleva-el-precio-objetivo-de-universal-technical-institute-a-30-dolares-tras-visita-al-campus-93CH-3970329",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Keefe, Bruyette & Woods mantiene el precio objetivo de Progressive en 264 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T15:51:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/keefe-bruyette--woods-mantiene-el-precio-objetivo-de-progressive-en-264-dolares-93CH-3970328",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Truist recorta el precio objetivo de Lennar a 60 dólares por resultados débiles",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T15:51:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/truist-recorta-el-precio-objetivo-de-lennar-a-60-dolares-por-resultados-debiles-93CH-3970327",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "Micron’s earnings report failed to quell Wall Street’s fears that the memory boom is peaking."
     },
     {
       "title": "Another Threat to Its Future, Tesla Robotaxi Crash",
@@ -390,16 +410,6 @@
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": "The average person who misses a retirement withdrawal pays more than $1,000 in IRS penalties that could have been avoided."
-    },
-    {
-      "title": "For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security.",
-      "source": "MarketWatch",
-      "published": "2026-12-18T13:33:00Z",
-      "link": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": "Census data flash a warning sign for an aging America"
     },
     {
       "title": "Euríbor hoy, 18 de diciembre: cuarta subida seguida hasta el 3,348%",
