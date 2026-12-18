@@ -1,13 +1,26 @@
 {
-  "last_updated": "2026-12-18T18:31:39Z",
-  "overall_sentiment": 0.129,
-  "overall_sentiment_label": "Neutral",
+  "last_updated": "2026-12-18T18:41:16Z",
+  "overall_sentiment": 0.157,
+  "overall_sentiment_label": "Positivo",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Goldman Sachs señala las principales acciones químicas de EE.UU. para 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T18:41:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/goldman-sachs-senala-las-principales-acciones-quimicas-de-eeuu-para-2027-3970436",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GLD",
+        "GS"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Calificación de Praxis Precision Medicine reiterada por Raymond James tras CRL",
       "source": "Investing.com ES",
-      "published": "2026-12-18T18:31:39Z",
+      "published": "2026-12-18T18:41:16Z",
       "link": "https://es.investing.com/news/analyst-ratings/calificacion-de-praxis-precision-medicine-reiterada-por-raymond-james-tras-crl-93CH-3970431",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -20,7 +33,7 @@
     {
       "title": "Las acciones de Ralliant Corp alcanzan máximos históricos a 77,26 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-18T18:31:39Z",
+      "published": "2026-12-18T18:41:16Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-ralliant-corp-alcanzan-maximos-historicos-a-7726-dolares-93CH-3970430",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -30,7 +43,7 @@
     {
       "title": "Illumisoft prescinde de su bróker para una colocación privada de 8 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-18T18:31:39Z",
+      "published": "2026-12-18T18:41:16Z",
       "link": "https://es.investing.com/news/company-news/illumisoft-prescinde-de-su-broker-para-una-colocacion-privada-de-8-millones-de-dolares-93CH-3970428",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -42,7 +55,7 @@
     {
       "title": "Las acciones de Eton Pharmaceuticals alcanzan máximos históricos a 72,67 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-18T18:31:39Z",
+      "published": "2026-12-18T18:41:16Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-eton-pharmaceuticals-alcanzan-maximos-historicos-a-7267-dolares-93CH-3970425",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -56,7 +69,7 @@
     {
       "title": "Fiera Capital sube un 30% tras el anuncio de su fundador de ceder el control",
       "source": "Investing.com ES",
-      "published": "2026-12-18T18:31:39Z",
+      "published": "2026-12-18T18:41:16Z",
       "link": "https://es.investing.com/news/stock-market-news/fiera-capital-sube-un-30-tras-el-anuncio-de-su-fundador-de-ceder-el-control-3970426",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -66,7 +79,7 @@
     {
       "title": "La acción de HubSpot toca mínimos de 52 semanas en 156,73 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-18T18:31:39Z",
+      "published": "2026-12-18T18:41:16Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-hubspot-toca-minimos-de-52-semanas-en-15673-dolares-93CH-3970424",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -76,7 +89,7 @@
     {
       "title": "Nike congela contrataciones y recorta viajes ante caída de ventas",
       "source": "Investing.com ES",
-      "published": "2026-12-18T18:31:39Z",
+      "published": "2026-12-18T18:41:16Z",
       "link": "https://es.investing.com/news/stock-market-news/nike-congela-contrataciones-y-recorta-viajes-ante-caida-de-ventas-3970422",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -86,7 +99,7 @@
     {
       "title": "La acción de Grindr alcanza un máximo de 52 semanas en 18,50 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-18T18:31:39Z",
+      "published": "2026-12-18T18:41:16Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-grindr-alcanza-un-maximo-de-52-semanas-en-1850-dolares-93CH-3970421",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -96,7 +109,7 @@
     {
       "title": "La junta de Nvidia dice que tuvo que traer de vuelta a Jensen Huang",
       "source": "Investing.com ES",
-      "published": "2026-12-18T18:31:39Z",
+      "published": "2026-12-18T18:41:16Z",
       "link": "https://es.investing.com/news/stock-market-news/la-junta-de-nvidia-dice-que-tuvo-que-traer-de-vuelta-a-jensen-huang-3970411",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -106,14 +119,31 @@
       "summary": ""
     },
     {
-      "title": "La acción de Exponent Inc alcanza su un máximo de 52 semanas en 95,17 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T18:31:39Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-exponent-inc-alcanza-su-un-maximo-de-52-semanas-en-9517-dolares-93CH-3970405",
+      "title": "Warren Buffett’s will is full of information — but is it too much information?",
+      "source": "MarketWatch",
+      "published": "2026-12-18T18:37:00Z",
+      "link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "BRK-B"
+      ],
+      "summary": "When you’re planning for yourself, you might choose a trust instead to protect your heirs."
+    },
+    {
+      "title": "Nvidia, AI and Other Tech Stocks Pop as Dow Soars 1,000 Points",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T18:29:28Z",
+      "link": "https://firstformoney.com/nvidia-ai-and-other-tech-stocks-pop-as-dow-soars-1000-points/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "DIA",
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "The stock market rebounded bigtime this week, with Nvidia leading the charge despite Commerce Secretary Howard Lutnick‘s testimony on the Jensen Huang scandal Thursday. According to CNN, the Dow climbed 1,057 points,..."
     },
     {
       "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
@@ -142,6 +172,61 @@
       "summary": "We know it’s scary, but recent changes to federal loans mean now is the time to check on your repayment plan — no matter how long it’s been"
     },
     {
+      "title": "Stock Market Today: Dow Jumps 600 Points As Cisco Hits All-Time High; Tesla Makes Bullish Move (Live Coverage)",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T18:21:19Z",
+      "link": "https://finance.yahoo.com/m/acf2efb4-8ba2-3f9e-9ab0-fc3070256a92/stock-market-today%3A-dow-jumps.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "DIA",
+        "TSLA"
+      ],
+      "summary": "The Dow Jones index rises Friday after the release of a key inflation survey. Micron stock dives on earnings just after the market open."
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang Has Had 3 Congressional Hearings in December. Here's What Investors Should Know.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T18:21:02Z",
+      "link": "https://www.fool.com/investing/2026/12/18/nvidia-ceo-jensen-huang-congressional-hearings-december-what-investors-should-know/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "After three intense Capitol Hill hearings in 10 days, Nvidia is changing how it does business overseas."
+    },
+    {
+      "title": "The Stock Market in 2027: Every Sub-5% Gain for the S&P 500 Since 1965 Was Followed by a Double-Digit Year",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T18:21:02Z",
+      "link": "https://www.fool.com/investing/2026/12/18/the-stock-market-in-2027-every-sub-5-gain-for-the-s-and-p-500-since-1965-was-followed-by-a-double-digit-year/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "XLK",
+        "PLTR",
+        "SAP.DE"
+      ],
+      "summary": "A disappointing year for the benchmark index might set up a better one, if six decades of history are any guide."
+    },
+    {
+      "title": "Nvidia Eyes $5-an-Hour Revenue Share Under GPU Leasing Plan",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T18:20:34Z",
+      "link": "https://finance.yahoo.com/technology/articles/nvidia-eyes-5-hour-revenue-182034546.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR",
+        "CAT"
+      ],
+      "summary": "The chipmaker is exploring a new business model that could generate recurring revenue from overseas AI infrastructure."
+    },
+    {
       "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
       "source": "MarketWatch",
       "published": "2026-12-18T18:18:00Z",
@@ -150,6 +235,38 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time."
+    },
+    {
+      "title": "Broadcom CEO Delivers Fresh Challenge to Nvidia as Custom AI Chips Gain Ground",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T18:16:56Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-ceo-delivers-fresh-challenge-181656356.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "NVDA",
+        "AVGO",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
+      ],
+      "summary": "Hock Tan Says Custom Chips Are Winning At Five Giant Customers And Nvidia Stock Investors Take Notice"
+    },
+    {
+      "title": "Tesla Stocks Rise 2.82% as Seaport Lifts Its Target to $483",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T18:15:55Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-rise-2-82-181555344.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "TSLA",
+        "UBER"
+      ],
+      "summary": "Seaport Global kept its Buy call as robotaxi permits and EU driver-assist approval keep Tesla's autonomy story in the spotlight."
     },
     {
       "title": "We traveled to Italy on a Social Security budget — and saved hundreds using AI",
@@ -241,19 +358,6 @@
       "summary": "Rising memory costs and changes in Google's search business could put pressure on Apple's profitability."
     },
     {
-      "title": "Should You Buy Rivian Stock Before Its Next Autonomy Push? Here's the Price Where I'd Start a Position.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T18:05:01Z",
-      "link": "https://www.fool.com/investing/2026/12/18/should-you-buy-rivian-stock-before-its-next-autonomy-push-here-s-the-price-where-i-d-start-a-position/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Rivian’s second Autonomy & AI Day showed real progress. But a few deadlines slipped. Here’s what a conservative valuation says about where to buy."
-    },
-    {
       "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
       "source": "MarketWatch",
       "published": "2026-12-18T18:00:00Z",
@@ -266,45 +370,6 @@
       "summary": "“I cannot get my head around spending.”"
     },
     {
-      "title": "What's Going On With Nvidia Stock Friday",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T17:53:39Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/whats-going-nvidia-stock-friday-175339846.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Lutnick Tells Senate Panel Nvidia Met Compliance Duties Yet Nvidia Stock Slips The Next Day"
-    },
-    {
-      "title": "Schwab's Dividend ETF's 2026 Payout Increase Was Its Smallest Ever. Here's My Take on the Fund Now.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T17:51:02Z",
-      "link": "https://www.fool.com/investing/2026/12/18/schwab-s-dividend-etf-s-2026-payout-increase-was-its-smallest-ever-here-s-my-take-on-the-fund-now/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "This year's raise came to less than a penny a share, leaving new buyers to rely on the yield."
-    },
-    {
-      "title": "Nvidia Stock’s 12% Lutnick Rally Looks Like Desperation",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T17:51:00Z",
-      "link": "https://finance.yahoo.com/m/c8b1b106-7d30-385b-bede-77df5e9bf2cc/nvidia-stock%E2%80%99s-12%25-lutnick.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "NVDA",
-        "LLY",
-        "CAT"
-      ],
-      "summary": "Of the various factors informing the latest stage of the stock’s rollercoaster, one stands out—and carries the scariest implication for the shares."
-    },
-    {
       "title": "Why the classic 60/40 portfolio is still doing its job, even when the market gets messy",
       "source": "MarketWatch",
       "published": "2026-12-18T17:51:00Z",
@@ -313,23 +378,6 @@
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": "Bonds have shined since the stock market has tumbled from its early October high"
-    },
-    {
-      "title": "Jensen Safe as Nvidia CEO After Lutnick Testimony: Ives",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T17:45:53Z",
-      "link": "https://finance.yahoo.com/video/jensen-safe-nvidia-ceo-lutnick-174553264.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SMH",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "CAT",
-        "TSM"
-      ],
-      "summary": "US Commerce Secretary Howard Lutnick's implication of fellow administration officials in congressional testimony over how advanced Nvidia Corp. chips ended up in China deepened the rift in President Donald Trump's cab..."
     },
     {
       "title": "Here’s the setup for tech stocks to rally through the end of the year",
@@ -345,33 +393,6 @@
         "BTC-EUR"
       ],
       "summary": "Also in Weekend Reads: IRA rules, tumbling bitcoin and gold, and advice from the Moneyist."
-    },
-    {
-      "title": "Nvidia Stocks Move Lower as Cloud Partners Face Tougher Export Checks",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T17:43:37Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stocks-move-lower-cloud-174337884.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "ORCL",
-        "PLTR"
-      ],
-      "summary": "CNBC reported Nvidia now wants AI cloud providers to flag suspected export violations, a step that could delay some chip shipments."
-    },
-    {
-      "title": "U.S. Commerce Secretary Howard Lutnick Didn't Drop a 'Smoking Gun' on Nvidia CEO Jensen Huang, But One Still Could Be Coming",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T17:40:13Z",
-      "link": "https://www.fool.com/investing/2026/12/18/u-s-commerce-secretary-howard-lutnick-didn-t-drop-a-smoking-gun-on-nvidia-ceo-jensen-huang-but-one-still-could-be-coming/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Lutnick testified before the Senate Banking Committee on Dec. 17 about the Nvidia scandal and the Commerce Department's role."
     },
     {
       "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
@@ -398,16 +419,6 @@
         "LLY"
       ],
       "summary": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”"
-    },
-    {
-      "title": "SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize",
-      "source": "MarketWatch",
-      "published": "2026-12-18T16:52:00Z",
-      "link": "https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "The mission’s success is key to a multitrillion-dollar valuation of the company, analyst says."
     },
     {
       "title": "Euríbor hoy, 18 de diciembre: cuarta subida seguida hasta el 3,348%",
