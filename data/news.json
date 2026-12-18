@@ -1,13 +1,93 @@
 {
-  "last_updated": "2026-12-18T11:51:20Z",
-  "overall_sentiment": 0.034,
+  "last_updated": "2026-12-18T12:01:20Z",
+  "overall_sentiment": 0.053,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "New Era Energy & Digital informa los resultados de su junta anual de accionistas",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T12:01:20Z",
+      "link": "https://es.investing.com/news/sec-filings/new-era-energy--digital-informa-los-resultados-de-su-junta-anual-de-accionistas-93CH-3970032",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de Wayfair?",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T12:01:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-wayfair-93CH-3970031",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Cantor Fitzgerald reitera su valoración de Micron y su objetivo de 1.500 dólares tras superar las estimaciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T12:01:20Z",
+      "link": "https://es.investing.com/news/analyst-ratings/cantor-fitzgerald-reitera-su-valoracion-de-micron-y-su-objetivo-de-1500-dolares-tras-superar-las-estimaciones-93CH-3970029",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Needham reitera su calificación de compra en Figure Technology por el acuerdo de titulización FAAST",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T12:01:20Z",
+      "link": "https://es.investing.com/news/analyst-ratings/needham-reitera-su-calificacion-de-compra-en-figure-technology-por-el-acuerdo-de-titulizacion-faast-93CH-3970028",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Acciones de SS&C Technologies iniciadas con compra por BofA",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T12:01:20Z",
+      "link": "https://es.investing.com/news/analyst-ratings/acciones-de-ssc-technologies-iniciadas-con-compra-por-bofa-93CH-3970027",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "BAC",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Rising Dragon Acquisition Corp. emite dos pagarés por un total de 111.274,82 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T12:01:20Z",
+      "link": "https://es.investing.com/news/sec-filings/rising-dragon-acquisition-corp-emite-dos-pagares-por-un-total-de-11127482-dolares-93CH-3970018",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "UBS presenta cuatro estrategias para navegar la volatilidad del mercado",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T12:01:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/ubs-presenta-cuatro-estrategias-para-navegar-la-volatilidad-del-mercado-3970019",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Melius eleva el precio objetivo de Micron a 1.150 dólares por acuerdos ampliados con hiperescaladores",
       "source": "Investing.com ES",
-      "published": "2026-12-18T11:51:20Z",
+      "published": "2026-12-18T12:01:20Z",
       "link": "https://es.investing.com/news/analyst-ratings/melius-eleva-el-precio-objetivo-de-micron-a-1150-dolares-por-acuerdos-ampliados-con-hiperescaladores-93CH-3970015",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -19,7 +99,7 @@
     {
       "title": "Los accionistas de Starfighters Space aprueban el consejo y el plan de acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-18T11:51:20Z",
+      "published": "2026-12-18T12:01:20Z",
       "link": "https://es.investing.com/news/sec-filings/los-accionistas-de-starfighters-space-aprueban-el-consejo-y-el-plan-de-acciones-93CH-3970013",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -29,7 +109,7 @@
     {
       "title": "Eledon Pharmaceuticals firma un acuerdo de financiación de 20.000 millones de dólares con Breakthrough T1D",
       "source": "Investing.com ES",
-      "published": "2026-12-18T11:51:20Z",
+      "published": "2026-12-18T12:01:20Z",
       "link": "https://es.investing.com/news/sec-filings/eledon-pharmaceuticals-firma-un-acuerdo-de-financiacion-de-20000-millones-de-dolares-con-breakthrough-t1d-93CH-3969993",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -41,76 +121,47 @@
       "summary": ""
     },
     {
-      "title": "Volvo Cars venderá el 75% de su planta de Gante en una JV con Geely",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T11:51:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/volvo-cars-vendera-el-75-de-su-planta-de-gante-en-una-jv-con-geely-93CH-3969974",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "KLA nombra a Kirsten M. Spears para su consejo de administración",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T11:51:20Z",
-      "link": "https://es.investing.com/news/sec-filings/kla-nombra-a-kirsten-m-spears-para-su-consejo-de-administracion-93CH-3969973",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "CoastalSouth Bancshares pone fin al período de bloqueo de su plan de beneficios para empleados",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T11:51:20Z",
-      "link": "https://es.investing.com/news/sec-filings/coastalsouth-bancshares-pone-fin-al-periodo-de-bloqueo-de-su-plan-de-beneficios-para-empleados-93CH-3969966",
-      "sentiment_score": 0.5,
+      "title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia Leads Nasdaq Surge",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T11:56:45Z",
+      "link": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-techs-fall.html?.tsrc=rss",
+      "sentiment_score": 0.2,
       "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "QQQ",
+        "DIA",
+        "NVDA",
+        "PLTR",
+        "LLY"
+      ],
+      "summary": "Nvidia led a huge Nasdaq rally Thursday, with Palantir leading new buys. Micron earnings beat views, but shares fell late."
     },
     {
-      "title": "El director de Strategy vende acciones por 154.474 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T11:51:20Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-strategy-vende-acciones-por-154474-dolares-93CH-3969965",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de Expro compra acciones ordinarias por valor de 102.089 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T11:51:20Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-expro-compra-acciones-ordinarias-por-valor-de-102089-dolares-93CH-3969964",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "TD Cowen reitera su recomendación de compra en SpaceX antes del vuelo 16 de Starship",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T11:51:20Z",
-      "link": "https://es.investing.com/news/analyst-ratings/td-cowen-reitera-su-recomendacion-de-compra-en-spacex-antes-del-vuelo-16-de-starship-93CH-3969963",
+      "title": "Could Your Nvidia Investment Double by the End of 2027? Here's What Wall Street Thinks.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T11:50:01Z",
+      "link": "https://www.fool.com/investing/2026/12/18/could-your-nvidia-investment-double-by-the-end-of-2027-here-s-what-wall-street-thinks/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "VNQ"
+        "SPY",
+        "DIA",
+        "NVDA"
       ],
-      "summary": ""
+      "summary": "Wall Street sees huge upside for Nvidia stock, but doubling by late 2027 looks challenging."
     },
     {
-      "title": "Raymond James rebaja Upbound Group tras una subida del 91% en bolsa",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T11:51:20Z",
-      "link": "https://es.investing.com/news/analyst-ratings/raymond-james-rebaja-upbound-group-tras-una-subida-del-91-en-bolsa-93CH-3969962",
+      "title": "Forget Sandisk. Micron Has Apple in Its Corner.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T11:42:38Z",
+      "link": "https://247wallst.com/investing/2026/12/18/forget-sandisk-micron-has-apple-in-its-corner/?.tsrc=rss",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "AAPL",
+        "LLY"
+      ],
+      "summary": "Sandisk has soared more than 200% this year on a flash pricing boom, yet its rally rests on a single product and one fragile assumption. A rival memory giant just locked in a major deal with Apple, and the gap between..."
     },
     {
       "title": "¿Invertir por inercia o poner el foco en la volatilidad y los fundamentos?",
@@ -121,6 +172,31 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "Leer"
+    },
+    {
+      "title": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang should not face charges",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T11:40:26Z",
+      "link": "https://www.euronews.com/2026/12/18/nvidia-shares-jump-nearly-12-as-lutnick-says-ceo-jensen-huang-shouldnt-face-charges?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "Nvidia shares jumped nearly 12% on Thursday after US Commerce Secretary Howard Lutnick told a Senate hearing he did not think CEO Jensen Huang should face criminal charges. The chipmaker is also reportedly pitching a..."
+    },
+    {
+      "title": "Nvidia vs. Broadcom vs. Micron: Which Is the Best Chip Stock to Buy for 2027?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T11:40:02Z",
+      "link": "https://www.fool.com/investing/2026/12/18/nvidia-vs-broadcom-vs-micron-which-is-the-best-chip-stock-to-buy-for-2027/?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "NVDA",
+        "AVGO"
+      ],
+      "summary": "All of these chipmakers are forecasting stellar growth, for now."
     },
     {
       "title": "AI profits are ‘on steroids’ and it’s going to be bad news if there’s a decline in spending, says famed short seller",
@@ -137,20 +213,51 @@
       "summary": "Jim Chanos said the funding of artificial intelligence is currently mirroring dot-com era financing."
     },
     {
-      "title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia Leads Nasdaq Surge",
+      "title": "Latest News In AI Chips - Boosting Vehicle AI Performance With Cerence And NVIDIA Technology",
       "source": "Yahoo Finance",
-      "published": "2026-12-18T11:29:52Z",
-      "link": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-techs-fall.html?.tsrc=rss",
-      "sentiment_score": 0.2,
+      "published": "2026-12-18T11:37:33Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/latest-news-ai-chips-boosting-113733129.html?.tsrc=rss",
+      "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
-        "QQQ",
-        "DIA",
+        "XLK",
+        "SMH",
         "NVDA",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
+      ],
+      "summary": "Cerence AI has unveiled an expansion of its in-vehicle AI capabilities through its Cerence xUI® platform, now running on an AI Box built with NVIDIA DRIVE AGX Thor technology. This advancement provides automakers with..."
+    },
+    {
+      "title": "SocGen Warns Fed Could Derail AI Stock Rally in 2027",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T11:37:16Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/socgen-warns-fed-could-derail-113716279.html?.tsrc=rss",
+      "sentiment_score": 0.333,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "XLK",
         "PLTR",
         "LLY"
       ],
-      "summary": "Nvidia led a huge Nasdaq rally Thursday, with Palantir leading new buys. Micron earnings beat views, but shares fell late."
+      "summary": "Strong demand may no longer be enough for investors."
+    },
+    {
+      "title": "Oracle Has Disappointed for a Year: Why DBS Still Sees 50% Upside After a Target Cut",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T11:18:11Z",
+      "link": "https://www.tikr.com/blog/oracle-has-disappointed-for-a-year-why-dbs-still-sees-50-upside-after-a-target-cut?ref=yahoofinance&tlnk=yf-261218-hjh7c79v&.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "DIA",
+        "ORCL",
+        "SAP.DE"
+      ],
+      "summary": "Key TakeawaysDBS cut its Oracle price target to $180 from $290 on Dec. 17 and kept its Buy rating, which still leaves 50% upside for a stock down 33% in a year."
     },
     {
       "title": "Should Uber (UBER) Stock Worry About Cheaper Robotaxis And New Legal Risks?",
@@ -208,96 +315,6 @@
         "ETH-EUR"
       ],
       "summary": "SoFi’s business has never looked better, but the stock is priced like something went wrong."
-    },
-    {
-      "title": "MSFT Stock In 2027: Is A Rebound To $625 Realistic?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T11:02:59Z",
-      "link": "https://www.trefis.com/stock/msft/articles/636217/msft-stock-in-2027-is-a-rebound-to-625-realistic/2026-12-18?.tsrc=rss",
-      "sentiment_score": 0.333,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "PLTR"
-      ],
-      "summary": "Is this a bargain or a warning? Microsoft (MSFT) stock closed at $439.20 on December 17, 21% below its November 4 record close of $555.80 and about 9% below its 2025 year-end close of $483.62. Yet the business is grow..."
-    },
-    {
-      "title": "The Real Reason Micron (MU) Stock Is Falling",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T11:00:52Z",
-      "link": "https://www.trefis.com/stock/mu/articles/636214/the-real-reason-micron-mu-stock-is-falling/2026-12-18?.tsrc=rss",
-      "sentiment_score": 0.333,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "BAC"
-      ],
-      "summary": "Micron (MU) stock fell roughly 5% to 8% in after-hours trading on December 17, 2026, pulling back from its $859.81 close after fiscal Q1 2027 results beat estimates. Why would investors sell a beat."
-    },
-    {
-      "title": "Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T11:00:52Z",
-      "link": "https://www.trefis.com/stock/tsla/articles/636172/congress-just-voted-to-ban-chinese-cars-tesla-has-21-billion-riding-on-china-s-answer/2026-12-18?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "PLTR"
-      ],
-      "summary": "For questions about this article or underlying research, email help@trefis.com."
-    },
-    {
-      "title": "Chip stocks' blistering $1.6 trillion rally has a dot-com echo — here's what history says comes next: Chart of the Day",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T11:00:00Z",
-      "link": "https://finance.yahoo.com/technology/article/chip-stocks-blistering-16-trillion-rally-has-a-dot-com-echo--heres-what-history-says-comes-next-chart-of-the-day-110000159.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "LLY"
-      ],
-      "summary": "Big swing days have been the norm for chip stocks in 2026."
-    },
-    {
-      "title": "The Most Overlooked Risk in the Nasdaq-100 Has Nothing to Do With Technology Stocks",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T10:50:02Z",
-      "link": "https://www.fool.com/investing/2026/12/18/most-overlooked-risk-nasdaq-100-nothing-to-do-technology-stocks-qqq/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "QQQ"
-      ],
-      "summary": "Eligibility depends on a company's exchange and industry. Should that disqualify the Invesco QQQ ETF (QQQ) as an investment option?"
-    },
-    {
-      "title": "The stock market just staged a monster rally. Don't believe the hype",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T10:49:26Z",
-      "link": "https://finance.yahoo.com/markets/article/the-stock-market-just-staged-a-monster-rally-dont-believe-the-hype-104926888.html?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "LLY"
-      ],
-      "summary": "Be wary of sharp market rallies right now."
-    },
-    {
-      "title": "Qualcomm Is the Real Loser in Apple’s $8.5 Billion Micron Deal “For Its Own 5G Modems”",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T10:40:56Z",
-      "link": "https://www.tikr.com/blog/qualcomm-is-the-real-loser-in-apples-8-5-billion-micron-deal-for-its-own-5g-modems?ref=yahoofinance&tlnk=yf-261218-94p9v585&.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "AAPL",
-        "QCOM",
-        "SAP.DE"
-      ],
-      "summary": "Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030."
     },
     {
       "title": "The ‘leading indicator of leading indicators’ is flashing warning signs for profit growth next year",
