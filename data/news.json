@@ -1,13 +1,78 @@
 {
-  "last_updated": "2026-12-18T06:31:20Z",
+  "last_updated": "2026-12-18T06:41:19Z",
   "overall_sentiment": -0.081,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "El director ejecutivo de Jushi Holdings compra 10.000 millones de dólares en acciones ordinarias",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T06:41:19Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-jushi-holdings-compra-10000-millones-de-dolares-en-acciones-ordinarias-93CH-3969685",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El director ejecutivo de Beta Technologies vende acciones por 668.485 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T06:41:19Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-beta-technologies-vende-acciones-por-668485-dolares-93CH-3969684",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Ejecutivo de Kratos Defense vende acciones por 215.352 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T06:41:19Z",
+      "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-kratos-defense-vende-acciones-por-215352-dolares-93CH-3969683",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Presidente de DocuSign vende acciones por 1,17 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T06:41:19Z",
+      "link": "https://es.investing.com/news/insider-trading-news/presidente-de-docusign-vende-acciones-por-117-millones-de-dolares-93CH-3969682",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El principal director de contabilidad de Apple vende acciones por 37.236 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T06:41:19Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-principal-director-de-contabilidad-de-apple-vende-acciones-por-37236-dolares-93CH-3969681",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "AAPL"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Director de Contabilidad de Airbnb vende acciones por 346.932 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T06:41:19Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-contabilidad-de-airbnb-vende-acciones-por-346932-dolares-93CH-3969680",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
       "title": "CATL demanda a EE.UU. por su designación como empresa militar china",
       "source": "Investing.com ES",
-      "published": "2026-12-18T06:31:20Z",
+      "published": "2026-12-18T06:41:19Z",
       "link": "https://es.investing.com/news/stock-market-news/catl-demanda-a-eeuu-por-su-designacion-como-empresa-militar-china-3969679",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -19,7 +84,7 @@
     {
       "title": "La inflación del IPC de Malasia se mantiene en el 1,9% en noviembre",
       "source": "Investing.com ES",
-      "published": "2026-12-18T06:31:20Z",
+      "published": "2026-12-18T06:41:19Z",
       "link": "https://es.investing.com/news/economic-indicators/la-inflacion-del-ipc-de-malasia-se-mantiene-en-el-19-en-noviembre-3969675",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -29,7 +94,7 @@
     {
       "title": "El CTO de Ambiq Micro Scott McLean Hanson vende 284.628 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-18T06:31:20Z",
+      "published": "2026-12-18T06:41:19Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-cto-de-ambiq-micro-scott-mclean-hanson-vende-284628-dolares-en-acciones-93CH-3969672",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,7 +104,7 @@
     {
       "title": "Huawei apunta a duplicar los envíos de chips de IA en 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-18T06:31:20Z",
+      "published": "2026-12-18T06:41:19Z",
       "link": "https://es.investing.com/news/stock-market-news/huawei-apunta-a-duplicar-los-envios-de-chips-de-ia-en-2027-3969674",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -48,73 +113,6 @@
         "QCOM",
         "INTC",
         "TSM"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Director ejecutivo de Ambiq Micro vende 203.298 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T06:31:20Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-ambiq-micro-vende-203298-dolares-en-acciones-93CH-3969671",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La consejera general de Apple vende acciones por 797.143 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T06:31:20Z",
-      "link": "https://es.investing.com/news/insider-trading-news/la-consejera-general-de-apple-vende-acciones-por-797143-dolares-93CH-3969670",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "AAPL"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Saba Capital compra 443.760 dólares en municipales estratégicos de BNY Mellon",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T06:31:20Z",
-      "link": "https://es.investing.com/news/insider-trading-news/saba-capital-compra-443760-dolares-en-municipales-estrategicos-de-bny-mellon-93CH-3969669",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Andreas Bechtolsheim vende acciones de Arista Networks por 57.400 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T06:31:20Z",
-      "link": "https://es.investing.com/news/insider-trading-news/andreas-bechtolsheim-vende-acciones-de-arista-networks-por-57400-millones-de-dolares-93CH-3969668",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Dimon, de JPMorgan, apunta a completar el cifrado poscuántico en julio",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T06:31:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/dimon-de-jpmorgan-apunta-a-completar-el-cifrado-poscuantico-en-julio-3969667",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "JPM"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "China multa a Kuaishou con 62 millones de dólares por infracciones alimentarias",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T06:31:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/china-multa-a-kuaishou-con-62-millones-de-dolares-por-infracciones-alimentarias-93CH-3969665",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
       ],
       "summary": ""
     },
@@ -176,6 +174,22 @@
         "PLTR"
       ],
       "summary": "Claiming the loss means going a month without a stock that jumped 31% in one day in November."
+    },
+    {
+      "title": "Claude HR AI Link Could Be A Game Changer For Paychex (PAYX)",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T05:14:13Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/claude-hr-ai-could-game-051413865.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "INTC",
+        "PLTR",
+        "CAT",
+        "LINK-EUR"
+      ],
+      "summary": "Paychex recently made its WISE workforce intelligence engine available as a connector for Claude, allowing clients to query HCM data in natural language, generate reports and communications, and automate recurring HR..."
     },
     {
       "title": "Chamath Palihapitiya Warns AI ‘Downward Spiral’ Risks Recession — But Nvidia’s Chip Demand Defies Dot-Com Fears",
@@ -281,21 +295,6 @@
         "PLTR"
       ],
       "summary": "Rising profits explain only part of the past decade's huge gains, which could mean investors should expect less from here."
-    },
-    {
-      "title": "Businesses have a costly reason to take AI automation seriously",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T03:47:00Z",
-      "link": "https://www.thestreet.com/technology/businesses-have-a-costly-reason-to-take-ai-automation-seriously?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "DIA",
-        "XLK",
-        "PLTR",
-        "BAC"
-      ],
-      "summary": "The real cost of a digital breakdown often shows up long after the systems come back."
     },
     {
       "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
