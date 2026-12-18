@@ -1,112 +1,174 @@
 {
-  "last_updated": "2026-12-18T09:31:25Z",
-  "overall_sentiment": 0.057,
+  "last_updated": "2026-12-18T09:41:17Z",
+  "overall_sentiment": 0.052,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "¿Por qué sube hoy la acción de Nexans?",
+      "title": "Banco de Finlandia eleva previsión de crecimiento para 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-18T09:31:25Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-nexans-93CH-3969740",
+      "published": "2026-12-18T09:41:17Z",
+      "link": "https://es.investing.com/news/economic-indicators/banco-de-finlandia-eleva-prevision-de-crecimiento-para-2027-93CH-3969786",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "¿Por qué se dispara hoy la acción de Euroapi?",
+      "title": "Kocher: posible subida de tipos del BCE en 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-18T09:31:25Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-euroapi-93CH-3969739",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de XP Power caen un 7% tras acuerdo de 59 millones de dólares con Comet",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T09:31:25Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-xp-power-caen-un-7-tras-acuerdo-de-59-millones-de-dolares-con-comet-93CH-3969738",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "FTSE 100: Las acciones abren al alza tras la decisión del Banco de Inglaterra",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T09:31:25Z",
-      "link": "https://es.investing.com/news/stock-market-news/ftse-100-las-acciones-abren-al-alza-tras-la-decision-del-banco-de-inglaterra-3969737",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El CFO de Kodiak Sciences vende acciones por 3,79 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T09:31:25Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-kodiak-sciences-vende-acciones-por-379-millones-de-dolares-93CH-3969735",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director ejecutivo de Definium Therapeutics vende 321.514 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T09:31:25Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-definium-therapeutics-vende-321514-dolares-en-acciones-93CH-3969734",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-18T09:41:17Z",
+      "link": "https://es.investing.com/news/economy-news/kocher-posible-subida-de-tipos-del-bce-en-2027-93CH-3969785",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "LINK-EUR"
+        "SAN.MC",
+        "BBVA.MC"
       ],
       "summary": ""
     },
     {
-      "title": "El director ejecutivo de a.k.a. Brands compra casi 50.000 dólares en acciones",
+      "title": "El presidente ejecutivo de Adobe, Shantanu Narayen, vende acciones por 19,8 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-18T09:31:25Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-aka-brands-compra-casi-50000-dolares-en-acciones-93CH-3969733",
+      "published": "2026-12-18T09:41:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-presidente-ejecutivo-de-adobe-shantanu-narayen-vende-acciones-por-198-millones-de-dolares-93CH-3969759",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "EWJ",
+        "ADBE"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El director ejecutivo de Kingsway compra 2.500 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T09:41:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-kingsway-compra-2500-dolares-en-acciones-93CH-3969758",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Las acciones de Nexans suben tras reducir su ampliación de capital para Viakable",
+      "title": "Ejecutivo de NB Bancorp compra acciones por 9.912 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-18T09:31:25Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-nexans-suben-tras-reducir-su-ampliacion-de-capital-para-viakable-93CH-3969731",
+      "published": "2026-12-18T09:41:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-nb-bancorp-compra-acciones-por-9912-dolares-93CH-3969757",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Bolsas europeas: rebote del viernes frente a semana en rojo; cómo operar hoy",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T09:41:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/bolsas-europeas-rebote-del-viernes-frente-a-semana-en-rojo-como-operar-hoy-3969756",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Las bolsas europeas rebotan desde mínimos de tres semanas",
+      "title": "El consejero general de Globalstar vende 708.242 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-18T09:31:25Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-bolsas-europeas-rebotan-desde-minimos-de-tres-semanas-3969732",
+      "published": "2026-12-18T09:41:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-consejero-general-de-globalstar-vende-708242-dolares-en-acciones-93CH-3969755",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Nike?",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T09:41:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-nike-93CH-3969754",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "EUROAPI se dispara tras el acuerdo de suministro con Sanofi y la extensión del bloqueo de acciones",
+      "title": "¿Por qué cae hoy la acción de Micron Technology?",
       "source": "Investing.com ES",
-      "published": "2026-12-18T09:31:25Z",
-      "link": "https://es.investing.com/news/stock-market-news/euroapi-se-dispara-tras-el-acuerdo-de-suministro-con-sanofi-y-la-extension-del-bloqueo-de-acciones-93CH-3969729",
+      "published": "2026-12-18T09:41:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-micron-technology-93CH-3969753",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las previsiones de Micron decepcionan; el Banco de Japón sube los tipos",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T09:41:17Z",
+      "link": "https://es.investing.com/news/economy-news/las-previsiones-de-micron-decepcionan-el-banco-de-japon-sube-los-tipos-3969746",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "EWJ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "The ‘leading indicator of leading indicators’ is flashing warning signs for profit growth next year",
+      "source": "MarketWatch",
+      "published": "2026-12-18T09:36:00Z",
+      "link": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories",
+      "sentiment_score": 0.333,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "CAT"
+      ],
+      "summary": "The “leading indicator of leading indicators” is flashing a warning sign over profit growth next year, a team of quantitative analysts say."
+    },
+    {
+      "title": "Micron guidance underwhelms; Bank of Japan lifts rates - what’s moving markets",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T09:34:23Z",
+      "link": "https://finance.yahoo.com/markets/articles/micron-guidance-underwhelms-bank-japan-093423379.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "SAN.PA"
+        "EWJ",
+        "INTC",
+        "SONY",
+        "TM"
       ],
-      "summary": ""
+      "summary": "Investing.com - U.S. stock futures inch lower on Friday, after underwhelming -- albeit blowout -- earnings from chip giant Micron tempered resurgent enthusiasm for the artificial intelligence trade. Traders are monito..."
+    },
+    {
+      "title": "Not Nvidia. Not Alphabet. This Is the AI Stock I'd Buy With $5,000 Before 2027.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T09:26:01Z",
+      "link": "https://www.fool.com/investing/2026/12/18/not-nvidia-not-alphabet-ai-stock-buy-with-usd5000-before-2027-broadcom/?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "GOOGL",
+        "AVGO",
+        "PLTR"
+      ],
+      "summary": "Broadcom is a genius stock to buy right now."
+    },
+    {
+      "title": "Your S&P 500 ETF Might Be Hiding a Sneaky Risk. What Investors Need to Know Right Now.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T09:23:01Z",
+      "link": "https://www.fool.com/investing/2026/12/18/sp-500-etf-hiding-sneaky-risk-what-investors-need-to-know-now/?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "XLK",
+        "PLTR",
+        "LLY"
+      ],
+      "summary": "The Vanguard S&P 500 ETF and related funds are closely tied to the success of tech stocks, and certain specifics really matter."
     },
     {
       "title": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
@@ -285,61 +347,6 @@
       "summary": "Nvidia Corp. (NASDAQ:NVDA) reportedly ran a years-long campaign that used lobbyists, outside firms, and pressure on critics to loosen U.S. export controls on its chips. Nvidia Spends Big on Washington The effort rampe..."
     },
     {
-      "title": "SPY, QQQ Hold Up Amid Tech Rally, But This Asian Market Has Come Out On Top",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T07:22:39Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/spy-qqq-weekly-chip-stock-rally-taiwan-outperforms-wall-street/cNddhikRaPl?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "QQQ",
-        "EWJ",
-        "XLK",
-        "NVDA",
-        "PLTR",
-        "LLY",
-        "SONY",
-        "TM",
-        "BABA",
-        "PDD"
-      ],
-      "summary": "US stocks, Asia stocks, South Korea stocks, China stocks, Japan stocks, Taiwan stocks, US stock market, Asia stock market, US Vs Asia stock markets, Nvidia, Jensen Huang, KOSPI, Nikkei 225, Taiex, SSE Composite, infla..."
-    },
-    {
-      "title": "Huawei targets doubling AI chip shipments in 2027, Reuters reports",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T06:32:24Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/huawei-targets-doubling-ai-chip-063224588.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "SMH",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": "Investing.com-- Huawei Technologies aims to more than double shipments of its artificial intelligence chips to over 2 million units in 2027, seeking to gain market share from U.S. rival Nvidia (NASDAQ:NVDA) in China,..."
-    },
-    {
-      "title": "Chip Stocks Enter Bull Market – CRDO, LSCC, COHR, MRVL Lead Year-End Rebound",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T05:54:50Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/chip-stocks-enter-bull-market-crdo-lscc-cohr-mrvl-lead-year-end-rebound/cNddQcARaPh?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SMH",
-        "AVGO",
-        "TXN"
-      ],
-      "summary": "The PHLX Semiconductor Index (SOX) is up 21% from its recent low."
-    },
-    {
       "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
       "source": "MarketWatch",
       "published": "2026-12-18T02:46:00Z",
@@ -462,22 +469,6 @@
         "ADA-EUR"
       ],
       "summary": "La compañía de la Bolsa española con mayor rentabilidad por dividendo, del 13,7% para 2027, es una clara opción de inversión para todas las firmas. El próximo 31 de diciembre realizará el primero de los tres pagos que..."
-    },
-    {
-      "title": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
-      "source": "MarketWatch",
-      "published": "2026-12-17T23:11:00Z",
-      "link": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "AVGO",
-        "TXN",
-        "PLTR"
-      ],
-      "summary": "A major semiconductor index has seen muted performance, on average, in the weeks and months after exiting a bear market, while averaging more notable gains within a year."
     }
   ]
 }
