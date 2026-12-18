@@ -1,13 +1,45 @@
 {
-  "last_updated": "2026-12-18T19:31:15Z",
-  "overall_sentiment": 0.143,
+  "last_updated": "2026-12-18T19:41:13Z",
+  "overall_sentiment": 0.129,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Director ejecutivo de Retractable Technologies compra acciones por 10.909 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T19:41:13Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-retractable-technologies-compra-acciones-por-10909-dolares-93CH-3970458",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de Franklin Financial compra acciones por 12.816 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T19:41:13Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-franklin-financial-compra-acciones-por-12816-dolares-93CH-3970457",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Caterpillar Financial Services lanza nuevo programa de pagarés a medio plazo",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T19:41:13Z",
+      "link": "https://es.investing.com/news/sec-filings/caterpillar-financial-services-lanza-nuevo-programa-de-pagares-a-medio-plazo-93CH-3970456",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "CAT"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Southern Missouri Bancorp adopta nuevos planes de incentivos y compensación diferida",
       "source": "Investing.com ES",
-      "published": "2026-12-18T19:31:15Z",
+      "published": "2026-12-18T19:41:13Z",
       "link": "https://es.investing.com/news/sec-filings/southern-missouri-bancorp-adopta-nuevos-planes-de-incentivos-y-compensacion-diferida-93CH-3970455",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +49,7 @@
     {
       "title": "¿Por qué las acciones de Royal Caribbean Cruises se disparan hoy?",
       "source": "Investing.com ES",
-      "published": "2026-12-18T19:31:15Z",
+      "published": "2026-12-18T19:41:13Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-royal-caribbean-cruises-se-disparan-hoy-93CH-3970454",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +59,7 @@
     {
       "title": "¿Por qué las acciones de Fortinet se disparan hoy?",
       "source": "Investing.com ES",
-      "published": "2026-12-18T19:31:15Z",
+      "published": "2026-12-18T19:41:13Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-fortinet-se-disparan-hoy-93CH-3970453",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +69,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Apple?",
       "source": "Investing.com ES",
-      "published": "2026-12-18T19:31:15Z",
+      "published": "2026-12-18T19:41:13Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-apple-93CH-3970450",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -49,7 +81,7 @@
     {
       "title": "Las acciones de la semana según Investing.com",
       "source": "Investing.com ES",
-      "published": "2026-12-18T19:31:15Z",
+      "published": "2026-12-18T19:41:13Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-la-semana-segun-investingcom-3970451",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -59,7 +91,7 @@
     {
       "title": "EE.UU. añade 47 entidades y filial de Megaspeed a la lista negra de exportaciones",
       "source": "Investing.com ES",
-      "published": "2026-12-18T19:31:15Z",
+      "published": "2026-12-18T19:41:13Z",
       "link": "https://es.investing.com/news/stock-market-news/eeuu-anade-47-entidades-y-filial-de-megaspeed-a-la-lista-negra-de-exportaciones-3970452",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -69,7 +101,7 @@
     {
       "title": "Jefferies reitera su calificación de mantener en Capri Holdings tras la caída",
       "source": "Investing.com ES",
-      "published": "2026-12-18T19:31:15Z",
+      "published": "2026-12-18T19:41:13Z",
       "link": "https://es.investing.com/news/analyst-ratings/jefferies-reitera-su-calificacion-de-mantener-en-capri-holdings-tras-la-caida-93CH-3970443",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -79,42 +111,17 @@
       "summary": ""
     },
     {
-      "title": "CF Bankshares registrará un deterioro de 5 millones de dólares en deuda de United Fidelity Bank",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T19:31:15Z",
-      "link": "https://es.investing.com/news/sec-filings/cf-bankshares-registrara-un-deterioro-de-5-millones-de-dolares-en-deuda-de-united-fidelity-bank-93CH-3970441",
+      "title": "Europe’s Central Banks Are Starting to Split",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T19:18:19Z",
+      "link": "https://app.moby.co/home/news/news-europes-central-banks-are-starting-to-split?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "GLD"
+        "XLK",
+        "PLTR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Artios Pharma, respaldada por Pfizer, solicita su OPV en EE.UU. bajo el símbolo DDR",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T19:31:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/artios-pharma-respaldada-por-pfizer-solicita-su-opv-en-eeuu-bajo-el-simbolo-ddr-3970440",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLV",
-        "JNJ",
-        "SAN.PA",
-        "SOL-EUR",
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Provident Financial autoriza un programa de recompra de 5 millones de acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T19:31:15Z",
-      "link": "https://es.investing.com/news/company-news/provident-financial-autoriza-un-programa-de-recompra-de-5-millones-de-acciones-93CH-3970438",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "The European Central Bank raised rates to 2.75% while the Bank of England unexpectedly held at 4%, sending the euro higher against sterling and opening an awkward new phase for European monetary policy."
     },
     {
       "title": "Apple (AAPL) Is Scaling Back Vision Pro Development",
@@ -321,19 +328,6 @@
         "TSM"
       ],
       "summary": "Hock Tan Says Custom Chips Are Winning At Five Giant Customers And Nvidia Stock Investors Take Notice"
-    },
-    {
-      "title": "Tesla Stocks Rise 2.82% as Seaport Lifts Its Target to $483",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T18:15:55Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-rise-2-82-181555344.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "TSLA",
-        "UBER"
-      ],
-      "summary": "Seaport Global kept its Buy call as robotaxi permits and EU driver-assist approval keep Tesla's autonomy story in the spotlight."
     },
     {
       "title": "We traveled to Italy on a Social Security budget — and saved hundreds using AI",
