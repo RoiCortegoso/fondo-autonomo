@@ -1,114 +1,129 @@
 {
-  "last_updated": "2026-12-18T00:51:16Z",
-  "overall_sentiment": 0.071,
+  "last_updated": "2026-12-18T01:01:17Z",
+  "overall_sentiment": 0.029,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "La inflación subyacente de Japón se acelera en noviembre y refuerza el alza de tipos del BOJ",
+      "title": "¿Por qué cae la acción de Reddit en el mercado fuera de hora?",
       "source": "Investing.com ES",
-      "published": "2026-12-18T00:51:16Z",
-      "link": "https://es.investing.com/news/economic-indicators/la-inflacion-subyacente-de-japon-se-acelera-en-noviembre-y-refuerza-el-alza-de-tipos-del-boj-3969566",
+      "published": "2026-12-18T01:01:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-la-accion-de-reddit-en-el-mercado-fuera-de-hora-93CH-3969581",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué las acciones de Pro Medicus se disparan hoy?",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T01:01:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-pro-medicus-se-disparan-hoy-93CH-3969580",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Saba Capital compra 880.271 dólares en acciones de BlackRock TCP Capital",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T01:01:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/saba-capital-compra-880271-dolares-en-acciones-de-blackrock-tcp-capital-93CH-3969579",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Los futuros de las acciones de EE.UU. caen; Micron retrocede pese a buenos resultados",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T01:01:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/los-futuros-de-las-acciones-de-eeuu-caen-micron-retrocede-pese-a-buenos-resultados-3969578",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "SPAC de Fairmount Biotech fija su OPV de 75 millones de dólares en Nasdaq como FFM",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T01:01:17Z",
+      "link": "https://es.investing.com/news/company-news/spac-de-fairmount-biotech-fija-su-opv-de-75-millones-de-dolares-en-nasdaq-como-ffm-93CH-3969576",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "XLV",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Senadores demócratas cuestionan el trato a SpaceX en fondo de banda ancha de 42.500 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T01:01:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/senadores-democratas-cuestionan-el-trato-a-spacex-en-fondo-de-banda-ancha-de-42500-millones-de-dolares-3969574",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El director comercial de Snap vende acciones por 527.190 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T01:01:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-comercial-de-snap-vende-acciones-por-527190-dolares-93CH-3969573",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director ejecutivo de Ivanhoe Electric compra 150.317 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T01:01:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-ivanhoe-electric-compra-150317-dolares-en-acciones-93CH-3969572",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El CFO de C3.ai vende acciones por 95.838 dólares para cubrir obligaciones fiscales",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T01:01:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-c3ai-vende-acciones-por-95838-dolares-para-cubrir-obligaciones-fiscales-93CH-3969571",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Director de Tidewater Robert Robotti vende acciones por 20,9 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T01:01:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-tidewater-robert-robotti-vende-acciones-por-209-millones-de-dolares-93CH-3969570",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Lagarde aconseja a De Cos “dormir” antes de la tormenta",
+      "source": "Expansión Mercados",
+      "published": "2026-12-18T00:48:55Z",
+      "link": "https://www.expansion.com/mercados/2026/12/18/lagarde-aconseja-cos-dormir-tormenta.html",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [
-        "EWJ"
+        "SAN.MC",
+        "BBVA.MC"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Director ejecutivo de Trinity Capital compra acciones por 55.120 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T00:51:16Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-trinity-capital-compra-acciones-por-55120-dolares-93CH-3969564",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director de nLight Geoffrey Moore vende 172.826 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T00:51:16Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-nlight-geoffrey-moore-vende-172826-dolares-en-acciones-93CH-3969563",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de EverCommerce Eric Richard Remer vende 37.040 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T00:51:16Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-evercommerce-eric-richard-remer-vende-37040-dolares-en-acciones-93CH-3969562",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Electro Optic Systems?",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T00:51:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-electro-optic-systems-93CH-3969561",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Informe de resultados de Micron: supera estimaciones del Q1 2027, pero las acciones caen",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T00:51:16Z",
-      "link": "https://es.investing.com/news/transcripts/informe-de-resultados-de-micron-supera-estimaciones-del-q1-2027-pero-las-acciones-caen-93CH-3969560",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de Replimune vende acciones por 6,79 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T00:51:16Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-replimune-vende-acciones-por-679-millones-de-dolares-93CH-3969559",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directora Médica de Tarsus Pharmaceuticals vende más de 605.000 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T00:51:16Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directora-medica-de-tarsus-pharmaceuticals-vende-mas-de-605000-dolares-en-acciones-93CH-3969558",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLV",
-        "JNJ",
-        "SAN.PA"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Director de Eastern Co, John Everets, compra 25.877 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T00:51:16Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-eastern-co-john-everets-compra-25877-dolares-en-acciones-93CH-3969557",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Informe de resultados: BlackBerry supera estimaciones del tercer trimestre de 2027, pero sus acciones caen en el mercado fuera de horario",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T00:51:16Z",
-      "link": "https://es.investing.com/news/transcripts/informe-de-resultados-blackberry-supera-estimaciones-del-tercer-trimestre-de-2027-pero-sus-acciones-caen-en-el-mercado-fuera-de-horario-93CH-3969556",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "Pablo Hernández de Cos recogerá en febrero el testigo de un Banco Central Europeo (BCE) que se encuentra en plena batalla por estabilizar la inflación, algo que no logra desde marzo por el estallido de la guerra en Or..."
     },
     {
       "title": "Dow Jones Futures: Nasdaq, Nvidia Fly As Palantir Leads New Buys; Micron Falls Late On Earnings",
@@ -443,16 +458,6 @@
         "NVO"
       ],
       "summary": "Glemway, Novo’s newest weight-loss drug, targets GLP-1 as well as another peptide called amylin."
-    },
-    {
-      "title": "For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security.",
-      "source": "MarketWatch",
-      "published": "2026-12-17T22:51:00Z",
-      "link": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": "Census data flash a warning sign for an aging America"
     }
   ]
 }
