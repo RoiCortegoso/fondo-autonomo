@@ -1,13 +1,65 @@
 {
-  "last_updated": "2026-12-18T08:31:38Z",
-  "overall_sentiment": -0.01,
+  "last_updated": "2026-12-18T08:41:19Z",
+  "overall_sentiment": 0.005,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Las acciones de Nexans suben tras reducir su ampliación de capital para Viakable",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T08:41:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-nexans-suben-tras-reducir-su-ampliacion-de-capital-para-viakable-93CH-3969731",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las bolsas europeas rebotan desde mínimos de tres semanas",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T08:41:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-bolsas-europeas-rebotan-desde-minimos-de-tres-semanas-3969732",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "EUROAPI se dispara tras el acuerdo de suministro con Sanofi y la extensión del bloqueo de acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T08:41:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/euroapi-se-dispara-tras-el-acuerdo-de-suministro-con-sanofi-y-la-extension-del-bloqueo-de-acciones-93CH-3969729",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Directiva de ZipRecruiter Amy Garefis vende 26.823 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T08:41:19Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directiva-de-ziprecruiter-amy-garefis-vende-26823-dolares-en-acciones-93CH-3969728",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director ejecutivo de FS Credit Opportunities compra 638.389 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T08:41:19Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-fs-credit-opportunities-compra-638389-dolares-en-acciones-93CH-3969727",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "¿Ha terminado el BCE de subir tipos? Deutsche Bank ve más obstáculos para marzo",
       "source": "Investing.com ES",
-      "published": "2026-12-18T08:31:38Z",
+      "published": "2026-12-18T08:41:19Z",
       "link": "https://es.investing.com/news/economy-news/ha-terminado-el-bce-de-subir-tipos-deutsche-bank-ve-mas-obstaculos-para-marzo-3969724",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -20,7 +72,7 @@
     {
       "title": "Ejecutivo de Walt Disney Brent Woodford vende 268.440 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-18T08:31:38Z",
+      "published": "2026-12-18T08:41:19Z",
       "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-walt-disney-brent-woodford-vende-268440-dolares-en-acciones-93CH-3969721",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -33,7 +85,7 @@
     {
       "title": "¿Invertir con IA? Mira estas carteras que baten su índice de referencia",
       "source": "Investing.com ES",
-      "published": "2026-12-18T08:31:38Z",
+      "published": "2026-12-18T08:41:19Z",
       "link": "https://es.investing.com/news/stock-market-news/invertir-con-ia-mira-estas-carteras-que-baten-su-indice-de-referencia-3969719",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -43,7 +95,7 @@
     {
       "title": "Directivo de HF Sinclair vende acciones por 86.101 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-18T08:31:38Z",
+      "published": "2026-12-18T08:41:19Z",
       "link": "https://es.investing.com/news/insider-trading-news/directivo-de-hf-sinclair-vende-acciones-por-86101-dolares-93CH-3969717",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -56,7 +108,7 @@
     {
       "title": "Directivo de Cadence Design Systems vende acciones por 614.120 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-18T08:31:38Z",
+      "published": "2026-12-18T08:41:19Z",
       "link": "https://es.investing.com/news/insider-trading-news/directivo-de-cadence-design-systems-vende-acciones-por-614120-dolares-93CH-3969718",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -64,61 +116,21 @@
       "summary": ""
     },
     {
-      "title": "Las acciones alemanas de semiconductores caen tras el desplome de Micron",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T08:31:38Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-alemanas-de-semiconductores-caen-tras-el-desplome-de-micron-3969716",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SMH",
-        "AVGO",
-        "TXN",
-        "ASML.AS"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Los salarios en Hungría suben un 7,7% en octubre, liderados por el sector tecnológico",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T08:31:38Z",
-      "link": "https://es.investing.com/news/economic-indicators/los-salarios-en-hungria-suben-un-77-en-octubre-liderados-por-el-sector-tecnologico-93CH-3969714",
-      "sentiment_score": 0.5,
+      "title": "Asian stock markets head into weekend on AI-backed rally",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T08:23:54Z",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stock-markets-head-weekend-024227207.html?.tsrc=rss",
+      "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El CFO de Pagaya Technologies vende más de 72.000 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T08:31:38Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-pagaya-technologies-vende-mas-de-72000-dolares-en-acciones-93CH-3969712",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Relay Therapeutics vende 249.575 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T08:31:38Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-relay-therapeutics-vende-249575-dolares-en-acciones-93CH-3969711",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directora de PagerDuty Jennifer Tejada vende acciones por 952.573 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T08:31:38Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directora-de-pagerduty-jennifer-tejada-vende-acciones-por-952573-dolares-93CH-3969710",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
       "matched_tickers": [
-        "ADA-EUR"
+        "SPY",
+        "DIA",
+        "XLK",
+        "PLTR",
+        "BAC",
+        "LLY"
       ],
-      "summary": ""
+      "summary": "Markets across Asia rose on Friday as tech firms tracked a standout day on Wall Street fuelled by renewed optimism in the AI buildout, sparking hopes for an end-of-year Santa Claus rally. - 'Supportive developments' -..."
     },
     {
       "title": "Broadcom CEO Hock Tan Just Delivered Terrible News for Nvidia Stock Investors",
@@ -190,23 +202,6 @@
         "PLTR"
       ],
       "summary": "Tesla and SpaceX aren't merging after failing to agree on valuation and other terms. But does that change their investment cases?"
-    },
-    {
-      "title": "Asian stock markets head into weekend on AI-backed rally",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T07:41:17Z",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stock-markets-head-weekend-024227207.html?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLK",
-        "PLTR",
-        "BAC",
-        "LLY"
-      ],
-      "summary": "Markets across Asia rose on Friday as tech firms tracked a standout day on Wall Street fuelled by renewed optimism in the AI buildout, sparking hopes for an end-of-year Santa Claus rally.- 'Supportive developments'- W..."
     },
     {
       "title": "SPY, QQQ Hold Up Amid Tech Rally, But This Asian Market Has Come Out On Top",
