@@ -1,123 +1,121 @@
 {
-  "last_updated": "2026-12-18T11:31:16Z",
-  "overall_sentiment": 0.025,
+  "last_updated": "2026-12-18T11:38:37Z",
+  "overall_sentiment": 0.049,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "DLocal sube un 71% tras la alerta de Valor Justo de InvestingPro a 8,38 dólares",
+      "title": "Melius eleva el precio objetivo de Micron a 1.150 dólares por acuerdos ampliados con hiperescaladores",
       "source": "Investing.com ES",
-      "published": "2026-12-18T11:31:16Z",
-      "link": "https://es.investing.com/news/investment-ideas/dlocal-sube-un-71-tras-la-alerta-de-valor-justo-de-investingpro-a-838-dolares-93CH-3969955",
+      "published": "2026-12-18T11:38:37Z",
+      "link": "https://es.investing.com/news/analyst-ratings/melius-eleva-el-precio-objetivo-de-micron-a-1150-dolares-por-acuerdos-ampliados-con-hiperescaladores-93CH-3970015",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "MELI"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Los accionistas de Starfighters Space aprueban el consejo y el plan de acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T11:38:37Z",
+      "link": "https://es.investing.com/news/sec-filings/los-accionistas-de-starfighters-space-aprueban-el-consejo-y-el-plan-de-acciones-93CH-3970013",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "El Banco de España mantiene su previsión de crecimiento para 2026 en el 2,6%",
+      "title": "Eledon Pharmaceuticals firma un acuerdo de financiación de 20.000 millones de dólares con Breakthrough T1D",
       "source": "Investing.com ES",
-      "published": "2026-12-18T11:31:16Z",
-      "link": "https://es.investing.com/news/economic-indicators/el-banco-de-espana-mantiene-su-prevision-de-crecimiento-para-2026-en-el-26-93CH-3969954",
+      "published": "2026-12-18T11:38:37Z",
+      "link": "https://es.investing.com/news/sec-filings/eledon-pharmaceuticals-firma-un-acuerdo-de-financiacion-de-20000-millones-de-dolares-con-breakthrough-t1d-93CH-3969993",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLV",
+        "JNJ",
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Volvo Cars venderá el 75% de su planta de Gante en una JV con Geely",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T11:38:37Z",
+      "link": "https://es.investing.com/news/stock-market-news/volvo-cars-vendera-el-75-de-su-planta-de-gante-en-una-jv-con-geely-93CH-3969974",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "KLA nombra a Kirsten M. Spears para su consejo de administración",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T11:38:37Z",
+      "link": "https://es.investing.com/news/sec-filings/kla-nombra-a-kirsten-m-spears-para-su-consejo-de-administracion-93CH-3969973",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "CoastalSouth Bancshares pone fin al período de bloqueo de su plan de beneficios para empleados",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T11:38:37Z",
+      "link": "https://es.investing.com/news/sec-filings/coastalsouth-bancshares-pone-fin-al-periodo-de-bloqueo-de-su-plan-de-beneficios-para-empleados-93CH-3969966",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Calificación de AXIS Capital mejorada por BofA por oportunidad de recompra",
+      "title": "El director de Strategy vende acciones por 154.474 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-18T11:31:16Z",
-      "link": "https://es.investing.com/news/analyst-ratings/calificacion-de-axis-capital-mejorada-por-bofa-por-oportunidad-de-recompra-93CH-3969953",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "BAC",
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Encuesta CBI: fabricantes del Reino Unido ven caída de pedidos y subida de precios",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T11:31:16Z",
-      "link": "https://es.investing.com/news/economic-indicators/encuesta-cbi-fabricantes-del-reino-unido-ven-caida-de-pedidos-y-subida-de-precios-93CH-3969947",
+      "published": "2026-12-18T11:38:37Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-strategy-vende-acciones-por-154474-dolares-93CH-3969965",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Geiger Energy cierra una colocación privada de 5,13 millones de dólares para uranio",
+      "title": "Director de Expro compra acciones ordinarias por valor de 102.089 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-18T11:31:16Z",
-      "link": "https://es.investing.com/news/company-news/geiger-energy-cierra-una-colocacion-privada-de-513-millones-de-dolares-para-uranio-93CH-3969945",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "DIS",
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Equinor elige el concepto FPSO para el yacimiento ártico de Wisting",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T11:31:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/equinor-elige-el-concepto-fpso-para-el-yacimiento-artico-de-wisting-93CH-3969944",
+      "published": "2026-12-18T11:38:37Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-expro-compra-acciones-ordinarias-por-valor-de-102089-dolares-93CH-3969964",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "La previsión de sobrevaloración de InvestingPro en IMNM se confirma con una caída del 45%",
+      "title": "TD Cowen reitera su recomendación de compra en SpaceX antes del vuelo 16 de Starship",
       "source": "Investing.com ES",
-      "published": "2026-12-18T11:31:16Z",
-      "link": "https://es.investing.com/news/investment-ideas/la-prevision-de-sobrevaloracion-de-investingpro-en-imnm-se-confirma-con-una-caida-del-45-93CH-3969943",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Vicepresidente ejecutivo de Costco vende acciones por 883.407 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T11:31:16Z",
-      "link": "https://es.investing.com/news/insider-trading-news/vicepresidente-ejecutivo-de-costco-vende-acciones-por-883407-dolares-93CH-3969941",
+      "published": "2026-12-18T11:38:37Z",
+      "link": "https://es.investing.com/news/analyst-ratings/td-cowen-reitera-su-recomendacion-de-compra-en-spacex-antes-del-vuelo-16-de-starship-93CH-3969963",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "COST"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Morgan Stanley recorta el precio objetivo de Accenture a 233 dólares por el impacto del tipo de cambio",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T11:31:16Z",
-      "link": "https://es.investing.com/news/analyst-ratings/morgan-stanley-recorta-el-precio-objetivo-de-accenture-a-233-dolares-por-el-impacto-del-tipo-de-cambio-93CH-3969940",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Mizuho reitera su calificación de Synopsys por el impulso del programa de recompra",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T11:31:16Z",
-      "link": "https://es.investing.com/news/analyst-ratings/mizuho-reitera-su-calificacion-de-synopsys-por-el-impulso-del-programa-de-recompra-93CH-3969939",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
       "matched_tickers": [
         "VNQ"
       ],
       "summary": ""
     },
     {
+      "title": "Raymond James rebaja Upbound Group tras una subida del 91% en bolsa",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T11:38:37Z",
+      "link": "https://es.investing.com/news/analyst-ratings/raymond-james-rebaja-upbound-group-tras-una-subida-del-91-en-bolsa-93CH-3969962",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia Leads Nasdaq Surge",
       "source": "Yahoo Finance",
-      "published": "2026-12-18T11:17:22Z",
+      "published": "2026-12-18T11:29:52Z",
       "link": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-techs-fall.html?.tsrc=rss",
       "sentiment_score": 0.2,
       "sentiment_label": "Positivo",
@@ -129,6 +127,19 @@
         "LLY"
       ],
       "summary": "Nvidia led a huge Nasdaq rally Thursday, with Palantir leading new buys. Micron earnings beat views, but shares fell late."
+    },
+    {
+      "title": "Should Uber (UBER) Stock Worry About Cheaper Robotaxis And New Legal Risks?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T11:08:47Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/uber-uber-stock-worry-cheaper-110847391.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "TSLA",
+        "UBER"
+      ],
+      "summary": "Uber Technologies (NYSE:UBER) faces new competition as Tesla launches its Cybercab robotaxi with lower fares in Austin and parts of Europe. Tesla's Cybercab service undercuts Uber pricing in early US and European mark..."
     },
     {
       "title": "“Not That I Know Of”: Trump’s Commerce Chief Clears Jensen Huang, and Nvidia Adds $300 Billion. Is Washington’s Discount Gone?",
@@ -189,6 +200,32 @@
       "summary": "Is this a bargain or a warning? Microsoft (MSFT) stock closed at $439.20 on December 17, 21% below its November 4 record close of $555.80 and about 9% below its 2025 year-end close of $483.62. Yet the business is grow..."
     },
     {
+      "title": "The Real Reason Micron (MU) Stock Is Falling",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T11:00:52Z",
+      "link": "https://www.trefis.com/stock/mu/articles/636214/the-real-reason-micron-mu-stock-is-falling/2026-12-18?.tsrc=rss",
+      "sentiment_score": 0.333,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "BAC"
+      ],
+      "summary": "Micron (MU) stock fell roughly 5% to 8% in after-hours trading on December 17, 2026, pulling back from its $859.81 close after fiscal Q1 2027 results beat estimates. Why would investors sell a beat."
+    },
+    {
+      "title": "Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T11:00:52Z",
+      "link": "https://www.trefis.com/stock/tsla/articles/636172/congress-just-voted-to-ban-chinese-cars-tesla-has-21-billion-riding-on-china-s-answer/2026-12-18?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "TSLA",
+        "PLTR"
+      ],
+      "summary": "For questions about this article or underlying research, email help@trefis.com."
+    },
+    {
       "title": "Chip stocks' blistering $1.6 trillion rally has a dot-com echo — here's what history says comes next: Chart of the Day",
       "source": "Yahoo Finance",
       "published": "2026-12-18T11:00:00Z",
@@ -237,51 +274,6 @@
         "SAP.DE"
       ],
       "summary": "Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030."
-    },
-    {
-      "title": "UTM vs Parallels on Apple Silicon (2026): Comparing x86 App Compatibility, Windows Setup and File Sharing by Software Experts",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T10:30:00Z",
-      "link": "https://finance.yahoo.com/technology/articles/utm-vs-parallels-apple-silicon-103000782.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "DIA",
-        "XLK",
-        "SMH",
-        "AAPL",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": "Apple Silicon has changed what Mac laptops and desktops can do, and how Windows software runs on these machines. M-series chips use the Arm architecture; Boot Camp is not available on these Macs, and the standard Inte..."
-    },
-    {
-      "title": "Nvidia Has Lost $2.8 Trillion in Value Since October. Here's What $10,000 Invested Now Could Be Worth by 2029.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T10:26:02Z",
-      "link": "https://www.fool.com/investing/2026/12/18/nvidia-has-lost-usd2-8-trillion-in-value-since-october-here-s-what-usd10-000-invested-now-could-be-worth-by-2029/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Nvidia's massive valuation collapse could set up a big payoff for patient investors by 2029."
-    },
-    {
-      "title": "Is Costco Stock a Buy If You Missed the Special Dividend?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T10:26:02Z",
-      "link": "https://www.fool.com/investing/2026/12/18/is-costco-stock-a-buy-if-you-missed-the-special-dividend/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "COST"
-      ],
-      "summary": "Costco just paid its biggest-ever special dividend of $30."
     },
     {
       "title": "The ‘leading indicator of leading indicators’ is flashing warning signs for profit growth next year",
