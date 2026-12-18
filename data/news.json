@@ -1,13 +1,95 @@
 {
-  "last_updated": "2026-12-18T07:32:09Z",
-  "overall_sentiment": -0.067,
+  "last_updated": "2026-12-18T07:41:20Z",
+  "overall_sentiment": -0.038,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "El director ejecutivo de Relay Therapeutics vende 3,2 millones de dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T07:41:20Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-relay-therapeutics-vende-32-millones-de-dolares-en-acciones-93CH-3969708",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Sprott negocia la adquisición de Yellow Cake en un acuerdo de 1.461 millones de libras",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T07:41:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/sprott-negocia-la-adquisicion-de-yellow-cake-en-un-acuerdo-de-1461-millones-de-libras-93CH-3969707",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las ventas minoristas del Reino Unido repuntan en noviembre",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T07:41:20Z",
+      "link": "https://es.investing.com/news/economic-indicators/las-ventas-minoristas-del-reino-unido-repuntan-en-noviembre-3969706",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El director de información de Guardant Health vende acciones por 525.960 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T07:41:20Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-informacion-de-guardant-health-vende-acciones-por-525960-dolares-93CH-3969704",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La directora de Recursos Humanos de Disney vende acciones por 430.000 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T07:41:20Z",
+      "link": "https://es.investing.com/news/insider-trading-news/la-directora-de-recursos-humanos-de-disney-vende-acciones-por-430000-dolares-93CH-3969703",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIS"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El CTO de ZipRecruiter, Boris Shimanovsky, vende 343.334 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T07:41:20Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-cto-de-ziprecruiter-boris-shimanovsky-vende-343334-dolares-en-acciones-93CH-3969702",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director ejecutivo de International Money Express vende 488.000 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T07:41:20Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-international-money-express-vende-488000-dolares-en-acciones-93CH-3969701",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Los precios de producción alemanes suben un 8,5% en noviembre, por encima de lo previsto",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T07:41:20Z",
+      "link": "https://es.investing.com/news/economic-indicators/los-precios-de-produccion-alemanes-suben-un-85-en-noviembre-por-encima-de-lo-previsto-93CH-3969700",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "El desempleo en Suecia sube al 7,9% en noviembre",
       "source": "Investing.com ES",
-      "published": "2026-12-18T07:32:09Z",
+      "published": "2026-12-18T07:41:20Z",
       "link": "https://es.investing.com/news/economic-indicators/el-desempleo-en-suecia-sube-al-79-en-noviembre-93CH-3969699",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -17,7 +99,7 @@
     {
       "title": "Director de Corcept Therapeutics vende acciones por 762.003 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-18T07:32:09Z",
+      "published": "2026-12-18T07:41:20Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-corcept-therapeutics-vende-acciones-por-762003-dolares-93CH-3969698",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -25,87 +107,26 @@
       "summary": ""
     },
     {
-      "title": "El CFO de Relay Therapeutics vende acciones por 967.914 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T07:32:09Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-relay-therapeutics-vende-acciones-por-967914-dolares-93CH-3969697",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El CFO de Guardant Health, Michael Bell, vende 4,47 millones de dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T07:32:09Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-guardant-health-michael-bell-vende-447-millones-de-dolares-en-acciones-93CH-3969695",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de Guardant Health Alex M. Azar II vende 11.598 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T07:32:09Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-guardant-health-alex-m-azar-ii-vende-11598-dolares-en-acciones-93CH-3969694",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de Guardant Health Musa Tariq vende 19.498 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T07:32:09Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-guardant-health-musa-tariq-vende-19498-dolares-en-acciones-93CH-3969693",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Cytokinetics vende acciones por 121.232 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T07:32:09Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-cytokinetics-vende-acciones-por-121232-dolares-93CH-3969692",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "DocMorris cubrirá el aumento de los copagos de medicamentos en 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T07:32:09Z",
-      "link": "https://es.investing.com/news/stock-market-news/docmorris-cubrira-el-aumento-de-los-copagos-de-medicamentos-en-2027-93CH-3969691",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "SPY, QQQ Hold Up Amid Tech Rally, But This Asian Market Has Come Out On Top",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T07:22:39Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/spy-qqq-weekly-chip-stock-rally-taiwan-outperforms-wall-street/cNddhikRaPl?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "V",
-        "MA"
+        "SPY",
+        "QQQ",
+        "EWJ",
+        "XLK",
+        "NVDA",
+        "PLTR",
+        "LLY",
+        "SONY",
+        "TM",
+        "BABA",
+        "PDD"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Lindt & Sprüngli propone un nuevo miembro del consejo para la AGM 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T07:32:09Z",
-      "link": "https://es.investing.com/news/stock-market-news/lindt--sprungli-propone-un-nuevo-miembro-del-consejo-para-la-agm-2027-93CH-3969690",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director ejecutivo de Cytokinetics vende acciones por más de 503.000 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T07:32:09Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-cytokinetics-vende-acciones-por-mas-de-503000-dolares-93CH-3969689",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "US stocks, Asia stocks, South Korea stocks, China stocks, Japan stocks, Taiwan stocks, US stock market, Asia stock market, US Vs Asia stock markets, Nvidia, Jensen Huang, KOSPI, Nikkei 225, Taiex, SSE Composite, infla..."
     },
     {
       "title": "Huawei targets doubling AI chip shipments in 2027, Reuters reports",
@@ -184,22 +205,6 @@
         "PLTR"
       ],
       "summary": "Claiming the loss means going a month without a stock that jumped 31% in one day in November."
-    },
-    {
-      "title": "Claude HR AI Link Could Be A Game Changer For Paychex (PAYX)",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T05:14:13Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/claude-hr-ai-could-game-051413865.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "INTC",
-        "PLTR",
-        "CAT",
-        "LINK-EUR"
-      ],
-      "summary": "Paychex recently made its WISE workforce intelligence engine available as a connector for Claude, allowing clients to query HCM data in natural language, generate reports and communications, and automate recurring HR..."
     },
     {
       "title": "Chamath Palihapitiya Warns AI ‘Downward Spiral’ Risks Recession — But Nvidia’s Chip Demand Defies Dot-Com Fears",
