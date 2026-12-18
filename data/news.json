@@ -1,14 +1,57 @@
 {
-  "last_updated": "2026-12-18T21:31:26Z",
-  "overall_sentiment": 0.143,
+  "last_updated": "2026-12-18T21:41:21Z",
+  "overall_sentiment": 0.114,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Kustom Entertainment amplía el plazo del acuerdo de compra de participaciones con TFL",
+      "title": "Hackett Group modifica los premios de acciones para ejecutivos",
       "source": "Investing.com ES",
-      "published": "2026-12-18T21:31:26Z",
-      "link": "https://es.investing.com/news/sec-filings/kustom-entertainment-amplia-el-plazo-del-acuerdo-de-compra-de-participaciones-con-tfl-93CH-3970498",
+      "published": "2026-12-18T21:41:21Z",
+      "link": "https://es.investing.com/news/sec-filings/hackett-group-modifica-los-premios-de-acciones-para-ejecutivos-93CH-3970513",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Token Cat recibe aviso de Nasdaq por precio un mínimo de cotización",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T21:41:21Z",
+      "link": "https://es.investing.com/news/company-news/token-cat-recibe-aviso-de-nasdaq-por-precio-un-minimo-de-cotizacion-93CH-3970512",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "CAT"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Los accionistas de American Resources aprueban al auditor en junta anual",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T21:41:21Z",
+      "link": "https://es.investing.com/news/sec-filings/los-accionistas-de-american-resources-aprueban-al-auditor-en-junta-anual-93CH-3970510",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Bank First Corp firma nuevos acuerdos laborales y concede acciones restringidas",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T21:41:21Z",
+      "link": "https://es.investing.com/news/sec-filings/bank-first-corp-firma-nuevos-acuerdos-laborales-y-concede-acciones-restringidas-93CH-3970509",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Mosaic declara un dividendo trimestral de 0,22 dólares por acción",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T21:41:21Z",
+      "link": "https://es.investing.com/news/company-news/mosaic-declara-un-dividendo-trimestral-de-022-dolares-por-accion-93CH-3970508",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
@@ -18,107 +61,68 @@
       "summary": ""
     },
     {
-      "title": "Fold Holdings anuncia una contrasplit de acciones 1 por 25 para cumplir con las normas de Nasdaq",
+      "title": "Los accionistas de RCM Technologies eligen directores y aprueban auditor",
       "source": "Investing.com ES",
-      "published": "2026-12-18T21:31:26Z",
-      "link": "https://es.investing.com/news/company-news/fold-holdings-anuncia-una-contrasplit-de-acciones-1-por-25-para-cumplir-con-las-normas-de-nasdaq-93CH-3970495",
+      "published": "2026-12-18T21:41:21Z",
+      "link": "https://es.investing.com/news/sec-filings/los-accionistas-de-rcm-technologies-eligen-directores-y-aprueban-auditor-93CH-3970506",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Directiva de Casey’s General Stores vende acciones por 496.573 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T21:41:21Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directiva-de-caseys-general-stores-vende-acciones-por-496573-dolares-93CH-3970505",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El director de recursos humanos de Commercial Vehicle Group dimitirá en enero",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T21:41:21Z",
+      "link": "https://es.investing.com/news/sec-filings/el-director-de-recursos-humanos-de-commercial-vehicle-group-dimitira-en-enero-93CH-3970503",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El presidente ejecutivo de Post Holdings, Rob Vitale, fallece a los 61 años",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T21:41:21Z",
+      "link": "https://es.investing.com/news/company-news/el-presidente-ejecutivo-de-post-holdings-rob-vitale-fallece-a-los-61-anos-93CH-3970502",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Hess Midstream obtiene una línea de crédito renovable de 1.500 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T21:41:21Z",
+      "link": "https://es.investing.com/news/company-news/hess-midstream-obtiene-una-linea-de-credito-renovable-de-1500-millones-de-dolares-93CH-3970501",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Marijuana stocks plunge after judge recommends against rescheduling for recreational weed",
+      "source": "MarketWatch",
+      "published": "2026-12-18T21:37:00Z",
+      "link": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
-        "QQQ"
+        "DIA",
+        "XLK",
+        "PLTR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Kodiak Sciences cierra una oferta pública de acciones por 504.000 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T21:31:26Z",
-      "link": "https://es.investing.com/news/company-news/kodiak-sciences-cierra-una-oferta-publica-de-acciones-por-504000-millones-de-dolares-93CH-3970494",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Kandal M Venture recibe aviso de incumplimiento de Nasdaq por MVPHS",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T21:31:26Z",
-      "link": "https://es.investing.com/news/company-news/kandal-m-venture-recibe-aviso-de-incumplimiento-de-nasdaq-por-mvphs-93CH-3970493",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "L3Harris inicia obras de su campus de motores cohete por 1.270 millones de dólares en Virginia",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T21:31:26Z",
-      "link": "https://es.investing.com/news/company-news/l3harris-inicia-obras-de-su-campus-de-motores-cohete-por-1270-millones-de-dolares-en-virginia-93CH-3970491",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Protara cierra una oferta pública de 75.000 millones de dólares para financiar el desarrollo de fármacos",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T21:31:26Z",
-      "link": "https://es.investing.com/news/company-news/protara-cierra-una-oferta-publica-de-75000-millones-de-dolares-para-financiar-el-desarrollo-de-farmacos-93CH-3970492",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Volaris obtiene una línea de crédito de 200 millones de dólares a nueve años",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T21:31:26Z",
-      "link": "https://es.investing.com/news/company-news/volaris-obtiene-una-linea-de-credito-de-200-millones-de-dolares-a-nueve-anos-93CH-3970490",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Más allá del precio: AGX Academy explica cómo interpretar el Order Flow en los futuros del Nasdaq",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T21:31:26Z",
-      "link": "https://es.investing.com/news/stock-market-news/mas-alla-del-precio-agx-academy-explica-como-interpretar-el-order-flow-en-los-futuros-del-nasdaq-3970484",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Comparador de luz con IA: la apuesta pionera de Enerbal para que hogares y empresas paguen lo justo",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T21:31:26Z",
-      "link": "https://es.investing.com/news/stock-market-news/comparador-de-luz-con-ia-la-apuesta-pionera-de-enerbal-para-que-hogares-y-empresas-paguen-lo-justo-3970485",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La próxima gran revolución económica será tecnológica: semiconductores e inteligencia artificial marcarán la próxima década",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T21:31:26Z",
-      "link": "https://es.investing.com/news/stock-market-news/la-proxima-gran-revolucion-economica-sera-tecnologica-semiconductores-e-inteligencia-artificial-marcaran-la-proxima-decada-3970486",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SMH",
-        "AVGO",
-        "INTC",
-        "TXN",
-        "ASML.AS",
-        "ADA-EUR"
-      ],
-      "summary": ""
+      "summary": "One cannabis ETF finished down by 25% on Friday following the DEA judge’s recommendation."
     },
     {
       "title": "Prediction: Vertex Pharmaceuticals Stock Will Be Worth This Much in 1 Year (Hint: The FDA Delay Doesn't Change Much)",
@@ -420,18 +424,6 @@
         "BTC-EUR"
       ],
       "summary": "Also in Weekend Reads: IRA rules, tumbling bitcoin and gold, and advice from the Moneyist."
-    },
-    {
-      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-      "source": "MarketWatch",
-      "published": "2026-12-18T17:15:00Z",
-      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "BAC"
-      ],
-      "summary": "“He’s promised to pay me back in full by the end of March.”"
     },
     {
       "title": "Euríbor hoy, 18 de diciembre: cuarta subida seguida hasta el 3,348%",
