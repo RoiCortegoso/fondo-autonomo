@@ -1,13 +1,39 @@
 {
-  "last_updated": "2026-12-18T18:51:18Z",
+  "last_updated": "2026-12-18T19:01:18Z",
   "overall_sentiment": 0.157,
   "overall_sentiment_label": "Positivo",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Artios Pharma, respaldada por Pfizer, solicita su OPV en EE.UU. bajo el símbolo DDR",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T19:01:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/artios-pharma-respaldada-por-pfizer-solicita-su-opv-en-eeuu-bajo-el-simbolo-ddr-3970440",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV",
+        "JNJ",
+        "SAN.PA",
+        "SOL-EUR",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Provident Financial autoriza un programa de recompra de 5 millones de acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T19:01:18Z",
+      "link": "https://es.investing.com/news/company-news/provident-financial-autoriza-un-programa-de-recompra-de-5-millones-de-acciones-93CH-3970438",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Goldman Sachs señala las principales acciones químicas de EE.UU. para 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-18T18:51:18Z",
+      "published": "2026-12-18T19:01:18Z",
       "link": "https://es.investing.com/news/stock-market-news/goldman-sachs-senala-las-principales-acciones-quimicas-de-eeuu-para-2027-3970436",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -20,7 +46,7 @@
     {
       "title": "Calificación de Praxis Precision Medicine reiterada por Raymond James tras CRL",
       "source": "Investing.com ES",
-      "published": "2026-12-18T18:51:18Z",
+      "published": "2026-12-18T19:01:18Z",
       "link": "https://es.investing.com/news/analyst-ratings/calificacion-de-praxis-precision-medicine-reiterada-por-raymond-james-tras-crl-93CH-3970431",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -33,7 +59,7 @@
     {
       "title": "Las acciones de Ralliant Corp alcanzan máximos históricos a 77,26 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-18T18:51:18Z",
+      "published": "2026-12-18T19:01:18Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-ralliant-corp-alcanzan-maximos-historicos-a-7726-dolares-93CH-3970430",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -43,7 +69,7 @@
     {
       "title": "Illumisoft prescinde de su bróker para una colocación privada de 8 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-18T18:51:18Z",
+      "published": "2026-12-18T19:01:18Z",
       "link": "https://es.investing.com/news/company-news/illumisoft-prescinde-de-su-broker-para-una-colocacion-privada-de-8-millones-de-dolares-93CH-3970428",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -55,7 +81,7 @@
     {
       "title": "Las acciones de Eton Pharmaceuticals alcanzan máximos históricos a 72,67 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-18T18:51:18Z",
+      "published": "2026-12-18T19:01:18Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-eton-pharmaceuticals-alcanzan-maximos-historicos-a-7267-dolares-93CH-3970425",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -69,7 +95,7 @@
     {
       "title": "Fiera Capital sube un 30% tras el anuncio de su fundador de ceder el control",
       "source": "Investing.com ES",
-      "published": "2026-12-18T18:51:18Z",
+      "published": "2026-12-18T19:01:18Z",
       "link": "https://es.investing.com/news/stock-market-news/fiera-capital-sube-un-30-tras-el-anuncio-de-su-fundador-de-ceder-el-control-3970426",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -79,7 +105,7 @@
     {
       "title": "La acción de HubSpot toca mínimos de 52 semanas en 156,73 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-18T18:51:18Z",
+      "published": "2026-12-18T19:01:18Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-hubspot-toca-minimos-de-52-semanas-en-15673-dolares-93CH-3970424",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -89,33 +115,11 @@
     {
       "title": "Nike congela contrataciones y recorta viajes ante caída de ventas",
       "source": "Investing.com ES",
-      "published": "2026-12-18T18:51:18Z",
+      "published": "2026-12-18T19:01:18Z",
       "link": "https://es.investing.com/news/stock-market-news/nike-congela-contrataciones-y-recorta-viajes-ante-caida-de-ventas-3970422",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Grindr alcanza un máximo de 52 semanas en 18,50 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T18:51:18Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-grindr-alcanza-un-maximo-de-52-semanas-en-1850-dolares-93CH-3970421",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La junta de Nvidia dice que tuvo que traer de vuelta a Jensen Huang",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T18:51:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/la-junta-de-nvidia-dice-que-tuvo-que-traer-de-vuelta-a-jensen-huang-3970411",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
       "summary": ""
     },
     {
@@ -129,6 +133,33 @@
         "BRK-B"
       ],
       "summary": "When you’re planning for yourself, you might choose a trust instead to protect your heirs."
+    },
+    {
+      "title": "Sector Update: Tech Stocks Rise Friday Afternoon",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T18:36:30Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/sector-tech-stocks-rise-friday-183630134.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "Tech stocks rose Friday afternoon with the State Street Technology Select Sector SPDR ETF (XLK) gain"
+    },
+    {
+      "title": "QQQ Beat SPY In Five Years Despite 35% Fall",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T18:31:51Z",
+      "link": "https://www.trefis.com/stock/qqq/articles/635532/1-million-in-qqq-five-years-ago-what-is-it-worth-now-2/2026-12-18?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "QQQ",
+        "TSLA"
+      ],
+      "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer."
     },
     {
       "title": "Nvidia, AI and Other Tech Stocks Pop as Dow Soars 1,000 Points",
@@ -195,21 +226,6 @@
         "NVDA"
       ],
       "summary": "After three intense Capitol Hill hearings in 10 days, Nvidia is changing how it does business overseas."
-    },
-    {
-      "title": "The Stock Market in 2027: Every Sub-5% Gain for the S&P 500 Since 1965 Was Followed by a Double-Digit Year",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T18:21:02Z",
-      "link": "https://www.fool.com/investing/2026/12/18/the-stock-market-in-2027-every-sub-5-gain-for-the-s-and-p-500-since-1965-was-followed-by-a-double-digit-year/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "XLK",
-        "PLTR",
-        "SAP.DE"
-      ],
-      "summary": "A disappointing year for the benchmark index might set up a better one, if six decades of history are any guide."
     },
     {
       "title": "Nvidia Eyes $5-an-Hour Revenue Share Under GPU Leasing Plan",
@@ -343,19 +359,6 @@
         "CAT"
       ],
       "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV rose. Actively traded I"
-    },
-    {
-      "title": "MoffettNathanson Flags Growing Risks for Apple Stock in 2027",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T18:07:52Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/moffettnathanson-flags-growing-risks-apple-180752372.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "AAPL",
-        "GOOGL"
-      ],
-      "summary": "Rising memory costs and changes in Google's search business could put pressure on Apple's profitability."
     },
     {
       "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
