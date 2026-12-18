@@ -1,13 +1,92 @@
 {
-  "last_updated": "2026-12-18T06:11:24Z",
-  "overall_sentiment": -0.081,
+  "last_updated": "2026-12-18T06:21:13Z",
+  "overall_sentiment": -0.052,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "CATL demanda a EE.UU. por su designación como empresa militar china",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T06:21:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/catl-demanda-a-eeuu-por-su-designacion-como-empresa-militar-china-3969679",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "CAT"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La inflación del IPC de Malasia se mantiene en el 1,9% en noviembre",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T06:21:13Z",
+      "link": "https://es.investing.com/news/economic-indicators/la-inflacion-del-ipc-de-malasia-se-mantiene-en-el-19-en-noviembre-3969675",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El CTO de Ambiq Micro Scott McLean Hanson vende 284.628 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T06:21:13Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-cto-de-ambiq-micro-scott-mclean-hanson-vende-284628-dolares-en-acciones-93CH-3969672",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Huawei apunta a duplicar los envíos de chips de IA en 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T06:21:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/huawei-apunta-a-duplicar-los-envios-de-chips-de-ia-en-2027-3969674",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SMH",
+        "QCOM",
+        "INTC",
+        "TSM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Director ejecutivo de Ambiq Micro vende 203.298 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T06:21:13Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-ambiq-micro-vende-203298-dolares-en-acciones-93CH-3969671",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La consejera general de Apple vende acciones por 797.143 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T06:21:13Z",
+      "link": "https://es.investing.com/news/insider-trading-news/la-consejera-general-de-apple-vende-acciones-por-797143-dolares-93CH-3969670",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "AAPL"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Saba Capital compra 443.760 dólares en municipales estratégicos de BNY Mellon",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T06:21:13Z",
+      "link": "https://es.investing.com/news/insider-trading-news/saba-capital-compra-443760-dolares-en-municipales-estrategicos-de-bny-mellon-93CH-3969669",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Andreas Bechtolsheim vende acciones de Arista Networks por 57.400 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-18T06:11:24Z",
+      "published": "2026-12-18T06:21:13Z",
       "link": "https://es.investing.com/news/insider-trading-news/andreas-bechtolsheim-vende-acciones-de-arista-networks-por-57400-millones-de-dolares-93CH-3969668",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +96,7 @@
     {
       "title": "Dimon, de JPMorgan, apunta a completar el cifrado poscuántico en julio",
       "source": "Investing.com ES",
-      "published": "2026-12-18T06:11:24Z",
+      "published": "2026-12-18T06:21:13Z",
       "link": "https://es.investing.com/news/stock-market-news/dimon-de-jpmorgan-apunta-a-completar-el-cifrado-poscuantico-en-julio-3969667",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -29,7 +108,7 @@
     {
       "title": "China multa a Kuaishou con 62 millones de dólares por infracciones alimentarias",
       "source": "Investing.com ES",
-      "published": "2026-12-18T06:11:24Z",
+      "published": "2026-12-18T06:21:13Z",
       "link": "https://es.investing.com/news/stock-market-news/china-multa-a-kuaishou-con-62-millones-de-dolares-por-infracciones-alimentarias-93CH-3969665",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -40,84 +119,18 @@
       "summary": ""
     },
     {
-      "title": "¿Por qué sube hoy la acción de CSPC Pharmaceutical?",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T06:11:24Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-cspc-pharmaceutical-93CH-3969664",
+      "title": "Chip Stocks Enter Bull Market – CRDO, LSCC, COHR, MRVL Lead Year-End Rebound",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T05:54:50Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/chip-stocks-enter-bull-market-crdo-lscc-cohr-mrvl-lead-year-end-rebound/cNddQcARaPh?.tsrc=rss",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
-        "XLV",
-        "JNJ",
-        "SAN.PA"
+        "SMH",
+        "AVGO",
+        "TXN"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Director ejecutivo de Star Equity Holdings vende 18.100 dólares en acciones preferentes",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T06:11:24Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-star-equity-holdings-vende-18100-dolares-en-acciones-preferentes-93CH-3969663",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Beta Bionics vende acciones por 138.643 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T06:11:24Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-beta-bionics-vende-acciones-por-138643-dolares-93CH-3969661",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de Chime Financial James Feuille vende acciones por 14 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T06:11:24Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-chime-financial-james-feuille-vende-acciones-por-14-millones-de-dolares-93CH-3969658",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Thomas James vende acciones de Raymond James Financial por 19,41 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T06:11:24Z",
-      "link": "https://es.investing.com/news/insider-trading-news/thomas-james-vende-acciones-de-raymond-james-financial-por-1941-millones-de-dolares-93CH-3969659",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Goldman Sachs recomienda tres aerolíneas para 2027 ante la caída de costes de combustible",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T06:11:24Z",
-      "link": "https://es.investing.com/news/stock-market-news/goldman-sachs-recomienda-tres-aerolineas-para-2027-ante-la-caida-de-costes-de-combustible-3969662",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "GLD",
-        "GS"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué caen hoy las acciones de Kuaishou Technology?",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T06:11:24Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-kuaishou-technology-93CH-3969657",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": ""
+      "summary": "The PHLX Semiconductor Index (SOX) is up 21% from its recent low."
     },
     {
       "title": "Ed Yardeni Sticks To S&P 500 Target Of 7,500 As Santa Rally Hopes Return — NVDA And CRWV Bears Profit From AI Rout, Says S3 Founder",
@@ -281,20 +294,6 @@
         "NVDA"
       ],
       "summary": "Following the scandal surrounding the company and its CEO, Jensen Huang, the stock now trades at a cheap valuation."
-    },
-    {
-      "title": "Suze Orman sees Nvidia stock investors facing an S&P 500 problem",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T03:33:00Z",
-      "link": "https://www.thestreet.com/investing/stocks/suze-orman-sees-nvidia-stock-investors-facing-sp-500-problem?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "NVDA",
-        "CAT"
-      ],
-      "summary": "Suze Orman’s latest warning has implications beyond those who own individual shares."
     },
     {
       "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
