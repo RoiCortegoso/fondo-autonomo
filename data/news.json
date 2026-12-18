@@ -1,13 +1,47 @@
 {
-  "last_updated": "2026-12-18T16:41:19Z",
-  "overall_sentiment": 0.143,
+  "last_updated": "2026-12-18T16:51:37Z",
+  "overall_sentiment": 0.129,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Zhibao Technology planea una contrasplit de acciones 1 por 30 el 22 de diciembre",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T16:51:37Z",
+      "link": "https://es.investing.com/news/company-news/zhibao-technology-planea-una-contrasplit-de-acciones-1-por-30-el-22-de-diciembre-93CH-3970392",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Coinbase revela que una brecha en proveedor externo expuso datos de clientes",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T16:51:37Z",
+      "link": "https://es.investing.com/news/stock-market-news/coinbase-revela-que-una-brecha-en-proveedor-externo-expuso-datos-de-clientes-3970390",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Huachen AI planea una oferta de acciones de 4 millones de dólares en Nasdaq",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T16:51:37Z",
+      "link": "https://es.investing.com/news/company-news/huachen-ai-planea-una-oferta-de-acciones-de-4-millones-de-dolares-en-nasdaq-93CH-3970387",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
       "title": "La acción de Impinj alcanza un máximo de 52 semanas en 215,85 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-18T16:41:19Z",
+      "published": "2026-12-18T16:51:37Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-impinj-alcanza-un-maximo-de-52-semanas-en-21585-dolares-93CH-3970384",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +51,7 @@
     {
       "title": "La acción de CDW alcanza un máximo de 52 semanas en 188,95 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-18T16:41:19Z",
+      "published": "2026-12-18T16:51:37Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-cdw-alcanza-un-maximo-de-52-semanas-en-18895-dolares-93CH-3970383",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +61,7 @@
     {
       "title": "Informe de resultados: Carnival bate récords en el Q4 de 2026 y sus acciones suben",
       "source": "Investing.com ES",
-      "published": "2026-12-18T16:41:19Z",
+      "published": "2026-12-18T16:51:37Z",
       "link": "https://es.investing.com/news/transcripts/informe-de-resultados-carnival-bate-records-en-el-q4-de-2026-y-sus-acciones-suben-93CH-3970382",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -37,7 +71,7 @@
     {
       "title": "La acción BPYPO alcanza su mínimos de 52 semanas en 13,3 USD",
       "source": "Investing.com ES",
-      "published": "2026-12-18T16:41:19Z",
+      "published": "2026-12-18T16:51:37Z",
       "link": "https://es.investing.com/news/company-news/la-accion-bpypo-alcanza-su-minimos-de-52-semanas-en-133-usd-93CH-3970381",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -47,7 +81,7 @@
     {
       "title": "Nvidia podría ganar más alquilando sus chips de IA que vendiéndolos",
       "source": "Investing.com ES",
-      "published": "2026-12-18T16:41:19Z",
+      "published": "2026-12-18T16:51:37Z",
       "link": "https://es.investing.com/news/stock-market-news/nvidia-podria-ganar-mas-alquilando-sus-chips-de-ia-que-vendiendolos-3970380",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -63,7 +97,7 @@
     {
       "title": "Williams (Fed de NY) anticipa subidas de tipos por el gasto en IA",
       "source": "Investing.com ES",
-      "published": "2026-12-18T16:41:19Z",
+      "published": "2026-12-18T16:51:37Z",
       "link": "https://es.investing.com/news/economy-news/williams-fed-de-ny-anticipa-subidas-de-tipos-por-el-gasto-en-ia-3970377",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -75,45 +109,12 @@
     {
       "title": "El auge de la IA probablemente impulsará los tipos de interés al alza",
       "source": "Investing.com ES",
-      "published": "2026-12-18T16:41:19Z",
+      "published": "2026-12-18T16:51:37Z",
       "link": "https://es.investing.com/news/economic-indicators/el-auge-de-la-ia-probablemente-impulsara-los-tipos-de-interes-al-alza-3970375",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "TLT"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Aspire-Lakewood Holdings aclara la fecha de su junta anual tras un error en el documento de representación",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T16:41:19Z",
-      "link": "https://es.investing.com/news/sec-filings/aspirelakewood-holdings-aclara-la-fecha-de-su-junta-anual-tras-un-error-en-el-documento-de-representacion-93CH-3970372",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de Esquire Financial vende acciones por 56.335 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T16:41:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-esquire-financial-vende-acciones-por-56335-dolares-93CH-3970371",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Tenet Healthcare alcanza máximos históricos en 301,54 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T16:41:19Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-tenet-healthcare-alcanza-maximos-historicos-en-30154-dolares-93CH-3970369",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLV",
-        "UNH"
       ],
       "summary": ""
     },
@@ -259,6 +260,19 @@
       "summary": "A Wall Street strategist reveals his favorite AI stocks for 2027 as the industry shifts from building infrastructure to putting the technology to work."
     },
     {
+      "title": "Why Did Oracle Stock Jump?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T15:54:42Z",
+      "link": "https://www.trefis.com/stock/orcl/articles/636811/why-did-oracle-stock-jump/2026-12-18?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "TSLA",
+        "ORCL"
+      ],
+      "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer."
+    },
+    {
       "title": "Short Covering, Year-End Positioning May Be Amplifying Chip Stock Rally, Says UBS — Urges Caution On Rebound",
       "source": "Yahoo Finance",
       "published": "2026-12-18T15:53:59Z",
@@ -299,21 +313,6 @@
         "PLTR"
       ],
       "summary": "Micron’s earnings report failed to quell Wall Street’s fears that the memory boom is peaking."
-    },
-    {
-      "title": "Stock Market Stages Powerful Rebound; Oracle, Micron, Tesla In Focus: Weekly Review",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T15:49:43Z",
-      "link": "https://finance.yahoo.com/m/e59a8876-2c8b-3a89-9a89-6b9aafa56101/stock-market-stages-powerful.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "ORCL",
-        "PLTR"
-      ],
-      "summary": "The stock market started the week poorly but staged big, AI-led rebounds. Oracle, Micron and Tesla were big movers on news."
     },
     {
       "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
