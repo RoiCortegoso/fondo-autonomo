@@ -1,13 +1,81 @@
 {
-  "last_updated": "2026-12-18T13:31:11Z",
-  "overall_sentiment": 0.137,
+  "last_updated": "2026-12-18T13:41:16Z",
+  "overall_sentiment": -0.034,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Claros Mortgage Trust completa una ejecución hipotecaria sobre una propiedad multifamiliar en Arizona",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T13:41:16Z",
+      "link": "https://es.investing.com/news/sec-filings/claros-mortgage-trust-completa-una-ejecucion-hipotecaria-sobre-una-propiedad-multifamiliar-en-arizona-93CH-3970140",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "IN8bio recibe aviso de Nasdaq por incumplimiento del precio un mínimo de cotización",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T13:41:16Z",
+      "link": "https://es.investing.com/news/sec-filings/in8bio-recibe-aviso-de-nasdaq-por-incumplimiento-del-precio-un-minimo-de-cotizacion-93CH-3970139",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción del iShares Bitcoin Trust?",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T13:41:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-del-ishares-bitcoin-trust-93CH-3970138",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "BTC-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Wolters Kluwer adquiere la startup legal de IA Zeno por 30 millones de euros",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T13:41:16Z",
+      "link": "https://es.investing.com/news/company-news/wolters-kluwer-adquiere-la-startup-legal-de-ia-zeno-por-30-millones-de-euros-93CH-3970137",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Agnico Eagle convierte recibos de suscripción de W2 Critical Minerals en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T13:41:16Z",
+      "link": "https://es.investing.com/news/company-news/agnico-eagle-convierte-recibos-de-suscripcion-de-w2-critical-minerals-en-acciones-93CH-3970136",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El presidente de Jazz Pharmaceuticals dejará su cargo y pasará a ser presidente emérito y asesor",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T13:41:16Z",
+      "link": "https://es.investing.com/news/sec-filings/el-presidente-de-jazz-pharmaceuticals-dejara-su-cargo-y-pasara-a-ser-presidente-emerito-y-asesor-93CH-3970135",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV",
+        "JNJ",
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Tilray adquirirá Carlsberg Canadá por 100 millones de dólares canadienses",
       "source": "Investing.com ES",
-      "published": "2026-12-18T13:31:11Z",
+      "published": "2026-12-18T13:41:16Z",
       "link": "https://es.investing.com/news/company-news/tilray-adquirira-carlsberg-canada-por-100-millones-de-dolares-canadienses-93CH-3970132",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +85,7 @@
     {
       "title": "Japón aprueba la combinación PADCEV para pacientes de cáncer de vejiga",
       "source": "Investing.com ES",
-      "published": "2026-12-18T13:31:11Z",
+      "published": "2026-12-18T13:41:16Z",
       "link": "https://es.investing.com/news/company-news/japon-aprueba-la-combinacion-padcev-para-pacientes-de-cancer-de-vejiga-93CH-3970131",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -29,7 +97,7 @@
     {
       "title": "Enviri amplía su línea de crédito de 522 millones de dólares hasta 2031",
       "source": "Investing.com ES",
-      "published": "2026-12-18T13:31:11Z",
+      "published": "2026-12-18T13:41:16Z",
       "link": "https://es.investing.com/news/company-news/enviri-amplia-su-linea-de-credito-de-522-millones-de-dolares-hasta-2031-93CH-3970130",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,7 +107,7 @@
     {
       "title": "Tilray adquirirá la filial canadiense de Carlsberg por 100 millones de dólares canadienses",
       "source": "Investing.com ES",
-      "published": "2026-12-18T13:31:11Z",
+      "published": "2026-12-18T13:41:16Z",
       "link": "https://es.investing.com/news/company-news/tilray-adquirira-la-filial-canadiense-de-carlsberg-por-100-millones-de-dolares-canadienses-93CH-3970129",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,67 +115,69 @@
       "summary": ""
     },
     {
-      "title": "IRT declara dividendo trimestral de 0,18 dólares por acción para el cuarto trimestre de 2026",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T13:31:11Z",
-      "link": "https://es.investing.com/news/company-news/irt-declara-dividendo-trimestral-de-018-dolares-por-accion-para-el-cuarto-trimestre-de-2026-93CH-3970127",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security.",
+      "source": "MarketWatch",
+      "published": "2026-12-18T13:33:00Z",
+      "link": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [],
-      "summary": ""
+      "summary": "Census data flash a warning sign for an aging America"
     },
     {
-      "title": "AIFU adquirirá empresa de robots de carga móvil en un acuerdo de 11,93 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T13:31:11Z",
-      "link": "https://es.investing.com/news/company-news/aifu-adquirira-empresa-de-robots-de-carga-movil-en-un-acuerdo-de-1193-millones-de-dolares-93CH-3970128",
+      "title": "Gold's Recovery Fades as Rate-Hike Odds Hit 85%",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T13:32:11Z",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/golds-recovery-fades-rate-hike-133211162.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "GLD"
+      ],
+      "summary": "A familiar safe haven faces an unfamiliar market dynamic."
+    },
+    {
+      "title": "Qualcomm's Latest Layoffs Expose a Bigger AI Challenge",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T13:27:23Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/qualcomms-latest-layoffs-expose-bigger-132723689.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "XLK",
+        "QCOM",
         "PLTR"
       ],
-      "summary": ""
+      "summary": "An ambitious growth strategy comes with an overlooked cost."
     },
     {
-      "title": "Sterling adquirirá Birdsong Construction por 405 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T13:31:11Z",
-      "link": "https://es.investing.com/news/company-news/sterling-adquirira-birdsong-construction-por-405-millones-de-dolares-93CH-3970126",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "Why Is Advanced Micro Devices Stock Falling Today?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T13:26:40Z",
+      "link": "https://investorshub.advfn.com/market-news/article/42188/why-is-advanced-micro-devices-stock-falling-today?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "QQQ",
+        "SMH",
+        "AVGO",
+        "AMD",
+        "TXN",
+        "CAT"
+      ],
+      "summary": "Advanced Micro Devices (NASDAQ:AMD) shares declined 2% in pre-market trading on Friday amid a broader semiconductor sector sell-off following the publication of Micron Technology’s (NASDAQ:MU) quarterly financial resu..."
     },
     {
-      "title": "Cleveland-Cliffs amplía su línea de crédito ABL hasta 2031 en mejores condiciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T13:31:11Z",
-      "link": "https://es.investing.com/news/company-news/clevelandcliffs-amplia-su-linea-de-credito-abl-hasta-2031-en-mejores-condiciones-93CH-3970125",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Truist eleva el precio objetivo de Cintas a 240 dólares tras sólidos resultados trimestrales",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T13:31:11Z",
-      "link": "https://es.investing.com/news/analyst-ratings/truist-eleva-el-precio-objetivo-de-cintas-a-240-dolares-tras-solidos-resultados-trimestrales-93CH-3970119",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de NextDecade?",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T13:31:11Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-nextdecade-93CH-3970116",
+      "title": "Veteran Strategist Flags Rare S&P 500 Pattern for 2027",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T13:25:54Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/veteran-strategist-flags-rare-p-132554588.html?.tsrc=rss",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "SPY"
+      ],
+      "summary": "Strong corporate earnings may not be enough next year."
     },
     {
       "title": "Micron's Record Quarter Wasn't Enough",
@@ -137,14 +207,30 @@
       "summary": "Broadcom's AI chip revenue is growing at an incredible pace, setting the company up for a big jump in its bottom line over the next three years."
     },
     {
-      "title": "3 Simple Portfolio Moves All Investors Should Make Before 2027",
+      "title": "Tesla Halts Cybercab Service After Driverless Taxi Crashes Into Roadside Barrier",
       "source": "Yahoo Finance",
-      "published": "2026-12-18T13:20:02Z",
-      "link": "https://www.fool.com/investing/2026/12/18/3-simple-portfolio-moves-all-investors-should-make-before-2027/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "There’s never a bad time to diversify your portfolio, re-evaluate your risks, or take a fresh look at your investments."
+      "published": "2026-12-18T13:19:25Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/tesla-halts-cybercab-driverless-taxi-131925000.html?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "TSLA",
+        "UBER"
+      ],
+      "summary": "Tesla's Robotaxi Safety Questions Grow After 15 Crash Reports and Latest Cybercab Wreck"
+    },
+    {
+      "title": "Nvidia and AMD Shares Fall on Micron Warning On Data Center Limits",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T13:15:53Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-amd-shares-fall-micron-131553244.html?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "NVDA",
+        "AMD"
+      ],
+      "summary": "Micron CEO Sanjay Mehrotra Warns On Data Center Limits And Nvidia Stock And AMD Stock Slip"
     },
     {
       "title": "Citi cuts Microsoft target on near-term headwinds, says shares attractive for 2027",
@@ -187,6 +273,23 @@
       "summary": "Glemway, Novo’s newest weight-loss drug, targets GLP-1 as well as another peptide called amylin."
     },
     {
+      "title": "Microsoft (MSFT) Faces Lawsuit From Four States Over AI Safety",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T13:11:04Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-faces-lawsuit-four-131104783.html?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "MSFT",
+        "AMZN",
+        "PLTR",
+        "BAC"
+      ],
+      "summary": "Microsoft (NasdaqGS:MSFT) is facing a new lawsuit as four U.S. states file claims against Microsoft-backed OpenAI over AI safety. The state attorneys general are asking a court to impose independent safety evaluations..."
+    },
+    {
       "title": "Stock Market Today: Dow Rises Ahead Of Inflation Survey; Micron Dives On Earnings (Live Coverage)",
       "source": "Yahoo Finance",
       "published": "2026-12-18T13:05:39Z",
@@ -214,82 +317,6 @@
         "LLY"
       ],
       "summary": "Nvidia led a huge Nasdaq rally Thursday, with Palantir leading new buys. Micron earnings beat views, but shares fell late."
-    },
-    {
-      "title": "EVDANCE Launches Side-Exit NACS Wall Chargers as Christmas Approaches, Offering 25% Holiday Savings",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T13:00:00Z",
-      "link": "https://finance.yahoo.com/energy/articles/evdance-launches-side-exit-nacs-130000009.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "New 40A plug-in and 50A hardwired models bring a familiar NACS charging experience, flexible cable routing and limited-time savings as the Christmas shipping deadline approaches. LOS ANGELES, Dec. 18, 2026 (GLOBE NEWS..."
-    },
-    {
-      "title": "US Equity Futures Mostly Lower Pre-Bell as Tech Stock Rally Halts",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T12:57:55Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mostly-lower-125755097.html?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "LLY"
-      ],
-      "summary": "US equity futures were mostly lower pre-bell Friday as traders observed a halt in the rally led by t"
-    },
-    {
-      "title": "How Much Nvidia Is Too Much On $3 Million?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T12:57:33Z",
-      "link": "https://www.trefis.com/stock/nvda/articles/635508/how-much-nvidia-is-too-much-if-you-retire-with-3-million/2026-12-18?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA",
-        "TSLA"
-      ],
-      "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer."
-    },
-    {
-      "title": "MercadoLibre Is Down More Than 35% From Its High. History Says This Is When to Buy.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T12:56:01Z",
-      "link": "https://www.fool.com/investing/2026/12/18/mercadolibre-is-down-more-than-35-from-its-high-history-says-this-is-when-to-buy/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "DIA",
-        "MELI"
-      ],
-      "summary": "Heavy spending has squeezed MercadoLibre’s margins before, and the payoff came later."
-    },
-    {
-      "title": "SpaceX Is Buying Only Nvidia Chips for Its Data Centers. Here's What That Means for Nvidia Stock.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T12:53:01Z",
-      "link": "https://www.fool.com/investing/2026/12/18/spacex-is-buying-only-nvidia-chips-for-its-data-centers-here-s-what-that-means-for-nvidia-stock/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SMH",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "TSM"
-      ],
-      "summary": "Space Exploration Technologies has big plans for Nvidia's processors both on Earth and in orbit."
-    },
-    {
-      "title": "Breakfast News: Time to Freeze Satoshi’s Bitcoin?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T12:50:01Z",
-      "link": "https://www.fool.com/investing/breakfast-news/2026/12/18/breakfast-news/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "BTC-EUR"
-      ],
-      "summary": "What you need to do now depends on where you keep your bitcoin, and more…"
     },
     {
       "title": "Euríbor hoy, 18 de diciembre: cuarta subida seguida hasta el 3,348%",
@@ -421,18 +448,6 @@
         "BTC-EUR"
       ],
       "summary": "Desciende el precio del bitcoin hoy 18 de diciembre y se queda en 44.747,07 dólares. Leer"
-    },
-    {
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "source": "MarketWatch",
-      "published": "2026-12-18T01:45:00Z",
-      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "AMS.MC"
-      ],
-      "summary": "“I cannot get my head around spending.”"
     }
   ]
 }
