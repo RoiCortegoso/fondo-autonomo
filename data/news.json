@@ -1,13 +1,99 @@
 {
-  "last_updated": "2026-12-18T19:11:18Z",
-  "overall_sentiment": 0.157,
-  "overall_sentiment_label": "Positivo",
+  "last_updated": "2026-12-18T19:21:18Z",
+  "overall_sentiment": 0.129,
+  "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Southern Missouri Bancorp adopta nuevos planes de incentivos y compensación diferida",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T19:21:18Z",
+      "link": "https://es.investing.com/news/sec-filings/southern-missouri-bancorp-adopta-nuevos-planes-de-incentivos-y-compensacion-diferida-93CH-3970455",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué las acciones de Royal Caribbean Cruises se disparan hoy?",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T19:21:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-royal-caribbean-cruises-se-disparan-hoy-93CH-3970454",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué las acciones de Fortinet se disparan hoy?",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T19:21:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-fortinet-se-disparan-hoy-93CH-3970453",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de Apple?",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T19:21:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-apple-93CH-3970450",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "AAPL"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de la semana según Investing.com",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T19:21:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-la-semana-segun-investingcom-3970451",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "EE.UU. añade 47 entidades y filial de Megaspeed a la lista negra de exportaciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T19:21:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/eeuu-anade-47-entidades-y-filial-de-megaspeed-a-la-lista-negra-de-exportaciones-3970452",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Jefferies reitera su calificación de mantener en Capri Holdings tras la caída",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T19:21:18Z",
+      "link": "https://es.investing.com/news/analyst-ratings/jefferies-reitera-su-calificacion-de-mantener-en-capri-holdings-tras-la-caida-93CH-3970443",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "VNQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "CF Bankshares registrará un deterioro de 5 millones de dólares en deuda de United Fidelity Bank",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T19:21:18Z",
+      "link": "https://es.investing.com/news/sec-filings/cf-bankshares-registrara-un-deterioro-de-5-millones-de-dolares-en-deuda-de-united-fidelity-bank-93CH-3970441",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GLD"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Artios Pharma, respaldada por Pfizer, solicita su OPV en EE.UU. bajo el símbolo DDR",
       "source": "Investing.com ES",
-      "published": "2026-12-18T19:11:18Z",
+      "published": "2026-12-18T19:21:18Z",
       "link": "https://es.investing.com/news/stock-market-news/artios-pharma-respaldada-por-pfizer-solicita-su-opv-en-eeuu-bajo-el-simbolo-ddr-3970440",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -23,7 +109,7 @@
     {
       "title": "Provident Financial autoriza un programa de recompra de 5 millones de acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-18T19:11:18Z",
+      "published": "2026-12-18T19:21:18Z",
       "link": "https://es.investing.com/news/company-news/provident-financial-autoriza-un-programa-de-recompra-de-5-millones-de-acciones-93CH-3970438",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -31,96 +117,31 @@
       "summary": ""
     },
     {
-      "title": "Goldman Sachs señala las principales acciones químicas de EE.UU. para 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T19:11:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/goldman-sachs-senala-las-principales-acciones-quimicas-de-eeuu-para-2027-3970436",
+      "title": "How you might qualify for Apple's iPhone settlement",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T18:56:08Z",
+      "link": "https://finance.yahoo.com/video/might-qualify-apples-iphone-settlement-185608924.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "GLD",
-        "GS"
+        "AAPL"
       ],
-      "summary": ""
+      "summary": "If you purchased an Apple iPhone in 2024 or 2025, you may qualify for a settlement check of up to $95 per device, but you have to act soon."
     },
     {
-      "title": "Calificación de Praxis Precision Medicine reiterada por Raymond James tras CRL",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T19:11:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/calificacion-de-praxis-precision-medicine-reiterada-por-raymond-james-tras-crl-93CH-3970431",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "VNQ",
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Ralliant Corp alcanzan máximos históricos a 77,26 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T19:11:18Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-ralliant-corp-alcanzan-maximos-historicos-a-7726-dolares-93CH-3970430",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Illumisoft prescinde de su bróker para una colocación privada de 8 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T19:11:18Z",
-      "link": "https://es.investing.com/news/company-news/illumisoft-prescinde-de-su-broker-para-una-colocacion-privada-de-8-millones-de-dolares-93CH-3970428",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Eton Pharmaceuticals alcanzan máximos históricos a 72,67 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T19:11:18Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-eton-pharmaceuticals-alcanzan-maximos-historicos-a-7267-dolares-93CH-3970425",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLV",
-        "JNJ",
-        "SAN.PA"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Fiera Capital sube un 30% tras el anuncio de su fundador de ceder el control",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T19:11:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/fiera-capital-sube-un-30-tras-el-anuncio-de-su-fundador-de-ceder-el-control-3970426",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de HubSpot toca mínimos de 52 semanas en 156,73 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T19:11:18Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-hubspot-toca-minimos-de-52-semanas-en-15673-dolares-93CH-3970424",
-      "sentiment_score": -0.5,
+      "title": "Strategists Say the AI Sell-Off Has Gone Too Far. These Are the Stocks They Favor Now",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T18:55:50Z",
+      "link": "https://www.fool.com/investing/2026/12/18/strategists-say-the-ai-sell-off-has-gone-too-far-these-are-the-stocks-they-favor-now/?.tsrc=rss",
+      "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Nike congela contrataciones y recorta viajes ante caída de ventas",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T19:11:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/nike-congela-contrataciones-y-recorta-viajes-ante-caida-de-ventas-3970422",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "XLK",
+        "INTC",
+        "PLTR",
+        "BAC"
+      ],
+      "summary": "Research firm TS Lombard just moved U.S. stocks back to overweight, arguing that fear about artificial intelligence has outrun the evidence. But it isn't calling an all-clear."
     },
     {
       "title": "Warren Buffett’s will is full of information — but is it too much information?",
@@ -228,6 +249,21 @@
       "summary": "After three intense Capitol Hill hearings in 10 days, Nvidia is changing how it does business overseas."
     },
     {
+      "title": "The Stock Market in 2027: Every Sub-5% Gain for the S&P 500 Since 1965 Was Followed by a Double-Digit Year",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T18:21:02Z",
+      "link": "https://www.fool.com/investing/2026/12/18/the-stock-market-in-2027-every-sub-5-gain-for-the-s-and-p-500-since-1965-was-followed-by-a-double-digit-year/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "XLK",
+        "PLTR",
+        "SAP.DE"
+      ],
+      "summary": "A disappointing year for the benchmark index might set up a better one, if six decades of history are any guide."
+    },
+    {
       "title": "Nvidia Eyes $5-an-Hour Revenue Share Under GPU Leasing Plan",
       "source": "Yahoo Finance",
       "published": "2026-12-18T18:20:34Z",
@@ -315,50 +351,6 @@
         "ETH-EUR"
       ],
       "summary": "IREN Ltd. (NASDAQ:IREN) said Friday it can move ahead with plans to connect two data center projects in Sweetwater to the Texas power grid after a statewide review. Together, they could draw 2 gigawatts, more than tri..."
-    },
-    {
-      "title": "Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO: Report",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T18:13:07Z",
-      "link": "https://finance.yahoo.com/technology/article/letter-raises-questions-about-when-nvidia-board-decided-to-bring-back-jensen-huang-as-ceo-report-181307711.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR",
-        "BAC"
-      ],
-      "summary": "A letter sent by Nvidia's board to Sen. Corey Booker raises questions about when the board decided to bring back Jensen Huang."
-    },
-    {
-      "title": "Citi Cuts Microsoft Stock Target to $650 but Remains Bullish",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T18:09:01Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/citi-cuts-microsoft-stock-target-180901143.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "ORCL",
-        "PLTR",
-        "PANW"
-      ],
-      "summary": "The investment bank expects some near-term weakness but sees opportunities in cloud computing and cybersecurity."
-    },
-    {
-      "title": "Exchange-Traded Funds Advance as US Equities Rise After Midday",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T18:08:11Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-advance-us-180811122.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "IWM",
-        "CAT"
-      ],
-      "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV rose. Actively traded I"
     },
     {
       "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
