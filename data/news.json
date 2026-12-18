@@ -1,13 +1,111 @@
 {
-  "last_updated": "2026-12-18T10:11:22Z",
-  "overall_sentiment": 0.052,
+  "last_updated": "2026-12-18T10:21:19Z",
+  "overall_sentiment": 0.01,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Ejecutivo de Plug Power Gerard L Conway Jr vende 33.166 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T10:21:19Z",
+      "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-plug-power-gerard-l-conway-jr-vende-33166-dolares-en-acciones-93CH-3969849",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Directora de Alkami Technology vende 335.840 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T10:21:19Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directora-de-alkami-technology-vende-335840-dolares-en-acciones-93CH-3969848",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "ProPicks IA: qué estrategias ganan más tras la subida de tipos del BCE",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T10:21:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/propicks-ia-que-estrategias-ganan-mas-tras-la-subida-de-tipos-del-bce-3969847",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SAN.MC",
+        "BBVA.MC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de XPLR Infrastructure?",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T10:21:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-xplr-infrastructure-93CH-3969846",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "CAT"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de FactSet Research?",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T10:21:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-factset-research-93CH-3969845",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Alaska Air?",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T10:21:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-alaska-air-93CH-3969844",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de Celsius Holdings?",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T10:21:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-celsius-holdings-93CH-3969842",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Mizuho sube el precio objetivo de CarMax a 54 dólares tras sólidos resultados del tercer trimestre",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T10:21:19Z",
+      "link": "https://es.investing.com/news/analyst-ratings/mizuho-sube-el-precio-objetivo-de-carmax-a-54-dolares-tras-solidos-resultados-del-tercer-trimestre-93CH-3969841",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "BTIG reafirma su valoración de Nike pese a menores ingresos",
+      "source": "Investing.com ES",
+      "published": "2026-12-18T10:21:19Z",
+      "link": "https://es.investing.com/news/analyst-ratings/btig-reafirma-su-valoracion-de-nike-pese-a-menores-ingresos-93CH-3969840",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "BTIG inicia cobertura de KDP con recomendación de compra y objetivo de 41 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-18T10:11:22Z",
+      "published": "2026-12-18T10:21:19Z",
       "link": "https://es.investing.com/news/analyst-ratings/btig-inicia-cobertura-de-kdp-con-recomendacion-de-compra-y-objetivo-de-41-dolares-93CH-3969839",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -15,111 +113,80 @@
       "summary": ""
     },
     {
-      "title": "BTIG inicia cobertura de Vita Coco con recomendación de compra",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T10:11:22Z",
-      "link": "https://es.investing.com/news/analyst-ratings/btig-inicia-cobertura-de-vita-coco-con-recomendacion-de-compra-93CH-3969838",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Calificación de NVIDIA reiterada por Raymond James ante investigación de chips en China",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T10:11:22Z",
-      "link": "https://es.investing.com/news/analyst-ratings/calificacion-de-nvidia-reiterada-por-raymond-james-ante-investigacion-de-chips-en-china-93CH-3969837",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SMH",
-        "VNQ",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "TSM",
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Suja Life inicia cobertura con recomendación de compra y precio objetivo de 13 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T10:11:22Z",
-      "link": "https://es.investing.com/news/analyst-ratings/suja-life-inicia-cobertura-con-recomendacion-de-compra-y-precio-objetivo-de-13-dolares-93CH-3969836",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Truist sube el precio objetivo de CarMax a 61 dólares tras superar previsiones",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T10:11:22Z",
-      "link": "https://es.investing.com/news/analyst-ratings/truist-sube-el-precio-objetivo-de-carmax-a-61-dolares-tras-superar-previsiones-93CH-3969835",
-      "sentiment_score": 0.5,
+      "title": "The ‘leading indicator of leading indicators’ is flashing warning signs for profit growth next year",
+      "source": "MarketWatch",
+      "published": "2026-12-18T10:16:00Z",
+      "link": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories",
+      "sentiment_score": 0.333,
       "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Coca-Cola recibe calificación neutral de BTIG por valoración elevada",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T10:11:22Z",
-      "link": "https://es.investing.com/news/analyst-ratings/cocacola-recibe-calificacion-neutral-de-btig-por-valoracion-elevada-93CH-3969834",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "KO",
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Accenture?",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T10:11:22Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-accenture-93CH-3969833",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El CFO de Pasithea Therapeutics compra acciones por 13.455 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T10:11:22Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-pasithea-therapeutics-compra-acciones-por-13455-dolares-93CH-3969827",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las bolsas europeas, estables tras la aprobación del fármaco de Novo y la decisión del BCE",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T10:11:22Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-bolsas-europeas-estables-tras-la-aprobacion-del-farmaco-de-novo-y-la-decision-del-bce-3969828",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "BAC",
-        "SAN.MC",
-        "BBVA.MC"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Mizuho rebaja la calificación de XPLR Infrastructure por valoración",
-      "source": "Investing.com ES",
-      "published": "2026-12-18T10:11:22Z",
-      "link": "https://es.investing.com/news/analyst-ratings/mizuho-rebaja-la-calificacion-de-xplr-infrastructure-por-valoracion-93CH-3969823",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
       "matched_tickers": [
         "CAT"
       ],
-      "summary": ""
+      "summary": "The “leading indicator of leading indicators” is flashing a warning sign over profit growth next year, a team of quantitative analysts say."
+    },
+    {
+      "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+      "source": "MarketWatch",
+      "published": "2026-12-18T10:14:00Z",
+      "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "Revenue drops again, with particular weakness in Greater China."
+    },
+    {
+      "title": "Investors are having a risky love affair with Nvidia",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T10:07:44Z",
+      "link": "https://www.usatoday.com/story/money/personal-finance/2026/12/18/investment-portfolio-diversification-risk/93281112007/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Many investors hold too much of one stock, risking their retirement plans. Here is how to check your exposure."
+    },
+    {
+      "title": "‘I bet £7,000 on the Nvidia honeypot scandal’",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T10:00:00Z",
+      "link": "https://uk.finance.yahoo.com/news/bet-7-000-nvidia-honeypot-100000613.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "NVDA"
+      ],
+      "summary": "Allegations that Jensen Huang, Nvidia’s chief executive, had been entangled in a Chinese spy honeypot sent shockwaves through markets last November, triggering a sell-off that pushed the chipmaker’s shares to their lo..."
+    },
+    {
+      "title": "US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Bank of Japan Raises Rates: Dow Jones, S&P, Nasdaq, Wall Street",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T09:59:39Z",
+      "link": "https://investorshub.advfn.com/market-news/article/42148/us-stock-futures-decline-as-micron-revenue-guidance-falls-short-of-some-estimates-and-bank-of-japan-raises-rates-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "QQQ",
+        "DIA",
+        "EWJ",
+        "XLK",
+        "SMH",
+        "AVGO",
+        "TXN",
+        "PLTR",
+        "SONY",
+        "TM"
+      ],
+      "summary": "US stock index futures moved lower on Friday as investors assessed quarterly results and revenue guidance from semiconductor manufacturer Micron Technology, alongside the Bank of Japan’s latest interest rate increase..."
     },
     {
       "title": "Tesla's Robotaxi Fleet Just Passed 1,500 Cars. Here's How Many It Needs to Justify the Stock Price.",
@@ -135,16 +202,18 @@
       "summary": "The ramp-up of Tesla's robotaxi rollout is key to a successful 2027."
     },
     {
-      "title": "The ‘leading indicator of leading indicators’ is flashing warning signs for profit growth next year",
-      "source": "MarketWatch",
-      "published": "2026-12-18T09:36:00Z",
-      "link": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories",
-      "sentiment_score": 0.333,
-      "sentiment_label": "Positivo",
+      "title": "Trump Says Jensen Huang Can “Create Another $5 Trillion in Value” at Nvidia. Here’s What That Would Take",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T09:41:17Z",
+      "link": "https://www.tikr.com/blog/trump-says-jensen-huang-can-create-another-5-trillion-in-value-at-nvidia-heres-what-that-would-take?ref=yahoofinance&tlnk=yf-261218-h6vfcxqm&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [
-        "CAT"
+        "XLK",
+        "NVDA",
+        "PLTR"
       ],
-      "summary": "The “leading indicator of leading indicators” is flashing a warning sign over profit growth next year, a team of quantitative analysts say."
+      "summary": "Key TakeawaysPresident Donald Trump said Jensen Huang should be allowed to “create another $5 trillion in value” at Nvidia (NVDA). Another $5 trillion from Nvidia’s current valuation would take its market capitalizati..."
     },
     {
       "title": "Micron guidance underwhelms; Bank of Japan lifts rates - what’s moving markets",
@@ -277,92 +346,6 @@
         "LLY"
       ],
       "summary": "Markets across Asia rose on Friday as tech firms tracked a standout day on Wall Street fuelled by renewed optimism in the AI buildout, sparking hopes for an end-of-year Santa Claus rally. - 'Supportive developments' -..."
-    },
-    {
-      "title": "Broadcom CEO Hock Tan Just Delivered Terrible News for Nvidia Stock Investors",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T08:20:01Z",
-      "link": "https://www.fool.com/investing/2026/12/18/broadcom-ceo-hock-tan-just-delivered-terrible-news-for-nvidia-stock-investors/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "AVGO",
-        "PLTR"
-      ],
-      "summary": "Nvidia may be losing market share among certain very important customers, but the business continues to perform well regardless."
-    },
-    {
-      "title": "‘As Serious as Four Heart Attacks’: John Kennedy Warns US Has Lost Control of Nvidia Chips Reaching China as Crypto Bettors Wager on NVDA’s Next Move",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T08:11:55Z",
-      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64282481/john-kennedy-warns-on-chinas-access-to-advanced-nvidia-chips-as-crypto-bettors-wager-on-nvdas-next-move?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "SMH",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "TSM",
-        "BTC-EUR",
-        "ETH-EUR",
-        "SOL-EUR",
-        "XRP-EUR",
-        "ADA-EUR",
-        "LINK-EUR"
-      ],
-      "summary": "Sen. John Kennedy (R-La.) said Thursday that China’s access to “advanced” Nvidia Corp. (NASDAQ:NVDA) chips is already far beyond Washington’s control, while cryptocurrency punters bet on the stock’s swings. Kennedy Ma..."
-    },
-    {
-      "title": "Prediction: The Next Phase of the AI Boom Will Produce a New Set of Winners. Here's What I'd Buy Now.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T08:05:02Z",
-      "link": "https://www.fool.com/investing/2026/12/18/prediction-next-phase-ai-boom-will-produce-new-set-winners-what-id-buy-now/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": "AI chips need a building and the power to run on. Three ETFs offer a way to own that part of the boom."
-    },
-    {
-      "title": "Tesla and SpaceX Aren't Merging. What Does That Mean for Investors?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T08:05:02Z",
-      "link": "https://www.fool.com/investing/2026/12/18/tesla-and-spacex-aren-t-merging-what-does-that-mean-for-investors/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "PLTR"
-      ],
-      "summary": "Tesla and SpaceX aren't merging after failing to agree on valuation and other terms. But does that change their investment cases?"
-    },
-    {
-      "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
-      "source": "MarketWatch",
-      "published": "2026-12-18T02:46:00Z",
-      "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Revenue drops again, with particular weakness in Greater China."
     },
     {
       "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
