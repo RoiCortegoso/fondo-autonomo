@@ -1,13 +1,97 @@
 {
-  "last_updated": "2026-12-19T04:21:17Z",
-  "overall_sentiment": 0.1,
+  "last_updated": "2026-12-19T04:31:21Z",
+  "overall_sentiment": 0.086,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Director de IES Holdings compra acciones por 444.950 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-19T04:31:21Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-ies-holdings-compra-acciones-por-444950-dolares-93CH-3970689",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Jeffrey Ford, de Fastly, vende acciones por más de 364.000 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-19T04:31:21Z",
+      "link": "https://es.investing.com/news/insider-trading-news/jeffrey-ford-de-fastly-vende-acciones-por-mas-de-364000-dolares-93CH-3970688",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Ejecutivo de Walmart vende acciones por valor de 343.853 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-19T04:31:21Z",
+      "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-walmart-vende-acciones-por-valor-de-343853-dolares-93CH-3970687",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "WMT"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El director ejecutivo de Regional Health Properties compra 5.403 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-19T04:31:21Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-regional-health-properties-compra-5403-dolares-en-acciones-93CH-3970686",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El director ejecutivo de Walmart vende acciones por valor de 1,56 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-19T04:31:21Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-walmart-vende-acciones-por-valor-de-156-millones-de-dolares-93CH-3970685",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "WMT"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Marc Andreessen vende acciones de Samsara por 24,69 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-19T04:31:21Z",
+      "link": "https://es.investing.com/news/insider-trading-news/marc-andreessen-vende-acciones-de-samsara-por-2469-millones-de-dolares-93CH-3970684",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Directivo de Fastly vende más de 1,4 millones de dólares en acciones ordinarias",
+      "source": "Investing.com ES",
+      "published": "2026-12-19T04:31:21Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-fastly-vende-mas-de-14-millones-de-dolares-en-acciones-ordinarias-93CH-3970683",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Directivo de Progyny vende acciones por valor de 21.492 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-19T04:31:21Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-progyny-vende-acciones-por-valor-de-21492-dolares-93CH-3970682",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Turtle Creek vende acciones de JELD-WEN por 525.330 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-19T04:21:17Z",
+      "published": "2026-12-19T04:31:21Z",
       "link": "https://es.investing.com/news/insider-trading-news/turtle-creek-vende-acciones-de-jeldwen-por-525330-dolares-93CH-3970681",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +101,7 @@
     {
       "title": "Entidad de Lightspeed vende 167.477 dólares en acciones de Netskope",
       "source": "Investing.com ES",
-      "published": "2026-12-19T04:21:17Z",
+      "published": "2026-12-19T04:31:21Z",
       "link": "https://es.investing.com/news/insider-trading-news/entidad-de-lightspeed-vende-167477-dolares-en-acciones-de-netskope-93CH-3970680",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -25,90 +109,19 @@
       "summary": ""
     },
     {
-      "title": "Entidades de Lightspeed venden 167.477 dólares en acciones de Netskope",
-      "source": "Investing.com ES",
-      "published": "2026-12-19T04:21:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/entidades-de-lightspeed-venden-167477-dolares-en-acciones-de-netskope-93CH-3970679",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Clover Health vende acciones por 11.887 dólares para cubrir obligaciones fiscales",
-      "source": "Investing.com ES",
-      "published": "2026-12-19T04:21:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-clover-health-vende-acciones-por-11887-dolares-para-cubrir-obligaciones-fiscales-93CH-3970678",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directora de Sharplink Leslie Bernhard vende 117.700 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-19T04:21:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directora-de-sharplink-leslie-bernhard-vende-117700-dolares-en-acciones-93CH-3970677",
+      "title": "Elon Musk's $500 million Nvidia chip claim still hangs over Tesla",
+      "source": "Yahoo Finance",
+      "published": "2026-12-19T04:17:00Z",
+      "link": "https://www.thestreet.com/investing/stocks/elon-musk-500-million-nvidia-chip-claim-still-hangs-over-tesla?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "LINK-EUR"
+        "XLK",
+        "NVDA",
+        "TSLA",
+        "PLTR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "La Administración Trump avanza casi 7.000 millones en ventas de armas a Israel",
-      "source": "Investing.com ES",
-      "published": "2026-12-19T04:21:17Z",
-      "link": "https://es.investing.com/news/economy-news/la-administracion-trump-avanza-casi-7000-millones-en-ventas-de-armas-a-israel-3970675",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director ejecutivo de Power REIT compra 8.636 dólares en acciones preferentes",
-      "source": "Investing.com ES",
-      "published": "2026-12-19T04:21:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-power-reit-compra-8636-dolares-en-acciones-preferentes-93CH-3970674",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "VNQ"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Director de Sunrun Edward Harris Fenster vende 89.727 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-19T04:21:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-sunrun-edward-harris-fenster-vende-89727-dolares-en-acciones-93CH-3970673",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de Farmers & Merchants Bancorp compra acciones por 25.007 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-19T04:21:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-farmers--merchants-bancorp-compra-acciones-por-25007-dolares-93CH-3970672",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El COO de BJ’s Restaurants vende 18.135 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-19T04:21:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-coo-de-bjs-restaurants-vende-18135-dolares-en-acciones-93CH-3970671",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "MCD"
-      ],
-      "summary": ""
+      "summary": "Tesla investors are still looking for a clear answer."
     },
     {
       "title": "Not Robotaxis. Not Energy. The Business Elon Musk Says Will Be 80% of Tesla's Revenue Doesn't Have a Single Paying Customer Yet.",
@@ -258,18 +271,6 @@
         "CAT"
       ],
       "summary": "Dell Technologies was recently added to the Russell Top 50 Index and is supplying AI infrastructure for TerraFlow Energy's new Center of Excellence, which integrates the Dell AI Factory with NVIDIA and a large scale e..."
-    },
-    {
-      "title": "Fallen Behind on Retirement Savings in 2026? How to Get Back on Track in 2027.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-19T00:20:03Z",
-      "link": "https://www.fool.com/retirement/2026/12/18/fallen-behind-on-retirement-savings-in-2026-how-to-get-back-on-track-in-2027/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "BAC"
-      ],
-      "summary": "Start 2027 off strong by putting a plan in place right now."
     },
     {
       "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
