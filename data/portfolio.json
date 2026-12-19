@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 2,
   "eur_usd_rate": 1.0669,
-  "last_updated": "2026-12-19T17:11:18Z",
+  "last_updated": "2026-12-19T17:21:18Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.09).",
   "positions": [
@@ -160,8 +160,8 @@
       "change_1d_pct": 5.29,
       "rsi_14": 67.93,
       "momentum_5d": 14.05,
-      "sentiment": 0.123,
-      "score": 0.512,
+      "sentiment": 0.117,
+      "score": 0.511,
       "above_sma20": true
     },
     {
@@ -477,6 +477,18 @@
       "above_sma20": true
     },
     {
+      "ticker": "SOL-EUR",
+      "name": "Solana (EUR)",
+      "category": "Cripto",
+      "price_eur": 56.04,
+      "change_1d_pct": 3.68,
+      "rsi_14": 44.78,
+      "momentum_5d": 7.9,
+      "sentiment": 0.397,
+      "score": 0.322,
+      "above_sma20": true
+    },
+    {
       "ticker": "PDD",
       "name": "PDD Holdings (Temu)",
       "category": "Asia / Global",
@@ -505,23 +517,11 @@
       "name": "XRP (EUR)",
       "category": "Cripto",
       "price_eur": 0.74,
-      "change_1d_pct": 3.13,
-      "rsi_14": 44.15,
-      "momentum_5d": 7.29,
+      "change_1d_pct": 3.03,
+      "rsi_14": 43.99,
+      "momentum_5d": 7.19,
       "sentiment": 0.087,
       "score": 0.26,
-      "above_sma20": true
-    },
-    {
-      "ticker": "SOL-EUR",
-      "name": "Solana (EUR)",
-      "category": "Cripto",
-      "price_eur": 56.27,
-      "change_1d_pct": 4.1,
-      "rsi_14": 45.32,
-      "momentum_5d": 8.35,
-      "sentiment": 0.397,
-      "score": 0.259,
       "above_sma20": true
     },
     {
@@ -529,9 +529,9 @@
       "name": "Cardano (EUR)",
       "category": "Cripto",
       "price_eur": 0.12,
-      "change_1d_pct": 1.47,
-      "rsi_14": 49.8,
-      "momentum_5d": 13.76,
+      "change_1d_pct": 1.38,
+      "rsi_14": 49.67,
+      "momentum_5d": 13.65,
       "sentiment": 0.397,
       "score": 0.259,
       "above_sma20": true
@@ -541,9 +541,9 @@
       "name": "Chainlink (EUR)",
       "category": "Cripto",
       "price_eur": 7.45,
-      "change_1d_pct": 1.57,
-      "rsi_14": 51.31,
-      "momentum_5d": 16.27,
+      "change_1d_pct": 1.53,
+      "rsi_14": 51.26,
+      "momentum_5d": 16.22,
       "sentiment": 0.272,
       "score": 0.234,
       "above_sma20": true
@@ -552,10 +552,10 @@
       "ticker": "ETH-EUR",
       "name": "Ethereum (EUR)",
       "category": "Cripto",
-      "price_eur": 1458.95,
-      "change_1d_pct": 2.8,
-      "rsi_14": 52.24,
-      "momentum_5d": 13.29,
+      "price_eur": 1456.21,
+      "change_1d_pct": 2.61,
+      "rsi_14": 52.01,
+      "momentum_5d": 13.08,
       "sentiment": 0.209,
       "score": 0.222,
       "above_sma20": true
@@ -573,18 +573,6 @@
       "above_sma20": true
     },
     {
-      "ticker": "XLK",
-      "name": "Technology Select Sector ETF",
-      "category": "ETF Sectorial",
-      "price_eur": 158.14,
-      "change_1d_pct": 1.96,
-      "rsi_14": 55.39,
-      "momentum_5d": 8.11,
-      "sentiment": 0.123,
-      "score": 0.205,
-      "above_sma20": true
-    },
-    {
       "ticker": "NVDA",
       "name": "NVIDIA Corp.",
       "category": "Tech EEUU",
@@ -594,6 +582,18 @@
       "momentum_5d": 11.17,
       "sentiment": 0.126,
       "score": 0.205,
+      "above_sma20": true
+    },
+    {
+      "ticker": "XLK",
+      "name": "Technology Select Sector ETF",
+      "category": "ETF Sectorial",
+      "price_eur": 158.14,
+      "change_1d_pct": 1.96,
+      "rsi_14": 55.39,
+      "momentum_5d": 8.11,
+      "sentiment": 0.117,
+      "score": 0.203,
       "above_sma20": true
     },
     {
@@ -645,18 +645,6 @@
       "above_sma20": true
     },
     {
-      "ticker": "SPY",
-      "name": "SPDR S&P 500 ETF",
-      "category": "ETF Global",
-      "price_eur": 682.73,
-      "change_1d_pct": 1.62,
-      "rsi_14": 52.71,
-      "momentum_5d": 3.61,
-      "sentiment": 0.303,
-      "score": 0.161,
-      "above_sma20": true
-    },
-    {
       "ticker": "NFLX",
       "name": "Netflix Inc.",
       "category": "Tech EEUU",
@@ -678,6 +666,18 @@
       "momentum_5d": -0.47,
       "sentiment": 0.087,
       "score": 0.157,
+      "above_sma20": true
+    },
+    {
+      "ticker": "SPY",
+      "name": "SPDR S&P 500 ETF",
+      "category": "ETF Global",
+      "price_eur": 682.73,
+      "change_1d_pct": 1.62,
+      "rsi_14": 52.71,
+      "momentum_5d": 3.61,
+      "sentiment": 0.247,
+      "score": 0.15,
       "above_sma20": true
     },
     {
@@ -813,18 +813,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "BTC-EUR",
-      "name": "Bitcoin (EUR)",
-      "category": "Cripto",
-      "price_eur": 44022.1,
-      "change_1d_pct": 2.81,
-      "rsi_14": 39.44,
-      "momentum_5d": 3.49,
-      "sentiment": 0.772,
-      "score": 0.033,
-      "above_sma20": false
-    },
-    {
       "ticker": "EEM",
       "name": "MSCI Emerging Markets",
       "category": "ETF Global",
@@ -835,6 +823,18 @@
       "sentiment": 0.087,
       "score": 0.031,
       "above_sma20": true
+    },
+    {
+      "ticker": "BTC-EUR",
+      "name": "Bitcoin (EUR)",
+      "category": "Cripto",
+      "price_eur": 43993.1,
+      "change_1d_pct": 2.74,
+      "rsi_14": 39.34,
+      "momentum_5d": 3.42,
+      "sentiment": 0.772,
+      "score": 0.031,
+      "above_sma20": false
     },
     {
       "ticker": "NOW",
@@ -1173,6 +1173,18 @@
       "above_sma20": false
     },
     {
+      "ticker": "MELI",
+      "name": "MercadoLibre Inc.",
+      "category": "LatAm / Global",
+      "price_eur": 1367.85,
+      "change_1d_pct": 0.97,
+      "rsi_14": 46.04,
+      "momentum_5d": 0.21,
+      "sentiment": 0.087,
+      "score": -0.276,
+      "above_sma20": false
+    },
+    {
       "ticker": "RMS.PA",
       "name": "Hermès International",
       "category": "Europa",
@@ -1218,18 +1230,6 @@
       "momentum_5d": -1.58,
       "sentiment": 0.022,
       "score": -0.286,
-      "above_sma20": false
-    },
-    {
-      "ticker": "MELI",
-      "name": "MercadoLibre Inc.",
-      "category": "LatAm / Global",
-      "price_eur": 1367.85,
-      "change_1d_pct": 0.97,
-      "rsi_14": 46.04,
-      "momentum_5d": 0.21,
-      "sentiment": 0.022,
-      "score": -0.289,
       "above_sma20": false
     },
     {
