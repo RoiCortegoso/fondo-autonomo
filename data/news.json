@@ -1,13 +1,66 @@
 {
-  "last_updated": "2026-12-19T13:31:16Z",
-  "overall_sentiment": 0.1,
+  "last_updated": "2026-12-19T13:41:32Z",
+  "overall_sentiment": 0.086,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Directora de Destination XL, Elaine Rubin, vende 220 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-19T13:41:32Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directora-de-destination-xl-elaine-rubin-vende-220-dolares-en-acciones-93CH-3970762",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El director ejecutivo de Crescent Biopharma vende acciones por 219.207 dólares para cubrir impuestos",
+      "source": "Investing.com ES",
+      "published": "2026-12-19T13:41:32Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-crescent-biopharma-vende-acciones-por-219207-dolares-para-cubrir-impuestos-93CH-3970761",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV",
+        "JNJ",
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El COO de Crescent Biopharma vende 106.053 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-19T13:41:32Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-coo-de-crescent-biopharma-vende-106053-dolares-en-acciones-93CH-3970760",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV",
+        "JNJ",
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Director de Travel & Leisure George Herrera vende 107.401 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-19T13:41:32Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-travel--leisure-george-herrera-vende-107401-dolares-en-acciones-93CH-3970759",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "AMS.MC"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Director ejecutivo de L.B. Foster vende 187.828 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-19T13:31:16Z",
+      "published": "2026-12-19T13:41:32Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-lb-foster-vende-187828-dolares-en-acciones-93CH-3970758",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +70,7 @@
     {
       "title": "Perspectivas 2027: por qué la resiliencia económica podría sorprender a los inversores",
       "source": "Investing.com ES",
-      "published": "2026-12-19T13:31:16Z",
+      "published": "2026-12-19T13:41:32Z",
       "link": "https://es.investing.com/news/economy-news/perspectivas-2027-por-que-la-resiliencia-economica-podria-sorprender-a-los-inversores-3970756",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +80,7 @@
     {
       "title": "Co-director ejecutivo de Clean Harbors vende acciones por 245.748 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-19T13:31:16Z",
+      "published": "2026-12-19T13:41:32Z",
       "link": "https://es.investing.com/news/insider-trading-news/codirector-ejecutivo-de-clean-harbors-vende-acciones-por-245748-dolares-93CH-3970755",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +90,7 @@
     {
       "title": "Bouygues, Free de Iliad y Orange firman acuerdo para comprar SFR por 20.350 millones de euros",
       "source": "Investing.com ES",
-      "published": "2026-12-19T13:31:16Z",
+      "published": "2026-12-19T13:41:32Z",
       "link": "https://es.investing.com/news/stock-market-news/bouygues-free-de-iliad-y-orange-firman-acuerdo-para-comprar-sfr-por-20350-millones-de-euros-3970753",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,7 +100,7 @@
     {
       "title": "Hansa Biopharma obtiene validación de la EMA para aprobación completa de Idefirix",
       "source": "Investing.com ES",
-      "published": "2026-12-19T13:31:16Z",
+      "published": "2026-12-19T13:41:32Z",
       "link": "https://es.investing.com/news/stock-market-news/hansa-biopharma-obtiene-validacion-de-la-ema-para-aprobacion-completa-de-idefirix-93CH-3970752",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -63,7 +116,7 @@
     {
       "title": "Ejecutivo de Orange County Bancorp vende acciones por 81.600 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-19T13:31:16Z",
+      "published": "2026-12-19T13:41:32Z",
       "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-orange-county-bancorp-vende-acciones-por-81600-dolares-93CH-3970751",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -71,54 +124,17 @@
       "summary": ""
     },
     {
-      "title": "La acción de Bumble genera un retorno del 68% tras señal de valor justo de InvestingPro",
-      "source": "Investing.com ES",
-      "published": "2026-12-19T13:31:16Z",
-      "link": "https://es.investing.com/news/investment-ideas/la-accion-de-bumble-genera-un-retorno-del-68-tras-senal-de-valor-justo-de-investingpro-93CH-3970750",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Globos con cigarrillos golpean un avión de Ryanair en el aeropuerto de Kaunas",
-      "source": "Investing.com ES",
-      "published": "2026-12-19T13:31:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/globos-con-cigarrillos-golpean-un-avion-de-ryanair-en-el-aeropuerto-de-kaunas-3970748",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
+      "source": "MarketWatch",
+      "published": "2026-12-19T13:31:00Z",
+      "link": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
-        "XLK",
-        "PLTR"
+        "SPY",
+        "CAT"
       ],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Robinhood cayó un 54%: el Valor Justo de InvestingPro lo anticipó",
-      "source": "Investing.com ES",
-      "published": "2026-12-19T13:31:16Z",
-      "link": "https://es.investing.com/news/investment-ideas/la-accion-de-robinhood-cayo-un-54-el-valor-justo-de-investingpro-lo-anticipo-93CH-3970747",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Taiwán investigará empresas incluidas en lista negra de EE.UU. por presunto contrabando de chips de IA",
-      "source": "Investing.com ES",
-      "published": "2026-12-19T13:31:16Z",
-      "link": "https://es.investing.com/news/economy-news/taiwan-investigara-a-empresas-incluidas-en-lista-negra-de-eeuu-por-presunto-contrabando-de-chips-de-ia-3970745",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": ""
+      "summary": "Credit spreads aren’t nearly as tight as they need to be — and that’s bad news for the S&P 500"
     },
     {
       "title": "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
@@ -444,20 +460,6 @@
         "PLTR"
       ],
       "summary": "Nvidia’s stock performance ranks second-to-last in a major chip index for the year."
-    },
-    {
-      "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
-      "source": "MarketWatch",
-      "published": "2026-12-18T21:37:00Z",
-      "link": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "DIA",
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "One cannabis ETF finished down by 25% on Friday following the DEA judge’s recommendation."
     }
   ]
 }
