@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 2,
   "eur_usd_rate": 1.0669,
-  "last_updated": "2026-12-19T19:11:21Z",
+  "last_updated": "2026-12-19T19:21:16Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.08).",
   "positions": [
@@ -468,10 +468,10 @@
       "ticker": "ETH-EUR",
       "name": "Ethereum (EUR)",
       "category": "Cripto",
-      "price_eur": 1448.47,
-      "change_1d_pct": 2.06,
-      "rsi_14": 51.33,
-      "momentum_5d": 12.48,
+      "price_eur": 1452.48,
+      "change_1d_pct": 2.34,
+      "rsi_14": 51.68,
+      "momentum_5d": 12.79,
       "sentiment": 0.769,
       "score": 0.334,
       "above_sma20": true
@@ -486,18 +486,6 @@
       "momentum_5d": 2.48,
       "sentiment": 0.077,
       "score": 0.323,
-      "above_sma20": true
-    },
-    {
-      "ticker": "SOL-EUR",
-      "name": "Solana (EUR)",
-      "category": "Cripto",
-      "price_eur": 56.05,
-      "change_1d_pct": 3.69,
-      "rsi_14": 44.8,
-      "momentum_5d": 7.92,
-      "sentiment": 0.394,
-      "score": 0.321,
       "above_sma20": true
     },
     {
@@ -525,13 +513,25 @@
       "above_sma20": true
     },
     {
+      "ticker": "SOL-EUR",
+      "name": "Solana (EUR)",
+      "category": "Cripto",
+      "price_eur": 56.15,
+      "change_1d_pct": 3.88,
+      "rsi_14": 45.04,
+      "momentum_5d": 8.12,
+      "sentiment": 0.394,
+      "score": 0.259,
+      "above_sma20": true
+    },
+    {
       "ticker": "ADA-EUR",
       "name": "Cardano (EUR)",
       "category": "Cripto",
       "price_eur": 0.12,
-      "change_1d_pct": 1.72,
-      "rsi_14": 50.12,
-      "momentum_5d": 14.03,
+      "change_1d_pct": 1.57,
+      "rsi_14": 49.92,
+      "momentum_5d": 13.86,
       "sentiment": 0.394,
       "score": 0.259,
       "above_sma20": true
@@ -541,9 +541,9 @@
       "name": "XRP (EUR)",
       "category": "Cripto",
       "price_eur": 0.74,
-      "change_1d_pct": 2.56,
-      "rsi_14": 43.24,
-      "momentum_5d": 6.69,
+      "change_1d_pct": 2.61,
+      "rsi_14": 43.32,
+      "momentum_5d": 6.74,
       "sentiment": 0.077,
       "score": 0.258,
       "above_sma20": true
@@ -589,9 +589,9 @@
       "name": "Chainlink (EUR)",
       "category": "Cripto",
       "price_eur": 7.4,
-      "change_1d_pct": 0.86,
-      "rsi_14": 50.46,
-      "momentum_5d": 15.45,
+      "change_1d_pct": 0.84,
+      "rsi_14": 50.44,
+      "momentum_5d": 15.43,
       "sentiment": 0.077,
       "score": 0.195,
       "above_sma20": true
@@ -801,6 +801,18 @@
       "above_sma20": true
     },
     {
+      "ticker": "BTC-EUR",
+      "name": "Bitcoin (EUR)",
+      "category": "Cripto",
+      "price_eur": 44060.5,
+      "change_1d_pct": 2.9,
+      "rsi_14": 39.57,
+      "momentum_5d": 3.58,
+      "sentiment": 0.769,
+      "score": 0.036,
+      "above_sma20": false
+    },
+    {
       "ticker": "GLD",
       "name": "SPDR Gold Shares (Oro)",
       "category": "Materias Primas",
@@ -823,18 +835,6 @@
       "sentiment": 0.077,
       "score": 0.029,
       "above_sma20": true
-    },
-    {
-      "ticker": "BTC-EUR",
-      "name": "Bitcoin (EUR)",
-      "category": "Cripto",
-      "price_eur": 43912.5,
-      "change_1d_pct": 2.55,
-      "rsi_14": 39.06,
-      "momentum_5d": 3.23,
-      "sentiment": 0.769,
-      "score": 0.024,
-      "above_sma20": false
     },
     {
       "ticker": "NOW",
