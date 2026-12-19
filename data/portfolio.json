@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 2,
   "eur_usd_rate": 1.0731,
-  "last_updated": "2026-12-19T03:41:17Z",
+  "last_updated": "2026-12-19T03:51:26Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.11).",
   "positions": [
@@ -237,18 +237,6 @@
       "above_sma20": true
     },
     {
-      "ticker": "VNQ",
-      "name": "Vanguard Real Estate ETF",
-      "category": "ETF Sectorial",
-      "price_eur": 89.12,
-      "change_1d_pct": -0.29,
-      "rsi_14": 53.06,
-      "momentum_5d": 0.81,
-      "sentiment": 0.114,
-      "score": 0.45,
-      "above_sma20": true
-    },
-    {
       "ticker": "ORCL",
       "name": "Oracle Corp.",
       "category": "Tech EEUU",
@@ -306,6 +294,18 @@
       "momentum_5d": 4.1,
       "sentiment": 0.114,
       "score": 0.447,
+      "above_sma20": true
+    },
+    {
+      "ticker": "VNQ",
+      "name": "Vanguard Real Estate ETF",
+      "category": "ETF Sectorial",
+      "price_eur": 89.12,
+      "change_1d_pct": -0.29,
+      "rsi_14": 53.06,
+      "momentum_5d": 0.81,
+      "sentiment": 0.029,
+      "score": 0.433,
       "above_sma20": true
     },
     {
@@ -492,10 +492,10 @@
       "ticker": "ETH-EUR",
       "name": "Ethereum (EUR)",
       "category": "Cripto",
-      "price_eur": 1463.67,
-      "change_1d_pct": 9.43,
-      "rsi_14": 52.37,
-      "momentum_5d": 7.42,
+      "price_eur": 1460.15,
+      "change_1d_pct": 9.16,
+      "rsi_14": 52.1,
+      "momentum_5d": 7.16,
       "sentiment": 0.404,
       "score": 0.261,
       "above_sma20": true
@@ -505,9 +505,9 @@
       "name": "Cardano (EUR)",
       "category": "Cripto",
       "price_eur": 0.13,
-      "change_1d_pct": 7.01,
-      "rsi_14": 51.67,
-      "momentum_5d": 10.29,
+      "change_1d_pct": 6.88,
+      "rsi_14": 51.52,
+      "momentum_5d": 10.15,
       "sentiment": 0.404,
       "score": 0.261,
       "above_sma20": true
@@ -600,10 +600,10 @@
       "ticker": "LINK-EUR",
       "name": "Chainlink (EUR)",
       "category": "Cripto",
-      "price_eur": 7.52,
-      "change_1d_pct": 8.36,
-      "rsi_14": 52.15,
-      "momentum_5d": 12.43,
+      "price_eur": 7.5,
+      "change_1d_pct": 8.17,
+      "rsi_14": 51.96,
+      "momentum_5d": 12.23,
       "sentiment": 0.114,
       "score": 0.203,
       "above_sma20": true
@@ -741,6 +741,18 @@
       "above_sma20": false
     },
     {
+      "ticker": "SOL-EUR",
+      "name": "Solana (EUR)",
+      "category": "Cripto",
+      "price_eur": 55.92,
+      "change_1d_pct": 7.17,
+      "rsi_14": 44.17,
+      "momentum_5d": 4.93,
+      "sentiment": 0.778,
+      "score": 0.082,
+      "above_sma20": false
+    },
+    {
       "ticker": "EWJ",
       "name": "MSCI Japan ETF",
       "category": "ETF Global",
@@ -763,18 +775,6 @@
       "sentiment": 0.114,
       "score": 0.068,
       "above_sma20": true
-    },
-    {
-      "ticker": "SOL-EUR",
-      "name": "Solana (EUR)",
-      "category": "Cripto",
-      "price_eur": 55.69,
-      "change_1d_pct": 6.73,
-      "rsi_14": 43.64,
-      "momentum_5d": 4.5,
-      "sentiment": 0.778,
-      "score": 0.068,
-      "above_sma20": false
     },
     {
       "ticker": "EEM",
@@ -888,12 +888,12 @@
       "ticker": "BTC-EUR",
       "name": "Bitcoin (EUR)",
       "category": "Cripto",
-      "price_eur": 43919.0,
-      "change_1d_pct": 5.26,
-      "rsi_14": 38.81,
-      "momentum_5d": -0.46,
+      "price_eur": 43932.7,
+      "change_1d_pct": 5.29,
+      "rsi_14": 38.86,
+      "momentum_5d": -0.43,
       "sentiment": 0.778,
-      "score": -0.097,
+      "score": -0.096,
       "above_sma20": false
     },
     {
@@ -925,11 +925,11 @@
       "name": "XRP (EUR)",
       "category": "Cripto",
       "price_eur": 0.74,
-      "change_1d_pct": 4.32,
-      "rsi_14": 42.95,
-      "momentum_5d": 1.53,
+      "change_1d_pct": 4.33,
+      "rsi_14": 42.97,
+      "momentum_5d": 1.54,
       "sentiment": 0.114,
-      "score": -0.164,
+      "score": -0.163,
       "above_sma20": false
     },
     {
