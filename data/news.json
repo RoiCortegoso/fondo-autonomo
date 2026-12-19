@@ -1,13 +1,45 @@
 {
-  "last_updated": "2026-12-19T23:11:13Z",
-  "overall_sentiment": 0.157,
-  "overall_sentiment_label": "Positivo",
+  "last_updated": "2026-12-19T23:21:34Z",
+  "overall_sentiment": 0.129,
+  "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Director de Arcutis Biotherapeutics vende 152.241 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-19T23:21:34Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-arcutis-biotherapeutics-vende-152241-dolares-en-acciones-93CH-3970800",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director ejecutivo de Expro compra acciones por 257.625 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-19T23:21:34Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-expro-compra-acciones-por-257625-dolares-93CH-3970799",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director ejecutivo de BJ’s Wholesale Club vende 771.644 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-19T23:21:34Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-bjs-wholesale-club-vende-771644-dolares-en-acciones-93CH-3970798",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "COST"
+      ],
+      "summary": ""
+    },
+    {
       "title": "El director ejecutivo de Wyndham Hotels vende acciones por 1,44 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-19T23:11:13Z",
+      "published": "2026-12-19T23:21:34Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-wyndham-hotels-vende-acciones-por-144-millones-de-dolares-93CH-3970795",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +49,7 @@
     {
       "title": "Directivo de Beta Bionics vende acciones por 12.028 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-19T23:11:13Z",
+      "published": "2026-12-19T23:21:34Z",
       "link": "https://es.investing.com/news/insider-trading-news/directivo-de-beta-bionics-vende-acciones-por-12028-dolares-93CH-3970794",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +59,7 @@
     {
       "title": "Vicepresidente de Kinder Morgan vende acciones por 48.000 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-19T23:11:13Z",
+      "published": "2026-12-19T23:21:34Z",
       "link": "https://es.investing.com/news/insider-trading-news/vicepresidente-de-kinder-morgan-vende-acciones-por-48000-dolares-93CH-3970793",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -35,9 +67,23 @@
       "summary": ""
     },
     {
+      "title": "Por qué 2027 es lo que realmente importa para las acciones de Airbus",
+      "source": "Investing.com ES",
+      "published": "2026-12-19T23:21:34Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-2027-es-lo-que-realmente-importa-para-las-acciones-de-airbus-3970797",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "AIR.PA"
+      ],
+      "summary": ""
+    },
+    {
       "title": "El director ejecutivo de ANI Pharmaceuticals vende 385.230 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-19T23:11:13Z",
+      "published": "2026-12-19T23:21:34Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-ani-pharmaceuticals-vende-385230-dolares-en-acciones-93CH-3970792",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -51,7 +97,7 @@
     {
       "title": "El director ejecutivo de General American Investors compra 7.424 dólares en acciones ordinarias",
       "source": "Investing.com ES",
-      "published": "2026-12-19T23:11:13Z",
+      "published": "2026-12-19T23:21:34Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-general-american-investors-compra-7424-dolares-en-acciones-ordinarias-93CH-3970791",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -61,7 +107,7 @@
     {
       "title": "La mayor protesta en Israel desde que Eisenkot asumió el poder",
       "source": "Investing.com ES",
-      "published": "2026-12-19T23:11:13Z",
+      "published": "2026-12-19T23:21:34Z",
       "link": "https://es.investing.com/news/economy-news/la-mayor-protesta-en-israel-desde-que-eisenkot-asumio-el-poder-3970789",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -69,46 +115,18 @@
       "summary": ""
     },
     {
-      "title": "Trump dice que documentos serán publicados en semanas y amplía el mandato del grupo de trabajo hasta el 28 de enero",
-      "source": "Investing.com ES",
-      "published": "2026-12-19T23:11:13Z",
-      "link": "https://es.investing.com/news/economy-news/trump-dice-que-documentos-seran-publicados-en-semanas-y-amplia-el-mandato-del-grupo-de-trabajo-hasta-el-28-de-enero-3970787",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director ejecutivo de Clean Energy Fuels compra 57.000 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-19T23:11:13Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-clean-energy-fuels-compra-57000-dolares-en-acciones-93CH-3970785",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Melania Trump responde a Massie por sus declaraciones sobre los archivos Epstein",
-      "source": "Investing.com ES",
-      "published": "2026-12-19T23:11:13Z",
-      "link": "https://es.investing.com/news/economy-news/melania-trump-responde-a-massie-por-sus-declaraciones-sobre-los-archivos-epstein-3970782",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Vietjet recibirá 14 nuevos aviones, incluidos sus primeros A330neo",
-      "source": "Investing.com ES",
-      "published": "2026-12-19T23:11:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/vietjet-recibira-14-nuevos-aviones-incluidos-sus-primeros-a330neo-93CH-3970781",
+      "title": "Better AI Stock for 2027: Nvidia vs. Anthropic",
+      "source": "Yahoo Finance",
+      "published": "2026-12-19T23:05:01Z",
+      "link": "https://www.fool.com/investing/2026/12/19/better-ai-stock-for-2027-nvidia-vs-anthropic/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "AMZN"
+        "XLK",
+        "NVDA",
+        "PLTR"
       ],
-      "summary": ""
+      "summary": "Nvidia's upside is greater, but it must have positive headlines to turn it around."
     },
     {
       "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
@@ -161,6 +179,18 @@
       "summary": "Even the modest return he predicted for the next 17 years turned out to be too high."
     },
     {
+      "title": "Elon Musk Predicts SpaceX Could Have up to $1 Trillion in Annual Recurring Revenue in 2027. Here’s What That Would Mean for Investors.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-19T21:35:02Z",
+      "link": "https://www.fool.com/investing/2026/12/19/elon-musk-predicts-spacex-could-have-up-to-usd1-trillion-in-annual-recurring-revenue-in-2027-here-s-what-that-would-mean-for-investors/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "TSLA"
+      ],
+      "summary": "Elon Musk's calls rarely pan out on time."
+    },
+    {
       "title": "‘We’re Super Bullish’: Elon Musk’s SpaceX Wins Major Vote of Confidence From Apollo as $44 Billion AI Financing Deal Takes Shape",
       "source": "Yahoo Finance",
       "published": "2026-12-19T21:30:04Z",
@@ -205,6 +235,24 @@
         "NVDA"
       ],
       "summary": "The iconic chipmaker is going through a difficult stretch."
+    },
+    {
+      "title": "Qualcomm Stock Leads The Search For US Chip Winners In AI Infrastructure",
+      "source": "Yahoo Finance",
+      "published": "2026-12-19T21:08:12Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/qualcomm-stock-leads-search-us-210812004.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "TLT",
+        "NVDA",
+        "QCOM",
+        "PLTR",
+        "BAC",
+        "CAT"
+      ],
+      "summary": "Markets are suddenly wrestling with the idea of the U.S. government quietly sitting on the shareholder register of giants like Nvidia, using the Treasury’s Exchange Stabilization Fund as a backstop for select equities..."
     },
     {
       "title": "Cathie Wood’s Ark Invest Predicts Tesla Stock Will Soar 1,031% by 2031. Time to Buy?",
@@ -341,43 +389,6 @@
         "LLY"
       ],
       "summary": "Key TakeawaysElon Musk posted on Dec. 18 that used Tesla prices are rising fast and guessed that a Model S or X with AI4 will eventually sell for more than it cost new."
-    },
-    {
-      "title": "Rumors Say “Sam Might Get Replaced” at OpenAI, per Gary Marcus. Microsoft Holders Should Brace",
-      "source": "Yahoo Finance",
-      "published": "2026-12-19T19:21:06Z",
-      "link": "https://www.tikr.com/blog/rumors-say-sam-might-get-replaced-at-openai-per-gary-marcus-microsoft-holders-should-brace?ref=yahoofinance&tlnk=yf-261219-wpr9x8wx&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysAI scientist Gary Marcus said on the RiskReversal Pod that he’s hearing rumors that OpenAI CEO Sam Altman could be replaced, and that its IPO may not go through. Microsoft’s earnings barely depend on Open..."
-    },
-    {
-      "title": "All roads lead to Austin in the country's driverless era",
-      "source": "Yahoo Finance",
-      "published": "2026-12-19T19:17:06Z",
-      "link": "https://www.axios.com/local/austin/2026/12/19/austin-autonomous-vehicle-capital-driverless-cars#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "Nearly two decades before driverless cars became a familiar sight on Austin streets, University of Texas computer scientist Peter Stone was riding around town in an autonomous Isuzu programmed by his students."
-    },
-    {
-      "title": "What Atea (OB:ATEA) Holders Saw Early",
-      "source": "Yahoo Finance",
-      "published": "2026-12-19T19:07:11Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/atea-ob-atea-holders-saw-190711229.html?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "MSFT",
-        "LLY"
-      ],
-      "summary": "Atea’s recent headlines talk about double digit profit growth and awards from Microsoft, yet the more surprising story sits in what owning the stock actually delivered. For Atea shareholders, the return from the start..."
     },
     {
       "title": "El atractivo de la renta fija regresa en 2027",
