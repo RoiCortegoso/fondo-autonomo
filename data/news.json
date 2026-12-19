@@ -1,13 +1,78 @@
 {
-  "last_updated": "2026-12-19T01:01:37Z",
-  "overall_sentiment": 0.086,
+  "last_updated": "2026-12-19T01:11:16Z",
+  "overall_sentiment": 0.071,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "El gasoducto para el centro de datos de Oracle y OpenAI sufre un nuevo retraso",
+      "source": "Investing.com ES",
+      "published": "2026-12-19T01:11:16Z",
+      "link": "https://es.investing.com/news/company-news/el-gasoducto-para-el-centro-de-datos-de-oracle-y-openai-sufre-un-nuevo-retraso-3970633",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "ORCL",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La presidenta de PC Connection, Patricia Gallup, vende acciones por 1,09 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-19T01:11:16Z",
+      "link": "https://es.investing.com/news/insider-trading-news/la-presidenta-de-pc-connection-patricia-gallup-vende-acciones-por-109-millones-de-dolares-93CH-3970632",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La directora financiera de Via Transportation vende acciones por 1,85 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-19T01:11:16Z",
+      "link": "https://es.investing.com/news/insider-trading-news/la-directora-financiera-de-via-transportation-vende-acciones-por-185-millones-de-dolares-93CH-3970631",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Saba Capital compra 801.220 dólares en acciones de BNY Mellon Strategic Municipals",
+      "source": "Investing.com ES",
+      "published": "2026-12-19T01:11:16Z",
+      "link": "https://es.investing.com/news/insider-trading-news/saba-capital-compra-801220-dolares-en-acciones-de-bny-mellon-strategic-municipals-93CH-3970630",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de Butterfly Network vende acciones por 9,83 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-19T01:11:16Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-butterfly-network-vende-acciones-por-983-millones-de-dolares-93CH-3970629",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de Arista Networks Giancarlo vende acciones por 1 millón de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-19T01:11:16Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-arista-networks-giancarlo-vende-acciones-por-1-millon-de-dolares-93CH-3970628",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "El CFO de Okta, Brett Tighe, vende acciones por 11.800 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-19T01:01:37Z",
+      "published": "2026-12-19T01:11:16Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-okta-brett-tighe-vende-acciones-por-11800-millones-de-dolares-93CH-3970627",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +82,7 @@
     {
       "title": "Director ejecutivo de Via Transportation vende acciones por 2,23 millones de dólares para cubrir impuestos",
       "source": "Investing.com ES",
-      "published": "2026-12-19T01:01:37Z",
+      "published": "2026-12-19T01:11:16Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-via-transportation-vende-acciones-por-223-millones-de-dolares-para-cubrir-impuestos-93CH-3970626",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +92,7 @@
     {
       "title": "El director ejecutivo de PhenixFIN compra 197.000 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-19T01:01:37Z",
+      "published": "2026-12-19T01:11:16Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-phenixfin-compra-197000-dolares-en-acciones-93CH-3970625",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +102,7 @@
     {
       "title": "V2X nombra a Ernst & Young como nuevo auditor en sustitución de RSM US",
       "source": "Investing.com ES",
-      "published": "2026-12-19T01:01:37Z",
+      "published": "2026-12-19T01:11:16Z",
       "link": "https://es.investing.com/news/sec-filings/v2x-nombra-a-ernst--young-como-nuevo-auditor-en-sustitucion-de-rsm-us-93CH-3970624",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -45,68 +110,33 @@
       "summary": ""
     },
     {
-      "title": "Wintrust Financial amplía su acuerdo de cuentas por cobrar hasta 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-19T01:01:37Z",
-      "link": "https://es.investing.com/news/sec-filings/wintrust-financial-amplia-su-acuerdo-de-cuentas-por-cobrar-hasta-2027-93CH-3970623",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "If You Had Invested $10,000 in Nvidia Stock 20 Years Ago, Here's How Much You'd Have Today",
+      "source": "Yahoo Finance",
+      "published": "2026-12-19T00:53:01Z",
+      "link": "https://www.fool.com/investing/2026/12/18/if-you-had-invested-usd10-000-in-nvidia-stock-20-years-ago-here-s-how-much-you-d-have-today/?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLE",
+        "NVDA",
+        "XOM",
+        "CVX",
+        "TTE.PA"
+      ],
+      "summary": "Spoiler alert: Despite the recent plunge, you'd still have a huge return on that investment."
     },
     {
-      "title": "El director de Neuronetics, Avinash Amin, dimite de la junta con efecto inmediato",
-      "source": "Investing.com ES",
-      "published": "2026-12-19T01:01:37Z",
-      "link": "https://es.investing.com/news/sec-filings/el-director-de-neuronetics-avinash-amin-dimite-de-la-junta-con-efecto-inmediato-93CH-3970622",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El presidente de SBA Communications, Jeffrey Stoops, vende acciones por 9,08 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-19T01:01:37Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-presidente-de-sba-communications-jeffrey-stoops-vende-acciones-por-908-millones-de-dolares-93CH-3970620",
+      "title": "Nvidia Stock’s Recovery Is an Uphill Battle",
+      "source": "Yahoo Finance",
+      "published": "2026-12-19T00:49:00Z",
+      "link": "https://finance.yahoo.com/m/f0ca9ce8-911a-3723-9cb0-06b52d9f23c4/nvidia-stock%E2%80%99s-recovery-is-an.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "CAT"
+        "NVDA",
+        "BAC"
       ],
-      "summary": ""
-    },
-    {
-      "title": "El director de Wintrust Financial Peter D. Crist dimitirá del consejo a finales de año",
-      "source": "Investing.com ES",
-      "published": "2026-12-19T01:01:37Z",
-      "link": "https://es.investing.com/news/sec-filings/el-director-de-wintrust-financial-peter-d-crist-dimitira-del-consejo-a-finales-de-ano-93CH-3970618",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La SEC elimina una norma histórica de negociación de acciones en una gran reforma del mercado",
-      "source": "Investing.com ES",
-      "published": "2026-12-19T01:01:37Z",
-      "link": "https://es.investing.com/news/stock-market-news/la-sec-elimina-una-norma-historica-de-negociacion-de-acciones-en-una-gran-reforma-del-mercado-3970619",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "AppLovin completa su reincorporación de Delaware a Nevada",
-      "source": "Investing.com ES",
-      "published": "2026-12-19T01:01:37Z",
-      "link": "https://es.investing.com/news/sec-filings/applovin-completa-su-reincorporacion-de-delaware-a-nevada-93CH-3970617",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ADA-EUR"
-      ],
-      "summary": ""
+      "summary": "Stocks hit by scandals can take almost a year to claw back losses."
     },
     {
       "title": "Tim Cook Calls It ‘A Proud Milestone’ as Apple Starts Assembling Mac Minis in Houston Under Its $600 Billion U.S. Commitment",
@@ -306,35 +336,6 @@
         "TSM"
       ],
       "summary": "Key TakeawaysAnthropic (ANT) is reportedly in talks to borrow $17 billion to purchase chips from Nvidia (NVDA). SpaceX (SPCX) has more to lose because Anthropic rents computing capacity from the company for $1."
-    },
-    {
-      "title": "TSLA Recovers Bulk Of Losses From SpaceX Merger Talk Collapse This Week: Seaport Still Sees Near 23% Upside",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T22:34:04Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/tsla-recovers-bulk-of-losses-from-space-x-merger-talk-collapse-this-week-seaport-still-sees-near-23-upside/cNd3RroRa5s?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "PLTR"
-      ],
-      "summary": "Seaport Research raised its price target on TSLA to $483 from $475 while maintaining a ‘Buy’ rating on TSLA stock."
-    },
-    {
-      "title": "Apple and 4 More Stocks Get Analyst Attention",
-      "source": "Yahoo Finance",
-      "published": "2026-12-18T22:34:00Z",
-      "link": "https://finance.yahoo.com/m/9f583491-8878-343c-83e0-9fd9c943e075/apple-and-4-more-stocks-get.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "AAPL",
-        "ORCL",
-        "PLTR"
-      ],
-      "summary": "Analysts also report on Sphere Entertainment, Lyft, Veeva Systems, and Oracle."
     },
     {
       "title": "Las criptos, ante el reto de una fuerte escalada en 2027",
