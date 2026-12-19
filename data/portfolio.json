@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 2,
   "eur_usd_rate": 1.0669,
-  "last_updated": "2026-12-19T21:31:20Z",
+  "last_updated": "2026-12-19T21:41:23Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.11).",
   "positions": [
@@ -492,10 +492,10 @@
       "ticker": "SOL-EUR",
       "name": "Solana (EUR)",
       "category": "Cripto",
-      "price_eur": 56.39,
-      "change_1d_pct": 4.32,
-      "rsi_14": 45.6,
-      "momentum_5d": 8.58,
+      "price_eur": 56.47,
+      "change_1d_pct": 4.47,
+      "rsi_14": 45.79,
+      "momentum_5d": 8.73,
       "sentiment": 0.308,
       "score": 0.242,
       "above_sma20": true
@@ -516,10 +516,10 @@
       "ticker": "ETH-EUR",
       "name": "Ethereum (EUR)",
       "category": "Cripto",
-      "price_eur": 1458.4,
-      "change_1d_pct": 2.76,
-      "rsi_14": 52.2,
-      "momentum_5d": 13.25,
+      "price_eur": 1461.8,
+      "change_1d_pct": 3.0,
+      "rsi_14": 52.48,
+      "momentum_5d": 13.51,
       "sentiment": 0.151,
       "score": 0.21,
       "above_sma20": true
@@ -529,11 +529,23 @@
       "name": "Cardano (EUR)",
       "category": "Cripto",
       "price_eur": 0.13,
-      "change_1d_pct": 1.99,
-      "rsi_14": 50.49,
-      "momentum_5d": 14.33,
+      "change_1d_pct": 2.08,
+      "rsi_14": 50.61,
+      "momentum_5d": 14.43,
       "sentiment": 0.151,
       "score": 0.21,
+      "above_sma20": true
+    },
+    {
+      "ticker": "USO",
+      "name": "United States Oil Fund",
+      "category": "Materias Primas",
+      "price_eur": 128.41,
+      "change_1d_pct": 0.72,
+      "rsi_14": 48.17,
+      "momentum_5d": 6.31,
+      "sentiment": 0.106,
+      "score": 0.201,
       "above_sma20": true
     },
     {
@@ -561,18 +573,6 @@
       "above_sma20": true
     },
     {
-      "ticker": "USO",
-      "name": "United States Oil Fund",
-      "category": "Materias Primas",
-      "price_eur": 128.41,
-      "change_1d_pct": 0.72,
-      "rsi_14": 48.17,
-      "momentum_5d": 6.31,
-      "sentiment": 0.026,
-      "score": 0.185,
-      "above_sma20": true
-    },
-    {
       "ticker": "CAT",
       "name": "Caterpillar Inc.",
       "category": "EEUU Blue Chip",
@@ -589,9 +589,9 @@
       "name": "XRP (EUR)",
       "category": "Cripto",
       "price_eur": 0.74,
-      "change_1d_pct": 2.97,
-      "rsi_14": 43.89,
-      "momentum_5d": 7.12,
+      "change_1d_pct": 3.06,
+      "rsi_14": 44.03,
+      "momentum_5d": 7.21,
       "sentiment": -0.348,
       "score": 0.173,
       "above_sma20": true
@@ -709,9 +709,9 @@
       "name": "Chainlink (EUR)",
       "category": "Cripto",
       "price_eur": 7.41,
-      "change_1d_pct": 1.07,
-      "rsi_14": 50.71,
-      "momentum_5d": 15.69,
+      "change_1d_pct": 1.06,
+      "rsi_14": 50.7,
+      "momentum_5d": 15.68,
       "sentiment": -0.348,
       "score": 0.11,
       "above_sma20": true
@@ -864,12 +864,12 @@
       "ticker": "BTC-EUR",
       "name": "Bitcoin (EUR)",
       "category": "Cripto",
-      "price_eur": 44207.8,
-      "change_1d_pct": 3.24,
-      "rsi_14": 40.07,
-      "momentum_5d": 3.93,
+      "price_eur": 44213.0,
+      "change_1d_pct": 3.26,
+      "rsi_14": 40.09,
+      "momentum_5d": 3.94,
       "sentiment": 0.214,
-      "score": -0.064,
+      "score": -0.063,
       "above_sma20": false
     },
     {
@@ -916,8 +916,8 @@
       "change_1d_pct": 2.42,
       "rsi_14": 44.78,
       "momentum_5d": 2.19,
-      "sentiment": 0.026,
-      "score": -0.159,
+      "sentiment": 0.106,
+      "score": -0.143,
       "above_sma20": false
     },
     {
@@ -945,6 +945,30 @@
       "above_sma20": false
     },
     {
+      "ticker": "CVX",
+      "name": "Chevron Corp.",
+      "category": "EEUU Blue Chip",
+      "price_eur": 187.97,
+      "change_1d_pct": 1.94,
+      "rsi_14": 41.3,
+      "momentum_5d": 1.05,
+      "sentiment": 0.106,
+      "score": -0.181,
+      "above_sma20": false
+    },
+    {
+      "ticker": "XOM",
+      "name": "Exxon Mobil",
+      "category": "EEUU Blue Chip",
+      "price_eur": 144.36,
+      "change_1d_pct": 2.59,
+      "rsi_14": 41.65,
+      "momentum_5d": 0.97,
+      "sentiment": 0.106,
+      "score": -0.184,
+      "above_sma20": false
+    },
+    {
       "ticker": "JPM",
       "name": "JPMorgan Chase",
       "category": "EEUU Blue Chip",
@@ -957,27 +981,15 @@
       "above_sma20": false
     },
     {
-      "ticker": "CVX",
-      "name": "Chevron Corp.",
-      "category": "EEUU Blue Chip",
-      "price_eur": 187.97,
-      "change_1d_pct": 1.94,
-      "rsi_14": 41.3,
-      "momentum_5d": 1.05,
-      "sentiment": 0.026,
+      "ticker": "TTE.PA",
+      "name": "TotalEnergies SE",
+      "category": "Europa",
+      "price_eur": 76.57,
+      "change_1d_pct": 1.67,
+      "rsi_14": 43.36,
+      "momentum_5d": 0.58,
+      "sentiment": 0.106,
       "score": -0.197,
-      "above_sma20": false
-    },
-    {
-      "ticker": "XOM",
-      "name": "Exxon Mobil",
-      "category": "EEUU Blue Chip",
-      "price_eur": 144.36,
-      "change_1d_pct": 2.59,
-      "rsi_14": 41.65,
-      "momentum_5d": 0.97,
-      "sentiment": 0.026,
-      "score": -0.2,
       "above_sma20": false
     },
     {
@@ -1002,18 +1014,6 @@
       "momentum_5d": 2.23,
       "sentiment": 0.106,
       "score": -0.204,
-      "above_sma20": false
-    },
-    {
-      "ticker": "TTE.PA",
-      "name": "TotalEnergies SE",
-      "category": "Europa",
-      "price_eur": 76.57,
-      "change_1d_pct": 1.67,
-      "rsi_14": 43.36,
-      "momentum_5d": 0.58,
-      "sentiment": 0.026,
-      "score": -0.213,
       "above_sma20": false
     },
     {
