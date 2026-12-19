@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 2,
   "eur_usd_rate": 1.0731,
-  "last_updated": "2026-12-19T03:21:20Z",
+  "last_updated": "2026-12-19T03:31:13Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.10).",
   "positions": [
@@ -357,18 +357,6 @@
       "above_sma20": true
     },
     {
-      "ticker": "MCD",
-      "name": "McDonald's Corp.",
-      "category": "EEUU Blue Chip",
-      "price_eur": 263.26,
-      "change_1d_pct": 1.01,
-      "rsi_14": 57.89,
-      "momentum_5d": -0.45,
-      "sentiment": 0.1,
-      "score": 0.405,
-      "above_sma20": true
-    },
-    {
       "ticker": "SHOP",
       "name": "Shopify Inc.",
       "category": "Global Tech",
@@ -402,6 +390,18 @@
       "momentum_5d": -0.87,
       "sentiment": 0.1,
       "score": 0.391,
+      "above_sma20": true
+    },
+    {
+      "ticker": "MCD",
+      "name": "McDonald's Corp.",
+      "category": "EEUU Blue Chip",
+      "price_eur": 263.26,
+      "change_1d_pct": 1.01,
+      "rsi_14": 57.89,
+      "momentum_5d": -0.45,
+      "sentiment": 0.025,
+      "score": 0.39,
       "above_sma20": true
     },
     {
@@ -489,25 +489,25 @@
       "above_sma20": true
     },
     {
-      "ticker": "ETH-EUR",
-      "name": "Ethereum (EUR)",
-      "category": "Cripto",
-      "price_eur": 1457.56,
-      "change_1d_pct": 8.97,
-      "rsi_14": 51.89,
-      "momentum_5d": 6.97,
-      "sentiment": 0.275,
-      "score": 0.235,
-      "above_sma20": true
-    },
-    {
       "ticker": "ADA-EUR",
       "name": "Cardano (EUR)",
       "category": "Cripto",
       "price_eur": 0.13,
-      "change_1d_pct": 6.31,
-      "rsi_14": 50.87,
-      "momentum_5d": 9.57,
+      "change_1d_pct": 6.56,
+      "rsi_14": 51.16,
+      "momentum_5d": 9.83,
+      "sentiment": 0.4,
+      "score": 0.26,
+      "above_sma20": true
+    },
+    {
+      "ticker": "ETH-EUR",
+      "name": "Ethereum (EUR)",
+      "category": "Cripto",
+      "price_eur": 1458.62,
+      "change_1d_pct": 9.05,
+      "rsi_14": 51.97,
+      "momentum_5d": 7.05,
       "sentiment": 0.275,
       "score": 0.235,
       "above_sma20": true
@@ -600,10 +600,10 @@
       "ticker": "LINK-EUR",
       "name": "Chainlink (EUR)",
       "category": "Cripto",
-      "price_eur": 7.52,
-      "change_1d_pct": 8.41,
-      "rsi_14": 52.19,
-      "momentum_5d": 12.48,
+      "price_eur": 7.51,
+      "change_1d_pct": 8.24,
+      "rsi_14": 52.02,
+      "momentum_5d": 12.3,
       "sentiment": 0.1,
       "score": 0.2,
       "above_sma20": true
@@ -741,6 +741,18 @@
       "above_sma20": false
     },
     {
+      "ticker": "SOL-EUR",
+      "name": "Solana (EUR)",
+      "category": "Cripto",
+      "price_eur": 55.73,
+      "change_1d_pct": 6.81,
+      "rsi_14": 43.74,
+      "momentum_5d": 4.58,
+      "sentiment": 0.775,
+      "score": 0.07,
+      "above_sma20": false
+    },
+    {
       "ticker": "EWJ",
       "name": "MSCI Japan ETF",
       "category": "ETF Global",
@@ -751,18 +763,6 @@
       "sentiment": 0.1,
       "score": 0.068,
       "above_sma20": true
-    },
-    {
-      "ticker": "SOL-EUR",
-      "name": "Solana (EUR)",
-      "category": "Cripto",
-      "price_eur": 55.67,
-      "change_1d_pct": 6.69,
-      "rsi_14": 43.6,
-      "momentum_5d": 4.46,
-      "sentiment": 0.775,
-      "score": 0.066,
-      "above_sma20": false
     },
     {
       "ticker": "IWM",
@@ -888,12 +888,12 @@
       "ticker": "BTC-EUR",
       "name": "Bitcoin (EUR)",
       "category": "Cripto",
-      "price_eur": 43815.3,
-      "change_1d_pct": 5.01,
-      "rsi_14": 38.48,
-      "momentum_5d": -0.7,
+      "price_eur": 43930.7,
+      "change_1d_pct": 5.28,
+      "rsi_14": 38.85,
+      "momentum_5d": -0.44,
       "sentiment": 0.775,
-      "score": -0.106,
+      "score": -0.097,
       "above_sma20": false
     },
     {
@@ -925,11 +925,11 @@
       "name": "XRP (EUR)",
       "category": "Cripto",
       "price_eur": 0.74,
-      "change_1d_pct": 4.07,
-      "rsi_14": 42.58,
-      "momentum_5d": 1.29,
+      "change_1d_pct": 4.21,
+      "rsi_14": 42.79,
+      "momentum_5d": 1.43,
       "sentiment": 0.1,
-      "score": -0.174,
+      "score": -0.17,
       "above_sma20": false
     },
     {
@@ -1053,6 +1053,18 @@
       "above_sma20": false
     },
     {
+      "ticker": "XLV",
+      "name": "Health Care Select Sector ETF",
+      "category": "ETF Sectorial",
+      "price_eur": 165.87,
+      "change_1d_pct": 0.11,
+      "rsi_14": 42.77,
+      "momentum_5d": -0.81,
+      "sentiment": 0.1,
+      "score": -0.244,
+      "above_sma20": false
+    },
+    {
       "ticker": "SAN.MC",
       "name": "Banco Santander",
       "category": "IBEX 35",
@@ -1062,18 +1074,6 @@
       "momentum_5d": -0.87,
       "sentiment": 0.1,
       "score": -0.246,
-      "above_sma20": false
-    },
-    {
-      "ticker": "XLV",
-      "name": "Health Care Select Sector ETF",
-      "category": "ETF Sectorial",
-      "price_eur": 165.87,
-      "change_1d_pct": 0.11,
-      "rsi_14": 42.77,
-      "momentum_5d": -0.81,
-      "sentiment": 0.025,
-      "score": -0.26,
       "above_sma20": false
     },
     {
