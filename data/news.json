@@ -1,13 +1,23 @@
 {
-  "last_updated": "2026-12-19T17:31:21Z",
-  "overall_sentiment": 0.087,
+  "last_updated": "2026-12-19T17:41:29Z",
+  "overall_sentiment": 0.115,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Por qué BCA dice que estamos viendo el fin del mercado alcista de activos reales",
+      "source": "Investing.com ES",
+      "published": "2026-12-19T17:41:29Z",
+      "link": "https://es.investing.com/news/economy-news/por-que-bca-dice-que-estamos-viendo-el-fin-del-mercado-alcista-de-activos-reales-3970775",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Ejecutivo de Westinghouse Air Brake vende acciones por 1,67 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-19T17:31:21Z",
+      "published": "2026-12-19T17:41:29Z",
       "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-westinghouse-air-brake-vende-acciones-por-167-millones-de-dolares-93CH-3970774",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -20,7 +30,7 @@
     {
       "title": "Directivo de Viavi Solutions vende acciones por 104.061 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-19T17:31:21Z",
+      "published": "2026-12-19T17:41:29Z",
       "link": "https://es.investing.com/news/insider-trading-news/directivo-de-viavi-solutions-vende-acciones-por-104061-dolares-93CH-3970773",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -32,7 +42,7 @@
     {
       "title": "Andy Burnham impulsa la sustitución de la Cámara de los Lores por un senado",
       "source": "Investing.com ES",
-      "published": "2026-12-19T17:31:21Z",
+      "published": "2026-12-19T17:41:29Z",
       "link": "https://es.investing.com/news/economy-news/andy-burnham-impulsa-la-sustitucion-de-la-camara-de-los-lores-por-un-senado-3970771",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -42,7 +52,7 @@
     {
       "title": "Irak aprueba acuerdos preliminares de Chevron y Exxon vinculados al precio del petróleo",
       "source": "Investing.com ES",
-      "published": "2026-12-19T17:31:21Z",
+      "published": "2026-12-19T17:41:29Z",
       "link": "https://es.investing.com/news/stock-market-news/irak-aprueba-acuerdos-preliminares-de-chevron-y-exxon-vinculados-al-precio-del-petroleo-3970769",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -58,7 +68,7 @@
     {
       "title": "Incendio en planta aeroespacial de Safran en zona industrial de alto riesgo en Francia",
       "source": "Investing.com ES",
-      "published": "2026-12-19T17:31:21Z",
+      "published": "2026-12-19T17:41:29Z",
       "link": "https://es.investing.com/news/stock-market-news/incendio-en-planta-aeroespacial-de-safran-en-zona-industrial-de-alto-riesgo-en-francia-3970765",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -70,7 +80,7 @@
     {
       "title": "Directora de Destination XL, Elaine Rubin, vende 220 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-19T17:31:21Z",
+      "published": "2026-12-19T17:41:29Z",
       "link": "https://es.investing.com/news/insider-trading-news/directora-de-destination-xl-elaine-rubin-vende-220-dolares-en-acciones-93CH-3970762",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -83,7 +93,7 @@
     {
       "title": "El director ejecutivo de Crescent Biopharma vende acciones por 219.207 dólares para cubrir impuestos",
       "source": "Investing.com ES",
-      "published": "2026-12-19T17:31:21Z",
+      "published": "2026-12-19T17:41:29Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-crescent-biopharma-vende-acciones-por-219207-dolares-para-cubrir-impuestos-93CH-3970761",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -97,7 +107,7 @@
     {
       "title": "El COO de Crescent Biopharma vende 106.053 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-19T17:31:21Z",
+      "published": "2026-12-19T17:41:29Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-coo-de-crescent-biopharma-vende-106053-dolares-en-acciones-93CH-3970760",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -111,7 +121,7 @@
     {
       "title": "Director de Travel & Leisure George Herrera vende 107.401 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-19T17:31:21Z",
+      "published": "2026-12-19T17:41:29Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-travel--leisure-george-herrera-vende-107401-dolares-en-acciones-93CH-3970759",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -121,14 +131,16 @@
       "summary": ""
     },
     {
-      "title": "Director ejecutivo de L.B. Foster vende 187.828 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-19T17:31:21Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-lb-foster-vende-187828-dolares-en-acciones-93CH-3970758",
+      "title": "2026 Is Drawing to a Close. 3 Things Tesla Investors Should Know Before 2027.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-19T17:20:02Z",
+      "link": "https://www.fool.com/investing/2026/12/19/2026-is-drawing-to-a-close-3-things-tesla-investors-should-know-before-2027/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "TSLA"
+      ],
+      "summary": "2026 is almost over, but Tesla's biggest transformation still lies ahead."
     },
     {
       "title": "Trump Says He’d “Like To” Fire Lisa Cook, the Fed’s Rate-Hike Hawk",
@@ -143,6 +155,18 @@
         "PLTR"
       ],
       "summary": "Trump's blunt answer about Lisa Cook may have handed her lawyers the very evidence the Supreme Court said it would need. Meanwhile, bond buyers are watching, and so is every investor holding an S&P 500 index fund."
+    },
+    {
+      "title": "This Alternative S&P 500 Index Fund Is Outperforming SPY This Year and Is Worth a Look",
+      "source": "Yahoo Finance",
+      "published": "2026-12-19T16:20:02Z",
+      "link": "https://www.fool.com/investing/2026/12/19/his-alternative-s-and-p-500-index-is-outperforming-spy-this-year-and-is-worth-a-look/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY"
+      ],
+      "summary": "Investors might welcome an index fund that isn't pushed around by the volatile tech sector."
     },
     {
       "title": "El atractivo de la renta fija regresa en 2027",
@@ -175,6 +199,19 @@
         "GS"
       ],
       "summary": "Key TakeawaysGoldman Sachs’ Ben Snider said AI capital spending accounts for about half of S&P 500 earnings growth in 2026, with Nvidia alone driving about a quarter of it. That money comes from Microsoft, Meta, Alpha..."
+    },
+    {
+      "title": "Elon Musk’s SpaceX stock giveaway just hit a new twist",
+      "source": "Yahoo Finance",
+      "published": "2026-12-19T15:37:00Z",
+      "link": "https://www.thestreet.com/investing/stocks/elon-musks-spacex-stock-giveaway-just-hit-a-new-twist?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "TSLA",
+        "MELI"
+      ],
+      "summary": "Two sudden moves just changed the giveaway timeline."
     },
     {
       "title": "Tesla Built Its 30,000th Megapack 2 XL, Over 117 GWh in 4 Years. Can Energy Carry Tesla While Cars Stall?",
@@ -340,47 +377,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "How to prepare your kids for those pervasive consumer installment loans."
-    },
-    {
-      "title": "Nvidia’s Biggest China Rival Plans to Double Its AI Chip Shipments",
-      "source": "Yahoo Finance",
-      "published": "2026-12-19T14:52:40Z",
-      "link": "https://247wallst.com/investing/2026/12/19/nvidias-biggest-china-rival-plans-to-double-its-ai-chip-shipments/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "PLTR",
-        "ETH-EUR"
-      ],
-      "summary": "Huawei wants to double its AI chip output next year, but a bottleneck far from the processors themselves could decide whether that target holds. Nvidia investors may be watching the wrong risk in China."
-    },
-    {
-      "title": "Nvidia Is Having Its Worst Year Since 2022. History Says This Is What Happens Next.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-19T14:50:02Z",
-      "link": "https://www.fool.com/investing/2026/12/19/nvidia-is-having-its-worst-year-since-2022-history-says-this-is-what-happens-next/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Nvidia rebounded incredibly the last time it finished a year in the red."
-    },
-    {
-      "title": "She Taught First Grade in Connecticut for 35 Years and Told Her Lawyers Her Estate Was Worth About $40,000. When She Died at 87, It Took Them Two Years to Find It All: About $6 Million",
-      "source": "Yahoo Finance",
-      "published": "2026-12-19T14:48:40Z",
-      "link": "https://247wallst.com/personal-finance/2026/12/19/she-taught-first-grade-in-connecticut-for-35-years-and-told-her-lawyers-her-estate-was-worth-about-40000-when-she-died-at-87-it-took-them-two-years-to-find-it-all-about-6-million/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Her lawyers expected a routine file for a retired first-grade teacher with a modest life. Then they spent two years chasing paper trails, and what they uncovered shows how a lifetime of quiet saving can become a puzzl..."
     },
     {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
