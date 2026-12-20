@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 2,
   "eur_usd_rate": 1.0669,
-  "last_updated": "2026-12-20T10:41:17Z",
+  "last_updated": "2026-12-20T10:51:21Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.11).",
   "positions": [
@@ -369,18 +369,6 @@
       "above_sma20": true
     },
     {
-      "ticker": "SOL-EUR",
-      "name": "Solana (EUR)",
-      "category": "Cripto",
-      "price_eur": 56.05,
-      "change_1d_pct": -0.8,
-      "rsi_14": 44.95,
-      "momentum_5d": 9.91,
-      "sentiment": 0.778,
-      "score": 0.398,
-      "above_sma20": true
-    },
-    {
       "ticker": "DIS",
       "name": "Walt Disney Co.",
       "category": "EEUU Blue Chip",
@@ -477,6 +465,18 @@
       "above_sma20": true
     },
     {
+      "ticker": "SOL-EUR",
+      "name": "Solana (EUR)",
+      "category": "Cripto",
+      "price_eur": 56.08,
+      "change_1d_pct": -0.75,
+      "rsi_14": 45.01,
+      "momentum_5d": 9.97,
+      "sentiment": 0.778,
+      "score": 0.336,
+      "above_sma20": true
+    },
+    {
       "ticker": "ALV.DE",
       "name": "Allianz SE",
       "category": "Europa",
@@ -504,10 +504,10 @@
       "ticker": "XRP-EUR",
       "name": "XRP (EUR)",
       "category": "Cripto",
-      "price_eur": 0.74,
-      "change_1d_pct": -1.18,
-      "rsi_14": 42.56,
-      "momentum_5d": 6.69,
+      "price_eur": 0.73,
+      "change_1d_pct": -1.32,
+      "rsi_14": 42.39,
+      "momentum_5d": 6.54,
       "sentiment": 0.114,
       "score": 0.265,
       "above_sma20": true
@@ -529,9 +529,9 @@
       "name": "Cardano (EUR)",
       "category": "Cripto",
       "price_eur": 0.12,
-      "change_1d_pct": -1.17,
-      "rsi_14": 48.97,
-      "momentum_5d": 11.38,
+      "change_1d_pct": -1.14,
+      "rsi_14": 49.01,
+      "momentum_5d": 11.41,
       "sentiment": 0.404,
       "score": 0.261,
       "above_sma20": true
@@ -540,10 +540,10 @@
       "ticker": "ETH-EUR",
       "name": "Ethereum (EUR)",
       "category": "Cripto",
-      "price_eur": 1454.76,
-      "change_1d_pct": -0.73,
-      "rsi_14": 51.75,
-      "momentum_5d": 13.46,
+      "price_eur": 1452.93,
+      "change_1d_pct": -0.85,
+      "rsi_14": 51.58,
+      "momentum_5d": 13.32,
       "sentiment": 0.279,
       "score": 0.236,
       "above_sma20": true
@@ -600,10 +600,10 @@
       "ticker": "LINK-EUR",
       "name": "Chainlink (EUR)",
       "category": "Cripto",
-      "price_eur": 7.42,
-      "change_1d_pct": 0.2,
-      "rsi_14": 50.92,
-      "momentum_5d": 15.36,
+      "price_eur": 7.41,
+      "change_1d_pct": 0.08,
+      "rsi_14": 50.77,
+      "momentum_5d": 15.22,
       "sentiment": 0.114,
       "score": 0.203,
       "above_sma20": true
@@ -705,6 +705,18 @@
       "above_sma20": true
     },
     {
+      "ticker": "BTC-EUR",
+      "name": "Bitcoin (EUR)",
+      "category": "Cripto",
+      "price_eur": 43495.8,
+      "change_1d_pct": -1.37,
+      "rsi_14": 38.31,
+      "momentum_5d": 5.8,
+      "sentiment": 0.778,
+      "score": 0.111,
+      "above_sma20": false
+    },
+    {
       "ticker": "MA",
       "name": "Mastercard Inc.",
       "category": "EEUU Blue Chip",
@@ -714,18 +726,6 @@
       "momentum_5d": -0.99,
       "sentiment": 0.114,
       "score": 0.11,
-      "above_sma20": false
-    },
-    {
-      "ticker": "BTC-EUR",
-      "name": "Bitcoin (EUR)",
-      "category": "Cripto",
-      "price_eur": 43472.3,
-      "change_1d_pct": -1.42,
-      "rsi_14": 38.26,
-      "momentum_5d": 5.74,
-      "sentiment": 0.778,
-      "score": 0.109,
       "above_sma20": false
     },
     {
