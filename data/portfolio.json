@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 2,
   "eur_usd_rate": 1.0669,
-  "last_updated": "2026-12-20T03:51:21Z",
+  "last_updated": "2026-12-20T04:01:18Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.13).",
   "positions": [
@@ -32,7 +32,7 @@
       "unrealized_pnl_pct": -1.43,
       "weight_pct": 18.51,
       "opened_at": "2026-12-04T17:26:44Z",
-      "last_signal_score": 0.473
+      "last_signal_score": 0.492
     },
     {
       "ticker": "ITX.MC",
@@ -49,7 +49,7 @@
       "unrealized_pnl_pct": -0.84,
       "weight_pct": 18.6,
       "opened_at": "2026-12-04T17:26:44Z",
-      "last_signal_score": 0.436
+      "last_signal_score": 0.455
     },
     {
       "ticker": "V",
@@ -100,7 +100,7 @@
       "unrealized_pnl_pct": 2.25,
       "weight_pct": 18.23,
       "opened_at": "2026-12-15T08:31:13Z",
-      "last_signal_score": 0.453
+      "last_signal_score": 0.473
     }
   ],
   "market_snapshot": [
@@ -208,8 +208,32 @@
       "change_1d_pct": 0.77,
       "rsi_14": 57.3,
       "momentum_5d": 2.0,
-      "sentiment": 0.032,
+      "sentiment": 0.129,
+      "score": 0.492,
+      "above_sma20": true
+    },
+    {
+      "ticker": "TEF.MC",
+      "name": "Telefónica",
+      "category": "IBEX 35",
+      "price_eur": 3.64,
+      "change_1d_pct": 1.59,
+      "rsi_14": 66.17,
+      "momentum_5d": 4.78,
+      "sentiment": 0.129,
       "score": 0.473,
+      "above_sma20": true
+    },
+    {
+      "ticker": "ITX.MC",
+      "name": "Inditex",
+      "category": "IBEX 35",
+      "price_eur": 59.16,
+      "change_1d_pct": 1.58,
+      "rsi_14": 55.32,
+      "momentum_5d": 0.89,
+      "sentiment": 0.129,
+      "score": 0.455,
       "above_sma20": true
     },
     {
@@ -221,18 +245,6 @@
       "rsi_14": 53.06,
       "momentum_5d": 0.81,
       "sentiment": 0.129,
-      "score": 0.453,
-      "above_sma20": true
-    },
-    {
-      "ticker": "TEF.MC",
-      "name": "Telefónica",
-      "category": "IBEX 35",
-      "price_eur": 3.64,
-      "change_1d_pct": 1.59,
-      "rsi_14": 66.17,
-      "momentum_5d": 4.78,
-      "sentiment": 0.032,
       "score": 0.453,
       "above_sma20": true
     },
@@ -282,18 +294,6 @@
       "momentum_5d": 4.1,
       "sentiment": 0.129,
       "score": 0.45,
-      "above_sma20": true
-    },
-    {
-      "ticker": "ITX.MC",
-      "name": "Inditex",
-      "category": "IBEX 35",
-      "price_eur": 59.16,
-      "change_1d_pct": 1.58,
-      "rsi_14": 55.32,
-      "momentum_5d": 0.89,
-      "sentiment": 0.032,
-      "score": 0.436,
       "above_sma20": true
     },
     {
@@ -381,6 +381,18 @@
       "above_sma20": true
     },
     {
+      "ticker": "FER.MC",
+      "name": "Ferrovial SE",
+      "category": "IBEX 35",
+      "price_eur": 56.02,
+      "change_1d_pct": -0.14,
+      "rsi_14": 56.01,
+      "momentum_5d": -1.23,
+      "sentiment": 0.129,
+      "score": 0.385,
+      "above_sma20": true
+    },
+    {
       "ticker": "PEP",
       "name": "PepsiCo Inc.",
       "category": "EEUU Blue Chip",
@@ -426,18 +438,6 @@
       "momentum_5d": -1.79,
       "sentiment": 0.129,
       "score": 0.366,
-      "above_sma20": true
-    },
-    {
-      "ticker": "FER.MC",
-      "name": "Ferrovial SE",
-      "category": "IBEX 35",
-      "price_eur": 56.02,
-      "change_1d_pct": -0.14,
-      "rsi_14": 56.01,
-      "momentum_5d": -1.23,
-      "sentiment": 0.032,
-      "score": 0.365,
       "above_sma20": true
     },
     {
@@ -492,10 +492,10 @@
       "ticker": "ETH-EUR",
       "name": "Ethereum (EUR)",
       "category": "Cripto",
-      "price_eur": 1447.77,
-      "change_1d_pct": 2.01,
-      "rsi_14": 51.28,
-      "momentum_5d": 12.43,
+      "price_eur": 1450.14,
+      "change_1d_pct": 2.18,
+      "rsi_14": 51.49,
+      "momentum_5d": 12.61,
       "sentiment": 0.407,
       "score": 0.261,
       "above_sma20": true
@@ -505,8 +505,8 @@
       "name": "Cardano (EUR)",
       "category": "Cripto",
       "price_eur": 0.12,
-      "change_1d_pct": 0.41,
-      "rsi_14": 48.34,
+      "change_1d_pct": 0.42,
+      "rsi_14": 48.35,
       "momentum_5d": 12.57,
       "sentiment": 0.407,
       "score": 0.261,
@@ -684,10 +684,10 @@
       "ticker": "SOL-EUR",
       "name": "Solana (EUR)",
       "category": "Cripto",
-      "price_eur": 55.65,
-      "change_1d_pct": 2.95,
-      "rsi_14": 43.85,
-      "momentum_5d": 7.15,
+      "price_eur": 55.71,
+      "change_1d_pct": 3.07,
+      "rsi_14": 44.0,
+      "momentum_5d": 7.27,
       "sentiment": 0.782,
       "score": 0.119,
       "above_sma20": false
@@ -804,12 +804,12 @@
       "ticker": "BTC-EUR",
       "name": "Bitcoin (EUR)",
       "category": "Cripto",
-      "price_eur": 43520.7,
-      "change_1d_pct": 1.64,
-      "rsi_14": 37.69,
-      "momentum_5d": 2.31,
+      "price_eur": 43555.8,
+      "change_1d_pct": 1.72,
+      "rsi_14": 37.82,
+      "momentum_5d": 2.4,
       "sentiment": 0.782,
-      "score": -0.004,
+      "score": -0.001,
       "above_sma20": false
     },
     {
@@ -829,11 +829,11 @@
       "name": "XRP (EUR)",
       "category": "Cripto",
       "price_eur": 0.73,
-      "change_1d_pct": 1.48,
-      "rsi_14": 41.46,
-      "momentum_5d": 5.58,
+      "change_1d_pct": 1.59,
+      "rsi_14": 41.65,
+      "momentum_5d": 5.69,
       "sentiment": 0.032,
-      "score": -0.045,
+      "score": -0.041,
       "above_sma20": false
     },
     {
@@ -1077,6 +1077,18 @@
       "above_sma20": false
     },
     {
+      "ticker": "CABK.MC",
+      "name": "CaixaBank",
+      "category": "IBEX 35",
+      "price_eur": 10.47,
+      "change_1d_pct": 0.72,
+      "rsi_14": 31.81,
+      "momentum_5d": -3.72,
+      "sentiment": 0.129,
+      "score": -0.236,
+      "above_sma20": false
+    },
+    {
       "ticker": "KO",
       "name": "Coca-Cola Co.",
       "category": "EEUU Blue Chip",
@@ -1149,18 +1161,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "CABK.MC",
-      "name": "CaixaBank",
-      "category": "IBEX 35",
-      "price_eur": 10.47,
-      "change_1d_pct": 0.72,
-      "rsi_14": 31.81,
-      "momentum_5d": -3.72,
-      "sentiment": 0.032,
-      "score": -0.255,
-      "above_sma20": false
-    },
-    {
       "ticker": "JNJ",
       "name": "Johnson & Johnson",
       "category": "EEUU Blue Chip",
@@ -1170,6 +1170,18 @@
       "momentum_5d": -1.58,
       "sentiment": 0.129,
       "score": -0.264,
+      "above_sma20": false
+    },
+    {
+      "ticker": "BBVA.MC",
+      "name": "BBVA",
+      "category": "IBEX 35",
+      "price_eur": 20.91,
+      "change_1d_pct": 0.82,
+      "rsi_14": 39.44,
+      "momentum_5d": -1.6,
+      "sentiment": 0.129,
+      "score": -0.265,
       "above_sma20": false
     },
     {
@@ -1230,18 +1242,6 @@
       "momentum_5d": -1.95,
       "sentiment": 0.129,
       "score": -0.277,
-      "above_sma20": false
-    },
-    {
-      "ticker": "BBVA.MC",
-      "name": "BBVA",
-      "category": "IBEX 35",
-      "price_eur": 20.91,
-      "change_1d_pct": 0.82,
-      "rsi_14": 39.44,
-      "momentum_5d": -1.6,
-      "sentiment": 0.032,
-      "score": -0.284,
       "above_sma20": false
     },
     {
