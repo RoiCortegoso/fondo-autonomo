@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 2,
   "eur_usd_rate": 1.0669,
-  "last_updated": "2026-12-19T23:51:12Z",
+  "last_updated": "2026-12-20T00:01:14Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Positivo (+0.16).",
   "positions": [
@@ -124,8 +124,8 @@
       "change_1d_pct": 5.29,
       "rsi_14": 67.93,
       "momentum_5d": 14.05,
-      "sentiment": 0.227,
-      "score": 0.533,
+      "sentiment": 0.244,
+      "score": 0.536,
       "above_sma20": true
     },
     {
@@ -429,6 +429,18 @@
       "above_sma20": true
     },
     {
+      "ticker": "AIR.PA",
+      "name": "Airbus SE",
+      "category": "Europa",
+      "price_eur": 199.48,
+      "change_1d_pct": 1.35,
+      "rsi_14": 51.51,
+      "momentum_5d": -1.54,
+      "sentiment": 0.157,
+      "score": 0.38,
+      "above_sma20": true
+    },
+    {
       "ticker": "GE",
       "name": "GE Aerospace",
       "category": "EEUU Blue Chip",
@@ -450,18 +462,6 @@
       "momentum_5d": -2.24,
       "sentiment": 0.157,
       "score": 0.357,
-      "above_sma20": true
-    },
-    {
-      "ticker": "AIR.PA",
-      "name": "Airbus SE",
-      "category": "Europa",
-      "price_eur": 199.48,
-      "change_1d_pct": 1.35,
-      "rsi_14": 51.51,
-      "momentum_5d": -1.54,
-      "sentiment": 0.039,
-      "score": 0.356,
       "above_sma20": true
     },
     {
@@ -504,10 +504,10 @@
       "ticker": "SOL-EUR",
       "name": "Solana (EUR)",
       "category": "Cripto",
-      "price_eur": 56.54,
-      "change_1d_pct": 4.6,
-      "rsi_14": 45.95,
-      "momentum_5d": 8.87,
+      "price_eur": 56.38,
+      "change_1d_pct": 4.3,
+      "rsi_14": 45.59,
+      "momentum_5d": 8.56,
       "sentiment": 0.789,
       "score": 0.338,
       "above_sma20": true
@@ -553,9 +553,9 @@
       "name": "XRP (EUR)",
       "category": "Cripto",
       "price_eur": 0.74,
-      "change_1d_pct": 3.16,
-      "rsi_14": 44.2,
-      "momentum_5d": 7.32,
+      "change_1d_pct": 2.76,
+      "rsi_14": 43.57,
+      "momentum_5d": 6.9,
       "sentiment": 0.157,
       "score": 0.274,
       "above_sma20": true
@@ -564,10 +564,10 @@
       "ticker": "ETH-EUR",
       "name": "Ethereum (EUR)",
       "category": "Cripto",
-      "price_eur": 1466.86,
-      "change_1d_pct": 3.36,
-      "rsi_14": 52.91,
-      "momentum_5d": 13.91,
+      "price_eur": 1462.39,
+      "change_1d_pct": 3.04,
+      "rsi_14": 52.55,
+      "momentum_5d": 13.56,
       "sentiment": 0.414,
       "score": 0.263,
       "above_sma20": true
@@ -576,10 +576,10 @@
       "ticker": "ADA-EUR",
       "name": "Cardano (EUR)",
       "category": "Cripto",
-      "price_eur": 0.13,
-      "change_1d_pct": 2.04,
-      "rsi_14": 50.56,
-      "momentum_5d": 14.39,
+      "price_eur": 0.12,
+      "change_1d_pct": 1.71,
+      "rsi_14": 50.15,
+      "momentum_5d": 14.02,
       "sentiment": 0.414,
       "score": 0.263,
       "above_sma20": true
@@ -616,8 +616,8 @@
       "change_1d_pct": 1.96,
       "rsi_14": 55.39,
       "momentum_5d": 8.11,
-      "sentiment": 0.21,
-      "score": 0.222,
+      "sentiment": 0.227,
+      "score": 0.225,
       "above_sma20": true
     },
     {
@@ -649,9 +649,9 @@
       "name": "Chainlink (EUR)",
       "category": "Cripto",
       "price_eur": 7.4,
-      "change_1d_pct": 0.92,
-      "rsi_14": 50.54,
-      "momentum_5d": 15.53,
+      "change_1d_pct": 0.88,
+      "rsi_14": 50.52,
+      "momentum_5d": 15.48,
       "sentiment": 0.157,
       "score": 0.211,
       "above_sma20": true
@@ -729,6 +729,18 @@
       "above_sma20": false
     },
     {
+      "ticker": "SAN.PA",
+      "name": "Sanofi S.A.",
+      "category": "Europa",
+      "price_eur": 96.92,
+      "change_1d_pct": 0.5,
+      "rsi_14": 60.05,
+      "momentum_5d": -1.43,
+      "sentiment": 0.157,
+      "score": 0.104,
+      "above_sma20": false
+    },
+    {
       "ticker": "TLT",
       "name": "US Treasury 20+ Yr Bond",
       "category": "Renta Fija",
@@ -763,18 +775,6 @@
       "sentiment": 0.157,
       "score": 0.082,
       "above_sma20": true
-    },
-    {
-      "ticker": "SAN.PA",
-      "name": "Sanofi S.A.",
-      "category": "Europa",
-      "price_eur": 96.92,
-      "change_1d_pct": 0.5,
-      "rsi_14": 60.05,
-      "momentum_5d": -1.43,
-      "sentiment": 0.039,
-      "score": 0.08,
-      "above_sma20": false
     },
     {
       "ticker": "EWJ",
@@ -813,18 +813,6 @@
       "above_sma20": true
     },
     {
-      "ticker": "BTC-EUR",
-      "name": "Bitcoin (EUR)",
-      "category": "Cripto",
-      "price_eur": 44121.6,
-      "change_1d_pct": 3.04,
-      "rsi_14": 39.78,
-      "momentum_5d": 3.73,
-      "sentiment": 0.789,
-      "score": 0.045,
-      "above_sma20": false
-    },
-    {
       "ticker": "GLD",
       "name": "SPDR Gold Shares (Oro)",
       "category": "Materias Primas",
@@ -834,6 +822,18 @@
       "momentum_5d": -1.73,
       "sentiment": 0.789,
       "score": 0.038,
+      "above_sma20": false
+    },
+    {
+      "ticker": "BTC-EUR",
+      "name": "Bitcoin (EUR)",
+      "category": "Cripto",
+      "price_eur": 43986.3,
+      "change_1d_pct": 2.73,
+      "rsi_14": 39.33,
+      "momentum_5d": 3.41,
+      "sentiment": 0.789,
+      "score": 0.034,
       "above_sma20": false
     },
     {
@@ -1101,6 +1101,18 @@
       "above_sma20": false
     },
     {
+      "ticker": "XLV",
+      "name": "Health Care Select Sector ETF",
+      "category": "ETF Sectorial",
+      "price_eur": 166.84,
+      "change_1d_pct": 0.11,
+      "rsi_14": 42.77,
+      "momentum_5d": -0.81,
+      "sentiment": 0.157,
+      "score": -0.233,
+      "above_sma20": false
+    },
+    {
       "ticker": "SAN.MC",
       "name": "Banco Santander",
       "category": "IBEX 35",
@@ -1149,15 +1161,15 @@
       "above_sma20": false
     },
     {
-      "ticker": "XLV",
-      "name": "Health Care Select Sector ETF",
-      "category": "ETF Sectorial",
-      "price_eur": 166.84,
-      "change_1d_pct": 0.11,
-      "rsi_14": 42.77,
-      "momentum_5d": -0.81,
-      "sentiment": 0.039,
-      "score": -0.257,
+      "ticker": "JNJ",
+      "name": "Johnson & Johnson",
+      "category": "EEUU Blue Chip",
+      "price_eur": 238.44,
+      "change_1d_pct": 0.58,
+      "rsi_14": 36.66,
+      "momentum_5d": -1.58,
+      "sentiment": 0.157,
+      "score": -0.259,
       "above_sma20": false
     },
     {
@@ -1218,18 +1230,6 @@
       "momentum_5d": -1.95,
       "sentiment": 0.157,
       "score": -0.271,
-      "above_sma20": false
-    },
-    {
-      "ticker": "JNJ",
-      "name": "Johnson & Johnson",
-      "category": "EEUU Blue Chip",
-      "price_eur": 238.44,
-      "change_1d_pct": 0.58,
-      "rsi_14": 36.66,
-      "momentum_5d": -1.58,
-      "sentiment": 0.039,
-      "score": -0.282,
       "above_sma20": false
     },
     {
