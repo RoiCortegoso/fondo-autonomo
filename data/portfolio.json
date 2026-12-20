@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 2,
   "eur_usd_rate": 1.0669,
-  "last_updated": "2026-12-20T21:51:26Z",
+  "last_updated": "2026-12-20T22:01:15Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.13).",
   "positions": [
@@ -504,10 +504,10 @@
       "ticker": "ETH-EUR",
       "name": "Ethereum (EUR)",
       "category": "Cripto",
-      "price_eur": 1442.14,
+      "price_eur": 1442.04,
       "change_1d_pct": -1.59,
-      "rsi_14": 50.56,
-      "momentum_5d": 12.48,
+      "rsi_14": 50.55,
+      "momentum_5d": 12.47,
       "sentiment": 0.407,
       "score": 0.261,
       "above_sma20": true
@@ -590,8 +590,8 @@
       "category": "Cripto",
       "price_eur": 7.4,
       "change_1d_pct": -0.09,
-      "rsi_14": 50.54,
-      "momentum_5d": 15.02,
+      "rsi_14": 50.55,
+      "momentum_5d": 15.03,
       "sentiment": 0.129,
       "score": 0.206,
       "above_sma20": true
@@ -705,6 +705,18 @@
       "above_sma20": true
     },
     {
+      "ticker": "BTC-EUR",
+      "name": "Bitcoin (EUR)",
+      "category": "Cripto",
+      "price_eur": 43527.9,
+      "change_1d_pct": -1.29,
+      "rsi_14": 38.39,
+      "momentum_5d": 5.88,
+      "sentiment": 0.782,
+      "score": 0.115,
+      "above_sma20": false
+    },
+    {
       "ticker": "MA",
       "name": "Mastercard Inc.",
       "category": "EEUU Blue Chip",
@@ -714,18 +726,6 @@
       "momentum_5d": -0.99,
       "sentiment": 0.129,
       "score": 0.113,
-      "above_sma20": false
-    },
-    {
-      "ticker": "BTC-EUR",
-      "name": "Bitcoin (EUR)",
-      "category": "Cripto",
-      "price_eur": 43478.4,
-      "change_1d_pct": -1.41,
-      "rsi_14": 38.28,
-      "momentum_5d": 5.76,
-      "sentiment": 0.782,
-      "score": 0.111,
       "above_sma20": false
     },
     {
@@ -817,9 +817,9 @@
       "name": "XRP (EUR)",
       "category": "Cripto",
       "price_eur": 0.73,
-      "change_1d_pct": -1.73,
-      "rsi_14": 41.88,
-      "momentum_5d": 6.1,
+      "change_1d_pct": -1.78,
+      "rsi_14": 41.82,
+      "momentum_5d": 6.05,
       "sentiment": 0.129,
       "score": -0.012,
       "above_sma20": false
