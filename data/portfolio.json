@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 2,
   "eur_usd_rate": 1.0669,
-  "last_updated": "2026-12-20T07:31:16Z",
+  "last_updated": "2026-12-20T07:41:11Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.01).",
   "positions": [
@@ -336,10 +336,10 @@
       "ticker": "SOL-EUR",
       "name": "Solana (EUR)",
       "category": "Cripto",
-      "price_eur": 55.82,
-      "change_1d_pct": -1.21,
-      "rsi_14": 44.49,
-      "momentum_5d": 9.46,
+      "price_eur": 55.99,
+      "change_1d_pct": -0.91,
+      "rsi_14": 44.83,
+      "momentum_5d": 9.8,
       "sentiment": 0.751,
       "score": 0.393,
       "above_sma20": true
@@ -504,10 +504,10 @@
       "ticker": "ETH-EUR",
       "name": "Ethereum (EUR)",
       "category": "Cripto",
-      "price_eur": 1446.68,
-      "change_1d_pct": -1.28,
-      "rsi_14": 50.99,
-      "momentum_5d": 12.83,
+      "price_eur": 1451.02,
+      "change_1d_pct": -0.98,
+      "rsi_14": 51.4,
+      "momentum_5d": 13.17,
       "sentiment": 0.376,
       "score": 0.255,
       "above_sma20": true
@@ -522,6 +522,18 @@
       "momentum_5d": 11.11,
       "sentiment": 0.376,
       "score": 0.255,
+      "above_sma20": true
+    },
+    {
+      "ticker": "XRP-EUR",
+      "name": "XRP (EUR)",
+      "category": "Cripto",
+      "price_eur": 0.73,
+      "change_1d_pct": -1.37,
+      "rsi_14": 42.32,
+      "momentum_5d": 6.49,
+      "sentiment": 0.001,
+      "score": 0.243,
       "above_sma20": true
     },
     {
@@ -792,12 +804,12 @@
       "ticker": "BTC-EUR",
       "name": "Bitcoin (EUR)",
       "category": "Cripto",
-      "price_eur": 43543.1,
-      "change_1d_pct": -1.26,
-      "rsi_14": 38.42,
-      "momentum_5d": 5.91,
+      "price_eur": 43607.1,
+      "change_1d_pct": -1.12,
+      "rsi_14": 38.56,
+      "momentum_5d": 6.07,
       "sentiment": 0.376,
-      "score": 0.035,
+      "score": 0.038,
       "above_sma20": false
     },
     {
@@ -810,18 +822,6 @@
       "momentum_5d": 1.0,
       "sentiment": 0.005,
       "score": 0.014,
-      "above_sma20": true
-    },
-    {
-      "ticker": "XRP-EUR",
-      "name": "XRP (EUR)",
-      "category": "Cripto",
-      "price_eur": 0.73,
-      "change_1d_pct": -1.52,
-      "rsi_14": 42.15,
-      "momentum_5d": 6.33,
-      "sentiment": 0.001,
-      "score": -0.037,
       "above_sma20": true
     },
     {
