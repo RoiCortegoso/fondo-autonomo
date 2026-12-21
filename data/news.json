@@ -1,13 +1,94 @@
 {
-  "last_updated": "2026-12-21T12:41:14Z",
-  "overall_sentiment": -0.005,
+  "last_updated": "2026-12-21T12:51:18Z",
+  "overall_sentiment": -0.048,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Morgan Stanley elige ArcelorMittal y Salzgitter como sus favoritas europeas del acero",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T12:51:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/morgan-stanley-elige-arcelormittal-y-salzgitter-como-sus-favoritas-europeas-del-acero-3971504",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Big Gold firma una LOI para adquirir una propiedad aurífera en Terranova",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T12:51:18Z",
+      "link": "https://es.investing.com/news/company-news/big-gold-firma-una-loi-para-adquirir-una-propiedad-aurifera-en-terranova-93CH-3971503",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GLD"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Cambria Gold nombra a Nick Stoneberger como director de operaciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T12:51:18Z",
+      "link": "https://es.investing.com/news/company-news/cambria-gold-nombra-a-nick-stoneberger-como-director-de-operaciones-93CH-3971501",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GLD"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Karus Mining nombra dos directores y designa a su CFO como secretario corporativo",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T12:51:18Z",
+      "link": "https://es.investing.com/news/company-news/karus-mining-nombra-dos-directores-y-designa-a-su-cfo-como-secretario-corporativo-93CH-3971502",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Trane Technologies comprará Baltimore Aircoil por 6.750 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T12:51:18Z",
+      "link": "https://es.investing.com/news/company-news/trane-technologies-comprara-baltimore-aircoil-por-6750-millones-de-dolares-93CH-3971500",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLE",
+        "XLK",
+        "PLTR",
+        "XOM",
+        "CVX",
+        "TTE.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "InvestingPro predijo la caída del 33% de PATAm con 28 meses de antelación",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T12:51:18Z",
+      "link": "https://es.investing.com/news/investment-ideas/investingpro-predijo-la-caida-del-33-de-patam-con-28-meses-de-antelacion-93CH-3971493",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Qué significan los nuevos aranceles para las perspectivas de inflación del próximo año?",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T12:51:18Z",
+      "link": "https://es.investing.com/news/economy-news/que-significan-los-nuevos-aranceles-para-las-perspectivas-de-inflacion-del-proximo-ano-3971487",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Autozi firma MOU por 55 millones de dólares para expandir su cadena de suministro",
       "source": "Investing.com ES",
-      "published": "2026-12-21T12:41:14Z",
+      "published": "2026-12-21T12:51:18Z",
       "link": "https://es.investing.com/news/company-news/autozi-firma-mou-por-55-millones-de-dolares-para-expandir-su-cadena-de-suministro-93CH-3971486",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +98,7 @@
     {
       "title": "NN, Inc. amplía capacidad para programas de robótica con IA y defensa",
       "source": "Investing.com ES",
-      "published": "2026-12-21T12:41:14Z",
+      "published": "2026-12-21T12:51:18Z",
       "link": "https://es.investing.com/news/company-news/nn-inc-amplia-capacidad-para-programas-de-robotica-con-ia-y-defensa-93CH-3971485",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +108,7 @@
     {
       "title": "Airship AI Holdings anuncia cambios en su junta y resultados de la asamblea anual",
       "source": "Investing.com ES",
-      "published": "2026-12-21T12:41:14Z",
+      "published": "2026-12-21T12:51:18Z",
       "link": "https://es.investing.com/news/sec-filings/airship-ai-holdings-anuncia-cambios-en-su-junta-y-resultados-de-la-asamblea-anual-93CH-3971483",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -35,86 +116,6 @@
         "XLK",
         "PLTR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "La economía de Italia, casi estancada por la inflación y los tipos de interés",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T12:41:14Z",
-      "link": "https://es.investing.com/news/economic-indicators/la-economia-de-italia-casi-estancada-por-la-inflacion-y-los-tipos-de-interes-93CH-3971482",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "TLT",
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Oppenheimer eleva el precio objetivo de Roblox a 84 dólares por el sólido engagement",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T12:41:14Z",
-      "link": "https://es.investing.com/news/analyst-ratings/oppenheimer-eleva-el-precio-objetivo-de-roblox-a-84-dolares-por-el-solido-engagement-93CH-3971481",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Core Scientific completa el desembolso de su línea de crédito de 1.125 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T12:41:14Z",
-      "link": "https://es.investing.com/news/sec-filings/core-scientific-completa-el-desembolso-de-su-linea-de-credito-de-1125-millones-de-dolares-93CH-3971480",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Edison Lithium cierra una colocación privada de 1,9 millones de dólares y un acuerdo de oro en Quebec",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T12:41:14Z",
-      "link": "https://es.investing.com/news/company-news/edison-lithium-cierra-una-colocacion-privada-de-19-millones-de-dolares-y-un-acuerdo-de-oro-en-quebec-93CH-3971479",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "GLD",
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "CNS Pharmaceuticals adquiere activos de FoldLogic y nombra nuevo director ejecutivo",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T12:41:14Z",
-      "link": "https://es.investing.com/news/company-news/cns-pharmaceuticals-adquiere-activos-de-foldlogic-y-nombra-nuevo-director-ejecutivo-93CH-3971478",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLV",
-        "JNJ",
-        "SAN.PA"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "CenterPoint Energy apunta a 14 GW de crecimiento de demanda para 2030",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T12:41:14Z",
-      "link": "https://es.investing.com/news/company-news/centerpoint-energy-apunta-a-14-gw-de-crecimiento-de-demanda-para-2030-93CH-3971476",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Pasqal firma un acuerdo de computación cuántica de 7 años con FPT de Vietnam",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T12:41:14Z",
-      "link": "https://es.investing.com/news/company-news/pasqal-firma-un-acuerdo-de-computacion-cuantica-de-7-anos-con-fpt-de-vietnam-93CH-3971477",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
       "summary": ""
     },
     {
