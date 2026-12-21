@@ -1,13 +1,77 @@
 {
-  "last_updated": "2026-12-21T10:01:18Z",
-  "overall_sentiment": 0.106,
+  "last_updated": "2026-12-21T10:11:37Z",
+  "overall_sentiment": 0.12,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Acción de Netflix sube tras destacar Barron’s una oportunidad de compra",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T10:11:37Z",
+      "link": "https://es.investing.com/news/stock-market-news/accion-de-netflix-sube-tras-destacar-barrons-una-oportunidad-de-compra-93CH-3971193",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "NFLX"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "BMO Capital reitera su calificación de Mejor Rendimiento en Hexcel con objetivo de 109 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T10:11:37Z",
+      "link": "https://es.investing.com/news/analyst-ratings/bmo-capital-reitera-su-calificacion-de-mejor-rendimiento-en-hexcel-con-objetivo-de-109-dolares-93CH-3971192",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué suben hoy las acciones de Saab?",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T10:11:37Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-suben-hoy-las-acciones-de-saab-93CH-3971191",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Los resultados de la semana 15 de la NFL apuntan a mejoras en las casas de apuestas",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T10:11:37Z",
+      "link": "https://es.investing.com/news/stock-market-news/los-resultados-de-la-semana-15-de-la-nfl-apuntan-a-mejoras-en-las-casas-de-apuestas-93CH-3971189",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Saab suben tras nuevo pedido de desarrollo del Gripen C/D",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T10:11:37Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-saab-suben-tras-nuevo-pedido-de-desarrollo-del-gripen-cd-3971185",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Apuesta tech: todo lo que tiene que saber para seguir batiendo al mercado",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T10:11:37Z",
+      "link": "https://es.investing.com/news/stock-market-news/apuesta-tech-todo-lo-que-tiene-que-saber-para-seguir-batiendo-al-mercado-3971183",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Technoprobe lanza programa de recompra de acciones y sube un 3%",
       "source": "Investing.com ES",
-      "published": "2026-12-21T10:01:18Z",
+      "published": "2026-12-21T10:11:37Z",
       "link": "https://es.investing.com/news/stock-market-news/technoprobe-lanza-programa-de-recompra-de-acciones-y-sube-un-3-3971179",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -17,7 +81,7 @@
     {
       "title": "Bolsa esta semana: solo 3 jornadas y el PCE como árbitro",
       "source": "Investing.com ES",
-      "published": "2026-12-21T10:01:18Z",
+      "published": "2026-12-21T10:11:37Z",
       "link": "https://es.investing.com/news/stock-market-news/bolsa-esta-semana-solo-3-jornadas-y-el-pce-como-arbitro-3971178",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -30,7 +94,7 @@
     {
       "title": "Piper Sandler inicia cobertura de Rocket Cos con sobreponderación y objetivo de 18 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-21T10:01:18Z",
+      "published": "2026-12-21T10:11:37Z",
       "link": "https://es.investing.com/news/analyst-ratings/piper-sandler-inicia-cobertura-de-rocket-cos-con-sobreponderacion-y-objetivo-de-18-dolares-93CH-3971176",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -40,7 +104,7 @@
     {
       "title": "UWM Holdings inicia cobertura en Neutral por Piper Sandler con objetivo de 1,10 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-21T10:01:18Z",
+      "published": "2026-12-21T10:11:37Z",
       "link": "https://es.investing.com/news/analyst-ratings/uwm-holdings-inicia-cobertura-en-neutral-por-piper-sandler-con-objetivo-de-110-dolares-93CH-3971175",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -48,70 +112,16 @@
       "summary": ""
     },
     {
-      "title": "¿Por qué sube hoy la acción de Verisure?",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T10:01:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-verisure-93CH-3971172",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El déficit por cuenta corriente de Grecia se amplía a 2.400 millones de euros en octubre",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T10:01:18Z",
-      "link": "https://es.investing.com/news/economic-indicators/el-deficit-por-cuenta-corriente-de-grecia-se-amplia-a-2400-millones-de-euros-en-octubre-93CH-3971171",
+      "title": "Nicolas Cage’s beachfront Malibu home is boarded up, still threatened by huge sinkhole",
+      "source": "MarketWatch",
+      "published": "2026-12-21T10:03:00Z",
+      "link": "https://www.marketwatch.com/story/nicolas-cages-beachfront-malibu-home-is-boarded-up-still-threatened-by-huge-sinkhole-e69fa937?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La inflación en Sri Lanka sube al 9,8% en noviembre",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T10:01:18Z",
-      "link": "https://es.investing.com/news/economic-indicators/la-inflacion-en-sri-lanka-sube-al-98-en-noviembre-93CH-3971170",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Rumanía destina 130.500 millones de lei para inversión en 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T10:01:18Z",
-      "link": "https://es.investing.com/news/economic-indicators/rumania-destina-130500-millones-de-lei-para-inversion-en-2027-93CH-3971168",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Hansa Biopharma?",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T10:01:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-hansa-biopharma-93CH-3971165",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
       "matched_tickers": [
-        "XLV",
-        "JNJ",
-        "SAN.PA"
+        "BAC"
       ],
-      "summary": ""
-    },
-    {
-      "title": "+57%, +55%, +50% de potencial alcista: estas gangas elegidas por IA están listas para el rally de Navidad",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T10:01:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/57-55-50-de-potencial-alcista-estas-gangas-elegidas-por-ia-estan-listas-para-el-rally-de-navidad-3971169",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "LLY"
-      ],
-      "summary": ""
+      "summary": "Actor Nicolas Cage’s Malibu home has suffered yet another setback, with several parts of the property now being boarded up due to storms—months after it was reported that a massive sinkhole had appeared at the home."
     },
     {
       "title": "Even if you've never bought AI stocks, they're probably in your portfolio",
@@ -128,19 +138,9 @@
       "summary": "The typical investor is slowly loading up on AI stocks without even knowing it, a new report finds."
     },
     {
-      "title": "TV host Andy Cohen buys a $3.1 million condo in a historic West Village building he already lives in",
-      "source": "MarketWatch",
-      "published": "2026-12-21T09:58:00Z",
-      "link": "https://www.marketwatch.com/story/tv-host-andy-cohen-buys-a-3-1-million-condo-in-a-historic-west-village-building-he-already-lives-in-c20efc4a?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "Andy Cohen just snapped up even more space in the West Village, after buying a $3.1 million condo."
-    },
-    {
       "title": "Is Santa real? Goldman Sachs says these forces could drive a stock-market rally into the end of the year.",
       "source": "MarketWatch",
-      "published": "2026-12-21T09:57:00Z",
+      "published": "2026-12-21T10:00:00Z",
       "link": "https://www.marketwatch.com/story/is-santa-real-goldman-sachs-says-market-forces-could-drive-a-stock-market-rally-into-the-end-of-the-year-732dfeb5?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -150,6 +150,16 @@
         "LLY"
       ],
       "summary": "From lower volatility to cash off the sidelines, a number of factors may assist the markets seasonal cheer"
+    },
+    {
+      "title": "TV host Andy Cohen buys a $3.1 million condo in a historic West Village building he already lives in",
+      "source": "MarketWatch",
+      "published": "2026-12-21T09:58:00Z",
+      "link": "https://www.marketwatch.com/story/tv-host-andy-cohen-buys-a-3-1-million-condo-in-a-historic-west-village-building-he-already-lives-in-c20efc4a?mod=mw_rss_topstories",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": "Andy Cohen just snapped up even more space in the West Village, after buying a $3.1 million condo."
     },
     {
       "title": "¿Ha terminado la caída del sector tecnológico?",
@@ -458,16 +468,6 @@
         "NVDA"
       ],
       "summary": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year."
-    },
-    {
-      "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
-      "source": "MarketWatch",
-      "published": "2026-12-20T14:59:00Z",
-      "link": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "All investors want for Christmas is to break even in December."
     }
   ]
 }
