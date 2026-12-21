@@ -1,13 +1,97 @@
 {
-  "last_updated": "2026-12-21T06:01:12Z",
-  "overall_sentiment": 0.029,
+  "last_updated": "2026-12-21T06:11:23Z",
+  "overall_sentiment": 0.057,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Las acciones de Ascletis suben un 7% por estudio de obesidad en EE.UU.",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T06:11:23Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-ascletis-suben-un-7-por-estudio-de-obesidad-en-eeuu-93CH-3971011",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Palliser dice que Hirose Electric está infravalorada y pide recompra de 200.000 millones de yenes",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T06:11:23Z",
+      "link": "https://es.investing.com/news/stock-market-news/palliser-dice-que-hirose-electric-esta-infravalorada-y-pide-recompra-de-200000-millones-de-yenes-93CH-3971010",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "EWJ",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Goldman Sachs elige sus favoritas en el sector robótico de Corea del Sur",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T06:11:23Z",
+      "link": "https://es.investing.com/news/stock-market-news/goldman-sachs-elige-sus-favoritas-en-el-sector-robotico-de-corea-del-sur-3971009",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GLD",
+        "GS"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La bolsa hoy: IBEX 35, Euro Dólar, BCE y tipos, Bitcoin y petróleo",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T06:11:23Z",
+      "link": "https://es.investing.com/news/stock-market-news/la-bolsa-hoy-ibex-35-euro-dolar-bce-y-tipos-bitcoin-y-petroleo-3971007",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLE",
+        "USO",
+        "XOM",
+        "CVX",
+        "TTE.PA",
+        "ITX.MC",
+        "IBE.MC",
+        "SAN.MC",
+        "BBVA.MC",
+        "CABK.MC",
+        "AMS.MC",
+        "TEF.MC",
+        "FER.MC",
+        "BTC-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué se dispara hoy la acción de Kia?",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T06:11:23Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-kia-93CH-3971006",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué se dispara hoy la acción de Hyundai Motor?",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T06:11:23Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-hyundai-motor-93CH-3971005",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
       "title": "¿Por qué cae hoy la acción de Adani Enterprises?",
       "source": "Investing.com ES",
-      "published": "2026-12-21T06:01:12Z",
+      "published": "2026-12-21T06:11:23Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-adani-enterprises-93CH-3970999",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -19,7 +103,7 @@
     {
       "title": "La HKMA ordena a los bancos revisar sus defensas de ciberseguridad",
       "source": "Investing.com ES",
-      "published": "2026-12-21T06:01:12Z",
+      "published": "2026-12-21T06:11:23Z",
       "link": "https://es.investing.com/news/stock-market-news/la-hkma-ordena-a-los-bancos-revisar-sus-defensas-de-ciberseguridad-3971001",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -31,7 +115,7 @@
     {
       "title": "Japón apunta a más de 150 billones de yenes en propuestas presupuestarias",
       "source": "Investing.com ES",
-      "published": "2026-12-21T06:01:12Z",
+      "published": "2026-12-21T06:11:23Z",
       "link": "https://es.investing.com/news/economy-news/japon-apunta-a-mas-de-150-billones-de-yenes-en-propuestas-presupuestarias-3971000",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -43,79 +127,11 @@
     {
       "title": "¿Por qué cae hoy la acción de Dr Reddy’s Laboratories?",
       "source": "Investing.com ES",
-      "published": "2026-12-21T06:01:12Z",
+      "published": "2026-12-21T06:11:23Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-dr-reddys-laboratories-93CH-3970998",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las divisas asiáticas cotizan mixtas mientras el dólar retrocede; el won coreano sigue bajo presión",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T06:01:12Z",
-      "link": "https://es.investing.com/news/forex-news/las-divisas-asiaticas-cotizan-mixtas-mientras-el-dolar-retrocede-el-won-coreano-sigue-bajo-presion-3970996",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "V"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Director de Viavi Solutions Keith Barnes vende 331.980 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T06:01:12Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-viavi-solutions-keith-barnes-vende-331980-dolares-en-acciones-93CH-3970995",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SOL-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Bitcoin cae por debajo de los 46.000 dólares por salidas de ETF y temores de seguridad",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T06:01:12Z",
-      "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-cae-por-debajo-de-los-46000-dolares-por-salidas-de-etf-y-temores-de-seguridad-3970993",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "BTC-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Director de Smith-Midland compra 25.000 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T06:01:12Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-smithmidland-compra-25000-dolares-en-acciones-93CH-3970991",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Cuatro bancos centrales subieron tipos; estas estrategias de IA superan sus mercados",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T06:01:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/cuatro-bancos-centrales-subieron-tipos-estas-estrategias-de-ia-superan-a-sus-mercados-3970990",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las bolsas asiáticas suben impulsadas por el optimismo en torno a la IA",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T06:01:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-bolsas-asiaticas-suben-impulsadas-por-el-optimismo-en-torno-a-la-ia-3970989",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "ADA-EUR"
-      ],
       "summary": ""
     },
     {
