@@ -1,13 +1,108 @@
 {
-  "last_updated": "2026-12-21T15:41:17Z",
-  "overall_sentiment": -0.048,
+  "last_updated": "2026-12-21T15:51:21Z",
+  "overall_sentiment": -0.076,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Mudrick Capital recauda un fondo de 500 millones de dólares para reestructuraciones de deuda",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T15:51:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/mudrick-capital-recauda-un-fondo-de-500-millones-de-dolares-para-reestructuraciones-de-deuda-93CH-3971796",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué caen hoy las acciones de Micron Technology?",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T15:51:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-micron-technology-93CH-3971795",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Advanced Micro Devices?",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T15:51:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-advanced-micro-devices-93CH-3971794",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de IREN?",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T15:51:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-iren-93CH-3971792",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de SK Hynix?",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T15:51:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-sk-hynix-93CH-3971791",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El CFO de Cohen & Co vende acciones por valor de 116.694 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T15:51:21Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-cohen--co-vende-acciones-por-valor-de-116694-dolares-93CH-3971790",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué caen hoy las acciones de ASML?",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T15:51:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-asml-93CH-3971786",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "ASML.AS"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La economía de Botsuana se contrae un 1,3% en el tercer trimestre por la caída en la producción de diamantes",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T15:51:21Z",
+      "link": "https://es.investing.com/news/world-news/la-economia-de-botsuana-se-contrae-un-13-en-el-tercer-trimestre-por-la-caida-en-la-produccion-de-diamantes-3971787",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Goldman Sachs prevé un aumento del 20% en los beneficios de las acciones del sector automotriz global en 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T15:51:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/goldman-sachs-preve-un-aumento-del-20-en-los-beneficios-de-las-acciones-del-sector-automotriz-global-en-2027-3971784",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "GLD",
+        "GS"
+      ],
+      "summary": ""
+    },
+    {
       "title": "¿Por qué caen hoy las acciones de CoreWeave?",
       "source": "Investing.com ES",
-      "published": "2026-12-21T15:41:17Z",
+      "published": "2026-12-21T15:51:21Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-coreweave-93CH-3971783",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -15,102 +110,14 @@
       "summary": ""
     },
     {
-      "title": "¿Por qué caen hoy las acciones de Qualcomm?",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T15:41:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-qualcomm-93CH-3971782",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "QCOM"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Cloudflare alcanza máximos históricos en 389,26 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T15:41:17Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-cloudflare-alcanza-maximos-historicos-en-38926-dolares-93CH-3971781",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "ORCL"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Cloudflare?",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T15:41:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-cloudflare-93CH-3971779",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "ORCL"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Capital City Bank Group incorpora a Erman Edward Murray, Jr. a su consejo",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T15:41:17Z",
-      "link": "https://es.investing.com/news/sec-filings/capital-city-bank-group-incorpora-a-erman-edward-murray-jr-a-su-consejo-93CH-3971776",
+      "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+      "source": "MarketWatch",
+      "published": "2026-12-21T15:39:00Z",
+      "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué caen hoy las acciones de SanDisk?",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T15:41:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-sandisk-93CH-3971775",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué caen hoy las acciones de Intel?",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T15:41:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-intel-93CH-3971773",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "INTC"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Kroger nombra nuevo CCO y CMO en una reorganización directiva",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T15:41:17Z",
-      "link": "https://es.investing.com/news/company-news/kroger-nombra-nuevo-cco-y-cmo-en-una-reorganizacion-directiva-93CH-3971772",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué caen hoy las acciones de Applied Materials?",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T15:41:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-applied-materials-93CH-3971771",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Bath & Body Works caen a mínimos de 52 semanas en 14,25 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T15:41:17Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-bath--body-works-caen-a-minimos-de-52-semanas-en-1425-dolares-93CH-3971769",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "For decades, the paycheck got you out of bed. Now, you need a new reason."
     },
     {
       "title": "Dan Niles Dumps Nvidia Stock and Warns of $8.4 Billion in AI Losses",
@@ -138,6 +145,34 @@
         "PLTR"
       ],
       "summary": "Investing.com -- Shares of chip-equipment makers fell Monday as the House prepared to vote on a Senate bill that would curb sales of advanced machinery to China and could require a license to repair equipment already..."
+    },
+    {
+      "title": "Nvidia Stock Fell 50% in 10 Weeks. Here’s How Long It Could Take to Recover, According to History.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21T15:35:01Z",
+      "link": "https://www.fool.com/investing/2026/12/21/nvidia-stock-fell-50-how-long-it-could-take-to-recover-history/?.tsrc=rss",
+      "sentiment_score": -0.333,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "Nvidia stock fell quickly, but its return to an all-time high could take a long time."
+    },
+    {
+      "title": "Microsoft boss warns AI cyberattacks risk imposing a ‘permanent tax on the world’",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21T15:34:00Z",
+      "link": "https://www.proactiveinvestors.com/companies/news/1103911/microsoft-boss-warns-ai-cyberattacks-risk-imposing-a-permanent-tax-on-the-world-1103911.html?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "MSFT",
+        "INTC",
+        "PLTR"
+      ],
+      "summary": "Microsoft Corp (NASDAQ:MSFT) chief executive Satya Nadella has warned that artificial intelligence (AI) could impose a “permanent tax on the world” by driving up the cost of defending against cyberattacks. The technol..."
     },
     {
       "title": "Anthropic’s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift",
@@ -179,6 +214,21 @@
         "ETH-EUR"
       ],
       "summary": "“I participate in a 12-step program and enabling is something we don’t do.”"
+    },
+    {
+      "title": "Alphabet's Shares Are Down 16% in 2026, but 1 Analyst Thinks the Stock Has 27% Upside. Time to Buy?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21T15:25:45Z",
+      "link": "https://www.fool.com/investing/2026/12/21/alphabet-shares-down-16-2026-analyst-thinks-stock-has-upside-time-to-buy/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "DIA",
+        "XLK",
+        "GOOGL",
+        "PLTR"
+      ],
+      "summary": "Alphabet's AI ambitions are already paying off."
     },
     {
       "title": "Office Productivity Applications Market Forecast to Grow from $59.7 Billion (2026) to $92.64 Billion by 2030, Profiling Microsoft, Google, Apple & 17 Other Key Players",
@@ -268,50 +318,20 @@
       "summary": "Just because the market hasn’t panicked and capitulated entirely in the fourth quarter, don’t think a more severe drawdown won’t happen, warns Panmure Liberum strategist Joachim Klement. The same pattern was observed..."
     },
     {
-      "title": "CoreStack Recognized as a 'Emerging Leaders' in the Cloud FinOps Market by MarketsandMarkets™ 360Quadrants Platform",
+      "title": "Ways to survive the AI trade in 2027, catalysts to Nvidia rally",
       "source": "Yahoo Finance",
-      "published": "2026-12-21T15:01:00Z",
-      "link": "https://finance.yahoo.com/technology/articles/corestack-recognized-emerging-leaders-cloud-150100041.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "ORCL",
-        "PLTR"
-      ],
-      "summary": "CoreStack, an AI-powered cloud governance and financial management company, empowering enterprises manage, optimize, and govern technology investments across cloud, SaaS, and AI environments, has been recognized as an..."
-    },
-    {
-      "title": "VGK's 9.5% Fall Was Mostly The Dollar",
-      "source": "Yahoo Finance",
-      "published": "2026-12-21T15:00:06Z",
-      "link": "https://www.trefis.com/stock/vgk/articles/636996/vgk-lost-94-900-per-1-million-aug-25-to-dec-11-68-300-was-the-dollar/2026-12-21?.tsrc=rss",
-      "sentiment_score": -0.333,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "From its Aug 25 high to Dec 11, VGK lost 9.5% in dollars, dividends included, but its stocks lost only about 2.7% in their own currencies; the euro alone fell 7.6% against the dollar. On $1 million, about $68,300 of t..."
-    },
-    {
-      "title": "AI-Powered Demand Forecasting Market Forecast to Grow from $6.95 Billion (2026) to $15.89 Billion by 2030, Profiling Microsoft, SAP, Blue Yonder & 18 Other Key Players",
-      "source": "Yahoo Finance",
-      "published": "2026-12-21T15:00:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/ai-powered-demand-forecasting-market-150000560.html?.tsrc=rss",
+      "published": "2026-12-21T15:04:32Z",
+      "link": "https://finance.yahoo.com/video/ways-to-survive-the-ai-trade-in-2027-catalysts-to-nvidia-rally-150432878.html?.tsrc=rss",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
         "XLK",
-        "MSFT",
+        "NVDA",
         "PLTR",
-        "COST",
-        "HD",
-        "SAP.DE",
-        "MELI",
-        "SHOP"
+        "LLY",
+        "CAT"
       ],
-      "summary": "E-commerce growth, real-time demand sensing and omnichannel retail drive adoption of machine learning forecasting, with North America the largest region in 2025 and Asia-Pacific forecast to grow fastest.Dublin, Dec. 2..."
+      "summary": "Yahoo Finance Executive Editor Brian Sozzi dishes out all his hot takes on the AI trade and the \"anti-AI\" trade, Nvidia's (NVDA) moves over the last week and what it may mean for 2027, and the state of the quantum com..."
     },
     {
       "title": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
@@ -336,18 +356,6 @@
         "PLTR"
       ],
       "summary": "Citrini Research went viral for an alarming artificial-intelligence doom post at the start of the year. The firm has some fresh thoughts on where investors should be putting their money for 2027, along with more cauti..."
-    },
-    {
-      "title": "Dan Niles is skipping Nvidia for 2027: 'I don't want headwinds'",
-      "source": "Yahoo Finance",
-      "published": "2026-12-21T14:57:58Z",
-      "link": "https://finance.yahoo.com/video/dan-niles-is-skipping-nvidia-for-2027-i-dont-want-headwinds-145758501.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Dan Niles, Niles Investment Management Founder and Portfolio Manager, joins Yahoo Finance Executive Editor Brian Sozzi to discuss how Nvidia (NVDA) faces real fundamental headwinds over the next year, including a poss..."
     },
     {
       "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
@@ -408,19 +416,6 @@
         "PLTR"
       ],
       "summary": "The market maker attributed stronger underlying fundamentals and more favorable valuations to the bullish outlook."
-    },
-    {
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "source": "MarketWatch",
-      "published": "2026-12-21T12:15:00Z",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses."
     },
     {
       "title": "El precio del Bitcoin hoy, 21 de diciembre: el Bitcoin se recupera de la caída y vuelve al alza",
