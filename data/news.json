@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-21T15:31:24Z",
-  "overall_sentiment": -0.014,
+  "last_updated": "2026-12-21T15:41:17Z",
+  "overall_sentiment": -0.048,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
       "title": "¿Por qué caen hoy las acciones de CoreWeave?",
       "source": "Investing.com ES",
-      "published": "2026-12-21T15:31:24Z",
+      "published": "2026-12-21T15:41:17Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-coreweave-93CH-3971783",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -17,7 +17,7 @@
     {
       "title": "¿Por qué caen hoy las acciones de Qualcomm?",
       "source": "Investing.com ES",
-      "published": "2026-12-21T15:31:24Z",
+      "published": "2026-12-21T15:41:17Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-qualcomm-93CH-3971782",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -29,7 +29,7 @@
     {
       "title": "La acción de Cloudflare alcanza máximos históricos en 389,26 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-21T15:31:24Z",
+      "published": "2026-12-21T15:41:17Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-cloudflare-alcanza-maximos-historicos-en-38926-dolares-93CH-3971781",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -41,7 +41,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Cloudflare?",
       "source": "Investing.com ES",
-      "published": "2026-12-21T15:31:24Z",
+      "published": "2026-12-21T15:41:17Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-cloudflare-93CH-3971779",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -53,7 +53,7 @@
     {
       "title": "Capital City Bank Group incorpora a Erman Edward Murray, Jr. a su consejo",
       "source": "Investing.com ES",
-      "published": "2026-12-21T15:31:24Z",
+      "published": "2026-12-21T15:41:17Z",
       "link": "https://es.investing.com/news/sec-filings/capital-city-bank-group-incorpora-a-erman-edward-murray-jr-a-su-consejo-93CH-3971776",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -63,7 +63,7 @@
     {
       "title": "¿Por qué caen hoy las acciones de SanDisk?",
       "source": "Investing.com ES",
-      "published": "2026-12-21T15:31:24Z",
+      "published": "2026-12-21T15:41:17Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-sandisk-93CH-3971775",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -73,7 +73,7 @@
     {
       "title": "¿Por qué caen hoy las acciones de Intel?",
       "source": "Investing.com ES",
-      "published": "2026-12-21T15:31:24Z",
+      "published": "2026-12-21T15:41:17Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-intel-93CH-3971773",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -85,7 +85,7 @@
     {
       "title": "Kroger nombra nuevo CCO y CMO en una reorganización directiva",
       "source": "Investing.com ES",
-      "published": "2026-12-21T15:31:24Z",
+      "published": "2026-12-21T15:41:17Z",
       "link": "https://es.investing.com/news/company-news/kroger-nombra-nuevo-cco-y-cmo-en-una-reorganizacion-directiva-93CH-3971772",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -95,7 +95,7 @@
     {
       "title": "¿Por qué caen hoy las acciones de Applied Materials?",
       "source": "Investing.com ES",
-      "published": "2026-12-21T15:31:24Z",
+      "published": "2026-12-21T15:41:17Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-applied-materials-93CH-3971771",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -105,12 +105,66 @@
     {
       "title": "Las acciones de Bath & Body Works caen a mínimos de 52 semanas en 14,25 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-21T15:31:24Z",
+      "published": "2026-12-21T15:41:17Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-bath--body-works-caen-a-minimos-de-52-semanas-en-1425-dolares-93CH-3971769",
       "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
+    },
+    {
+      "title": "Dan Niles Dumps Nvidia Stock and Warns of $8.4 Billion in AI Losses",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21T15:38:06Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/dan-niles-dumps-nvidia-stock-153806580.html?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Dan Niles Sees a Dot-Com Crash Risk for Nvidia as AI Spending Faces a Reality Check"
+    },
+    {
+      "title": "Chip-equipment stocks slide as House readies vote on Senate’s China chip bill",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21T15:35:54Z",
+      "link": "https://finance.yahoo.com/technology/articles/chip-equipment-stocks-slide-house-153554075.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "Investing.com -- Shares of chip-equipment makers fell Monday as the House prepared to vote on a Senate bill that would curb sales of advanced machinery to China and could require a license to repair equipment already..."
+    },
+    {
+      "title": "Anthropic’s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift",
+      "source": "MarketWatch",
+      "published": "2026-12-21T15:33:00Z",
+      "link": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "PLTR",
+        "BAC"
+      ],
+      "summary": "Anthropic is back below the $2 trillion market-cap threshold, just one session after hitting that milestone for the first time."
+    },
+    {
+      "title": "BC-Most Active Stocks",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21T15:30:17Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153017986.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "QQQ"
+      ],
+      "summary": "NEW YORK (AP) — prices for the Nasdaq composite, NYSE and NYSE American listed most active stocks. Nasdaq most active stocks:Stock Name Volume High Low Last Change Alpha Modus Holdings Inc."
     },
     {
       "title": "Is it fair to ask a family member for a loan right before Christmas?",
@@ -127,21 +181,76 @@
       "summary": "“I participate in a 12-step program and enabling is something we don’t do.”"
     },
     {
-      "title": "Why the AI rally is accelerating",
+      "title": "Office Productivity Applications Market Forecast to Grow from $59.7 Billion (2026) to $92.64 Billion by 2030, Profiling Microsoft, Google, Apple & 17 Other Key Players",
       "source": "Yahoo Finance",
-      "published": "2026-12-21T15:12:11Z",
-      "link": "https://finance.yahoo.com/video/why-the-ai-rally-is-accelerating-151211072.html?.tsrc=rss",
+      "published": "2026-12-21T15:24:00Z",
+      "link": "https://finance.yahoo.com/technology/articles/office-productivity-applications-market-forecast-152400986.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "AAPL",
+        "MSFT",
+        "GOOGL",
+        "PLTR",
+        "CAT",
+        "TM"
+      ],
+      "summary": "Remote and hybrid work, AI-powered workplace assistants, real-time collaboration and workflow automation drive demand, with North America the largest region in 2025 and Asia-Pacific forecast to grow fastest.Dublin, De..."
+    },
+    {
+      "title": "Software Infrastructure Market Forecast to Grow from $21.84 Billion (2026) to $34.65 Billion by 2030, Profiling AWS, Microsoft, Google & 22 Other Key Players",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21T15:22:00Z",
+      "link": "https://finance.yahoo.com/technology/articles/software-infrastructure-market-forecast-grow-152200974.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "GOOGL",
+        "AMZN",
+        "ORCL",
+        "PLTR",
+        "CAT"
+      ],
+      "summary": "Multi-cloud strategies, automated infrastructure orchestration, edge computing and AI-powered operations drive demand, with North America the largest region in 2025 and Asia-Pacific forecast to grow fastest.Dublin, De..."
+    },
+    {
+      "title": "How SCHD Held Up in the 2020 Crash and the 2022 Bear Market, and What That Means for 2027",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21T15:20:03Z",
+      "link": "https://www.fool.com/investing/2026/12/21/how-schd-held-up-in-the-2020-crash-and-the-2022-bear-market-and-what-that-means-for-2027/?.tsrc=rss",
+      "sentiment_score": 0.333,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": "This popular dividend fund has a split record in sell-offs, and the reason could reshape 2027 expectations."
+    },
+    {
+      "title": "Is Nvidia Stock Heading Below $100? Here's My Honest Answer.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21T15:20:03Z",
+      "link": "https://www.fool.com/investing/2026/12/21/is-nvidia-stock-heading-below-usd100-here-s-my-honest-answer/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "Nvidia's stock is being driven by headlines, not the business."
+    },
+    {
+      "title": "AI Sentiment Has “Never Been More Negative” Since HSBC Started Tracking It. Time to Buy Nvidia?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21T15:06:57Z",
+      "link": "https://www.tikr.com/blog/ai-sentiment-has-never-been-more-negative-since-hsbc-started-tracking-it-time-to-buy-nvidia?ref=yahoofinance&tlnk=yf-261221-mx8f878h&.tsrc=rss",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
         "XLK",
-        "GOOGL",
-        "META",
-        "TSLA",
-        "PLTR",
-        "LLY"
+        "NVDA",
+        "PLTR"
       ],
-      "summary": "Dan Niles, Niles Investment Management Founder and Portfolio Manager, joins Yahoo Finance Executive Editor Brian Sozzi to discuss the pop in Tech stocks like Google (GOOGL, GOOG), Meta (META), and Tesla (TSLA)."
+      "summary": "Key TakeawaysNvidia (NVDA) trades at an estimated 9. 8x forward earnings as AI sentiment reportedly reaches its most negative level since HSBC began tracking it in 2022."
     },
     {
       "title": "Forget the dot-com bubble. The AI boom looks eerily like 1969 — and a 35% S&P 500 drop could be next.",
@@ -171,20 +280,6 @@
         "PLTR"
       ],
       "summary": "CoreStack, an AI-powered cloud governance and financial management company, empowering enterprises manage, optimize, and govern technology investments across cloud, SaaS, and AI environments, has been recognized as an..."
-    },
-    {
-      "title": "He Moved Half His IRA Into Gold at 66. The Allocation, Not the Gold Price, Was the Mistake.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-21T15:00:51Z",
-      "link": "https://247wallst.com/personal-finance/2026/12/21/he-moved-half-his-ira-into-gold-at-66-the-allocation-not-the-gold-price-was-the-mistake/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "GLD",
-        "META",
-        "CAT"
-      ],
-      "summary": "A retired engineer put half his IRA into gold, and the metal's slide cost him less than the plan he built around it. Why does the order of returns matter more than the total once withdrawals begin?"
     },
     {
       "title": "VGK's 9.5% Fall Was Mostly The Dollar",
@@ -253,104 +348,6 @@
         "NVDA"
       ],
       "summary": "Dan Niles, Niles Investment Management Founder and Portfolio Manager, joins Yahoo Finance Executive Editor Brian Sozzi to discuss how Nvidia (NVDA) faces real fundamental headwinds over the next year, including a poss..."
-    },
-    {
-      "title": "Stock markets firmer on AI recovery",
-      "source": "Yahoo Finance",
-      "published": "2026-12-21T14:57:25Z",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Stock markets rose Monday, the start of a holiday-shortened week, as AI sentiment recovered after recent volatility, while investors brushed off US moves to restrict chip exports. \"Last week's moves demonstrated again..."
-    },
-    {
-      "title": "Embodied AI Market Forecast to Grow from $3.02 Billion (2025) to $11.95 Billion by 2035, Profiling NVIDIA, Tesla, Boston Dynamics & Other Key Players",
-      "source": "Yahoo Finance",
-      "published": "2026-12-21T14:55:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/embodied-ai-market-forecast-grow-145500526.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "TSLA",
-        "PLTR",
-        "CAT"
-      ],
-      "summary": "Robots held 41.9% of the market in 2025, while exoskeletons, natural language processing and logistics applications are forecast to grow fastest through 2030 as labor shortages drive automation.Dublin, Dec. 21, 2026 (..."
-    },
-    {
-      "title": "Generative AI in BFSI Market Forecast to Grow from $2.36 Billion (2025) to $26.67 Billion by 2035, Profiling Microsoft, AWS, IBM & Other Key Players",
-      "source": "Yahoo Finance",
-      "published": "2026-12-21T14:54:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/generative-ai-bfsi-market-forecast-145400637.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "AMZN",
-        "ORCL",
-        "PLTR",
-        "CAT"
-      ],
-      "summary": "Fraud detection led 2025 applications with a 36.6% share, while cloud-based deployment, algorithmic trading and financial service providers are forecast to grow fastest through 2030.Dublin, Dec. 21, 2026 (GLOBE NEWSWI..."
-    },
-    {
-      "title": "Trustworthy Artificial Intelligence Market Forecast to Grow from $3.33 Billion (2026) to $9.98 Billion by 2030, Profiling Microsoft, IBM, Anthropic & 17 Other Key Players",
-      "source": "Yahoo Finance",
-      "published": "2026-12-21T14:53:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/trustworthy-artificial-intelligence-market-forecast-145300217.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "XLV",
-        "MSFT",
-        "INTC",
-        "PLTR",
-        "UNH"
-      ],
-      "summary": "Stronger AI regulation, demand for explainable AI in finance and healthcare and investment in AI governance, risk and compliance platforms drive growth, with North America the largest region in 2025.Dublin, Dec. 21, 2..."
-    },
-    {
-      "title": "Address Autocomplete AI Market Forecast to Grow from $1.79 Billion (2026) to $3.1 Billion by 2030, Profiling Google, Microsoft, Experian & 21 Other Key Players",
-      "source": "Yahoo Finance",
-      "published": "2026-12-21T14:51:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/address-autocomplete-ai-market-forecast-145100805.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "GOOGL",
-        "PLTR",
-        "CAT",
-        "MELI",
-        "SHOP"
-      ],
-      "summary": "Digital onboarding, e-commerce checkout, AI-powered geolocation and fraud prevention requirements drive demand, with North America the largest region in 2025 and Asia-Pacific forecast to grow fastest.Dublin, Dec. 21,..."
-    },
-    {
-      "title": "AI in Workplace Automation Market Forecast to Grow from $332.50 Billion (2026) to $932.86 Billion by 2030, Profiling Microsoft, ServiceNow, UiPath & 27 Other Key Players",
-      "source": "Yahoo Finance",
-      "published": "2026-12-21T14:50:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/ai-workplace-automation-market-forecast-145000744.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "ORCL",
-        "INTC",
-        "PLTR",
-        "NOW"
-      ],
-      "summary": "Cloud-based AI adoption, intelligent workflow automation, virtual workplace assistants and predictive workforce analytics drive growth, with North America the largest region in 2025.Dublin, Dec. 21, 2026 (GLOBE NEWSWI..."
     },
     {
       "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
@@ -424,18 +421,6 @@
         "PLTR"
       ],
       "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses."
-    },
-    {
-      "title": "How to take Warren Buffett’s advice — and provide a child with a gift to lower their financial stress, possibly for a lifetime",
-      "source": "MarketWatch",
-      "published": "2026-12-21T12:00:00Z",
-      "link": "https://www.marketwatch.com/story/how-to-take-warren-buffetts-advice-and-provide-a-child-with-a-gift-to-lower-their-financial-stress-possibly-for-a-lifetime-f4ffcc82?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "BRK-B"
-      ],
-      "summary": "Starting an investment account for your child at a young age, and making monthly contributions, can help ease the transition into adult financial responsibilities."
     },
     {
       "title": "El precio del Bitcoin hoy, 21 de diciembre: el Bitcoin se recupera de la caída y vuelve al alza",
