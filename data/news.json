@@ -1,13 +1,67 @@
 {
-  "last_updated": "2026-12-21T06:21:18Z",
-  "overall_sentiment": 0.057,
+  "last_updated": "2026-12-21T06:31:19Z",
+  "overall_sentiment": 0.086,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Director de Chemung Financial compra acciones por 423.132 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T06:31:19Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-chemung-financial-compra-acciones-por-423132-dolares-93CH-3971018",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El CFO de Team Inc compra acciones por valor de 95.711 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T06:31:19Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-team-inc-compra-acciones-por-valor-de-95711-dolares-93CH-3971017",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué las acciones de WeRide se disparan hoy?",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T06:31:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-weride-se-disparan-hoy-93CH-3971016",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El centro de datos de Nscale sufre un derrumbe en el proyecto de Anthropic",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T06:31:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/el-centro-de-datos-de-nscale-sufre-un-derrumbe-en-el-proyecto-de-anthropic-93CH-3971015",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué se dispara hoy la acción de Ascletis Pharma?",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T06:31:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-ascletis-pharma-93CH-3971014",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV",
+        "JNJ",
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Las acciones de Ascletis suben un 7% por estudio de obesidad en EE.UU.",
       "source": "Investing.com ES",
-      "published": "2026-12-21T06:21:18Z",
+      "published": "2026-12-21T06:31:19Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-ascletis-suben-un-7-por-estudio-de-obesidad-en-eeuu-93CH-3971011",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -17,7 +71,7 @@
     {
       "title": "Palliser dice que Hirose Electric está infravalorada y pide recompra de 200.000 millones de yenes",
       "source": "Investing.com ES",
-      "published": "2026-12-21T06:21:18Z",
+      "published": "2026-12-21T06:31:19Z",
       "link": "https://es.investing.com/news/stock-market-news/palliser-dice-que-hirose-electric-esta-infravalorada-y-pide-recompra-de-200000-millones-de-yenes-93CH-3971010",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -30,7 +84,7 @@
     {
       "title": "Goldman Sachs elige sus favoritas en el sector robótico de Corea del Sur",
       "source": "Investing.com ES",
-      "published": "2026-12-21T06:21:18Z",
+      "published": "2026-12-21T06:31:19Z",
       "link": "https://es.investing.com/news/stock-market-news/goldman-sachs-elige-sus-favoritas-en-el-sector-robotico-de-corea-del-sur-3971009",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -43,7 +97,7 @@
     {
       "title": "La bolsa hoy: IBEX 35, Euro Dólar, BCE y tipos, Bitcoin y petróleo",
       "source": "Investing.com ES",
-      "published": "2026-12-21T06:21:18Z",
+      "published": "2026-12-21T06:31:19Z",
       "link": "https://es.investing.com/news/stock-market-news/la-bolsa-hoy-ibex-35-euro-dolar-bce-y-tipos-bitcoin-y-petroleo-3971007",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -68,7 +122,7 @@
     {
       "title": "¿Por qué se dispara hoy la acción de Kia?",
       "source": "Investing.com ES",
-      "published": "2026-12-21T06:21:18Z",
+      "published": "2026-12-21T06:31:19Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-kia-93CH-3971006",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -76,63 +130,20 @@
       "summary": ""
     },
     {
-      "title": "¿Por qué se dispara hoy la acción de Hyundai Motor?",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T06:21:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-hyundai-motor-93CH-3971005",
+      "title": "Beth Kindig Flags NVDA, AVGO In 2027 AI Race — Here’s Why She Sees AI Networking As A Trickier Bet Than Memory",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21T06:22:03Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/beth-kindig-nvda-avgo-2027-ai-race-ai-networking-trickier-bet-than-memory/cNdfzBrRa3T?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "XLK",
-        "PLTR"
+        "NVDA",
+        "AVGO",
+        "PLTR",
+        "ETH-EUR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Adani Enterprises?",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T06:21:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-adani-enterprises-93CH-3970999",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "La HKMA ordena a los bancos revisar sus defensas de ciberseguridad",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T06:21:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/la-hkma-ordena-a-los-bancos-revisar-sus-defensas-de-ciberseguridad-3971001",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "V"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Japón apunta a más de 150 billones de yenes en propuestas presupuestarias",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T06:21:18Z",
-      "link": "https://es.investing.com/news/economy-news/japon-apunta-a-mas-de-150-billones-de-yenes-en-propuestas-presupuestarias-3971000",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "EWJ"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Dr Reddy’s Laboratories?",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T06:21:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-dr-reddys-laboratories-93CH-3970998",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "Beth Kindig sees 2027 as a pivotal year for AI networking, with major deployments expected within four to 12 months."
     },
     {
       "title": "‘Big Short’ Steve Eisman Says CoreWeave Could Go Bankrupt — Here’s How Wall Street Could Bet $100M Against Its Debt",
@@ -334,19 +345,6 @@
         "HD"
       ],
       "summary": "SpaceX called off Starship's major test, Nvidia got pulled deeper into Washington's chip fight, and Micron and Oracle served up record numbers with caveats."
-    },
-    {
-      "title": "Citadel Turns ‘Bull-ai-sh’ On AI For First Time Since Summer – Sees AI Agents Driving 2027",
-      "source": "Yahoo Finance",
-      "published": "2026-12-21T02:20:48Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/citadel-turns-bull-ai-sh-on-ai-for-first-time-since-summer-sees-ai-agents-driving-2027/cNdfsuPRadn?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "AI-related stocks’ valuations better reflect risks amid an improving fundamental picture."
     },
     {
       "title": "Técnicas Reunidas vuelve hoy al Ibex siete años después con un potencial del 24%",
