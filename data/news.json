@@ -1,13 +1,81 @@
 {
-  "last_updated": "2026-12-21T03:21:13Z",
-  "overall_sentiment": 0.1,
+  "last_updated": "2026-12-21T03:31:16Z",
+  "overall_sentiment": 0.129,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Las bolsas asiáticas suben impulsadas por el optimismo en torno a la IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T03:31:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-bolsas-asiaticas-suben-impulsadas-por-el-optimismo-en-torno-a-la-ia-3970989",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El petróleo sube por ataques iraníes a petroleros y temores de desabastecimiento",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T03:31:16Z",
+      "link": "https://es.investing.com/news/commodities-news/el-petroleo-sube-por-ataques-iranies-a-petroleros-y-temores-de-desabastecimiento-3970986",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLE",
+        "USO",
+        "XOM",
+        "CVX",
+        "TTE.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Eurostar informa de una brecha de datos y asegura que no se expuso información de pago",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T03:31:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/eurostar-informa-de-una-brecha-de-datos-y-asegura-que-no-se-expuso-informacion-de-pago-93CH-3970985",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Vanguard Australia nombra a Renae Smith nueva directora para Asia-Pacífico",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T03:31:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/vanguard-australia-nombra-a-renae-smith-nueva-directora-para-asiapacifico-93CH-3970984",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Directivo de Deere vende acciones por valor de 150.153 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T03:31:16Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-deere-vende-acciones-por-valor-de-150153-dolares-93CH-3970983",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Directivo de Eagle Bancorp vende acciones por 348.543 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T03:31:16Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-eagle-bancorp-vende-acciones-por-348543-dolares-93CH-3970982",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "El director de MGE Energy James Berbee compra 21.250 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-21T03:21:13Z",
+      "published": "2026-12-21T03:31:16Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-de-mge-energy-james-berbee-compra-21250-dolares-en-acciones-93CH-3970981",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +85,7 @@
     {
       "title": "2026 hasta ahora: 25 selecciones de IA suben más del 50%, 5 se duplicaron y se vendieron",
       "source": "Investing.com ES",
-      "published": "2026-12-21T03:21:13Z",
+      "published": "2026-12-21T03:31:16Z",
       "link": "https://es.investing.com/news/stock-market-news/2026-hasta-ahora-25-selecciones-de-ia-suben-mas-del-50-5-se-duplicaron-y-se-vendieron-3970980",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -27,7 +95,7 @@
     {
       "title": "Director de Buckle vende acciones por valor de 40.475 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-21T03:21:13Z",
+      "published": "2026-12-21T03:31:16Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-buckle-vende-acciones-por-valor-de-40475-dolares-93CH-3970979",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,76 +105,8 @@
     {
       "title": "Director de Grove Collaborative compra 49.775 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-21T03:21:13Z",
+      "published": "2026-12-21T03:31:16Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-grove-collaborative-compra-49775-dolares-en-acciones-93CH-3970978",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El CFO de Daxor, Robert J. Michel, compra 8.100 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T03:21:13Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-daxor-robert-j-michel-compra-8100-dolares-en-acciones-93CH-3970977",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "EXS1.DE",
-        "SAP.DE",
-        "SIE.DE",
-        "BMW.DE",
-        "MBG.DE",
-        "VOW3.DE",
-        "ADS.DE"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Ataque con drones afecta a dos petroleros frente a Irak",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T03:21:13Z",
-      "link": "https://es.investing.com/news/economy-news/ataque-con-drones-afecta-a-dos-petroleros-frente-a-irak-3970975",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de Chemung Financial compra acciones por unos 64.000 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T03:21:13Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-chemung-financial-compra-acciones-por-unos-64000-dolares-93CH-3970974",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Priority Technology Holdings vende acciones por 794.296 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T03:21:13Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-priority-technology-holdings-vende-acciones-por-794296-dolares-93CH-3970973",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Nadella pide un acceso más barato a la IA para los defensores de ciberseguridad",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T03:21:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/nadella-pide-un-acceso-mas-barato-a-la-ia-para-los-defensores-de-ciberseguridad-3970971",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Brad Jacobs y CKX Lands acuerdan recaudar cerca de 1.500 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T03:21:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/brad-jacobs-y-ckx-lands-acuerdan-recaudar-cerca-de-1500-millones-de-dolares-3970969",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
