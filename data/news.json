@@ -1,13 +1,27 @@
 {
-  "last_updated": "2026-12-21T18:41:18Z",
-  "overall_sentiment": 0.071,
+  "last_updated": "2026-12-21T18:51:17Z",
+  "overall_sentiment": 0.057,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Boeing dice que la solución del motor GE es clave para la aprobación del 777X",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T18:51:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/boeing-dice-que-la-solucion-del-motor-ge-es-clave-para-la-aprobacion-del-777x-3971868",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "BAC",
+        "BA",
+        "SOL-EUR"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Despidos y cierres de tiendas de Gap afectarán al menos a 215 empleos",
       "source": "Investing.com ES",
-      "published": "2026-12-21T18:41:18Z",
+      "published": "2026-12-21T18:51:17Z",
       "link": "https://es.investing.com/news/stock-market-news/despidos-y-cierres-de-tiendas-de-gap-afectaran-al-menos-a-215-empleos-3971866",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -17,7 +31,7 @@
     {
       "title": "La acción de RH alcanza su mínimos de 52 semanas en 56,26 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-21T18:41:18Z",
+      "published": "2026-12-21T18:51:17Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-rh-alcanza-su-minimos-de-52-semanas-en-5626-dolares-93CH-3971860",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -27,7 +41,7 @@
     {
       "title": "Las acciones de XAU Resources reanudan su cotización tras el colapso de un acuerdo",
       "source": "Investing.com ES",
-      "published": "2026-12-21T18:41:18Z",
+      "published": "2026-12-21T18:51:17Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-xau-resources-reanudan-su-cotizacion-tras-el-colapso-de-un-acuerdo-93CH-3971859",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +51,7 @@
     {
       "title": "Directora de Arrow Financial Kristine D. Duffy compra 7.114 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-21T18:41:18Z",
+      "published": "2026-12-21T18:51:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/directora-de-arrow-financial-kristine-d-duffy-compra-7114-dolares-en-acciones-93CH-3971857",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,7 +61,7 @@
     {
       "title": "Calificación de Curis recortada a Neutral por H.C. Wainwright tras exclusión de Nasdaq",
       "source": "Investing.com ES",
-      "published": "2026-12-21T18:41:18Z",
+      "published": "2026-12-21T18:51:17Z",
       "link": "https://es.investing.com/news/analyst-ratings/calificacion-de-curis-recortada-a-neutral-por-hc-wainwright-tras-exclusion-de-nasdaq-93CH-3971856",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -62,7 +76,7 @@
     {
       "title": "ANI Pharmaceuticals cierra oferta sobre Egetis con una aceptación del 92%",
       "source": "Investing.com ES",
-      "published": "2026-12-21T18:41:18Z",
+      "published": "2026-12-21T18:51:17Z",
       "link": "https://es.investing.com/news/company-news/ani-pharmaceuticals-cierra-oferta-sobre-egetis-con-una-aceptacion-del-92-93CH-3971855",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -76,7 +90,7 @@
     {
       "title": "Directivo de Lattice Semiconductor vende acciones por 1,96 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-21T18:41:18Z",
+      "published": "2026-12-21T18:51:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/directivo-de-lattice-semiconductor-vende-acciones-por-196-millones-de-dolares-93CH-3971836",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -90,7 +104,7 @@
     {
       "title": "Las acciones de SpaceX llegan a las Trump Accounts antes de lo previsto",
       "source": "Investing.com ES",
-      "published": "2026-12-21T18:41:18Z",
+      "published": "2026-12-21T18:51:17Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-spacex-llegan-a-las-trump-accounts-antes-de-lo-previsto-3971838",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -100,7 +114,7 @@
     {
       "title": "¿Nvidia o Micron? Cuál comprar para cerrar 2026 y mantener en 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-21T18:41:18Z",
+      "published": "2026-12-21T18:51:17Z",
       "link": "https://es.investing.com/news/stock-market-news/nvidia-o-micron-cual-comprar-para-cerrar-2026-y-mantener-en-2027-3971835",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -110,16 +124,41 @@
       "summary": ""
     },
     {
-      "title": "Goodyear integra su tecnología de inteligencia de neumáticos en el NIO ET5T",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T18:41:18Z",
-      "link": "https://es.investing.com/news/company-news/goodyear-integra-su-tecnologia-de-inteligencia-de-neumaticos-en-el-nio-et5t-93CH-3971833",
+      "title": "Vistra Just Teamed Up With Amazon and X-Energy on a Nuclear Project. Is VST Stock a Buy for 2027?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21T18:43:05Z",
+      "link": "https://www.fool.com/investing/2026/12/21/vistra-just-teamed-up-with-amazon-and-x-energy-on-a-nuclear-project-is-vst-stock-a-buy-for-2027/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "AMZN",
+        "LLY"
+      ],
+      "summary": "Amazon wants more than electricity from Vistra. Here's what's really at stake."
+    },
+    {
+      "title": "Sector Update: Tech Stocks Decline Monday Afternoon",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21T18:40:02Z",
+      "link": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-decline-monday-184002461.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK"
+      ],
+      "summary": "Tech stocks were lower Monday afternoon, with the State Street Technology Select Sector SPDR ETF (XL"
+    },
+    {
+      "title": "Forget the Magnificent Seven. These 3 Boring Stocks Could Be Magnificent Investments in 2027.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21T18:39:01Z",
+      "link": "https://www.fool.com/investing/2026/12/21/forget-the-magnificent-seven-these-3-boring-stocks-could-be-magnificent-investments-in-2027/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "INTC"
+        "EEM"
       ],
-      "summary": ""
+      "summary": "The Magnificent Seven get much of the stock market's attention. However, these three companies have turned seemingly boring businesses into magnificent wealth creators."
     },
     {
       "title": "The Motley Fool's CEO Sees an Overlooked Opportunity in the AI Boom",
@@ -330,48 +369,6 @@
         "PLTR"
       ],
       "summary": "For weeks, index funds and benchmark-hugging managers kept buying Anthropic. Now that the Nasdaq 100 debut has arrived, who is left to step in, and why are options traders already betting against the momentum?"
-    },
-    {
-      "title": "Top Bank Picks Palantir, Microsoft and Other 3 as AI Winners for 2027",
-      "source": "Yahoo Finance",
-      "published": "2026-12-21T17:54:29Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/top-bank-picks-palantir-microsoft-175429873.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "PLTR"
-      ],
-      "summary": "Yorkville Ives Names 5 Tech Stocks Poised to Win Big From the Next AI Boom"
-    },
-    {
-      "title": "Tom Gardner Thinks Anthropic Stock Can Top $250 Within 5 Years",
-      "source": "Yahoo Finance",
-      "published": "2026-12-21T17:53:33Z",
-      "link": "https://www.fool.com/investing/2026/12/21/tom-gardner-thinks-anthropic-stock-can-top-usd250-within-5-years/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "INTC",
-        "CAT"
-      ],
-      "summary": "The biggest winners of the internet boom weren't the companies that built its infrastructure. The Motley Fool's CEO sees a similar opportunity emerging with artificial intelligence."
-    },
-    {
-      "title": "Tesla Is Back Near $400 After a 14% Run. Is the Rally Real?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-21T17:47:19Z",
-      "link": "https://247wallst.com/investing/2026/12/21/tesla-is-back-near-400-after-a-14-run-is-the-rally-real/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "DIA",
-        "TSLA",
-        "BAC",
-        "LLY"
-      ],
-      "summary": "Merger talks with SpaceX collapsed and the stock dropped, yet buyers stormed back within two weeks. With $20 billion in capex looming and one analyst downgrading, can Tesla's comeback survive its own spending plans?"
     },
     {
       "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
