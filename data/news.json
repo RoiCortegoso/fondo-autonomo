@@ -1,13 +1,52 @@
 {
-  "last_updated": "2026-12-21T17:41:20Z",
-  "overall_sentiment": 0.086,
+  "last_updated": "2026-12-21T17:51:19Z",
+  "overall_sentiment": 0.1,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Directora de Arrow Financial Kristine D. Duffy compra 7.114 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T17:51:19Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directora-de-arrow-financial-kristine-d-duffy-compra-7114-dolares-en-acciones-93CH-3971857",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Calificación de Curis recortada a Neutral por H.C. Wainwright tras exclusión de Nasdaq",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T17:51:19Z",
+      "link": "https://es.investing.com/news/analyst-ratings/calificacion-de-curis-recortada-a-neutral-por-hc-wainwright-tras-exclusion-de-nasdaq-93CH-3971856",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "PLTR",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "ANI Pharmaceuticals cierra oferta sobre Egetis con una aceptación del 92%",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T17:51:19Z",
+      "link": "https://es.investing.com/news/company-news/ani-pharmaceuticals-cierra-oferta-sobre-egetis-con-una-aceptacion-del-92-93CH-3971855",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV",
+        "JNJ",
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Directivo de Lattice Semiconductor vende acciones por 1,96 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-21T17:41:20Z",
+      "published": "2026-12-21T17:51:19Z",
       "link": "https://es.investing.com/news/insider-trading-news/directivo-de-lattice-semiconductor-vende-acciones-por-196-millones-de-dolares-93CH-3971836",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -21,7 +60,7 @@
     {
       "title": "Las acciones de SpaceX llegan a las Trump Accounts antes de lo previsto",
       "source": "Investing.com ES",
-      "published": "2026-12-21T17:41:20Z",
+      "published": "2026-12-21T17:51:19Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-spacex-llegan-a-las-trump-accounts-antes-de-lo-previsto-3971838",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -31,7 +70,7 @@
     {
       "title": "¿Nvidia o Micron? Cuál comprar para cerrar 2026 y mantener en 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-21T17:41:20Z",
+      "published": "2026-12-21T17:51:19Z",
       "link": "https://es.investing.com/news/stock-market-news/nvidia-o-micron-cual-comprar-para-cerrar-2026-y-mantener-en-2027-3971835",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -43,7 +82,7 @@
     {
       "title": "Goodyear integra su tecnología de inteligencia de neumáticos en el NIO ET5T",
       "source": "Investing.com ES",
-      "published": "2026-12-21T17:41:20Z",
+      "published": "2026-12-21T17:51:19Z",
       "link": "https://es.investing.com/news/company-news/goodyear-integra-su-tecnologia-de-inteligencia-de-neumaticos-en-el-nio-et5t-93CH-3971833",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -55,7 +94,7 @@
     {
       "title": "Anthropic toma el control del sector IA; Nvidia sigue siendo su motor",
       "source": "Investing.com ES",
-      "published": "2026-12-21T17:41:20Z",
+      "published": "2026-12-21T17:51:19Z",
       "link": "https://es.investing.com/news/stock-market-news/anthropic-toma-el-control-del-sector-ia-nvidia-sigue-siendo-su-motor-3971830",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -67,7 +106,7 @@
     {
       "title": "La acción de NVR toca mínimos de 52 semanas en 4.808,49 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-21T17:41:20Z",
+      "published": "2026-12-21T17:51:19Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-nvr-toca-minimos-de-52-semanas-en-480849-dolares-93CH-3971827",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -77,7 +116,7 @@
     {
       "title": "Séché Environnement abandona la adquisición prevista de Groupe Flamme",
       "source": "Investing.com ES",
-      "published": "2026-12-21T17:41:20Z",
+      "published": "2026-12-21T17:51:19Z",
       "link": "https://es.investing.com/news/company-news/seche-environnement-abandona-la-adquisicion-prevista-de-groupe-flamme-93CH-3971826",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -85,36 +124,14 @@
       "summary": ""
     },
     {
-      "title": "22nd Century Group anuncia un contrasplit de acciones 1 por 10 para mantener su cotización en Nasdaq",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T17:41:20Z",
-      "link": "https://es.investing.com/news/sec-filings/22nd-century-group-anuncia-un-contrasplit-de-acciones-1-por-10-para-mantener-su-cotizacion-en-nasdaq-93CH-3971825",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Trupanion alcanza un máximo de 52 semanas en 40,04 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T17:41:20Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-trupanion-alcanza-un-maximo-de-52-semanas-en-4004-dolares-93CH-3971823",
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+      "source": "MarketWatch",
+      "published": "2026-12-21T17:45:00Z",
+      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Viking Therapeutics cae en picado tras el acuerdo de AbbVie con Raynovent",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T17:41:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/viking-therapeutics-cae-en-picado-tras-el-acuerdo-de-abbvie-con-raynovent-3971820",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "“My wife loves it and calls it her happy place.”"
     },
     {
       "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
@@ -434,20 +451,6 @@
         "BAC"
       ],
       "summary": "Anthropic is back below the $2 trillion market-cap threshold, just one session after hitting that milestone for the first time."
-    },
-    {
-      "title": "Is it fair to ask a family member for a loan right before Christmas?",
-      "source": "MarketWatch",
-      "published": "2026-12-21T15:27:00Z",
-      "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "ETH-EUR"
-      ],
-      "summary": "“I participate in a 12-step program and enabling is something we don’t do.”"
     },
     {
       "title": "Euríbor hoy, 21 de diciembre: El Euríbor se aproxima al 3,4% en el inicio de la semana",
