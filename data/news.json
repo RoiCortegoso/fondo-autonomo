@@ -1,118 +1,136 @@
 {
-  "last_updated": "2026-12-21T12:01:18Z",
-  "overall_sentiment": -0.019,
+  "last_updated": "2026-12-21T12:11:35Z",
+  "overall_sentiment": -0.005,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Economistas de Brasil recortan previsión del PIB y elevan la inflación para 2027",
+      "title": "Advent adquirirá Definitive Healthcare por 1,15 dólares por acción",
       "source": "Investing.com ES",
-      "published": "2026-12-21T12:01:18Z",
-      "link": "https://es.investing.com/news/economic-indicators/economistas-de-brasil-recortan-prevision-del-pib-y-elevan-la-inflacion-para-2027-93CH-3971361",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
+      "published": "2026-12-21T12:11:35Z",
+      "link": "https://es.investing.com/news/company-news/advent-adquirira-definitive-healthcare-por-115-dolares-por-accion-93CH-3971404",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV",
+        "UNH",
+        "LINK-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "MasTec completa recompra de 250 millones de dólares y aprueba nuevo programa",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T12:11:35Z",
+      "link": "https://es.investing.com/news/company-news/mastec-completa-recompra-de-250-millones-de-dolares-y-aprueba-nuevo-programa-93CH-3971403",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Guggenheim eleva el precio objetivo de Sphere Entertainment a 235 dólares por el acuerdo de Orlando",
+      "title": "Archrock nombra a Jason Ingersoll como director de operaciones",
       "source": "Investing.com ES",
-      "published": "2026-12-21T12:01:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/guggenheim-eleva-el-precio-objetivo-de-sphere-entertainment-a-235-dolares-por-el-acuerdo-de-orlando-93CH-3971357",
+      "published": "2026-12-21T12:11:35Z",
+      "link": "https://es.investing.com/news/company-news/archrock-nombra-a-jason-ingersoll-como-director-de-operaciones-93CH-3971401",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SOL-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "GCT Semiconductor y Airfide firman una carta de intención para plataforma 5G",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T12:11:35Z",
+      "link": "https://es.investing.com/news/company-news/gct-semiconductor-y-airfide-firman-una-carta-de-intencion-para-plataforma-5g-93CH-3971402",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "SLV",
+        "AVGO",
+        "TXN",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "H.C. Wainwright reitera su calificación de Lyell Immunopharma tras datos de ronde-cel",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T12:11:35Z",
+      "link": "https://es.investing.com/news/analyst-ratings/hc-wainwright-reitera-su-calificacion-de-lyell-immunopharma-tras-datos-de-rondecel-93CH-3971399",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "XLV",
+        "VNQ",
+        "PLTR",
+        "JNJ",
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Cantor Fitzgerald rebaja MARA Holdings a Neutral por preocupaciones sobre Bitcoin",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T12:11:35Z",
+      "link": "https://es.investing.com/news/analyst-ratings/cantor-fitzgerald-rebaja-mara-holdings-a-neutral-por-preocupaciones-sobre-bitcoin-93CH-3971398",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "BTC-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Cantor Fitzgerald rebaja Nebius Group por problemas en expansión de capacidad",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T12:11:35Z",
+      "link": "https://es.investing.com/news/analyst-ratings/cantor-fitzgerald-rebaja-nebius-group-por-problemas-en-expansion-de-capacidad-93CH-3971397",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "H.C. Wainwright reitera compra de Prelude Therapeutics por datos combinados de PRT811",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T12:11:35Z",
+      "link": "https://es.investing.com/news/analyst-ratings/hc-wainwright-reitera-compra-de-prelude-therapeutics-por-datos-combinados-de-prt811-93CH-3971396",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "VNQ",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Cantor Fitzgerald rebaja Bitdeer por riesgos de financiación y regulación",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T12:11:35Z",
+      "link": "https://es.investing.com/news/analyst-ratings/cantor-fitzgerald-rebaja-bitdeer-por-riesgos-de-financiacion-y-regulacion-93CH-3971395",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Spruce Biosciences recibe el respaldo de H.C. Wainwright tras presentar su BLA",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T12:11:35Z",
+      "link": "https://es.investing.com/news/analyst-ratings/spruce-biosciences-recibe-el-respaldo-de-hc-wainwright-tras-presentar-su-bla-93CH-3971393",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "XLK",
         "PLTR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Mizuho eleva el precio objetivo de Darden Restaurants a 270 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T12:01:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/mizuho-eleva-el-precio-objetivo-de-darden-restaurants-a-270-dolares-93CH-3971355",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "MCD"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Guggenheim reitera su recomendación de compra en Amylyx tras presentación de NDA",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T12:01:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/guggenheim-reitera-su-recomendacion-de-compra-en-amylyx-tras-presentacion-de-nda-93CH-3971344",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "VNQ"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Stephens eleva el precio objetivo de Darden Restaurants a 230 dólares tras resultados mixtos del segundo trimestre",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T12:01:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/stephens-eleva-el-precio-objetivo-de-darden-restaurants-a-230-dolares-tras-resultados-mixtos-del-segundo-trimestre-93CH-3971345",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "MCD"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Guggenheim sube el precio objetivo de New York Times a 86 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T12:01:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/guggenheim-sube-el-precio-objetivo-de-new-york-times-a-86-dolares-93CH-3971343",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Chardan inicia cobertura de argenx con recomendación de compra y objetivo de 1.285 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T12:01:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/chardan-inicia-cobertura-de-argenx-con-recomendacion-de-compra-y-objetivo-de-1285-dolares-93CH-3971342",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Logista?",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T12:01:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-logista-93CH-3971341",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Guggenheim reitera compra en Yesway y mantiene precio objetivo de 32 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T12:01:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/guggenheim-reitera-compra-en-yesway-y-mantiene-precio-objetivo-de-32-dolares-93CH-3971332",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "VNQ"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "MetLife ofrece estimación preliminar de ingresos variables para el cuarto trimestre",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T12:01:18Z",
-      "link": "https://es.investing.com/news/sec-filings/metlife-ofrece-estimacion-preliminar-de-ingresos-variables-para-el-cuarto-trimestre-93CH-3971330",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
       "summary": ""
     },
     {
@@ -126,6 +144,18 @@
         "BRK-B"
       ],
       "summary": "Starting an investment account for your child at a young age, and making monthly contributions, can help ease the transition into adult financial responsibilities."
+    },
+    {
+      "title": "Anthropic's Surprise Nasdaq-100 Entry Could Trigger Millions in ETF Buying",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21T11:57:13Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/anthropics-surprise-nasdaq-100-entry-115713184.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ"
+      ],
+      "summary": "Nasdaq Fast-Tracks Anthropic Into Nasdaq-100 as Critics Warn of Passive Fund Risks"
     },
     {
       "title": "Microsoft CEO Sounds Alarm: AI Cyberattacks Could Become a Costly Threat to Every Business",
@@ -181,17 +211,19 @@
       "summary": "Nvidia Has a New Problem as Senate Backs Tougher China Chip Restrictions"
     },
     {
-      "title": "Is USA Rare Earth the Next Millionaire-Maker Stock? Here's What Has to Go Right.",
+      "title": "Microsoft’s CEO Asks Whether AI Is ‘Breaking More Things Than We’re Building’",
       "source": "Yahoo Finance",
-      "published": "2026-12-21T11:35:02Z",
-      "link": "https://www.fool.com/investing/2026/12/21/is-usa-rare-earth-next-millionaire-maker-stock-what-has-to-go-right/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
+      "published": "2026-12-21T11:44:22Z",
+      "link": "https://247wallst.com/investing/2026/12/21/microsofts-ceo-asks-whether-ai-is-breaking-more-things-than-were-building/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [
         "XLK",
-        "PLTR"
+        "MSFT",
+        "PLTR",
+        "ETH-EUR"
       ],
-      "summary": "USA Rare Earth's capital spending plan makes sense, but also contains substantive risk."
+      "summary": "Satya Nadella says AI has handed nation-state attack power to anyone with a message, and he wants frontier labs to change course. But Microsoft sells its own security model, so who benefits if his plan wins?"
     },
     {
       "title": "Nvidia Stock's 12% Rally Exposes a Lingering Risk",
@@ -320,20 +352,6 @@
         "PLTR"
       ],
       "summary": "The market maker attributes stronger underlying fundamentals and more favorable valuations to the bullish outlook."
-    },
-    {
-      "title": "Nvidia (NVDA) Stock Looks Like A Bargain On Earnings",
-      "source": "Yahoo Finance",
-      "published": "2026-12-21T11:06:05Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-stock-looks-bargain-110605757.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "NVIDIA has been through a wild few years on the market, with sharp swings in sentiment around AI, export controls and its leadership, which leaves a straightforward question for investors today. Is the current share p..."
     },
     {
       "title": "El precio del Bitcoin hoy, 21 de diciembre: el Bitcoin se recupera de la caída y vuelve al alza",
