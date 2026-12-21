@@ -1,13 +1,111 @@
 {
-  "last_updated": "2026-12-21T11:01:18Z",
-  "overall_sentiment": 0.106,
+  "last_updated": "2026-12-21T11:11:26Z",
+  "overall_sentiment": 0.058,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Las acciones de Vistra y X-Energy suben tras acuerdo nuclear de Amazon",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T11:11:26Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-vistra-y-xenergy-suben-tras-acuerdo-nuclear-de-amazon-93CH-3971253",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "AMZN"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El Ayuntamiento de Nueva York limita el control de Amazon en los repartos",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T11:11:26Z",
+      "link": "https://es.investing.com/news/stock-market-news/el-ayuntamiento-de-nueva-york-limita-el-control-de-amazon-en-los-repartos-93CH-3971250",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "AMZN"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "BofA Securities recorta el precio objetivo de Petco a 1,60 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T11:11:26Z",
+      "link": "https://es.investing.com/news/analyst-ratings/bofa-securities-recorta-el-precio-objetivo-de-petco-a-160-dolares-93CH-3971248",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "BAC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La UE aprueba 3.000 millones de euros en ayudas estatales para La Poste",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T11:11:26Z",
+      "link": "https://es.investing.com/news/economy-news/la-ue-aprueba-3000-millones-de-euros-en-ayudas-estatales-para-la-poste-93CH-3971244",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "CIB Marina amplía su plan de recompra de acciones hasta finales de 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T11:11:26Z",
+      "link": "https://es.investing.com/news/company-news/cib-marina-amplia-su-plan-de-recompra-de-acciones-hasta-finales-de-2027-93CH-3971241",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Susquehanna eleva el precio objetivo de Carnival a 37 dólares por las reservas",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T11:11:26Z",
+      "link": "https://es.investing.com/news/analyst-ratings/susquehanna-eleva-el-precio-objetivo-de-carnival-a-37-dolares-por-las-reservas-93CH-3971240",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Tango Therapeutics inicia cobertura con Mejor Rendimiento por BMO Capital",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T11:11:26Z",
+      "link": "https://es.investing.com/news/analyst-ratings/tango-therapeutics-inicia-cobertura-con-mejor-rendimiento-por-bmo-capital-93CH-3971239",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La policía serbia detiene al ex primer ministro Vucevic por corrupción",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T11:11:26Z",
+      "link": "https://es.investing.com/news/economy-news/la-policia-serbia-detiene-al-ex-primer-ministro-vucevic-por-corrupcion-93CH-3971238",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "AMZN"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Eikon Therapeutics inicia cobertura con Mejor Rendimiento por BMO Capital",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T11:11:26Z",
+      "link": "https://es.investing.com/news/analyst-ratings/eikon-therapeutics-inicia-cobertura-con-mejor-rendimiento-por-bmo-capital-93CH-3971235",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "La libra sube levemente mientras el dólar cede en semana festiva",
       "source": "Investing.com ES",
-      "published": "2026-12-21T11:01:18Z",
+      "published": "2026-12-21T11:11:26Z",
       "link": "https://es.investing.com/news/forex-news/la-libra-sube-levemente-mientras-el-dolar-cede-en-semana-festiva-3971231",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -15,105 +113,17 @@
       "summary": ""
     },
     {
-      "title": "Cinco cosas a seguir en los mercados esta semana",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T11:01:18Z",
-      "link": "https://es.investing.com/news/economy-news/cinco-cosas-a-seguir-en-los-mercados-esta-semana-3971230",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de chips globales suben impulsadas por las ganancias en Asia",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T11:01:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-chips-globales-suben-impulsadas-por-las-ganancias-en-asia-3971229",
-      "sentiment_score": 1.0,
+      "title": "Is the AI slump over? Citadel Securities just turned bullish for the first time since summer.",
+      "source": "MarketWatch",
+      "published": "2026-12-21T11:08:00Z",
+      "link": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
+      "sentiment_score": 0.333,
       "sentiment_label": "Positivo",
       "matched_tickers": [
-        "SMH",
-        "QCOM",
-        "INTC",
-        "TSM",
-        "ADA-EUR"
+        "XLK",
+        "PLTR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Goldman Sachs eleva el precio objetivo de Carnival a 40 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T11:01:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/goldman-sachs-eleva-el-precio-objetivo-de-carnival-a-40-dolares-93CH-3971220",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "GLD",
-        "GS"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Stifel sube Dollar General a compra y eleva el precio objetivo a 170 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T11:01:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/stifel-sube-dollar-general-a-compra-y-eleva-el-precio-objetivo-a-170-dolares-93CH-3971219",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Technoprobe?",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T11:01:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-technoprobe-93CH-3971218",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Evercore ISI inicia cobertura de SouthState con Mejor Rendimiento y objetivo de 100 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T11:01:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/evercore-isi-inicia-cobertura-de-southstate-con-mejor-rendimiento-y-objetivo-de-100-dolares-93CH-3971213",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Evercore ISI inicia cobertura de First Citizens BancShares con objetivo de 2.100 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T11:01:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/evercore-isi-inicia-cobertura-de-first-citizens-bancshares-con-objetivo-de-2100-dolares-93CH-3971212",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El posicionamiento en acciones rebota liderado por inversores discrecionales",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T11:01:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/el-posicionamiento-en-acciones-rebota-liderado-por-inversores-discrecionales-93CH-3971210",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Rally del 6% en el SPX genera dudas sobre un suelo de mercado duradero",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T11:01:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/rally-del-6-en-el-spx-genera-dudas-sobre-un-suelo-de-mercado-duradero-93CH-3971208",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "LLY"
-      ],
-      "summary": ""
+      "summary": "The market maker attributes stronger underlying fundamentals and more favorable valuations to the bullish outlook."
     },
     {
       "title": "Nvidia stock just added $700 billion in six days, and the bulls have a new argument",
@@ -466,18 +476,6 @@
         "PLTR"
       ],
       "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses."
-    },
-    {
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "source": "MarketWatch",
-      "published": "2026-12-21T04:15:00Z",
-      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ALV.DE"
-      ],
-      "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”"
     }
   ]
 }
