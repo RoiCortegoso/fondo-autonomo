@@ -1,13 +1,69 @@
 {
-  "last_updated": "2026-12-21T07:21:22Z",
-  "overall_sentiment": 0.071,
+  "last_updated": "2026-12-21T07:31:18Z",
+  "overall_sentiment": 0.057,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Williams Trading rebaja Nike a Venta por vientos en contra y recorta el precio objetivo a 21 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T07:31:18Z",
+      "link": "https://es.investing.com/news/analyst-ratings/williams-trading-rebaja-nike-a-venta-por-vientos-en-contra-y-recorta-el-precio-objetivo-a-21-dolares-93CH-3971072",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Ipsen licencia el ADC de Corellia en un acuerdo de hasta 880 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T07:31:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/ipsen-licencia-el-adc-de-corellia-en-un-acuerdo-de-hasta-880-millones-de-dolares-3971073",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "STMicroelectronics completa la adquisición de PICadvanced",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T07:31:18Z",
+      "link": "https://es.investing.com/news/company-news/stmicroelectronics-completa-la-adquisicion-de-picadvanced-93CH-3971067",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "BNP Paribas acuerda vender su unidad de financiación personal en Portugal a CaixaBank",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T07:31:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/bnp-paribas-acuerda-vender-su-unidad-de-financiacion-personal-en-portugal-a-caixabank-3971069",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "CABK.MC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "JPMorgan sube Scotts Miracle-Gro a Sobreponderar con objetivo de 67 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T07:31:18Z",
+      "link": "https://es.investing.com/news/analyst-ratings/jpmorgan-sube-scotts-miraclegro-a-sobreponderar-con-objetivo-de-67-dolares-93CH-3971063",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "JPM"
+      ],
+      "summary": ""
+    },
+    {
       "title": "¿Por qué se dispara hoy la acción de WeRide?",
       "source": "Investing.com ES",
-      "published": "2026-12-21T07:21:22Z",
+      "published": "2026-12-21T07:31:18Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-weride-93CH-3971061",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +73,7 @@
     {
       "title": "Kering registra una depreciación de 1.200 millones de euros en su participación en Valentino",
       "source": "Investing.com ES",
-      "published": "2026-12-21T07:21:22Z",
+      "published": "2026-12-21T07:31:18Z",
       "link": "https://es.investing.com/news/stock-market-news/kering-registra-una-depreciacion-de-1200-millones-de-euros-en-su-participacion-en-valentino-3971059",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +83,7 @@
     {
       "title": "Citi elige a Celanese como su valor favorito y ve un potencial alcista del 57%",
       "source": "Investing.com ES",
-      "published": "2026-12-21T07:21:22Z",
+      "published": "2026-12-21T07:31:18Z",
       "link": "https://es.investing.com/news/stock-market-news/citi-elige-a-celanese-como-su-valor-favorito-y-ve-un-potencial-alcista-del-57-3971055",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -37,7 +93,7 @@
     {
       "title": "RBC Capital inicia cobertura de Remix con Mejor Rendimiento y precio objetivo de 70 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-21T07:21:22Z",
+      "published": "2026-12-21T07:31:18Z",
       "link": "https://es.investing.com/news/analyst-ratings/rbc-capital-inicia-cobertura-de-remix-con-mejor-rendimiento-y-precio-objetivo-de-70-dolares-93CH-3971054",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,7 +103,7 @@
     {
       "title": "Roth/MKM inicia cobertura de Ionic Digital con compra por valor en infraestructura IA",
       "source": "Investing.com ES",
-      "published": "2026-12-21T07:21:22Z",
+      "published": "2026-12-21T07:31:18Z",
       "link": "https://es.investing.com/news/analyst-ratings/rothmkm-inicia-cobertura-de-ionic-digital-con-compra-por-valor-en-infraestructura-ia-93CH-3971053",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -55,60 +111,75 @@
       "summary": ""
     },
     {
-      "title": "Acciones de defensa de Japón se disparan tras nueva estrategia militar",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T07:21:22Z",
-      "link": "https://es.investing.com/news/stock-market-news/acciones-de-defensa-de-japon-se-disparan-tras-nueva-estrategia-militar-3971050",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "EWJ"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Europa con tipos altos: ProPicks italianas y españolas lideran en 2026",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T07:21:22Z",
-      "link": "https://es.investing.com/news/stock-market-news/europa-con-tipos-altos-propicks-italianas-y-espanolas-lideran-en-2026-3971048",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Mizuho mejora la calificación de CubeSmart con precio objetivo de 47 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T07:21:22Z",
-      "link": "https://es.investing.com/news/analyst-ratings/mizuho-mejora-la-calificacion-de-cubesmart-con-precio-objetivo-de-47-dolares-93CH-3971032",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la Acción de Sterling and Wilson Energía renovable?",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T07:21:22Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-sterling-and-wilson-energia-renovable-93CH-3971031",
+      "title": "El Ibex se agarra al soporte de los 18.500 como a un clavo ardiendo",
+      "source": "Expansión Mercados",
+      "published": "2026-12-21T07:26:25Z",
+      "link": "https://www.expansion.com/mercados/2026/12/21/ibex-agarra-soporte-18-500-clavo-ardiendo.html",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
-        "ENEL.MI"
+        "EXS1.DE",
+        "SAP.DE",
+        "SIE.DE",
+        "BMW.DE",
+        "MBG.DE",
+        "VOW3.DE",
+        "ADS.DE",
+        "ITX.MC",
+        "IBE.MC",
+        "BBVA.MC",
+        "CABK.MC",
+        "AMS.MC",
+        "TEF.MC",
+        "FER.MC"
       ],
-      "summary": ""
+      "summary": "A falta de dos semanas para cerrar 2026 el selectivo nacional gana un 9,8% frente a las alzas del 5,68% del Euro Stoxx 50 (SX5E) y el 3,98% del Dax 40. Leer"
     },
     {
-      "title": "JPMorgan elige sus 7 valores financieros europeos favoritos para 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T07:21:22Z",
-      "link": "https://es.investing.com/news/stock-market-news/jpmorgan-elige-sus-7-valores-financieros-europeos-favoritos-para-2027-3971027",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "Asian stocks start week on front foot to extend rebound",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21T07:14:45Z",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "JPM"
+        "SPY",
+        "DIA",
+        "LLY"
       ],
-      "summary": ""
+      "summary": "Asian stocks rose Monday to build on last week's late rally as investors rediscovered their risk appetite, tracking another strong performance on Wall Street and brushing off US moves to restrict chip exports.After a..."
+    },
+    {
+      "title": "What Does SpaceX (SPCX) Risk With $44 Billion In AI Chip Debt?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21T07:07:32Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/does-spacex-spcx-risk-44-070732732.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "SMH",
+        "GLD",
+        "PLTR",
+        "BAC",
+        "GS"
+      ],
+      "summary": "Space Exploration Technologies (NasdaqGS:SPCX) has lined up US$44b in high-yield AI chip financing backed by Apollo and Goldman Sachs. The package reportedly includes about US$32b of higher cost debt secured against N..."
+    },
+    {
+      "title": "‘Why Buy Fire Extinguisher From Arsonists?’ Microsoft CEO Calls for Affordable AI Access As Cyber Risks Grow — Bill Ackman Calls It ‘Compelling Case’",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21T07:01:14Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/why-buy-fire-extinguisher-from-arsonists-microsoft-ceo-calls-for-affordable-ai-access-as-cyber-risks-grow-bill-ackman-calls-it-compelling-case/cNdf6fXRa3e?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "PLTR"
+      ],
+      "summary": "Satya Nadella warned that rising protection costs could turn AI into a permanent tax on businesses."
     },
     {
       "title": "¿En qué valores invierto si me toca la lotería?",
@@ -248,18 +319,6 @@
       "summary": "Hormel's stock is back to 2013 prices while its dividend is about 3.5 times bigger, and I think that gap deserves a close look from patient income investors."
     },
     {
-      "title": "A 69-Year-Old Retiree Bought 93 Gold Coins in Her IRA for About $100,000 in 2016. They’re Now Worth About $343,000, and Her Required Withdrawals Can Come Out in Coins",
-      "source": "Yahoo Finance",
-      "published": "2026-12-21T04:17:00Z",
-      "link": "https://247wallst.com/personal-finance/2026/12/20/a-69-year-old-retiree-bought-93-gold-coins-in-her-ira-for-about-100000-in-2016-theyre-now-worth-about-343000-and-her-required-withdrawals-can-come-out-in-coins/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "GLD"
-      ],
-      "summary": "A 69-year-old who moved $100,000 of her IRA into gold coins in 2016 has about $343,000 in gold. Here's how required withdrawals work for gold in an IRA, in coins or cash."
-    },
-    {
       "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
       "source": "MarketWatch",
       "published": "2026-12-21T04:15:00Z",
@@ -321,30 +380,6 @@
         "TSM"
       ],
       "summary": "Bernstein said Nvidia would see several advantages over cloud players if it rented its own chips."
-    },
-    {
-      "title": "Jim Cramer names 3 crushed stocks to buy amid market sell-off",
-      "source": "Yahoo Finance",
-      "published": "2026-12-21T02:47:00Z",
-      "link": "https://www.thestreet.com/investing/stocks/jim-cramer-3-crushed-stocks-buy-market-sell-off?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "Three bruised leaders now offer a sturdier setup."
-    },
-    {
-      "title": "Asian stocks start week on front foot to extend rebound",
-      "source": "Yahoo Finance",
-      "published": "2026-12-21T02:38:47Z",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "LLY"
-      ],
-      "summary": "Asian stocks rose Monday to build on last week's late rally as investors rediscovered their risk appetite, tracking another strong performance on Wall Street and brushing off US moves to restrict chip exports.After a..."
     },
     {
       "title": "Técnicas Reunidas vuelve hoy al Ibex siete años después con un potencial del 24%",
@@ -447,18 +482,6 @@
         "AMZN"
       ],
       "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”"
-    },
-    {
-      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-      "source": "MarketWatch",
-      "published": "2026-12-19T22:00:00Z",
-      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "BAC"
-      ],
-      "summary": "“He’s promised to pay me back in full by the end of March.”"
     }
   ]
 }
