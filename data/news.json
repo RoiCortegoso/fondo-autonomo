@@ -1,13 +1,85 @@
 {
-  "last_updated": "2026-12-21T07:01:16Z",
-  "overall_sentiment": 0.086,
+  "last_updated": "2026-12-21T07:11:14Z",
+  "overall_sentiment": 0.071,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "¿Por qué se dispara hoy la acción de WeRide?",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T07:11:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-weride-93CH-3971061",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Kering registra una depreciación de 1.200 millones de euros en su participación en Valentino",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T07:11:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/kering-registra-una-depreciacion-de-1200-millones-de-euros-en-su-participacion-en-valentino-3971059",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Citi elige a Celanese como su valor favorito y ve un potencial alcista del 57%",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T07:11:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/citi-elige-a-celanese-como-su-valor-favorito-y-ve-un-potencial-alcista-del-57-3971055",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "RBC Capital inicia cobertura de Remix con Mejor Rendimiento y precio objetivo de 70 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T07:11:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/rbc-capital-inicia-cobertura-de-remix-con-mejor-rendimiento-y-precio-objetivo-de-70-dolares-93CH-3971054",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Roth/MKM inicia cobertura de Ionic Digital con compra por valor en infraestructura IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T07:11:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/rothmkm-inicia-cobertura-de-ionic-digital-con-compra-por-valor-en-infraestructura-ia-93CH-3971053",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Acciones de defensa de Japón se disparan tras nueva estrategia militar",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T07:11:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/acciones-de-defensa-de-japon-se-disparan-tras-nueva-estrategia-militar-3971050",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "EWJ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Europa con tipos altos: ProPicks italianas y españolas lideran en 2026",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T07:11:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/europa-con-tipos-altos-propicks-italianas-y-espanolas-lideran-en-2026-3971048",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Mizuho mejora la calificación de CubeSmart con precio objetivo de 47 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-21T07:01:16Z",
+      "published": "2026-12-21T07:11:14Z",
       "link": "https://es.investing.com/news/analyst-ratings/mizuho-mejora-la-calificacion-de-cubesmart-con-precio-objetivo-de-47-dolares-93CH-3971032",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -17,7 +89,7 @@
     {
       "title": "¿Por qué sube hoy la Acción de Sterling and Wilson Energía renovable?",
       "source": "Investing.com ES",
-      "published": "2026-12-21T07:01:16Z",
+      "published": "2026-12-21T07:11:14Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-sterling-and-wilson-energia-renovable-93CH-3971031",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -29,89 +101,12 @@
     {
       "title": "JPMorgan elige sus 7 valores financieros europeos favoritos para 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-21T07:01:16Z",
+      "published": "2026-12-21T07:11:14Z",
       "link": "https://es.investing.com/news/stock-market-news/jpmorgan-elige-sus-7-valores-financieros-europeos-favoritos-para-2027-3971027",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "JPM"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "El mercado laboral de Singapur creció en el tercer trimestre",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T07:01:16Z",
-      "link": "https://es.investing.com/news/economic-indicators/el-mercado-laboral-de-singapur-crecio-en-el-tercer-trimestre-93CH-3971020",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de WeRide se disparan al iniciar producción en masa de robotaxis",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T07:01:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-weride-se-disparan-al-iniciar-produccion-en-masa-de-robotaxis-3971021",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TSLA",
-        "UBER"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Director de Chemung Financial compra acciones por 423.132 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T07:01:16Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-chemung-financial-compra-acciones-por-423132-dolares-93CH-3971018",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El CFO de Team Inc compra acciones por valor de 95.711 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T07:01:16Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-team-inc-compra-acciones-por-valor-de-95711-dolares-93CH-3971017",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué las acciones de WeRide se disparan hoy?",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T07:01:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-weride-se-disparan-hoy-93CH-3971016",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El centro de datos de Nscale sufre un derrumbe en el proyecto de Anthropic",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T07:01:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/el-centro-de-datos-de-nscale-sufre-un-derrumbe-en-el-proyecto-de-anthropic-93CH-3971015",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué se dispara hoy la acción de Ascletis Pharma?",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T07:01:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-ascletis-pharma-93CH-3971014",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLV",
-        "JNJ",
-        "SAN.PA"
       ],
       "summary": ""
     },
@@ -132,6 +127,23 @@
         "FER.MC"
       ],
       "summary": "¿Qué consejos puede darme para diversificar mi cartera de inversión? ¿Qué valores ve con mayor potencial de revalorización? ¿En qué niveles cerrará el Ibex el año? Pablo García, director de Divacons-AlphaValue, respon..."
+    },
+    {
+      "title": "Paul Isaac Warns Of AI Valuation Excesses, Flags Nvidia Risks While Eyeing Opportunities In Amazon, Alphabet, Energy And Gold Stocks",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21T06:47:47Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/paul-isaac-warns-of-ai-valuation-excesses-flags-nvidia-risks-while-eyeing-opportunities-in-amazon-alphabet-energy-and-gold-stocks/cNdfzUtRa3I?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "GLD",
+        "NVDA",
+        "GOOGL",
+        "AMZN",
+        "PLTR"
+      ],
+      "summary": "Founder of investment firm Arbiter Partners and hedge fund veteran Paul Isaac said that the markets now felt reminiscent of 1999’s dotcom bubble."
     },
     {
       "title": "Beth Kindig Flags NVDA, AVGO In 2027 AI Race — Here’s Why She Sees AI Networking As A Trickier Bet Than Memory",
@@ -333,21 +345,6 @@
         "LLY"
       ],
       "summary": "Asian stocks rose Monday to build on last week's late rally as investors rediscovered their risk appetite, tracking another strong performance on Wall Street and brushing off US moves to restrict chip exports.After a..."
-    },
-    {
-      "title": "Nvidia Stock Is Down 48%. Is It a No-Brainer Buy at $125 or a Value Trap?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-21T02:31:01Z",
-      "link": "https://www.fool.com/investing/2026/12/20/nvidia-stock-is-down-48-is-it-a-no-brainer-buy-at-usd125-or-a-value-trap/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "DIA",
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Nvidia is a beaten-down stock, but is it worth buying?"
     },
     {
       "title": "Técnicas Reunidas vuelve hoy al Ibex siete años después con un potencial del 24%",
