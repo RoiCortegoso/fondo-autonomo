@@ -1,13 +1,89 @@
 {
-  "last_updated": "2026-12-21T17:01:18Z",
-  "overall_sentiment": 0.043,
+  "last_updated": "2026-12-21T17:11:15Z",
+  "overall_sentiment": 0.029,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Goodyear integra su tecnología de inteligencia de neumáticos en el NIO ET5T",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T17:11:15Z",
+      "link": "https://es.investing.com/news/company-news/goodyear-integra-su-tecnologia-de-inteligencia-de-neumaticos-en-el-nio-et5t-93CH-3971833",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "INTC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Anthropic toma el control del sector IA; Nvidia sigue siendo su motor",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T17:11:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/anthropic-toma-el-control-del-sector-ia-nvidia-sigue-siendo-su-motor-3971830",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La acción de NVR toca mínimos de 52 semanas en 4.808,49 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T17:11:15Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-nvr-toca-minimos-de-52-semanas-en-480849-dolares-93CH-3971827",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Séché Environnement abandona la adquisición prevista de Groupe Flamme",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T17:11:15Z",
+      "link": "https://es.investing.com/news/company-news/seche-environnement-abandona-la-adquisicion-prevista-de-groupe-flamme-93CH-3971826",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "22nd Century Group anuncia un contrasplit de acciones 1 por 10 para mantener su cotización en Nasdaq",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T17:11:15Z",
+      "link": "https://es.investing.com/news/sec-filings/22nd-century-group-anuncia-un-contrasplit-de-acciones-1-por-10-para-mantener-su-cotizacion-en-nasdaq-93CH-3971825",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Trupanion alcanza un máximo de 52 semanas en 40,04 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T17:11:15Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-trupanion-alcanza-un-maximo-de-52-semanas-en-4004-dolares-93CH-3971823",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Viking Therapeutics cae en picado tras el acuerdo de AbbVie con Raynovent",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T17:11:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/viking-therapeutics-cae-en-picado-tras-el-acuerdo-de-abbvie-con-raynovent-3971820",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "La acción de Supernus alcanza máximos históricos en 33,22 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-21T17:01:18Z",
+      "published": "2026-12-21T17:11:15Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-supernus-alcanza-maximos-historicos-en-3322-dolares-93CH-3971819",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -17,7 +93,7 @@
     {
       "title": "Alphabet sube +4% hoy: ¿las acciones GOOGL siguen baratas? ¿Vale la pena invertir?",
       "source": "Investing.com ES",
-      "published": "2026-12-21T17:01:18Z",
+      "published": "2026-12-21T17:11:15Z",
       "link": "https://es.investing.com/news/stock-market-news/alphabet-sube-4-hoy-las-acciones-googl-siguen-baratas-vale-la-pena-invertir-3971818",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -29,7 +105,7 @@
     {
       "title": "Novo Nordisk presenta una queja ante la ITC por importaciones de semaglutida",
       "source": "Investing.com ES",
-      "published": "2026-12-21T17:01:18Z",
+      "published": "2026-12-21T17:11:15Z",
       "link": "https://es.investing.com/news/stock-market-news/novo-nordisk-presenta-una-queja-ante-la-itc-por-importaciones-de-semaglutida-3971815",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,87 +115,31 @@
       "summary": ""
     },
     {
-      "title": "Zealand Pharma recibe aceptación de la FDA para la resubmisión del NDA de dasiglucagón",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T17:01:18Z",
-      "link": "https://es.investing.com/news/company-news/zealand-pharma-recibe-aceptacion-de-la-fda-para-la-resubmision-del-nda-de-dasiglucagon-93CH-3971813",
+      "title": "Coinbase CEO says most crypto tokens are ‘noise and speculation’",
+      "source": "MarketWatch",
+      "published": "2026-12-21T17:07:00Z",
+      "link": "https://www.marketwatch.com/story/coinbase-ceo-says-most-crypto-tokens-are-noise-and-speculation-cab203dc?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "XLV",
-        "JNJ",
-        "SAN.PA"
+        "BTC-EUR",
+        "ETH-EUR",
+        "SOL-EUR",
+        "XRP-EUR",
+        "ADA-EUR",
+        "LINK-EUR"
       ],
-      "summary": ""
+      "summary": "Coinbase has listed hundreds of altcoins on its platform. Now its CEO says “that phase is over.”"
     },
     {
-      "title": "La acción de Wintrust Financial Corp ADR toca mínimos de 52 semanas en 25,12 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T17:01:18Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-wintrust-financial-corp-adr-toca-minimos-de-52-semanas-en-2512-dolares-93CH-3971808",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Amazon abre su tienda al asistente de IA Instinct en un giro estratégico notable",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T17:01:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/amazon-abre-su-tienda-al-asistente-de-ia-instinct-en-un-giro-estrategico-notable-3971805",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "AMZN"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Anthropic caen en su primer día en el Nasdaq 100",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T17:01:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-anthropic-caen-en-su-primer-dia-en-el-nasdaq-100-3971804",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "QQQ",
-        "AMZN"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Nextdoor alcanza un máximo de 52 semanas en 2,74 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T17:01:18Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-nextdoor-alcanza-un-maximo-de-52-semanas-en-274-dolares-93CH-3971801",
+      "title": "I put $5,000 in a 529 for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+      "source": "MarketWatch",
+      "published": "2026-12-21T17:00:00Z",
+      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El Senado de EE.UU. confirma a nuevos altos cargos del Departamento del Tesoro",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T17:01:18Z",
-      "link": "https://es.investing.com/news/economy-news/el-senado-de-eeuu-confirma-a-nuevos-altos-cargos-del-departamento-del-tesoro-3971800",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "GLD"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "NinjaTrader planea ampliar sus futuros perpetuos sobre acciones individuales con Nvidia a la cabeza",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T17:01:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/ninjatrader-planea-ampliar-sus-futuros-perpetuos-sobre-acciones-individuales-con-nvidia-a-la-cabeza-3971797",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": ""
+      "summary": "“If they can afford a $1,000 dog, they don’t need my help.”"
     },
     {
       "title": "Nvidia stock faces 'a lot of headwinds' heading into 2027, tech investor Dan Niles says",
@@ -386,19 +406,6 @@
       "summary": "Citrini Research went viral for an alarming artificial-intelligence doom post at the start of the year. The firm has some fresh thoughts on where investors should be putting their money for 2027, along with more cauti..."
     },
     {
-      "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
-      "source": "MarketWatch",
-      "published": "2026-12-21T14:18:00Z",
-      "link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "NVDA"
-      ],
-      "summary": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year."
-    },
-    {
       "title": "Euríbor hoy, 21 de diciembre: El Euríbor se aproxima al 3,4% en el inicio de la semana",
       "source": "Expansión Mercados",
       "published": "2026-12-21T13:08:55Z",
@@ -407,16 +414,6 @@
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": "El Euríbor a 12 meses empieza la última semana completa del año con su quinta subida consecutiva: avanza 20 milésimas, hasta el 3,368%, su nivel más alto en lo que va de diciembre. La media provisional del mes sube al..."
-    },
-    {
-      "title": "SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize",
-      "source": "MarketWatch",
-      "published": "2026-12-21T13:04:00Z",
-      "link": "https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "The mission’s success is key to a multitrillion-dollar valuation of the company, analyst says."
     },
     {
       "title": "El precio del Bitcoin hoy, 21 de diciembre: el Bitcoin se recupera de la caída y vuelve al alza",
