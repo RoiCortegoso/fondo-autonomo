@@ -1,13 +1,59 @@
 {
-  "last_updated": "2026-12-21T20:21:27Z",
-  "overall_sentiment": 0.052,
+  "last_updated": "2026-12-21T20:31:21Z",
+  "overall_sentiment": 0.067,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Algunos ejecutivos de Oracle quieren reducir la plantilla a menos de 100.000 empleados",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T20:31:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/algunos-ejecutivos-de-oracle-quieren-reducir-la-plantilla-a-menos-de-100000-empleados-3971896",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ORCL"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Solarquad explica cómo reducir la factura eléctrica y amortizar las placas solares en entre 5 y 7 años",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T20:31:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/solarquad-explica-como-reducir-la-factura-electrica-y-amortizar-las-placas-solares-en-entre-5-y-7-anos-3971892",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SOL-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Comprar una empresa en concurso: el riesgo laboral que puede encarecer la operación",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T20:31:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/comprar-una-empresa-en-concurso-el-riesgo-laboral-que-puede-encarecer-la-operacion-3971893",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Los rendimientos canadienses suben mientras los inversores rotan de bonos a renta variable",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T20:31:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/los-rendimientos-canadienses-suben-mientras-los-inversores-rotan-de-bonos-a-renta-variable-3971891",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "TLT"
+      ],
+      "summary": ""
+    },
+    {
       "title": "La acción de PACS alcanza máximos históricos en 51,79 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-21T20:21:27Z",
+      "published": "2026-12-21T20:31:21Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-pacs-alcanza-maximos-historicos-en-5179-dolares-93CH-3971889",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -17,7 +63,7 @@
     {
       "title": "HyOrc Corp acuerda un pagaré convertible de 91.800 dólares con Labrys Fund II",
       "source": "Investing.com ES",
-      "published": "2026-12-21T20:21:27Z",
+      "published": "2026-12-21T20:31:21Z",
       "link": "https://es.investing.com/news/sec-filings/hyorc-corp-acuerda-un-pagare-convertible-de-91800-dolares-con-labrys-fund-ii-93CH-3971888",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +73,7 @@
     {
       "title": "Anthropic lanza dos modelos de IA en medio de críticas por sus restricciones",
       "source": "Investing.com ES",
-      "published": "2026-12-21T20:21:27Z",
+      "published": "2026-12-21T20:31:21Z",
       "link": "https://es.investing.com/news/stock-market-news/anthropic-lanza-dos-modelos-de-ia-en-medio-de-criticas-por-sus-restricciones-3971886",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +83,7 @@
     {
       "title": "Cofundador de Planet Labs vende 630.700 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-21T20:21:27Z",
+      "published": "2026-12-21T20:31:21Z",
       "link": "https://es.investing.com/news/insider-trading-news/cofundador-de-planet-labs-vende-630700-dolares-en-acciones-93CH-3971884",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,7 +93,7 @@
     {
       "title": "Directora de First Bancorp compra acciones por 15.520 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-21T20:21:27Z",
+      "published": "2026-12-21T20:31:21Z",
       "link": "https://es.investing.com/news/insider-trading-news/directora-de-first-bancorp-compra-acciones-por-15520-dolares-93CH-3971883",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -57,7 +103,7 @@
     {
       "title": "El loonie arranca la semana al alza ante la caída del dólar estadounidense",
       "source": "Investing.com ES",
-      "published": "2026-12-21T20:21:27Z",
+      "published": "2026-12-21T20:31:21Z",
       "link": "https://es.investing.com/news/forex-news/el-loonie-arranca-la-semana-al-alza-ante-la-caida-del-dolar-estadounidense-3971885",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -65,48 +111,17 @@
       "summary": ""
     },
     {
-      "title": "Pacific Booker Minerals cambiará su nombre a Libra Copper y su ticker a LCC",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T20:21:27Z",
-      "link": "https://es.investing.com/news/company-news/pacific-booker-minerals-cambiara-su-nombre-a-libra-copper-y-su-ticker-a-lcc-93CH-3971878",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Huang pide disculpas al personal de Nvidia y dice que está \"totalmente comprometido\"",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T20:21:27Z",
-      "link": "https://es.investing.com/news/stock-market-news/huang-pide-disculpas-al-personal-de-nvidia-y-dice-que-esta-totalmente-comprometido-3971877",
+      "title": "Global AI Leaders Alliance Names the 2026 Top Global Enterprise AI Leaders at Its Annual Summit in New York",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21T20:17:00Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/global-ai-leaders-alliance-names-201700314.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "NVDA"
+        "XLK",
+        "PLTR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Los demócratas preparan una ofensiva para restaurar los subsidios de Obamacare",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T20:21:27Z",
-      "link": "https://es.investing.com/news/economy-news/los-democratas-preparan-una-ofensiva-para-restaurar-los-subsidios-de-obamacare-3971874",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Los accionistas de Picard Medical aprueban colocación privada y plan de acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T20:21:27Z",
-      "link": "https://es.investing.com/news/sec-filings/los-accionistas-de-picard-medical-aprueban-colocacion-privada-y-plan-de-acciones-93CH-3971873",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ADA-EUR"
-      ],
-      "summary": ""
+      "summary": "NEW YORK, December 21, 2026--2026 Top Global Enterprise AI Leaders List was announced by Global AI Leaders Alliance in NYC, recognising CIOs at worlds most AI mature organisations"
     },
     {
       "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
@@ -131,6 +146,43 @@
         "PLTR"
       ],
       "summary": "Nvidia CEO Jensen Huang sent a letter to employees ahead of the holidays, acknowledging his mistakes and saying he's 'all in' on the company."
+    },
+    {
+      "title": "IonQ Has Soared 55% in a Month, Yet It’s Still Down 19% This Year. What Will It Take to Get IONQ Stock Back to $45?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21T20:02:21Z",
+      "link": "https://247wallst.com/investing/2026/12/21/ionq-has-soared-55-in-a-month-yet-its-still-down-19-this-year-what-will-it-take-to-get-ionq-stock-back-to-45/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIA",
+        "BAC"
+      ],
+      "summary": "One of quantum computing's sharpest rebounds of the past month belongs to IonQ (NYSE:IONQ), though the shares still sit below where they began the year. IonQ stock has climbed 55% over the past month to $36.32 in rece..."
+    },
+    {
+      "title": "VOO vs. SPY: One Pulled In About $200 Billion in 2026. The Other Got Just $422 Million",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21T20:02:14Z",
+      "link": "https://247wallst.com/investing/2026/12/21/voo-vs-spy-one-pulled-in-about-200-billion-in-2026-the-other-got-just-422-million/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY"
+      ],
+      "summary": "Two ETFs track the exact same index and delivered nearly identical returns, yet investors treated them like opposites. A closer look at fees, trading costs, and one chaotic week of flows shows who still has a reason t..."
+    },
+    {
+      "title": "VOO Lost 93% Measured In Nvidia Over Ten Years",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21T20:00:06Z",
+      "link": "https://www.trefis.com/stock/voo/articles/636988/voo-lost-93-measured-in-nvidia-in-2019-nvidia-was-its-38th-stock/2026-12-21?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "Over ten years, $10,000 in VOO became $38,000 with dividends, while the same money in Nvidia became $574,000, so measured in Nvidia the fund lost 93%. But the fund owned Nvidia before it became a star: at the end of 2..."
     },
     {
       "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
@@ -264,61 +316,6 @@
         "MSFT"
       ],
       "summary": "Microsoft shares rose 1.88% even as Citi cut its target from $680. The new target still sits 41% above the share price."
-    },
-    {
-      "title": "Huang apologizes to Nvidia staff, says he’s \"all in\"",
-      "source": "Yahoo Finance",
-      "published": "2026-12-21T19:25:50Z",
-      "link": "https://finance.yahoo.com/technology/articles/huang-apologizes-nvidia-staff-says-192550149.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLE",
-        "NVDA",
-        "XOM",
-        "CVX",
-        "TTE.PA"
-      ],
-      "summary": "Investing.com -- Nvidia CEO Jensen Huang sent a memo to company employees Monday, according to reports from multiple media outlets, apologizing for weeks of turmoil that followed personal and corporate scandals and pl..."
-    },
-    {
-      "title": "Nvidia Stock Edges Lower as House Votes on China Chip Curbs",
-      "source": "Yahoo Finance",
-      "published": "2026-12-21T19:25:27Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-edges-lower-house-192527779.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Other chipmakers slid ahead of the vote. Nvidia barely moved, because its guidance already assumes zero China data center sales."
-    },
-    {
-      "title": "The Next Big AI Theme for 2027: Forget the Chipmakers, These Are My 3 Top AI Stocks for the New Year",
-      "source": "Yahoo Finance",
-      "published": "2026-12-21T19:22:02Z",
-      "link": "https://www.fool.com/investing/2026/12/21/next-big-ai-theme-2027-forget-chipmakers-3-top-ai-stocks-new-year/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "PLTR",
-        "CAT"
-      ],
-      "summary": "Look for investors to shift from AI infrastructure investments into AI application layer investments in 2027"
-    },
-    {
-      "title": "Missed Apple's Run? What Holders Had To Believe",
-      "source": "Yahoo Finance",
-      "published": "2026-12-21T19:09:10Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/missed-apples-run-holders-had-190910920.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "AAPL"
-      ],
-      "summary": "If one moment captures how different Apple looks today, it is the iPhone Duo landing at US$1,999 with preorders stretching well into 2027 as early buyers test a pricey foldable and its fragile new screen. Investors wh..."
     },
     {
       "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
