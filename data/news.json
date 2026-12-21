@@ -1,13 +1,117 @@
 {
-  "last_updated": "2026-12-21T09:01:12Z",
-  "overall_sentiment": 0.029,
+  "last_updated": "2026-12-21T09:11:19Z",
+  "overall_sentiment": -0.014,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "El Senado aprueba controles de exportación de chips de IA; OpenAI detiene un modelo",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T09:11:19Z",
+      "link": "https://es.investing.com/news/economy-news/el-senado-aprueba-controles-de-exportacion-de-chips-de-ia-openai-detiene-un-modelo-3971159",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "MSFT",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "BW LPG vende el buque BW Breeze por más de 100 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T09:11:19Z",
+      "link": "https://es.investing.com/news/company-news/bw-lpg-vende-el-buque-bw-breeze-por-mas-de-100-millones-de-dolares-93CH-3971157",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué se dispara hoy la acción de BFF Bank?",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T09:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-bff-bank-93CH-3971156",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de BFF Bank suben un 29% tras acuerdo de rescate de 400 millones",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T09:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-bff-bank-suben-un-29-tras-acuerdo-de-rescate-de-400-millones-93CH-3971155",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "CAT"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Nippon Life podría ampliar su presupuesto de crecimiento de 25.000 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T09:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/nippon-life-podria-ampliar-su-presupuesto-de-crecimiento-de-25000-millones-de-dolares-93CH-3971154",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Camurus?",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T09:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-camurus-93CH-3971153",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Vinci?",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T09:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-vinci-93CH-3971151",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Hansa Biopharma cae tras el rechazo de la FDA a su fármaco renal",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T09:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/hansa-biopharma-cae-tras-el-rechazo-de-la-fda-a-su-farmaco-renal-3971150",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLV",
+        "JNJ",
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Enagás?",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T09:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-enagas-93CH-3971149",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Anglo American investigará los vertidos de agua en su mina de cobre en Chile",
       "source": "Investing.com ES",
-      "published": "2026-12-21T09:01:12Z",
+      "published": "2026-12-21T09:11:19Z",
       "link": "https://es.investing.com/news/stock-market-news/anglo-american-investigara-los-vertidos-de-agua-en-su-mina-de-cobre-en-chile-93CH-3971148",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -15,100 +119,19 @@
       "summary": ""
     },
     {
-      "title": "Kakao Pay y Coinbase exploran una stablecoin respaldada por el won coreano",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T09:01:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/kakao-pay-y-coinbase-exploran-una-stablecoin-respaldada-por-el-won-coreano-93CH-3971135",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "La producción industrial de Polonia sube un 9% en noviembre",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T09:01:12Z",
-      "link": "https://es.investing.com/news/economic-indicators/la-produccion-industrial-de-polonia-sube-un-9-en-noviembre-93CH-3971134",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq edge higher to kick off shortened Christmas trading week",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21T09:00:00Z",
+      "link": "https://finance.yahoo.com/markets/article/stock-market-today-dow-sp-500-nasdaq-edge-higher-to-kick-off-shortened-christmas-trading-week-090000428.html?.tsrc=rss",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
-        "SIE.DE"
+        "SPY",
+        "QQQ",
+        "DIA",
+        "LLY"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Los salarios polacos suben un 5,7% en noviembre, por debajo de las previsiones",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T09:01:12Z",
-      "link": "https://es.investing.com/news/economic-indicators/los-salarios-polacos-suben-un-57-en-noviembre-por-debajo-de-las-previsiones-93CH-3971133",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "GQG vende acciones de Adani Enterprises por 1.000 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T09:01:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/gqg-vende-acciones-de-adani-enterprises-por-1000-millones-de-dolares-93CH-3971131",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Novartis?",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T09:01:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-novartis-93CH-3971128",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Anglo American?",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T09:01:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-anglo-american-93CH-3971127",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Service Corp International vende acciones por 504.511 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T09:01:12Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-service-corp-international-vende-acciones-por-504511-dolares-93CH-3971125",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Kering?",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T09:01:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-kering-93CH-3971124",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Camurus caen tras el rechazo de la FDA a su fármaco para la acromegalia",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T09:01:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-camurus-caen-tras-el-rechazo-de-la-fda-a-su-farmaco-para-la-acromegalia-3971123",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "Stocks head into a shortened Christmas trading week as investors look for signs of a Santa Claus rally."
     },
     {
       "title": "OpenAI agents hold a virtual wedding and train a ‘daughter’ model — raising alarms about human control",
@@ -350,18 +373,6 @@
         "PLTR"
       ],
       "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses."
-    },
-    {
-      "title": "A Once-in-a-Decade Opportunity: 1 Dividend King Trading at Its Lowest Price Since 2013",
-      "source": "Yahoo Finance",
-      "published": "2026-12-21T04:20:02Z",
-      "link": "https://www.fool.com/investing/2026/12/20/a-once-in-a-decade-opportunity-1-dividend-king-trading-at-its-lowest-price-since-2013/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "BAC"
-      ],
-      "summary": "Hormel's stock is back to 2013 prices while its dividend is about 3.5 times bigger, and I think that gap deserves a close look from patient income investors."
     },
     {
       "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
