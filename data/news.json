@@ -1,13 +1,49 @@
 {
-  "last_updated": "2026-12-21T10:41:24Z",
-  "overall_sentiment": 0.134,
+  "last_updated": "2026-12-21T10:51:16Z",
+  "overall_sentiment": 0.106,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "La libra sube levemente mientras el dólar cede en semana festiva",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T10:51:16Z",
+      "link": "https://es.investing.com/news/forex-news/la-libra-sube-levemente-mientras-el-dolar-cede-en-semana-festiva-3971231",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Cinco cosas a seguir en los mercados esta semana",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T10:51:16Z",
+      "link": "https://es.investing.com/news/economy-news/cinco-cosas-a-seguir-en-los-mercados-esta-semana-3971230",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de chips globales suben impulsadas por las ganancias en Asia",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T10:51:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-chips-globales-suben-impulsadas-por-las-ganancias-en-asia-3971229",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SMH",
+        "QCOM",
+        "INTC",
+        "TSM",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Goldman Sachs eleva el precio objetivo de Carnival a 40 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-21T10:41:24Z",
+      "published": "2026-12-21T10:51:16Z",
       "link": "https://es.investing.com/news/analyst-ratings/goldman-sachs-eleva-el-precio-objetivo-de-carnival-a-40-dolares-93CH-3971220",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -20,7 +56,7 @@
     {
       "title": "Stifel sube Dollar General a compra y eleva el precio objetivo a 170 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-21T10:41:24Z",
+      "published": "2026-12-21T10:51:16Z",
       "link": "https://es.investing.com/news/analyst-ratings/stifel-sube-dollar-general-a-compra-y-eleva-el-precio-objetivo-a-170-dolares-93CH-3971219",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -30,7 +66,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Technoprobe?",
       "source": "Investing.com ES",
-      "published": "2026-12-21T10:41:24Z",
+      "published": "2026-12-21T10:51:16Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-technoprobe-93CH-3971218",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -40,7 +76,7 @@
     {
       "title": "Evercore ISI inicia cobertura de SouthState con Mejor Rendimiento y objetivo de 100 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-21T10:41:24Z",
+      "published": "2026-12-21T10:51:16Z",
       "link": "https://es.investing.com/news/analyst-ratings/evercore-isi-inicia-cobertura-de-southstate-con-mejor-rendimiento-y-objetivo-de-100-dolares-93CH-3971213",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -50,7 +86,7 @@
     {
       "title": "Evercore ISI inicia cobertura de First Citizens BancShares con objetivo de 2.100 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-21T10:41:24Z",
+      "published": "2026-12-21T10:51:16Z",
       "link": "https://es.investing.com/news/analyst-ratings/evercore-isi-inicia-cobertura-de-first-citizens-bancshares-con-objetivo-de-2100-dolares-93CH-3971212",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -60,7 +96,7 @@
     {
       "title": "El posicionamiento en acciones rebota liderado por inversores discrecionales",
       "source": "Investing.com ES",
-      "published": "2026-12-21T10:41:24Z",
+      "published": "2026-12-21T10:51:16Z",
       "link": "https://es.investing.com/news/stock-market-news/el-posicionamiento-en-acciones-rebota-liderado-por-inversores-discrecionales-93CH-3971210",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -70,7 +106,7 @@
     {
       "title": "Rally del 6% en el SPX genera dudas sobre un suelo de mercado duradero",
       "source": "Investing.com ES",
-      "published": "2026-12-21T10:41:24Z",
+      "published": "2026-12-21T10:51:16Z",
       "link": "https://es.investing.com/news/stock-market-news/rally-del-6-en-el-spx-genera-dudas-sobre-un-suelo-de-mercado-duradero-93CH-3971208",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -80,36 +116,17 @@
       "summary": ""
     },
     {
-      "title": "¿Por qué se desploma hoy la acción de KWS SAAT?",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T10:41:24Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-kws-saat-93CH-3971207",
+      "title": "Nvidia stock just added $700 billion in six days, and the bulls have a new argument",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21T10:45:54Z",
+      "link": "https://finance.yahoo.com/markets/article/nvidia-stock-just-added-700-billion-in-six-days-and-the-bulls-have-a-new-argument-104554916.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Scotts Miracle-Gro?",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T10:41:24Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-scotts-miraclegro-93CH-3971206",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Truist eleva el precio objetivo de Eli Lilly a 1.708 dólares por el crecimiento en obesidad",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T10:41:24Z",
-      "link": "https://es.investing.com/news/analyst-ratings/truist-eleva-el-precio-objetivo-de-eli-lilly-a-1708-dolares-por-el-crecimiento-en-obesidad-93CH-3971202",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
       "matched_tickers": [
+        "NVDA",
         "LLY"
       ],
-      "summary": ""
+      "summary": "Eyes on a rallying Nvidia stock price."
     },
     {
       "title": "El precio del Bitcoin hoy, 21 de diciembre: el Bitcoin se recupera de la caída y vuelve al alza",
@@ -122,6 +139,22 @@
         "BTC-EUR"
       ],
       "summary": "Asciende el precio del bitcoin hoy 21 de diciembre y se queda en 45.938,1 dólares. Leer"
+    },
+    {
+      "title": "Anthropic’s New Claude Rules Spark Accusations of AI Hypocrisy",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21T10:22:57Z",
+      "link": "https://beincrypto.com/anthropic-claude-research-limits-backlash/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "TSLA",
+        "PLTR",
+        "BAC"
+      ],
+      "summary": "Anthropic's Claude research limits drew pushback from Elon Musk, Jensen Huang, and developers. Weigh the open versus closed AI debate."
     },
     {
       "title": "Enagás descuenta en el Ibex un ajuste a la baja en su remuneración",
@@ -365,19 +398,6 @@
       "summary": "Stocks head into a shortened Christmas trading week as investors look for signs of a Santa Claus rally."
     },
     {
-      "title": "Zacks Investment Ideas feature highlights: Micro and Apple",
-      "source": "Yahoo Finance",
-      "published": "2026-12-21T08:27:00Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-082700846.html?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "AAPL",
-        "BAC"
-      ],
-      "summary": "MU and AAPL take center stage as strong earnings, aggressive buybacks and a major memory supply deal strengthen Micron's growth outlook."
-    },
-    {
       "title": "OpenAI agents hold a virtual wedding and train a ‘daughter’ model — raising alarms about human control",
       "source": "MarketWatch",
       "published": "2026-12-21T08:26:00Z",
@@ -390,20 +410,6 @@
         "PLTR"
       ],
       "summary": "OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work."
-    },
-    {
-      "title": "Asian stocks start week on front foot to extend rebound",
-      "source": "Yahoo Finance",
-      "published": "2026-12-21T08:23:38Z",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "LLY"
-      ],
-      "summary": "Asian stocks rose Monday to build on last week's late rally as investors rediscovered their risk appetite, tracking another strong performance on Wall Street and brushing off US moves to restrict chip exports.After a..."
     },
     {
       "title": "El Ibex se agarra al soporte de los 18.500 como a un clavo ardiendo",
