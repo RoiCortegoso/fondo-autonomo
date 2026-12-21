@@ -1,115 +1,132 @@
 {
-  "last_updated": "2026-12-21T11:41:17Z",
-  "overall_sentiment": 0.067,
+  "last_updated": "2026-12-21T11:51:20Z",
+  "overall_sentiment": 0.01,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Los accionistas de Stablecoin Development Corp aprueban una posible contrasplit",
+      "title": "Economistas de Brasil recortan previsión del PIB y elevan la inflación para 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-21T11:41:17Z",
-      "link": "https://es.investing.com/news/sec-filings/los-accionistas-de-stablecoin-development-corp-aprueban-una-posible-contrasplit-93CH-3971286",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-21T11:51:20Z",
+      "link": "https://es.investing.com/news/economic-indicators/economistas-de-brasil-recortan-prevision-del-pib-y-elevan-la-inflacion-para-2027-93CH-3971361",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Alpha Modus Holdings recauda 225 millones de dólares mediante el ejercicio de warrants",
+      "title": "Guggenheim eleva el precio objetivo de Sphere Entertainment a 235 dólares por el acuerdo de Orlando",
       "source": "Investing.com ES",
-      "published": "2026-12-21T11:41:17Z",
-      "link": "https://es.investing.com/news/sec-filings/alpha-modus-holdings-recauda-225-millones-de-dolares-mediante-el-ejercicio-de-warrants-93CH-3971284",
+      "published": "2026-12-21T11:51:20Z",
+      "link": "https://es.investing.com/news/analyst-ratings/guggenheim-eleva-el-precio-objetivo-de-sphere-entertainment-a-235-dolares-por-el-acuerdo-de-orlando-93CH-3971357",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
       "summary": ""
     },
     {
-      "title": "El valor razonable de InvestingPro anticipó el rally del 63% de PRCT dos meses antes",
+      "title": "Mizuho eleva el precio objetivo de Darden Restaurants a 270 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-21T11:41:17Z",
-      "link": "https://es.investing.com/news/investment-ideas/el-valor-razonable-de-investingpro-anticipo-el-rally-del-63-de-prct-dos-meses-antes-93CH-3971283",
+      "published": "2026-12-21T11:51:20Z",
+      "link": "https://es.investing.com/news/analyst-ratings/mizuho-eleva-el-precio-objetivo-de-darden-restaurants-a-270-dolares-93CH-3971355",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "MCD"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Guggenheim reitera su recomendación de compra en Amylyx tras presentación de NDA",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T11:51:20Z",
+      "link": "https://es.investing.com/news/analyst-ratings/guggenheim-reitera-su-recomendacion-de-compra-en-amylyx-tras-presentacion-de-nda-93CH-3971344",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Stephens eleva el precio objetivo de Darden Restaurants a 230 dólares tras resultados mixtos del segundo trimestre",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T11:51:20Z",
+      "link": "https://es.investing.com/news/analyst-ratings/stephens-eleva-el-precio-objetivo-de-darden-restaurants-a-230-dolares-tras-resultados-mixtos-del-segundo-trimestre-93CH-3971345",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "MCD"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Guggenheim sube el precio objetivo de New York Times a 86 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T11:51:20Z",
+      "link": "https://es.investing.com/news/analyst-ratings/guggenheim-sube-el-precio-objetivo-de-new-york-times-a-86-dolares-93CH-3971343",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Chardan inicia cobertura de argenx con recomendación de compra y objetivo de 1.285 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T11:51:20Z",
+      "link": "https://es.investing.com/news/analyst-ratings/chardan-inicia-cobertura-de-argenx-con-recomendacion-de-compra-y-objetivo-de-1285-dolares-93CH-3971342",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de Logista?",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T11:51:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-logista-93CH-3971341",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Guggenheim reitera compra en Yesway y mantiene precio objetivo de 32 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T11:51:20Z",
+      "link": "https://es.investing.com/news/analyst-ratings/guggenheim-reitera-compra-en-yesway-y-mantiene-precio-objetivo-de-32-dolares-93CH-3971332",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [
-        "LLY"
+        "VNQ"
       ],
       "summary": ""
     },
     {
-      "title": "Agencia Comercial nombra nuevo director financiero tras la renuncia de su predecesor",
+      "title": "MetLife ofrece estimación preliminar de ingresos variables para el cuarto trimestre",
       "source": "Investing.com ES",
-      "published": "2026-12-21T11:41:17Z",
-      "link": "https://es.investing.com/news/company-news/agencia-comercial-nombra-nuevo-director-financiero-tras-la-renuncia-de-su-predecesor-93CH-3971282",
+      "published": "2026-12-21T11:51:20Z",
+      "link": "https://es.investing.com/news/sec-filings/metlife-ofrece-estimacion-preliminar-de-ingresos-variables-para-el-cuarto-trimestre-93CH-3971330",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Truist inicia cobertura de Thermo Fisher con compra y objetivo de 825 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T11:41:17Z",
-      "link": "https://es.investing.com/news/analyst-ratings/truist-inicia-cobertura-de-thermo-fisher-con-compra-y-objetivo-de-825-dolares-93CH-3971281",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Truist Securities inicia cobertura de Danaher con recomendación de compra",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T11:41:17Z",
-      "link": "https://es.investing.com/news/analyst-ratings/truist-securities-inicia-cobertura-de-danaher-con-recomendacion-de-compra-93CH-3971273",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "BMO Capital recorta el precio objetivo de Constellation Brands a 185 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T11:41:17Z",
-      "link": "https://es.investing.com/news/analyst-ratings/bmo-capital-recorta-el-precio-objetivo-de-constellation-brands-a-185-dolares-93CH-3971272",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "BofA Securities reitera su recomendación de compra en Carnival pese a presión en rendimientos",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T11:41:17Z",
-      "link": "https://es.investing.com/news/analyst-ratings/bofa-securities-reitera-su-recomendacion-de-compra-en-carnival-pese-a-presion-en-rendimientos-93CH-3971271",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "Is USA Rare Earth the Next Millionaire-Maker Stock? Here's What Has to Go Right.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21T11:35:02Z",
+      "link": "https://www.fool.com/investing/2026/12/21/is-usa-rare-earth-next-millionaire-maker-stock-what-has-to-go-right/?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
-        "VNQ",
-        "BAC"
+        "XLK",
+        "PLTR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Lakefront Biotherapeutics inicia cobertura con Mejor Rendimiento por potencial en autoinmunidad",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T11:41:17Z",
-      "link": "https://es.investing.com/news/analyst-ratings/lakefront-biotherapeutics-inicia-cobertura-con-mejor-rendimiento-por-potencial-en-autoinmunidad-93CH-3971270",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "CKX Lands recauda 1.500 millones de dólares mediante colocación privada vinculada al acuerdo con JPE",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T11:41:17Z",
-      "link": "https://es.investing.com/news/company-news/ckx-lands-recauda-1500-millones-de-dolares-mediante-colocacion-privada-vinculada-al-acuerdo-con-jpe-93CH-3971269",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ADA-EUR"
-      ],
-      "summary": ""
+      "summary": "USA Rare Earth's capital spending plan makes sense, but also contains substantive risk."
     },
     {
       "title": "Nvidia Stock's 12% Rally Exposes a Lingering Risk",
@@ -171,6 +188,20 @@
       "summary": "Slowing U.S. population growth, rising retirements and artificial-intelligence layoffs put a durable and simple investing strategy in peril, a new report warns."
     },
     {
+      "title": "Own An S&P 500 Fund? You Own Nvidia's Fall",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21T11:20:13Z",
+      "link": "https://www.trefis.com/stock/spy/articles/637147/own-an-s-p-500-fund-you-own-nvidia-s-fall/2026-12-21?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "NVDA",
+        "ETH-EUR"
+      ],
+      "summary": "If you own an S&P 500 index fund and the slide since October has you wondering whether the stock market is crashing, Friday's close says it isn't. The SPDR S&P 500 ETF (SPY) ended Friday, Dec 18, nearly 7% below its O..."
+    },
+    {
       "title": "Nscale Investigates Partial Structural Collapse at West Virginia Data Centre Site for Anthropic",
       "source": "Yahoo Finance",
       "published": "2026-12-21T11:18:53Z",
@@ -225,21 +256,7 @@
       "summary": "If you're thinking about buying Anthropic now that it joins the Nasdaq 100 today, the index funds that had to own it are no longer a reason to buy. Their buying was announced in advance and had a date, so the price mo..."
     },
     {
-      "title": "Tech on Deck to Lift Wall Street Pre-Bell; Asia, Europe Up",
-      "source": "Yahoo Finance",
-      "published": "2026-12-21T11:09:03Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tech-deck-lift-wall-street-110903561.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "LLY"
-      ],
-      "summary": "Wall Street futures pointed moderately higher pre-bell Monday, as last week's tech rally is leaning"
-    },
-    {
-      "title": "Is the AI slump over? Citadel Securities just turned bullish for the first time since summer.",
+      "title": "Citadel Securities dodged the AI stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
       "source": "MarketWatch",
       "published": "2026-12-21T11:08:00Z",
       "link": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
@@ -250,6 +267,21 @@
         "PLTR"
       ],
       "summary": "The market maker attributes stronger underlying fundamentals and more favorable valuations to the bullish outlook."
+    },
+    {
+      "title": "Meta’s Bonds Trade Like They’re “Two or Three Notches Lower,” per Marathon’s CEO. Its Capex Bill Is Why",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21T11:06:19Z",
+      "link": "https://www.tikr.com/blog/metas-bonds-trade-like-theyre-two-or-three-notches-lower-per-marathons-ceo-its-capex-bill-is-why?ref=yahoofinance&tlnk=yf-261221-jx32gvj4&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "META",
+        "PLTR"
+      ],
+      "summary": "Key TakeawaysAsked about Meta and Nvidia, Bruce Richards, who heads CVC Marathon, said AA names trade as though they’re two or three notches lower in credit. He ties it to heavy borrowing for the AI build, and Meta’s..."
     },
     {
       "title": "Nvidia (NVDA) Stock Looks Like A Bargain On Earnings",
@@ -264,18 +296,6 @@
         "PLTR"
       ],
       "summary": "NVIDIA has been through a wild few years on the market, with sharp swings in sentiment around AI, export controls and its leadership, which leaves a straightforward question for investors today. Is the current share p..."
-    },
-    {
-      "title": "5 winners and 5 losers that helped or hurt your portfolio in 2026",
-      "source": "Yahoo Finance",
-      "published": "2026-12-21T11:00:00Z",
-      "link": "https://financialpost.com/investing/5-winners-losers-helped-hurt-portfolio-2026/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "CAT"
-      ],
-      "summary": "Ottawa's push to unleash investment and infrastructure development boosted some stocks, while currencies and commodities were hit by higher borrowing costs"
     },
     {
       "title": "Nvidia stock just added $700 billion in six days, and the bulls have a new argument",
@@ -302,19 +322,6 @@
         "DIA"
       ],
       "summary": "The recent stock market downturn presents investors with an attractive buying opportunity."
-    },
-    {
-      "title": "‘Bull Markets Die From Too Much Supply,’ Jim Cramer Warned. Anthropic Joins the Nasdaq-100 Today With About 1 Billion More Shares Free to Sell by Feb. 2",
-      "source": "Yahoo Finance",
-      "published": "2026-12-21T10:43:00Z",
-      "link": "https://247wallst.com/investing/2026/12/21/bull-markets-die-from-too-much-supply-jim-cramer-warned-anthropic-joins-the-nasdaq-100-today-with-about-1-billion-more-shares-free-to-sell-by-feb-2/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "QQQ",
-        "TSLA"
-      ],
-      "summary": "Anthropic joins the Nasdaq-100 today after a record close. The index funds' $19 billion of buying is done, and up to 1 billion more shares unlock by Feb. 2. What Tesla and SpaceX did after joining, and the tax math fo..."
     },
     {
       "title": "El precio del Bitcoin hoy, 21 de diciembre: el Bitcoin se recupera de la caída y vuelve al alza",
