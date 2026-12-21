@@ -1,13 +1,61 @@
 {
-  "last_updated": "2026-12-21T16:21:21Z",
-  "overall_sentiment": -0.095,
+  "last_updated": "2026-12-21T16:31:22Z",
+  "overall_sentiment": -0.024,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "La acción de Supernus alcanza máximos históricos en 33,22 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T16:31:22Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-supernus-alcanza-maximos-historicos-en-3322-dolares-93CH-3971819",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Alphabet sube +4% hoy: ¿las acciones GOOGL siguen baratas? ¿Vale la pena invertir?",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T16:31:22Z",
+      "link": "https://es.investing.com/news/stock-market-news/alphabet-sube-4-hoy-las-acciones-googl-siguen-baratas-vale-la-pena-invertir-3971818",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "GOOGL"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Novo Nordisk presenta una queja ante la ITC por importaciones de semaglutida",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T16:31:22Z",
+      "link": "https://es.investing.com/news/stock-market-news/novo-nordisk-presenta-una-queja-ante-la-itc-por-importaciones-de-semaglutida-3971815",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVO"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Zealand Pharma recibe aceptación de la FDA para la resubmisión del NDA de dasiglucagón",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T16:31:22Z",
+      "link": "https://es.investing.com/news/company-news/zealand-pharma-recibe-aceptacion-de-la-fda-para-la-resubmision-del-nda-de-dasiglucagon-93CH-3971813",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV",
+        "JNJ",
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
       "title": "La acción de Wintrust Financial Corp ADR toca mínimos de 52 semanas en 25,12 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-21T16:21:21Z",
+      "published": "2026-12-21T16:31:22Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-wintrust-financial-corp-adr-toca-minimos-de-52-semanas-en-2512-dolares-93CH-3971808",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -17,7 +65,7 @@
     {
       "title": "Amazon abre su tienda al asistente de IA Instinct en un giro estratégico notable",
       "source": "Investing.com ES",
-      "published": "2026-12-21T16:21:21Z",
+      "published": "2026-12-21T16:31:22Z",
       "link": "https://es.investing.com/news/stock-market-news/amazon-abre-su-tienda-al-asistente-de-ia-instinct-en-un-giro-estrategico-notable-3971805",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -29,7 +77,7 @@
     {
       "title": "Las acciones de Anthropic caen en su primer día en el Nasdaq 100",
       "source": "Investing.com ES",
-      "published": "2026-12-21T16:21:21Z",
+      "published": "2026-12-21T16:31:22Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-anthropic-caen-en-su-primer-dia-en-el-nasdaq-100-3971804",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -42,7 +90,7 @@
     {
       "title": "La acción de Nextdoor alcanza un máximo de 52 semanas en 2,74 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-21T16:21:21Z",
+      "published": "2026-12-21T16:31:22Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-nextdoor-alcanza-un-maximo-de-52-semanas-en-274-dolares-93CH-3971801",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -52,7 +100,7 @@
     {
       "title": "El Senado de EE.UU. confirma a nuevos altos cargos del Departamento del Tesoro",
       "source": "Investing.com ES",
-      "published": "2026-12-21T16:21:21Z",
+      "published": "2026-12-21T16:31:22Z",
       "link": "https://es.investing.com/news/economy-news/el-senado-de-eeuu-confirma-a-nuevos-altos-cargos-del-departamento-del-tesoro-3971800",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -64,53 +112,13 @@
     {
       "title": "NinjaTrader planea ampliar sus futuros perpetuos sobre acciones individuales con Nvidia a la cabeza",
       "source": "Investing.com ES",
-      "published": "2026-12-21T16:21:21Z",
+      "published": "2026-12-21T16:31:22Z",
       "link": "https://es.investing.com/news/stock-market-news/ninjatrader-planea-ampliar-sus-futuros-perpetuos-sobre-acciones-individuales-con-nvidia-a-la-cabeza-3971797",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "NVDA"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Mudrick Capital recauda un fondo de 500 millones de dólares para reestructuraciones de deuda",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T16:21:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/mudrick-capital-recauda-un-fondo-de-500-millones-de-dolares-para-reestructuraciones-de-deuda-93CH-3971796",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué caen hoy las acciones de Micron Technology?",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T16:21:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-micron-technology-93CH-3971795",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Advanced Micro Devices?",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T16:21:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-advanced-micro-devices-93CH-3971794",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de IREN?",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T16:21:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-iren-93CH-3971792",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
       "summary": ""
     },
     {
