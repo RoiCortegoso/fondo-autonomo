@@ -1,115 +1,147 @@
 {
-  "last_updated": "2026-12-21T10:21:23Z",
-  "overall_sentiment": 0.091,
+  "last_updated": "2026-12-21T10:31:18Z",
+  "overall_sentiment": 0.149,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Acción de Netflix sube tras destacar Barron’s una oportunidad de compra",
+      "title": "Goldman Sachs eleva el precio objetivo de Carnival a 40 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-21T10:21:23Z",
-      "link": "https://es.investing.com/news/stock-market-news/accion-de-netflix-sube-tras-destacar-barrons-una-oportunidad-de-compra-93CH-3971193",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
+      "published": "2026-12-21T10:31:18Z",
+      "link": "https://es.investing.com/news/analyst-ratings/goldman-sachs-eleva-el-precio-objetivo-de-carnival-a-40-dolares-93CH-3971220",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [
-        "NFLX"
+        "GLD",
+        "GS"
       ],
       "summary": ""
     },
     {
-      "title": "BMO Capital reitera su calificación de Mejor Rendimiento en Hexcel con objetivo de 109 dólares",
+      "title": "Stifel sube Dollar General a compra y eleva el precio objetivo a 170 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-21T10:21:23Z",
-      "link": "https://es.investing.com/news/analyst-ratings/bmo-capital-reitera-su-calificacion-de-mejor-rendimiento-en-hexcel-con-objetivo-de-109-dolares-93CH-3971192",
+      "published": "2026-12-21T10:31:18Z",
+      "link": "https://es.investing.com/news/analyst-ratings/stifel-sube-dollar-general-a-compra-y-eleva-el-precio-objetivo-a-170-dolares-93CH-3971219",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de Technoprobe?",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T10:31:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-technoprobe-93CH-3971218",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Evercore ISI inicia cobertura de SouthState con Mejor Rendimiento y objetivo de 100 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T10:31:18Z",
+      "link": "https://es.investing.com/news/analyst-ratings/evercore-isi-inicia-cobertura-de-southstate-con-mejor-rendimiento-y-objetivo-de-100-dolares-93CH-3971213",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Evercore ISI inicia cobertura de First Citizens BancShares con objetivo de 2.100 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T10:31:18Z",
+      "link": "https://es.investing.com/news/analyst-ratings/evercore-isi-inicia-cobertura-de-first-citizens-bancshares-con-objetivo-de-2100-dolares-93CH-3971212",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El posicionamiento en acciones rebota liderado por inversores discrecionales",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T10:31:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/el-posicionamiento-en-acciones-rebota-liderado-por-inversores-discrecionales-93CH-3971210",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Rally del 6% en el SPX genera dudas sobre un suelo de mercado duradero",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T10:31:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/rally-del-6-en-el-spx-genera-dudas-sobre-un-suelo-de-mercado-duradero-93CH-3971208",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "VNQ"
+        "LLY"
       ],
       "summary": ""
     },
     {
-      "title": "¿Por qué suben hoy las acciones de Saab?",
+      "title": "¿Por qué se desploma hoy la acción de KWS SAAT?",
       "source": "Investing.com ES",
-      "published": "2026-12-21T10:21:23Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-suben-hoy-las-acciones-de-saab-93CH-3971191",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Los resultados de la semana 15 de la NFL apuntan a mejoras en las casas de apuestas",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T10:21:23Z",
-      "link": "https://es.investing.com/news/stock-market-news/los-resultados-de-la-semana-15-de-la-nfl-apuntan-a-mejoras-en-las-casas-de-apuestas-93CH-3971189",
+      "published": "2026-12-21T10:31:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-kws-saat-93CH-3971207",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Las acciones de Saab suben tras nuevo pedido de desarrollo del Gripen C/D",
+      "title": "¿Por qué sube hoy la acción de Scotts Miracle-Gro?",
       "source": "Investing.com ES",
-      "published": "2026-12-21T10:21:23Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-saab-suben-tras-nuevo-pedido-de-desarrollo-del-gripen-cd-3971185",
+      "published": "2026-12-21T10:31:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-scotts-miraclegro-93CH-3971206",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Apuesta tech: todo lo que tiene que saber para seguir batiendo al mercado",
+      "title": "Truist eleva el precio objetivo de Eli Lilly a 1.708 dólares por el crecimiento en obesidad",
       "source": "Investing.com ES",
-      "published": "2026-12-21T10:21:23Z",
-      "link": "https://es.investing.com/news/stock-market-news/apuesta-tech-todo-lo-que-tiene-que-saber-para-seguir-batiendo-al-mercado-3971183",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Technoprobe lanza programa de recompra de acciones y sube un 3%",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T10:21:23Z",
-      "link": "https://es.investing.com/news/stock-market-news/technoprobe-lanza-programa-de-recompra-de-acciones-y-sube-un-3-3971179",
+      "published": "2026-12-21T10:31:18Z",
+      "link": "https://es.investing.com/news/analyst-ratings/truist-eleva-el-precio-objetivo-de-eli-lilly-a-1708-dolares-por-el-crecimiento-en-obesidad-93CH-3971202",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
-      "matched_tickers": [],
+      "matched_tickers": [
+        "LLY"
+      ],
       "summary": ""
     },
     {
-      "title": "Bolsa esta semana: solo 3 jornadas y el PCE como árbitro",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T10:21:23Z",
-      "link": "https://es.investing.com/news/stock-market-news/bolsa-esta-semana-solo-3-jornadas-y-el-pce-como-arbitro-3971178",
+      "title": "Enagás descuenta en el Ibex un ajuste a la baja en su remuneración",
+      "source": "Expansión Mercados",
+      "published": "2026-12-21T10:21:19Z",
+      "link": "https://www.expansion.com/mercados/2026/12/21/enagas-descuenta-ibex-ajuste-baja-remuneracion.html",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "SOL-EUR",
+        "ITX.MC",
+        "IBE.MC",
+        "BBVA.MC",
+        "CABK.MC",
+        "AMS.MC",
+        "TEF.MC",
+        "FER.MC",
         "ADA-EUR"
       ],
-      "summary": ""
+      "summary": "Las acciones de Enagás sufren hoy un severo correctivo en el Ibex. Los inversores se hacen eco del temor a un ajuste a la baja en las tarifas reguladas por la Comisión Nacional de los Mercados y la Competencia (CNMC)...."
     },
     {
-      "title": "Piper Sandler inicia cobertura de Rocket Cos con sobreponderación y objetivo de 18 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T10:21:23Z",
-      "link": "https://es.investing.com/news/analyst-ratings/piper-sandler-inicia-cobertura-de-rocket-cos-con-sobreponderacion-y-objetivo-de-18-dolares-93CH-3971176",
+      "title": "The three hurdles holding back stocks are gone, says Morgan Stanley. Here’s where to put your money next.",
+      "source": "MarketWatch",
+      "published": "2026-12-21T10:21:00Z",
+      "link": "https://www.marketwatch.com/story/the-three-hurdles-holding-back-stocks-are-gone-says-morgan-stanley-heres-where-to-put-your-money-next-c109fccc?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "UWM Holdings inicia cobertura en Neutral por Piper Sandler con objetivo de 1,10 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T10:21:23Z",
-      "link": "https://es.investing.com/news/analyst-ratings/uwm-holdings-inicia-cobertura-en-neutral-por-piper-sandler-con-objetivo-de-110-dolares-93CH-3971175",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "SPY",
+        "BAC"
+      ],
+      "summary": "The bond market has worked out before the Federal Reserve that it’s probably tightened enough already. The lag between yields topping and stocks bottoming is exactly the same as 2018, Morgan Stanley says."
     },
     {
       "title": "‘I almost blew a gasket’: I put $5,000 in a 529 for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
@@ -261,6 +293,21 @@
       "summary": "Nvidia once was a surefire AI bet."
     },
     {
+      "title": "The Zacks Analyst Blog Highlights NVIDIA and Micron Technology",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21T09:12:00Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-nvidia-091200478.html?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR",
+        "LLY"
+      ],
+      "summary": "MU gains momentum on record results, robust AI memory demand and upbeat guidance, positioning the stock for a potential early Santa Claus rally."
+    },
+    {
       "title": "Retail Therapy — Consumer ETFs Diverge, But KMX, TSLA, FNKO Rally, WOOF, STLA, LEN Stocks Lead The Declines",
       "source": "Yahoo Finance",
       "published": "2026-12-21T09:06:35Z",
@@ -347,24 +394,6 @@
       "summary": "Asian stocks rose Monday to build on last week's late rally as investors rediscovered their risk appetite, tracking another strong performance on Wall Street and brushing off US moves to restrict chip exports.After a..."
     },
     {
-      "title": "Microsoft, Amazon, and Google Renting AI Power to China? Former Biden Official Chris McGuire Says ‘They Still Do’",
-      "source": "Yahoo Finance",
-      "published": "2026-12-21T07:30:38Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-amazon-google-renting-ai-073038263.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "GOOGL",
-        "AMZN",
-        "ORCL",
-        "INTC",
-        "PLTR"
-      ],
-      "summary": "Large U.S. cloud providers still rent artificial intelligence chip power to Chinese companies from U.S. data centers, a former President Joe Biden official said, warning that this gap could turn northern Virginia into..."
-    },
-    {
       "title": "El Ibex se agarra al soporte de los 18.500 como a un clavo ardiendo",
       "source": "Expansión Mercados",
       "published": "2026-12-21T07:26:25Z",
@@ -449,30 +478,6 @@
         "FER.MC"
       ],
       "summary": "La empresa de ingeniería vuelve al Ibex hoy después de abandonarlo en junio de 2019 y ser sustituida por MásMóvil. Técnicas Reunidas llega tras subir casi un 22% en 2026 y con el respaldo de los analistas. Leer"
-    },
-    {
-      "title": "De Al Pacino a Rafa Nadal, cinco lecciones para gestionar el ahorro",
-      "source": "Expansión Mercados",
-      "published": "2026-12-20T23:05:41Z",
-      "link": "https://www.expansion.com/inversion/2026/12/21/pacino-rafa-nadal-cinco-lecciones-gestionar-ahorro.html",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "EWJ",
-        "LLY",
-        "ADA-EUR"
-      ],
-      "summary": "¿Qué tienen en común un icono de Hollywood, un escritor inmortal, una actriz de éxito, una leyenda del tenis y uno de los músicos más influyentes de la historia? Más allá de la fama y el éxito arrollador en sus respec..."
-    },
-    {
-      "title": "Antón Díez (N26): “No buscamos guerra de remuneración, sino crear lealtad”",
-      "source": "Expansión Mercados",
-      "published": "2026-12-20T23:01:59Z",
-      "link": "https://www.expansion.com/podcasts/en-accion/2026/12/21/anton-diez-n26-buscamos-guerra-remuneracion-crear-lealtad.html",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "A menudo se asocia a los neobancos con las generaciones más jóvenes y con la búsqueda rápida de la última oferta de rentabilidad para el ahorro. Leer"
     }
   ]
 }
