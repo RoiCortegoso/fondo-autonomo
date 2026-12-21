@@ -1,13 +1,70 @@
 {
-  "last_updated": "2026-12-21T06:41:34Z",
+  "last_updated": "2026-12-21T06:51:33Z",
   "overall_sentiment": 0.086,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Mizuho mejora la calificación de CubeSmart con precio objetivo de 47 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T06:51:33Z",
+      "link": "https://es.investing.com/news/analyst-ratings/mizuho-mejora-la-calificacion-de-cubesmart-con-precio-objetivo-de-47-dolares-93CH-3971032",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la Acción de Sterling and Wilson Energía renovable?",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T06:51:33Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-sterling-and-wilson-energia-renovable-93CH-3971031",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "ENEL.MI"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "JPMorgan elige sus 7 valores financieros europeos favoritos para 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T06:51:33Z",
+      "link": "https://es.investing.com/news/stock-market-news/jpmorgan-elige-sus-7-valores-financieros-europeos-favoritos-para-2027-3971027",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "JPM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El mercado laboral de Singapur creció en el tercer trimestre",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T06:51:33Z",
+      "link": "https://es.investing.com/news/economic-indicators/el-mercado-laboral-de-singapur-crecio-en-el-tercer-trimestre-93CH-3971020",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de WeRide se disparan al iniciar producción en masa de robotaxis",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T06:51:33Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-weride-se-disparan-al-iniciar-produccion-en-masa-de-robotaxis-3971021",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "TSLA",
+        "UBER"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Director de Chemung Financial compra acciones por 423.132 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-21T06:41:34Z",
+      "published": "2026-12-21T06:51:33Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-chemung-financial-compra-acciones-por-423132-dolares-93CH-3971018",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +74,7 @@
     {
       "title": "El CFO de Team Inc compra acciones por valor de 95.711 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-21T06:41:34Z",
+      "published": "2026-12-21T06:51:33Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-team-inc-compra-acciones-por-valor-de-95711-dolares-93CH-3971017",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +84,7 @@
     {
       "title": "¿Por qué las acciones de WeRide se disparan hoy?",
       "source": "Investing.com ES",
-      "published": "2026-12-21T06:41:34Z",
+      "published": "2026-12-21T06:51:33Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-weride-se-disparan-hoy-93CH-3971016",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +94,7 @@
     {
       "title": "El centro de datos de Nscale sufre un derrumbe en el proyecto de Anthropic",
       "source": "Investing.com ES",
-      "published": "2026-12-21T06:41:34Z",
+      "published": "2026-12-21T06:51:33Z",
       "link": "https://es.investing.com/news/stock-market-news/el-centro-de-datos-de-nscale-sufre-un-derrumbe-en-el-proyecto-de-anthropic-93CH-3971015",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,7 +104,7 @@
     {
       "title": "¿Por qué se dispara hoy la acción de Ascletis Pharma?",
       "source": "Investing.com ES",
-      "published": "2026-12-21T06:41:34Z",
+      "published": "2026-12-21T06:51:33Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-ascletis-pharma-93CH-3971014",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -56,77 +113,6 @@
         "JNJ",
         "SAN.PA"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Ascletis suben un 7% por estudio de obesidad en EE.UU.",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T06:41:34Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-ascletis-suben-un-7-por-estudio-de-obesidad-en-eeuu-93CH-3971011",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Palliser dice que Hirose Electric está infravalorada y pide recompra de 200.000 millones de yenes",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T06:41:34Z",
-      "link": "https://es.investing.com/news/stock-market-news/palliser-dice-que-hirose-electric-esta-infravalorada-y-pide-recompra-de-200000-millones-de-yenes-93CH-3971010",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "EWJ",
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Goldman Sachs elige sus favoritas en el sector robótico de Corea del Sur",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T06:41:34Z",
-      "link": "https://es.investing.com/news/stock-market-news/goldman-sachs-elige-sus-favoritas-en-el-sector-robotico-de-corea-del-sur-3971009",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "GLD",
-        "GS"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "La bolsa hoy: IBEX 35, Euro Dólar, BCE y tipos, Bitcoin y petróleo",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T06:41:34Z",
-      "link": "https://es.investing.com/news/stock-market-news/la-bolsa-hoy-ibex-35-euro-dolar-bce-y-tipos-bitcoin-y-petroleo-3971007",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLE",
-        "USO",
-        "XOM",
-        "CVX",
-        "TTE.PA",
-        "ITX.MC",
-        "IBE.MC",
-        "SAN.MC",
-        "BBVA.MC",
-        "CABK.MC",
-        "AMS.MC",
-        "TEF.MC",
-        "FER.MC",
-        "BTC-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué se dispara hoy la acción de Kia?",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T06:41:34Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-kia-93CH-3971006",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
       "summary": ""
     },
     {
@@ -213,6 +199,18 @@
         "BAC"
       ],
       "summary": "Hormel's stock is back to 2013 prices while its dividend is about 3.5 times bigger, and I think that gap deserves a close look from patient income investors."
+    },
+    {
+      "title": "A 69-Year-Old Retiree Bought 93 Gold Coins in Her IRA for About $100,000 in 2016. They’re Now Worth About $343,000, and Her Required Withdrawals Can Come Out in Coins",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21T04:17:00Z",
+      "link": "https://247wallst.com/personal-finance/2026/12/20/a-69-year-old-retiree-bought-93-gold-coins-in-her-ira-for-about-100000-in-2016-theyre-now-worth-about-343000-and-her-required-withdrawals-can-come-out-in-coins/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GLD"
+      ],
+      "summary": "A 69-year-old who moved $100,000 of her IRA into gold coins in 2016 has about $343,000 in gold. Here's how required withdrawals work for gold in an IRA, in coins or cash."
     },
     {
       "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
@@ -327,24 +325,6 @@
         "TSLA"
       ],
       "summary": "Tesla shares have risen more than 17-fold since Fundstrat first picked the stock at a split-adjusted $23 in January 2019."
-    },
-    {
-      "title": "SPCX, NVDA, TSLA, MU, ORCL: Why Retail Traders Couldn't Take Their Eyes Off These Stocks Last Week",
-      "source": "Yahoo Finance",
-      "published": "2026-12-21T02:20:58Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/spcx-nvda-tsla-mu-orcl-why-retail-traders-couldnt-take-their-eyes-off-these-stocks-last-week/cNdfsuBRadF?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "TSLA",
-        "ORCL",
-        "PLTR",
-        "COST",
-        "HD"
-      ],
-      "summary": "SpaceX called off Starship's major test, Nvidia got pulled deeper into Washington's chip fight, and Micron and Oracle served up record numbers with caveats."
     },
     {
       "title": "Técnicas Reunidas vuelve hoy al Ibex siete años después con un potencial del 24%",
