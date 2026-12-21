@@ -1,13 +1,59 @@
 {
-  "last_updated": "2026-12-21T21:01:17Z",
-  "overall_sentiment": 0.086,
+  "last_updated": "2026-12-21T21:11:17Z",
+  "overall_sentiment": 0.071,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "La acción de Lattice Semiconductor alcanza máximos históricos en 190,13 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T21:11:17Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-lattice-semiconductor-alcanza-maximos-historicos-en-19013-dolares-93CH-3971922",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SMH",
+        "AVGO",
+        "TXN"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El último lanzamiento de Anthropic golpea las acciones de Autodesk y Synopsys",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T21:11:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/el-ultimo-lanzamiento-de-anthropic-golpea-las-acciones-de-autodesk-y-synopsys-3971919",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Wells Fargo revela sus mejores opciones en Transporte para 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T21:11:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/wells-fargo-revela-sus-mejores-opciones-en-transporte-para-2027-3971918",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de SpaceX donadas por Musk llegan a niños de EE.UU. a través de las Cuentas Trump",
+      "source": "Investing.com ES",
+      "published": "2026-12-21T21:11:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-spacex-donadas-por-musk-llegan-a-ninos-de-eeuu-a-traves-de-las-cuentas-trump-3971915",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Acciones de AlTi Global suben por negociaciones de compra",
       "source": "Investing.com ES",
-      "published": "2026-12-21T21:01:17Z",
+      "published": "2026-12-21T21:11:17Z",
       "link": "https://es.investing.com/news/stock-market-news/acciones-de-alti-global-suben-por-negociaciones-de-compra-3971913",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -17,7 +63,7 @@
     {
       "title": "¿Por qué se desploman hoy las acciones de Viking Therapeutics?",
       "source": "Investing.com ES",
-      "published": "2026-12-21T21:01:17Z",
+      "published": "2026-12-21T21:11:17Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploman-hoy-las-acciones-de-viking-therapeutics-93CH-3971910",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +73,7 @@
     {
       "title": "Stifel reitera su calificación de Hold en FactSet ante el avance de la IA",
       "source": "Investing.com ES",
-      "published": "2026-12-21T21:01:17Z",
+      "published": "2026-12-21T21:11:17Z",
       "link": "https://es.investing.com/news/analyst-ratings/stifel-reitera-su-calificacion-de-hold-en-factset-ante-el-avance-de-la-ia-93CH-3971909",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,7 +85,7 @@
     {
       "title": "¿Por qué se dispara hoy la acción de Roblox?",
       "source": "Investing.com ES",
-      "published": "2026-12-21T21:01:17Z",
+      "published": "2026-12-21T21:11:17Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-roblox-93CH-3971908",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -49,7 +95,7 @@
     {
       "title": "¿Por qué sube hoy la acción de GE Aerospace?",
       "source": "Investing.com ES",
-      "published": "2026-12-21T21:01:17Z",
+      "published": "2026-12-21T21:11:17Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-ge-aerospace-93CH-3971905",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -63,53 +109,13 @@
     {
       "title": "¿Por qué sube hoy la acción de Boeing?",
       "source": "Investing.com ES",
-      "published": "2026-12-21T21:01:17Z",
+      "published": "2026-12-21T21:11:17Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-boeing-93CH-3971904",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
         "BA"
       ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué las acciones de Centene suben hoy?",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T21:01:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-centene-suben-hoy-93CH-3971903",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Elevance Health?",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T21:01:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-elevance-health-93CH-3971902",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué las acciones de Oscar Health suben hoy?",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T21:01:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-oscar-health-suben-hoy-93CH-3971901",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de MARA Holdings?",
-      "source": "Investing.com ES",
-      "published": "2026-12-21T21:01:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-mara-holdings-93CH-3971900",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
       "summary": ""
     },
     {
