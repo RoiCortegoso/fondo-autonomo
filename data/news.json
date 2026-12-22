@@ -1,13 +1,33 @@
 {
-  "last_updated": "2026-12-22T20:41:40Z",
-  "overall_sentiment": -0.057,
+  "last_updated": "2026-12-22T20:51:17Z",
+  "overall_sentiment": 0.0,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "La FDA aprueba dos nuevos productos Advil de ibuprofeno sin receta de Haleon",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T20:51:17Z",
+      "link": "https://es.investing.com/news/company-news/la-fda-aprueba-dos-nuevos-productos-advil-de-ibuprofeno-sin-receta-de-haleon-93CH-3972995",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de German American Bancorp vende acciones por 342.268 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T20:51:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-german-american-bancorp-vende-acciones-por-342268-dolares-93CH-3972994",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "River City Bank supera los 5.000 millones en préstamos y se une al Russell 2000",
       "source": "Investing.com ES",
-      "published": "2026-12-22T20:41:40Z",
+      "published": "2026-12-22T20:51:17Z",
       "link": "https://es.investing.com/news/company-news/river-city-bank-supera-los-5000-millones-en-prestamos-y-se-une-al-russell-2000-93CH-3972993",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -19,7 +39,7 @@
     {
       "title": "Co-director ejecutivo interino de DataMeds AI compra acciones por 10.900 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-22T20:41:40Z",
+      "published": "2026-12-22T20:51:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/codirector-ejecutivo-interino-de-datameds-ai-compra-acciones-por-10900-dolares-93CH-3972992",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -32,7 +52,7 @@
     {
       "title": "El CFO de Bluerock Homes Trust compra 54.000 dólares en acciones preferentes",
       "source": "Investing.com ES",
-      "published": "2026-12-22T20:41:40Z",
+      "published": "2026-12-22T20:51:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-bluerock-homes-trust-compra-54000-dolares-en-acciones-preferentes-93CH-3972991",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -40,9 +60,9 @@
       "summary": ""
     },
     {
-      "title": "Nike estudió poner fin al acuerdo vitalicio con LeBron James",
+      "title": "Nike estudió poner fin al contrato vitalicio con LeBron James por una liga rival",
       "source": "Investing.com ES",
-      "published": "2026-12-22T20:41:40Z",
+      "published": "2026-12-22T20:51:17Z",
       "link": "https://es.investing.com/news/stock-market-news/nike-estudio-poner-fin-al-acuerdo-vitalicio-con-lebron-james-3972989",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -52,7 +72,7 @@
     {
       "title": "SpaceX atrapa el orbitador Starship en la torre de lanzamiento en un vuelo histórico",
       "source": "Investing.com ES",
-      "published": "2026-12-22T20:41:40Z",
+      "published": "2026-12-22T20:51:17Z",
       "link": "https://es.investing.com/news/stock-market-news/spacex-atrapa-el-orbitador-starship-en-la-torre-de-lanzamiento-en-un-vuelo-historico-3972986",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -62,7 +82,7 @@
     {
       "title": "La acción de Nuveen Dividend Advantage Municipal cae a un mínimo anual de 9,52 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-22T20:41:40Z",
+      "published": "2026-12-22T20:51:17Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-nuveen-dividend-advantage-municipal-cae-a-un-minimo-anual-de-952-dolares-93CH-3972982",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -72,7 +92,7 @@
     {
       "title": "Vicepresidente de XAI tipo flotante compra 14.330 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-22T20:41:40Z",
+      "published": "2026-12-22T20:51:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/vicepresidente-de-xai-tipo-flotante-compra-14330-dolares-en-acciones-93CH-3972980",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -85,7 +105,7 @@
     {
       "title": "Evaluador independiente detecta fallos en la supervisión de IA de Anthropic",
       "source": "Investing.com ES",
-      "published": "2026-12-22T20:41:40Z",
+      "published": "2026-12-22T20:51:17Z",
       "link": "https://es.investing.com/news/stock-market-news/evaluador-independiente-detecta-fallos-en-la-supervision-de-ia-de-anthropic-3972978",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -93,24 +113,16 @@
       "summary": ""
     },
     {
-      "title": "La acción de Unum Group cae a su mínimos de 52 semanas en 18,30 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T20:41:40Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-unum-group-cae-a-su-minimos-de-52-semanas-en-1830-dolares-93CH-3972973",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de SharkNinja caen tras advertencia de la FDA sobre mascarillas LED",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T20:41:40Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-sharkninja-caen-tras-advertencia-de-la-fda-sobre-mascarillas-led-3972971",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+      "source": "MarketWatch",
+      "published": "2026-12-22T20:45:00Z",
+      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "CAT"
+      ],
+      "summary": "“Her employer does not offer any retirement plan.”"
     },
     {
       "title": "Nvidia's Credit Rating Downgraded by S&P Global Ratings Over Executive Oversight Deficiencies",
@@ -151,6 +163,19 @@
         "PLTR"
       ],
       "summary": "Michael Burry Reopens His $208 Palantir Short as His AI Stock Skepticism Deepens"
+    },
+    {
+      "title": "Morgan Stanley Sees 98% Upside for SpaceX Stock in AI Push",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T20:19:58Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/morgan-stanley-sees-98-upside-201958813.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "The bank expects AI to drive much of SpaceX's valuation."
     },
     {
       "title": "Intel Eyes $22 Billion AI Chip Opportunity as Nvidia Stumbles",
@@ -284,16 +309,6 @@
       "summary": "Legislation designed to stem the tide of chip smuggling is sinking the sector."
     },
     {
-      "title": "Your 2026 RMD Is Due Dec. 31 and Missing It Costs 25%. These 2 ETFs Are Where the Money Goes After It Lands",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T19:33:38Z",
-      "link": "https://247wallst.com/investing/etf/2026/12/22/your-2026-rmd-is-due-dec-31-and-missing-it-costs-25-these-2-etfs-are-where-the-money-goes-after-it-lands/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": "The IRS forces your retirement money out of the account by year-end, but it never says where it has to go. Two very different funds can give that cash a job, and a missed deadline can cost you far more than you think."
-    },
-    {
       "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
       "source": "MarketWatch",
       "published": "2026-12-22T19:32:00Z",
@@ -404,20 +419,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "Protect yourself — and your family members — and limit any damage."
-    },
-    {
-      "title": "Cybersecurity is turning into the next big AI trade after an ‘unprecedented’ wave of attacks",
-      "source": "MarketWatch",
-      "published": "2026-12-22T16:40:00Z",
-      "link": "https://www.marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "PANW"
-      ],
-      "summary": "Protecting against quantum attacks was once thought of as a research question. Now, it’s starting to become an investment reality."
     },
     {
       "title": "Euríbor hoy, 22 de diciembre: baja al 3,352%, pero la hipoteca variable se encarece unos 86 euros al mes",
