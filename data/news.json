@@ -1,13 +1,85 @@
 {
-  "last_updated": "2026-12-22T08:51:16Z",
-  "overall_sentiment": 0.143,
-  "overall_sentiment_label": "Neutral",
+  "last_updated": "2026-12-22T09:01:35Z",
+  "overall_sentiment": 0.229,
+  "overall_sentiment_label": "Positivo",
   "sources_checked": 4,
   "items": [
     {
+      "title": "¿Por qué se dispara hoy la acción de West International?",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T09:01:35Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-west-international-93CH-3972255",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Acciones de Amrize suben un 4% tras interés de Elliott",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T09:01:35Z",
+      "link": "https://es.investing.com/news/stock-market-news/acciones-de-amrize-suben-4-tras-interes-del-fondo-elliott-3972254",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Directora de Impinj Meera Rao vende 619.219 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T09:01:35Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directora-de-impinj-meera-rao-vende-619219-dolares-en-acciones-93CH-3972253",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las ventas minoristas de Polonia suben un 5,4% en noviembre",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T09:01:35Z",
+      "link": "https://es.investing.com/news/economic-indicators/las-ventas-minoristas-de-polonia-suben-un-54-en-noviembre-93CH-3972251",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de Tritax Big Box REIT?",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T09:01:35Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-tritax-big-box-reit-93CH-3972249",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "VNQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¡Oferta de Año Nuevo! No esperes más: consigue un 55% de descuento en InvestingPro",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T09:01:35Z",
+      "link": "https://es.investing.com/news/stock-market-news/oferta-de-ano-nuevo-no-esperes-mas-consigue-un-55-de-descuento-en-investingpro-3972247",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Westpay se duplican tras la oferta de compra de Shift4",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T09:01:35Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-westpay-se-duplican-tras-la-oferta-de-compra-de-shift4-3972248",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "BMW retira del mercado 106.405 vehículos en EE.UU. por un fallo en el panel de instrumentos",
       "source": "Investing.com ES",
-      "published": "2026-12-22T08:51:16Z",
+      "published": "2026-12-22T09:01:35Z",
       "link": "https://es.investing.com/news/stock-market-news/bmw-retira-del-mercado-106405-vehiculos-en-eeuu-por-un-fallo-en-el-panel-de-instrumentos-93CH-3972239",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -19,7 +91,7 @@
     {
       "title": "FTSE 100: Las acciones suben impulsadas por el rally global",
       "source": "Investing.com ES",
-      "published": "2026-12-22T08:51:16Z",
+      "published": "2026-12-22T09:01:35Z",
       "link": "https://es.investing.com/news/stock-market-news/ftse-100-las-acciones-suben-impulsadas-por-el-rally-global-3972237",
       "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
@@ -32,7 +104,7 @@
     {
       "title": "SAP negocia la adquisición de Pigment, firma de planificación con IA",
       "source": "Investing.com ES",
-      "published": "2026-12-22T08:51:16Z",
+      "published": "2026-12-22T09:01:35Z",
       "link": "https://es.investing.com/news/stock-market-news/sap-negocia-la-adquisicion-de-pigment-firma-de-planificacion-con-ia-93CH-3972235",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -42,79 +114,21 @@
       "summary": ""
     },
     {
-      "title": "¿Por qué cae hoy la acción de Reckitt Benckiser?",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T08:51:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-reckitt-benckiser-93CH-3972233",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Los pedidos de exportación de Taiwán en noviembre suben un 79,4% interanual",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T08:51:16Z",
-      "link": "https://es.investing.com/news/economic-indicators/los-pedidos-de-exportacion-de-taiwan-en-noviembre-suben-un-794-interanual-93CH-3972231",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
+      "title": "Nvidia’s Jensen Huang Backs Open Model Cybersecurity As OpenAI Builds Its Own AI Stack — ‘Should Be Defended By Swarms Of Free Models’",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T08:42:42Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-jensen-huang-open-weight-models-cybersecurity-open-ai/cNdhJ3BRa4Q?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [
         "XLK",
-        "PLTR"
+        "MSFT",
+        "NVDA",
+        "PLTR",
+        "PANW",
+        "BAC"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Jefferies hace cinco predicciones para el sector de seguros de vida en EE.UU. en 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T08:51:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/jefferies-hace-cinco-predicciones-para-el-sector-de-seguros-de-vida-en-eeuu-en-2027-3972234",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ALV.DE"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "SSE vende el 50% del parque eólico Berwick Bank B a CIP",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T08:51:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/sse-vende-el-50-del-parque-eolico-berwick-bank-b-a-cip-93CH-3972212",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Rent the Runway Andrew Rau vende 12.680 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T08:51:16Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-rent-the-runway-andrew-rau-vende-12680-dolares-en-acciones-93CH-3972211",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directiva de Rent the Runway Sarah Tam vende 23.620 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T08:51:16Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directiva-de-rent-the-runway-sarah-tam-vende-23620-dolares-en-acciones-93CH-3972210",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "WPP nombra a Nick Priday como su nuevo director financiero",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T08:51:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/wpp-nombra-a-nick-priday-como-su-nuevo-director-financiero-93CH-3972208",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "Nvidia CEO Jensen Huang backs free AI models for cybersecurity as OpenAI challenges its software advantage."
     },
     {
       "title": "Is Microsoft Stock a Buy After Its Best 4-Day Run Since August?",
@@ -128,6 +142,16 @@
         "BAC"
       ],
       "summary": "The software giant's enormous backlog sheds some light on how fast the business could grow from here."
+    },
+    {
+      "title": "Asian stocks take a pause as global rebound runs out of steam",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T08:25:32Z",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-pause-global-rebound-072122670.html?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": "Asian stocks struggled to make headway Tuesday as a global rebound across markets appeared to peter out, with traders assessing the impact of fresh US curbs on chip exports that drew the ire of China.The US president..."
     },
     {
       "title": "Should You Buy the Best-Performing Magnificent Seven Stock of 2026?",
@@ -215,6 +239,21 @@
       "summary": "Key TakeawaysNvidia (NVDA) reported a 66. 9% operating margin in its latest quarter, while its January-quarter guidance implies approximately 63%."
     },
     {
+      "title": "Is Broadcom a Millionaire-Maker Stock?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T06:20:02Z",
+      "link": "https://www.fool.com/investing/2026/12/22/is-broadcom-a-millionaire-maker-stock/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "AVGO",
+        "PLTR",
+        "SOL-EUR"
+      ],
+      "summary": "Broadcom has produced solid returns over the past decade, and it looks poised to reward long-term shareholders."
+    },
+    {
       "title": "Michael Burry Vs. Steve Eisman — The ‘Big Short’ Investors Saw Trouble In AI Stocks But Had Very Different NVDA, MU And AAPL Bets In 2026",
       "source": "Yahoo Finance",
       "published": "2026-12-22T06:15:06Z",
@@ -256,54 +295,6 @@
         "ALV.DE"
       ],
       "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”"
-    },
-    {
-      "title": "Jensen Huang Says AI Models Need to Be ‘Practically Free’ to Keep Us Safe as Cybersecurity Threats Mount",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T05:18:50Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-says-ai-models-051850990.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "NVDA",
-        "PLTR",
-        "PANW",
-        "LLY",
-        "CAT"
-      ],
-      "summary": "Nvidia Corp. (NASDAQ:NVDA) CEO Jensen Huang believes companies should turn to armies of inexpensive, open-source AI models to defend against increasingly sophisticated cyberattacks. Jensen Huang Wants Free AI Models t..."
-    },
-    {
-      "title": "Caught Out By NVIDIA's Fall? Here's What Bears Saw",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T05:10:21Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/caught-nvidias-fall-heres-bears-051021009.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "On the surface, NVIDIA’s story over the period looked reassuring. Quarterly figures on record showed revenue at US$115.8b and net income at US$65.3b, with net margin slightly higher than a year earlier. Investors who..."
-    },
-    {
-      "title": "China fines fintech firm Tansun over Nvidia chip purchase disclosure",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T05:04:03Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/china-fines-fintech-firm-tansun-050403584.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "EEM",
-        "SMH",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "TSM",
-        "NU"
-      ],
-      "summary": "Investing.com -- Tansun Technology shares fell on Tuesday after China’s securities regulator imposed penalties on the fintech company and two executives over the way it disclosed an agreement to purchase Nvidia chips."
     },
     {
       "title": "Is it fair to ask a family member for a loan right before Christmas?",
