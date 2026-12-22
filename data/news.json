@@ -1,13 +1,96 @@
 {
-  "last_updated": "2026-12-22T17:43:54Z",
-  "overall_sentiment": -0.029,
+  "last_updated": "2026-12-22T17:51:32Z",
+  "overall_sentiment": 0.014,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Las acciones de American Healthcare REIT alcanzan máximos históricos a 64,67 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T17:51:32Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-american-healthcare-reit-alcanzan-maximos-historicos-a-6467-dolares-93CH-3972940",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLV",
+        "VNQ",
+        "UNH"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Las mejores selecciones de bienes de consumo de marca de Goldman Sachs para 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T17:51:32Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-mejores-selecciones-de-bienes-de-consumo-de-marca-de-goldman-sachs-para-2027-3972939",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GLD",
+        "GS"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El presidente de Deere, Cory J. Reed, vende acciones por 11.690 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T17:51:32Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-presidente-de-deere-cory-j-reed-vende-acciones-por-11690-millones-de-dolares-93CH-3972937",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Adnoc busca comprar dos petroleros GNL antiguos para exportaciones por Hormuz",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T17:51:32Z",
+      "link": "https://es.investing.com/news/stock-market-news/adnoc-busca-comprar-dos-petroleros-gnl-antiguos-para-exportaciones-por-hormuz-93CH-3972936",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "GM apuesta por Google Cloud y Gemini para su nuevo asistente OnStar",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T17:51:32Z",
+      "link": "https://es.investing.com/news/stock-market-news/gm-apuesta-por-google-cloud-y-gemini-para-su-nuevo-asistente-onstar-3972934",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GOOGL",
+        "ORCL"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "H.C. Wainwright recorta el precio objetivo de Clene tras revisión de su fármaco para ELA",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T17:51:32Z",
+      "link": "https://es.investing.com/news/analyst-ratings/hc-wainwright-recorta-el-precio-objetivo-de-clene-tras-revision-de-su-farmaco-para-ela-93CH-3972933",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué caen hoy las acciones de Space Exploration Technologies?",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T17:51:32Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-space-exploration-technologies-93CH-3972932",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Japón Post vende acciones de Aflac por 1,24 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-22T17:43:54Z",
+      "published": "2026-12-22T17:51:32Z",
       "link": "https://es.investing.com/news/insider-trading-news/japon-post-vende-acciones-de-aflac-por-124-millones-de-dolares-93CH-3972929",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -19,7 +102,7 @@
     {
       "title": "El director de First Merchants Michael J. Fisher compra 15.014 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-22T17:43:54Z",
+      "published": "2026-12-22T17:51:32Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-de-first-merchants-michael-j-fisher-compra-15014-dolares-en-acciones-93CH-3972928",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -29,91 +112,13 @@
     {
       "title": "S&P rebaja la calificación de Nvidia y aplica perspectiva negativa",
       "source": "Investing.com ES",
-      "published": "2026-12-22T17:43:54Z",
+      "published": "2026-12-22T17:51:32Z",
       "link": "https://es.investing.com/news/stock-market-news/sp-rebaja-la-calificacion-de-nvidia-y-aplica-perspectiva-negativa-3972930",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [
         "NVDA"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Boral Capital eleva el precio objetivo de Clene a 15 dólares tras revisión prioritaria de la FDA",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T17:43:54Z",
-      "link": "https://es.investing.com/news/analyst-ratings/boral-capital-eleva-el-precio-objetivo-de-clene-a-15-dolares-tras-revision-prioritaria-de-la-fda-93CH-3972926",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Chubb?",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T17:43:54Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-chubb-93CH-3972925",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Oracle?",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T17:43:54Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-oracle-93CH-3972923",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "ORCL"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué caen hoy las acciones de Micron Technology?",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T17:43:54Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-micron-technology-93CH-3972920",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué caen hoy las acciones de Dell Technologies?",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T17:43:54Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-dell-technologies-93CH-3972915",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Nvidia se enriquece vendiendo chips de IA y ahora quiere alquilarlos",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T17:43:54Z",
-      "link": "https://es.investing.com/news/stock-market-news/nvidia-se-enriquece-vendiendo-chips-de-ia-y-ahora-quiere-alquilarlos-3972914",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SMH",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "TSM"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Bloom Energy?",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T17:43:54Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-bloom-energy-93CH-3972909",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
       "summary": ""
     },
     {
