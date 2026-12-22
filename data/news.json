@@ -1,13 +1,93 @@
 {
-  "last_updated": "2026-12-22T06:51:17Z",
-  "overall_sentiment": 0.129,
+  "last_updated": "2026-12-22T07:01:30Z",
+  "overall_sentiment": 0.114,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Las tecnológicas más rentables: +564% desde que nuestra IA la eligió",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T07:01:30Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-tecnologicas-son-las-mas-rentables-564-desde-que-nuestra-ia-la-eligio-3972164",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "UE y Reino Unido suspenden aranceles a los vehículos eléctricos durante dos años",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T07:01:30Z",
+      "link": "https://es.investing.com/news/economy-news/ue-y-reino-unido-suspenden-aranceles-a-los-vehiculos-electricos-durante-dos-anos-3972165",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Sivers Semiconductors recibe un pedido de láseres por 5,8 millones de dólares de WT Micro",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T07:01:30Z",
+      "link": "https://es.investing.com/news/company-news/sivers-semiconductors-recibe-un-pedido-de-laseres-por-58-millones-de-dolares-de-wt-micro-93CH-3972161",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SMH",
+        "AVGO",
+        "TXN"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "China convoca a CXMT e YMTC por las restricciones de EE.UU. a equipos de chips",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T07:01:30Z",
+      "link": "https://es.investing.com/news/stock-market-news/china-convoca-a-cxmt-e-ymtc-por-las-restricciones-de-eeuu-a-equipos-de-chips-3972160",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SMH",
+        "QCOM",
+        "INTC",
+        "NVO",
+        "TSM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Jefferies ve a SIG superando objetivos por poder de fijación de precios y mejora de márgenes",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T07:01:30Z",
+      "link": "https://es.investing.com/news/stock-market-news/jefferies-ve-a-sig-superando-objetivos-por-poder-de-fijacion-de-precios-y-mejora-de-margenes-3972159",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La bolsa hoy: IBEX 35, Euro Dólar, Euríbor y datos macro en Europa y EEUU",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T07:01:30Z",
+      "link": "https://es.investing.com/news/stock-market-news/la-bolsa-hoy-ibex-35-euro-dolar-euribor-y-datos-macro-en-europa-y-eeuu-3972158",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ITX.MC",
+        "IBE.MC",
+        "BBVA.MC",
+        "CABK.MC",
+        "AMS.MC",
+        "TEF.MC",
+        "FER.MC"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Las acciones de Seer Tech suben un 12% por recompra y noticias de robótica con IA",
       "source": "Investing.com ES",
-      "published": "2026-12-22T06:51:17Z",
+      "published": "2026-12-22T07:01:30Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-seer-tech-suben-un-12-por-recompra-y-noticias-de-robotica-con-ia-93CH-3972157",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -17,7 +97,7 @@
     {
       "title": "Bitcoin cae por debajo de los 45.000 dólares mientras continúan las salidas de los ETF",
       "source": "Investing.com ES",
-      "published": "2026-12-22T06:51:17Z",
+      "published": "2026-12-22T07:01:30Z",
       "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-cae-por-debajo-de-los-45000-dolares-mientras-continuan-las-salidas-de-los-etf-3972156",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -29,7 +109,7 @@
     {
       "title": "Suzhou Ribo Life Science lanza recompra de acciones por 300 millones de yuanes; sube un 2%",
       "source": "Investing.com ES",
-      "published": "2026-12-22T06:51:17Z",
+      "published": "2026-12-22T07:01:30Z",
       "link": "https://es.investing.com/news/stock-market-news/suzhou-ribo-life-science-lanza-recompra-de-acciones-por-300-millones-de-yuanes-sube-un-2-93CH-3972154",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -39,73 +119,13 @@
     {
       "title": "United Laboratories sube tras aprobación de ensayo de fármaco para diabetes en China",
       "source": "Investing.com ES",
-      "published": "2026-12-22T06:51:17Z",
+      "published": "2026-12-22T07:01:30Z",
       "link": "https://es.investing.com/news/stock-market-news/united-laboratories-sube-tras-aprobacion-de-ensayo-de-farmaco-para-diabetes-en-china-93CH-3972153",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
         "BAC"
       ],
-      "summary": ""
-    },
-    {
-      "title": "PLS Group planea aumentar las ventas al contado de litio, según Bloomberg",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T06:51:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/pls-group-planea-aumentar-las-ventas-al-contado-de-litio-segun-bloomberg-93CH-3972152",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las ventas de coches en la UE suben un 7,8% en noviembre",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T06:51:17Z",
-      "link": "https://es.investing.com/news/economy-news/las-ventas-de-coches-en-la-ue-suben-un-78-en-noviembre-3972149",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El CFO de Satellogic, Dustin Greer, compra 43.596 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T06:51:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-satellogic-dustin-greer-compra-43596-dolares-en-acciones-93CH-3972148",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Nike pone fin a su acuerdo vitalicio con la estrella de la NBA Kevin Durant",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T06:51:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/nike-pone-fin-a-su-acuerdo-vitalicio-con-la-estrella-de-la-nba-kevin-durant-93CH-3972147",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Global GP LLC compra 292.120 dólares en participaciones de Global Partners LP",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T06:51:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/global-gp-llc-compra-292120-dolares-en-participaciones-de-global-partners-lp-93CH-3972146",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El CFO de Smith & Wesson vende acciones por 180.743 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T06:51:17Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-smith--wesson-vende-acciones-por-180743-dolares-93CH-3972145",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
       "summary": ""
     },
     {
