@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-22T20:31:17Z",
-  "overall_sentiment": 0.043,
+  "last_updated": "2026-12-22T20:41:40Z",
+  "overall_sentiment": -0.057,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
       "title": "River City Bank supera los 5.000 millones en préstamos y se une al Russell 2000",
       "source": "Investing.com ES",
-      "published": "2026-12-22T20:31:17Z",
+      "published": "2026-12-22T20:41:40Z",
       "link": "https://es.investing.com/news/company-news/river-city-bank-supera-los-5000-millones-en-prestamos-y-se-une-al-russell-2000-93CH-3972993",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -19,7 +19,7 @@
     {
       "title": "Co-director ejecutivo interino de DataMeds AI compra acciones por 10.900 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-22T20:31:17Z",
+      "published": "2026-12-22T20:41:40Z",
       "link": "https://es.investing.com/news/insider-trading-news/codirector-ejecutivo-interino-de-datameds-ai-compra-acciones-por-10900-dolares-93CH-3972992",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -32,7 +32,7 @@
     {
       "title": "El CFO de Bluerock Homes Trust compra 54.000 dólares en acciones preferentes",
       "source": "Investing.com ES",
-      "published": "2026-12-22T20:31:17Z",
+      "published": "2026-12-22T20:41:40Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-bluerock-homes-trust-compra-54000-dolares-en-acciones-preferentes-93CH-3972991",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -42,7 +42,7 @@
     {
       "title": "Nike estudió poner fin al acuerdo vitalicio con LeBron James",
       "source": "Investing.com ES",
-      "published": "2026-12-22T20:31:17Z",
+      "published": "2026-12-22T20:41:40Z",
       "link": "https://es.investing.com/news/stock-market-news/nike-estudio-poner-fin-al-acuerdo-vitalicio-con-lebron-james-3972989",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -52,7 +52,7 @@
     {
       "title": "SpaceX atrapa el orbitador Starship en la torre de lanzamiento en un vuelo histórico",
       "source": "Investing.com ES",
-      "published": "2026-12-22T20:31:17Z",
+      "published": "2026-12-22T20:41:40Z",
       "link": "https://es.investing.com/news/stock-market-news/spacex-atrapa-el-orbitador-starship-en-la-torre-de-lanzamiento-en-un-vuelo-historico-3972986",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -62,7 +62,7 @@
     {
       "title": "La acción de Nuveen Dividend Advantage Municipal cae a un mínimo anual de 9,52 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-22T20:31:17Z",
+      "published": "2026-12-22T20:41:40Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-nuveen-dividend-advantage-municipal-cae-a-un-minimo-anual-de-952-dolares-93CH-3972982",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -72,7 +72,7 @@
     {
       "title": "Vicepresidente de XAI tipo flotante compra 14.330 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-22T20:31:17Z",
+      "published": "2026-12-22T20:41:40Z",
       "link": "https://es.investing.com/news/insider-trading-news/vicepresidente-de-xai-tipo-flotante-compra-14330-dolares-en-acciones-93CH-3972980",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -85,7 +85,7 @@
     {
       "title": "Evaluador independiente detecta fallos en la supervisión de IA de Anthropic",
       "source": "Investing.com ES",
-      "published": "2026-12-22T20:31:17Z",
+      "published": "2026-12-22T20:41:40Z",
       "link": "https://es.investing.com/news/stock-market-news/evaluador-independiente-detecta-fallos-en-la-supervision-de-ia-de-anthropic-3972978",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -95,7 +95,7 @@
     {
       "title": "La acción de Unum Group cae a su mínimos de 52 semanas en 18,30 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-22T20:31:17Z",
+      "published": "2026-12-22T20:41:40Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-unum-group-cae-a-su-minimos-de-52-semanas-en-1830-dolares-93CH-3972973",
       "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
@@ -105,7 +105,7 @@
     {
       "title": "Las acciones de SharkNinja caen tras advertencia de la FDA sobre mascarillas LED",
       "source": "Investing.com ES",
-      "published": "2026-12-22T20:31:17Z",
+      "published": "2026-12-22T20:41:40Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-sharkninja-caen-tras-advertencia-de-la-fda-sobre-mascarillas-led-3972971",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -113,31 +113,136 @@
       "summary": ""
     },
     {
-      "title": "Moderna is this year’s top stock. Here’s what next for its personalized cancer vaccine.",
+      "title": "Nvidia's Credit Rating Downgraded by S&P Global Ratings Over Executive Oversight Deficiencies",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T20:22:23Z",
+      "link": "https://finance.yahoo.com/technology/articles/nvidia-apos-credit-rating-downgraded-202223885.html?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "DIA",
+        "NVDA",
+        "LINK-EUR"
+      ],
+      "summary": "S&P Global Ratings downgraded Nvidia's (NVDA) long-term credit rating amid concerns over deficiencie"
+    },
+    {
+      "title": "If There's a Market Crash in 2027, Here's the Warren Buffett Advice I'm Following",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T20:20:03Z",
+      "link": "https://www.fool.com/investing/2026/12/22/if-theres-a-market-crash-in-2027-heres-the-warren-buffett-advice-im-following/?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "BRK-B"
+      ],
+      "summary": "It only takes a few good trading decisions to create investing success."
+    },
+    {
+      "title": "Michael Burry Dumps Nvidia and Bets Against Palantir Again",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T20:20:01Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-dumps-nvidia-bets-202001434.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Michael Burry Reopens His $208 Palantir Short as His AI Stock Skepticism Deepens"
+    },
+    {
+      "title": "Intel Eyes $22 Billion AI Chip Opportunity as Nvidia Stumbles",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T20:19:12Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/intel-eyes-22-billion-ai-201912629.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "NVDA",
+        "INTC",
+        "PLTR"
+      ],
+      "summary": "Chinese technology giants are turning to Intel as Nvidia faces mounting regulatory pressure."
+    },
+    {
+      "title": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
       "source": "MarketWatch",
       "published": "2026-12-22T20:19:00Z",
       "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
+        "SPY",
         "ETH-EUR"
       ],
       "summary": "U.S. regulators are expected to decide whether to approve the experimental cancer vaccine by June of next year."
     },
     {
-      "title": "Micron Just Delivered Another Record Quarter. But Wall Street Is Looking Beyond the Numbers.",
+      "title": "Michael Burry Makes $208 Bet Against Palantir Stock",
       "source": "Yahoo Finance",
-      "published": "2026-12-22T19:50:02Z",
-      "link": "https://www.fool.com/investing/2026/12/22/micron-just-delivered-another-record-quarter-but-wall-street-is-looking-beyond-the-numbers/?.tsrc=rss",
+      "published": "2026-12-22T20:18:56Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-makes-208-bet-201856760.html?.tsrc=rss",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
-        "SPY",
-        "DIA",
         "XLK",
         "PLTR"
       ],
-      "summary": "Is Wall Street overlooking the long-term AI opportunity, or looking ahead to the next memory downturn?"
+      "summary": "A powerful AI stock rebound faces a fresh test."
+    },
+    {
+      "title": "Nvidia Already Left China AI Chips Out of Its $130 Billion Forecast",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T20:17:12Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-already-left-china-ai-201712682.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
+      ],
+      "summary": "Shares fell 4.04% after Congress sent a chip export bill to the White House, but 9.5% of quarterly revenue still traces to China."
+    },
+    {
+      "title": "Intel Wins Up to $22 Billion in China AI Chip Pledges as Nvidia Pauses",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T20:17:09Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/intel-wins-22-billion-china-201709296.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "NVDA",
+        "INTC",
+        "PLTR",
+        "BABA"
+      ],
+      "summary": "ByteDance, Alibaba and Tencent are among the buyers"
+    },
+    {
+      "title": "Tesla’s $8 Billion Chip Gamble: What Do Shareholders Get?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T20:16:15Z",
+      "link": "https://247wallst.com/technology-3/2026/12/22/teslas-8-billion-chip-gamble-what-do-shareholders-get/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "TSLA",
+        "PLTR",
+        "LLY"
+      ],
+      "summary": "Musk's chip fab keeps getting pricier while Tesla's free cash flow shrinks. Meanwhile, three companies he could have pursued are quietly turning AI silicon into real revenue. Which path actually rewards the people hol..."
     },
     {
       "title": "Prediction: These Will Be SpaceX's and Tesla's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
@@ -189,31 +294,6 @@
       "summary": "The IRS forces your retirement money out of the account by year-end, but it never says where it has to go. Two very different funds can give that cash a job, and a missed deadline can cost you far more than you think."
     },
     {
-      "title": "Morgan Stanley’s 2027 Outlook: What’s Next for SpaceX and Tesla?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T19:32:44Z",
-      "link": "https://finance.yahoo.com/technology/articles/morgan-stanley-2027-outlook-next-193244986.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TSLA"
-      ],
-      "summary": "Morgan Stanley (MS) expects 2027 to bring major changes across the space, robotics, and self-driving car industries, with SpaceX (SPCX) and Tesla (TSLA) among the key companies to watch. In a recent report, analyst Ad..."
-    },
-    {
-      "title": "Amazon Is 1 of the Best Large-Cap Growth Stocks to Buy in December and Hold for 20 Years",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T19:32:01Z",
-      "link": "https://www.fool.com/investing/2026/12/22/amazon-is-1-of-the-best-large-cap-growth-stocks-to-buy-in-december-and-hold-for-20-years/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "AMZN",
-        "ORCL"
-      ],
-      "summary": "The tech giant's cloud business has a long runway."
-    },
-    {
       "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
       "source": "MarketWatch",
       "published": "2026-12-22T19:32:00Z",
@@ -224,50 +304,6 @@
       "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it."
     },
     {
-      "title": "Nvidia Rival Cerebras Faces a $26 Billion Question",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T19:25:51Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-rival-cerebras-faces-26-192551486.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Strong AI demand may not be enough anymore."
-    },
-    {
-      "title": "US tech stocks slide after AI chip export crackdown",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T19:20:59Z",
-      "link": "https://uk.finance.yahoo.com/news/us-tech-stocks-slide-ai-192059755.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "DIA",
-        "XLK",
-        "SMH",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": "US tech stocks fell sharply after Congress voted for a raft of export controls on the sale of advanced AI chips to China."
-    },
-    {
-      "title": "Is Nvidia Stock A Buy Right Now?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T19:17:08Z",
-      "link": "https://www.trefis.com/stock/nvda/articles/637568/is-nvidia-stock-a-buy-right-now-2/2026-12-22?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Nvidia stock has lost about 41% of its value since its highest close in early October, and at Monday's close it cost about 15 times the company's earnings over the past year. That is a low price for a business whose s..."
-    },
-    {
       "title": "Social Security could run out of money sooner than expected. Here’s how much your monthly check could get cut.",
       "source": "MarketWatch",
       "published": "2026-12-22T19:13:00Z",
@@ -276,34 +312,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "Benefits would be cut by 25%, or more than $500 a month, new forecast shows"
-    },
-    {
-      "title": "Infinity Unveils Ignition, the First Universal Model Compiler, Bringing Any AI Model to Any AI Chip from Day Zero",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T19:12:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/infinity-unveils-ignition-first-universal-191200964.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "PLTR"
-      ],
-      "summary": "SAN FRANCISCO, December 22, 2026--Infinity Unveils Ignition, the First Universal Model Compiler, Bringing Any AI Model to Any AI Chip from Day Zero"
-    },
-    {
-      "title": "Why Anthropic Stock Just Dropped Again",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T19:04:01Z",
-      "link": "https://www.fool.com/investing/2026/12/22/why-anthropic-stock-just-dropped-again/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "PLTR"
-      ],
-      "summary": "Congress passed tighter AI chip export controls."
     },
     {
       "title": "Los accionistas tienen una oportunidad para evitar más escándalos como el de Nvidia",
