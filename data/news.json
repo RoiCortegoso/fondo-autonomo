@@ -1,132 +1,261 @@
 {
-  "last_updated": "2026-12-22T17:01:22Z",
-  "overall_sentiment": 0.114,
+  "last_updated": "2026-12-22T17:11:16Z",
+  "overall_sentiment": -0.029,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Las acciones de Blue Bird alcanzan mínimos de 52 semanas en 36,34 dólares",
+      "title": "¿Por qué caen hoy las acciones de SanDisk?",
       "source": "Investing.com ES",
-      "published": "2026-12-22T17:01:22Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-blue-bird-alcanzan-minimos-de-52-semanas-en-3634-dolares-93CH-3972881",
+      "published": "2026-12-22T17:11:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-sandisk-93CH-3972894",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Wendy’s compra 163 restaurantes en quiebra para impulsar su plan Dave’s Way",
+      "title": "¿Por qué cae hoy la acción de Advanced Micro Devices?",
       "source": "Investing.com ES",
-      "published": "2026-12-22T17:01:22Z",
-      "link": "https://es.investing.com/news/stock-market-news/wendys-compra-163-restaurantes-en-quiebra-para-impulsar-su-plan-daves-way-3972879",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-22T17:11:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-advanced-micro-devices-93CH-3972893",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Informe de resultados: Paychex supera estimaciones del Q2 2027 y sus acciones suben un 3,3%",
+      "title": "¿Por qué cae hoy la acción de Marvell Technology?",
       "source": "Investing.com ES",
-      "published": "2026-12-22T17:01:22Z",
-      "link": "https://es.investing.com/news/transcripts/informe-de-resultados-paychex-supera-estimaciones-del-q2-2027-y-sus-acciones-suben-un-33-93CH-3972878",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
+      "published": "2026-12-22T17:11:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-marvell-technology-93CH-3972892",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Volúmenes nocturnos se moderan con la entrada de grandes bolsas, según el director ejecutivo de RQD Clearing",
+      "title": "Chubb comprará ASSA Seguros por 1.200 millones de dólares para crecer en Centroamérica",
       "source": "Investing.com ES",
-      "published": "2026-12-22T17:01:22Z",
-      "link": "https://es.investing.com/news/stock-market-news/volumenes-nocturnos-se-moderan-con-la-entrada-de-grandes-bolsas-segun-el-director-ejecutivo-de-rqd-clearing-3972876",
+      "published": "2026-12-22T17:11:16Z",
+      "link": "https://es.investing.com/news/company-news/chubb-comprara-assa-seguros-por-1200-millones-de-dolares-para-crecer-en-centroamerica-93CH-3972891",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "ADA-EUR"
+        "ALV.DE"
       ],
       "summary": ""
     },
     {
-      "title": "La acción de Photronics alcanza un mínimos de 52 semanas en 18,68 dólares",
+      "title": "¿Por qué caen hoy las acciones de Lumentum?",
       "source": "Investing.com ES",
-      "published": "2026-12-22T17:01:22Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-photronics-alcanza-un-minimos-de-52-semanas-en-1868-dolares-93CH-3972873",
+      "published": "2026-12-22T17:11:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-lumentum-93CH-3972890",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "La CFTC desafía el intento de California de frenar los contratos deportivos de Kalshi",
+      "title": "Tribunal de apelaciones de EE.UU. ordena revisar el slot de Alaska Airlines en el aeropuerto Reagan",
       "source": "Investing.com ES",
-      "published": "2026-12-22T17:01:22Z",
-      "link": "https://es.investing.com/news/stock-market-news/la-cftc-desafia-el-intento-de-california-de-frenar-los-contratos-deportivos-de-kalshi-3972874",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El dólar canadiense se estabiliza tras un rally de tres días por el petróleo",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T17:01:22Z",
-      "link": "https://es.investing.com/news/forex-news/el-dolar-canadiense-se-estabiliza-tras-un-rally-de-tres-dias-por-el-petroleo-3972872",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLE",
-        "USO",
-        "LLY",
-        "XOM",
-        "CVX",
-        "TTE.PA"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "La caída de Xbox Live deja a los jugadores sin acceso tres días antes de Navidad",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T17:01:22Z",
-      "link": "https://es.investing.com/news/stock-market-news/la-interrupcion-de-xbox-live-deja-a-jugadores-sin-acceso-antes-de-navidad-3972867",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué caen hoy los futuros de la plata?",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T17:01:22Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-los-futuros-de-la-plata-93CH-3972863",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SLV"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Versant Media sube tras acuerdo de Len Blavatnik para adquirir un tercio del capital con derecho a voto",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T17:01:22Z",
-      "link": "https://es.investing.com/news/stock-market-news/versant-media-sube-tras-acuerdo-de-len-blavatnik-para-adquirir-un-tercio-del-capital-con-derecho-a-voto-3972865",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Majority of investors see an AI capex cliff by 2028, Barclays survey shows",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T16:48:58Z",
-      "link": "https://finance.yahoo.com/markets/stocks/article/majority-of-investors-see-an-ai-capex-cliff-by-2028-barclays-survey-shows-164858289.html?.tsrc=rss",
+      "published": "2026-12-22T17:11:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/tribunal-de-apelaciones-de-eeuu-ordena-revisar-el-slot-de-alaska-airlines-en-el-aeropuerto-reagan-93CH-3972889",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "XLK",
+        "PLTR",
+        "V"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué se desploman hoy las acciones de Coherent?",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T17:11:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploman-hoy-las-acciones-de-coherent-93CH-3972888",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Immunome cae a su mínimos de 52 semanas en 13,49 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T17:11:16Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-immunome-cae-a-su-minimos-de-52-semanas-en-1349-dolares-93CH-3972887",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué las acciones de MP Materials se disparan hoy?",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T17:11:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-mp-materials-se-disparan-hoy-93CH-3972884",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Justicia de EE.UU. amplía la revisión de la compra de Instacart por DoorDash por 17.000 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T17:11:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/justicia-de-eeuu-amplia-la-revision-de-la-compra-de-instacart-por-doordash-por-17000-millones-de-dolares-3972885",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Top Midday Stories: Intel Reportedly Secures Major Chip Commitments From Chinese Firms; Shell to Sell Silicon Ranch Stake to Apollo for $1.46 Billion",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T17:03:26Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/top-midday-stories-intel-reportedly-170326000.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "INTC"
+      ],
+      "summary": "Wall Street's major market averages were down in late-morning trading Tuesday, as investors moved aw"
+    },
+    {
+      "title": "Scams are still big business: How to prevent fraud and put a wall around your assets",
+      "source": "MarketWatch",
+      "published": "2026-12-22T17:02:00Z",
+      "link": "https://www.marketwatch.com/story/scams-are-still-big-business-how-to-prevent-fraud-and-put-a-wall-around-your-assets-c70cafbb?mod=mw_rss_topstories",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": "Protect yourself — and your family members — and limit any damage."
+    },
+    {
+      "title": "Nvidia Just Gained $349 Billion in a Single Day. How Much Higher Could the Stock Realistically Go?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T17:01:35Z",
+      "link": "https://www.fool.com/investing/2026/12/22/nvidia-just-gained-usd349-billion-in-a-single-day-how-much-higher-could-the-stock-realistically-go/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR",
+        "LLY"
+      ],
+      "summary": "A $1 trillion recovery might be easier than you think."
+    },
+    {
+      "title": "Nvidia’s Software Moat in Trouble? OpenAI Helped AMD Beat Blackwell on Cost, SemiAnalysis Finds",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T17:00:13Z",
+      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64382467/openai-amd-nvidia-software-moat?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "MSFT",
+        "NVDA",
+        "AMD",
         "PLTR"
       ],
-      "summary": "Nearly 3 in 4 investors in a Barclays survey see AI spending peaking by 2028."
+      "summary": "Nvidia (NASDAQ:NVDA) has long held a software edge over rivals such as AMD (NASDAQ:AMD). On Monday, SemiAnalysis said code from OpenAI helped an AMD chip run an AI model for as little as half the cost of Nvidia’s Blac..."
+    },
+    {
+      "title": "Cathie Wood’s ARK Has Been Adding AMD While Cutting NVIDIA. Today AMD Is Dropping 7% Even as Mizuho Raises Its Price Target",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T16:56:52Z",
+      "link": "https://247wallst.com/investing/2026/12/22/cathie-woods-ark-has-been-adding-amd-while-cutting-nvidia-today-amd-is-dropping-7-even-as-mizuho-raises-its-price-target/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "DIA",
+        "XLK",
+        "NVDA",
+        "AMD",
+        "PLTR",
+        "CAT"
+      ],
+      "summary": "Cathie Wood's ARK Invest has been leaning harder into AMD (NASDAQ:AMD) in recent weeks, and now the chip designer is facing pressure from Washington. AMD stock is at $469.26 in midday trading, down 7%, even though Miz..."
+    },
+    {
+      "title": "Michael Burry Ditched His NVIDIA Calls in Less Than a Week. Today It’s Sliding 4% as Congress Sends China Chip Curbs to Trump",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T16:54:45Z",
+      "link": "https://247wallst.com/investing/2026/12/22/michael-burry-ditched-his-nvidia-calls-in-less-than-a-week-today-its-sliding-4-as-congress-sends-china-chip-curbs-to-trump/?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "QQQ",
+        "VNQ",
+        "NVDA",
+        "HD"
+      ],
+      "summary": "Michael Burry, the investor famous for shorting the housing market before the financial crisis, has walked away from NVIDIA (NASDAQ:NVDA) entirely as Washington tightens the rules on chip sales to China. NVIDIA stock..."
+    },
+    {
+      "title": "Why the AI Bubble Could Hurt Investors Who Don’t Even Own Nvidia",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T16:54:00Z",
+      "link": "https://www.coinage.media/2026/why-the-ai-bubble-could-hurt-investors-who-dont-even-own-nvidia?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Quadriga Asset Managers CIO Diego Parrilla warns that hidden exposure to the AI bubble could leave investors vulnerable"
+    },
+    {
+      "title": "Why Did General Motors Stock Move?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T16:50:31Z",
+      "link": "https://www.trefis.com/stock/gm/articles/637698/why-did-general-motors-stock-move/2026-12-22?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "General Motors stock rose 7.4% on Monday, December 21. The S&P 500 gained 0.7% that day. The earnings calendar and S&P index releases from December 16 to December 21 showed nothing for the company, and it filed nothin..."
+    },
+    {
+      "title": "Threat of renewed US-China chip war hits stocks",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T16:48:56Z",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-pause-global-rebound-072122670.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "TSM"
+      ],
+      "summary": "Tech stocks took a beating on Tuesday after US lawmakers approved tighter restrictions on chip exports and China vowed retaliatory measures.The controversy has intensified scrutiny of how advanced Nvidia chips reached..."
+    },
+    {
+      "title": "Elon Musk Is Giving Away SpaceX Stock. Would I Actually Buy It With My Own Money in 2027?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T16:47:02Z",
+      "link": "https://www.fool.com/investing/2026/12/22/elon-musk-is-giving-away-spacex-stock-would-i-actually-buy-it-with-my-own-money-in-2027/?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "TSLA",
+        "LLY"
+      ],
+      "summary": "Elon Musk is giving away shares of his space and technology company to eligible children. While SpaceX has tremendous growth potential, its valuation is another matter entirely."
     },
     {
       "title": "Microsoft’s (MSFT) Sharp Surge Validates the Scale of AI Investments",
@@ -144,18 +273,32 @@
       "summary": "Troy Asset Management, a London-based investment management company, released its Q3 2026 investor letter for “Trojan Global Income Fund”. A copy of the letter can be downloaded here. In the third quarter, the Fund de..."
     },
     {
-      "title": "2026’s 5 Most Upgraded Stocks: Which Can Keep Their Momentum in 2027?",
+      "title": "Chip Limits Reach Trump; Lam Gets 34% From China",
       "source": "Yahoo Finance",
-      "published": "2026-12-22T16:40:00Z",
-      "link": "https://www.marketbeat.com/articles/2026s-5-most-upgraded-stocks-which-can-keep-their-momentum-in-2027/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
+      "published": "2026-12-22T16:41:10Z",
+      "link": "https://www.trefis.com/stock/lrcx/articles/637363/trump-decides-on-chip-limits-lam-gets-34-from-china/2026-12-22?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [
         "XLK",
-        "INTC",
+        "PLTR",
+        "ETH-EUR"
+      ],
+      "summary": "Congress has sent the President a package of chip export limits, passed 331-0 in the House on Dec 21 after unanimous consent in the Senate, and he has not said whether he will sign. The companies most exposed are the..."
+    },
+    {
+      "title": "What Moved Ford Motor Stock On Monday?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T16:41:10Z",
+      "link": "https://www.trefis.com/stock/f/articles/637702/what-moved-ford-motor-stock-on-monday/2026-12-22?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "XLK",
         "PLTR"
       ],
-      "summary": "Okta, Micron, CrowdStrike, Intel, and Airbnb top MarketBeat's Most Upgraded Stocks list, with analyst price targets and sentiment trends signaling varying upside potential heading into 2027."
+      "summary": "Ford Motor stock rose 5.4% on Monday, December 21. The S&P 500 gained 0.7% that day. The earnings calendar and S&P index releases showed nothing for Ford from December 16 to December 21, and the company filed nothing..."
     },
     {
       "title": "Cybersecurity is turning into the next big AI trade after an ‘unprecedented’ wave of attacks",
@@ -172,78 +315,6 @@
       "summary": "Protecting against quantum attacks was once thought of as a research question. Now, it’s starting to become an investment reality."
     },
     {
-      "title": "Qualcomm’s Next Growth Story Could Have Very Little to Do With Smartphones",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T16:33:52Z",
-      "link": "https://247wallst.com/investing/2026/12/22/qualcomms-next-growth-story-could-have-very-little-to-do-with-smartphones/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": "Handsets are shrinking while cars and AI chips surge, yet Qualcomm's stock still trails its highs. A 36% jump in 2027 would require several things to go right, and the path runs through some surprising places."
-    },
-    {
-      "title": "This Is the Only Stock That Cathie Wood Bought on Monday",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T16:32:01Z",
-      "link": "https://www.fool.com/investing/2026/12/22/this-is-the-only-stock-that-cathie-wood-bought-on-monday/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "CAT"
-      ],
-      "summary": "Ark Invest's Monday shopping list had one item. The air taxi builder has had a rough 2026, but deals, partners, and a home-field stage in Los Angeles are lining up."
-    },
-    {
-      "title": "This AI Stock Will Beat Nvidia in 2027 (Hint: It's Not Alphabet or Broadcom)",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T16:32:01Z",
-      "link": "https://www.fool.com/investing/2026/12/22/this-ai-stock-will-beat-nvidia-in-2027-hint-it-s-not-alphabet-or-broadcom/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "GOOGL",
-        "AVGO",
-        "PLTR"
-      ],
-      "summary": "Micron's latest results destroyed the bear thesis."
-    },
-    {
-      "title": "Nvidia Through VOO: About $108,000 Per $2 Million",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T16:30:25Z",
-      "link": "https://www.trefis.com/stock/voo/articles/637348/2-million-in-voo-holds-116-000-of-nvidia-keep-your-own-shares/2026-12-22?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "AAPL",
-        "NVDA"
-      ],
-      "summary": "A $2 million stake in VOO already holds about $108,000 of Nvidia, its second-largest holding after Apple, so a retired couple with $300,000 of Nvidia shares on top owns about $408,000 of one company. This autumn Nvidi..."
-    },
-    {
-      "title": "Prediction: A $5,000 Investment in Nvidia Will Be Worth This Much By the End of 2027. (But There’s 1 Caveat).",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T16:25:01Z",
-      "link": "https://www.fool.com/investing/2026/12/22/prediction-a-usd5-000-investment-in-nvidia-will-be-worth-this-much-by-the-end-of-2027-but-there-s-1-caveat/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Nvidia has seen earnings soar year after year."
-    },
-    {
       "title": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
       "source": "MarketWatch",
       "published": "2026-12-22T16:25:00Z",
@@ -254,68 +325,6 @@
         "NVDA"
       ],
       "summary": "Nvidia is “pressure testing” its succession planning and creating an “interim chief operating team,” according to Huang’s first podcast appearance since his scandal broke."
-    },
-    {
-      "title": "Big Tech's $1 Trillion Rent Leaves Nvidia Exposed",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T16:22:22Z",
-      "link": "https://www.trefis.com/stock/nvda/articles/636954/big-tech-signed-1-trillion-of-rent-if-ai-slows-nvidia-gets-cut-first/2026-12-21?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "SMH",
-        "MSFT",
-        "NVDA",
-        "GOOGL",
-        "AMZN",
-        "META",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": "Microsoft, Meta, Amazon and Google have signed about $1 trillion of data-center leases that have not started yet, some for 20 to 30 years, while the chips inside are written off in five or six years. If AI spending sl..."
-    },
-    {
-      "title": "Robotaxi Market Forecast to Grow from $0.7 Billion (2025) to $40 Billion by 2030, Profiling Tesla, Waymo, Baidu & 2 Other Key Players",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T16:22:00Z",
-      "link": "https://finance.yahoo.com/technology/articles/robotaxi-market-forecast-grow-0-162200860.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "PLTR",
-        "UBER"
-      ],
-      "summary": "Tesla's camera-first and Waymo's LiDAR-centric strategies are reshaping sensor choices, thermal management needs and in-cabin sensing requirements for component and material suppliers.Dublin, Dec. 22, 2026 (GLOBE NEWS..."
-    },
-    {
-      "title": "Treasuries Are Yielding Nearly 5%. Why Would Anyone Still Buy Dividend Stocks in 2027?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T16:20:02Z",
-      "link": "https://www.fool.com/investing/2026/12/22/treasuries-are-yielding-nearly-5-why-would-anyone-still-buy-dividend-stocks-in-2027/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": "The question shouldn't be why dividend stocks, but what dividend stocks are superior to Treasuries next year."
-    },
-    {
-      "title": "Nvidia Stock Just Did Something It’s Done Only Twice Since April 2025. Here’s What History Says Is Coming Next.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T16:16:57Z",
-      "link": "https://www.fool.com/investing/2026/12/22/nvidia-stock-just-had-another-double-digit-rally-here-s-what-history-can-tell-us-about-what-happens-next/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "NVDA",
-        "LLY",
-        "ETH-EUR"
-      ],
-      "summary": "If you missed Nvidia's recent tally, history might have some good news for you."
     },
     {
       "title": "I’m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?",
@@ -400,18 +409,6 @@
         "PLTR"
       ],
       "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses."
-    },
-    {
-      "title": "You could have over $400 in unused perks hiding in your subscriptions",
-      "source": "MarketWatch",
-      "published": "2026-12-22T14:45:00Z",
-      "link": "https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ETH-EUR"
-      ],
-      "summary": "Time to check whether those recurring charges are worth your hard-earned money."
     },
     {
       "title": "Euríbor hoy, 22 de diciembre: baja al 3,352%, pero la hipoteca variable se encarece unos 86 euros al mes",
