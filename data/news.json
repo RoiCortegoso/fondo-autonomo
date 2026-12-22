@@ -1,13 +1,48 @@
 {
-  "last_updated": "2026-12-22T11:01:34Z",
-  "overall_sentiment": 0.167,
-  "overall_sentiment_label": "Positivo",
+  "last_updated": "2026-12-22T11:11:31Z",
+  "overall_sentiment": 0.124,
+  "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Director ejecutivo de Beta Bionics vende 124.355 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T11:11:31Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-beta-bionics-vende-124355-dolares-en-acciones-93CH-3972364",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El presidente de Ambiq Micro, Sean Chen, vende 1,5 millones de dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T11:11:31Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-presidente-de-ambiq-micro-sean-chen-vende-15-millones-de-dolares-en-acciones-93CH-3972363",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Intel obtiene compromisos de China por chips de IA por más de 20.000 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T11:11:31Z",
+      "link": "https://es.investing.com/news/stock-market-news/intel-obtiene-compromisos-de-china-por-chips-de-ia-por-mas-de-20000-millones-de-dolares-3972361",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SMH",
+        "QCOM",
+        "INTC",
+        "TSM"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Las bolsas europeas suben con ganancias generalizadas pese a la caída de ASML",
       "source": "Investing.com ES",
-      "published": "2026-12-22T11:01:34Z",
+      "published": "2026-12-22T11:11:31Z",
       "link": "https://es.investing.com/news/stock-market-news/las-bolsas-europeas-suben-con-ganancias-generalizadas-pese-a-la-caida-de-asml-3972359",
       "sentiment_score": 0.333,
       "sentiment_label": "Positivo",
@@ -20,7 +55,7 @@
     {
       "title": "La libra sube levemente antes de los datos de inflación de EE.UU.",
       "source": "Investing.com ES",
-      "published": "2026-12-22T11:01:34Z",
+      "published": "2026-12-22T11:11:31Z",
       "link": "https://es.investing.com/news/forex-news/la-libra-sube-levemente-antes-de-los-datos-de-inflacion-de-eeuu-3972358",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -30,7 +65,7 @@
     {
       "title": "Directora de Pagaya Technologies Tami Rosen vende 131.800 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-22T11:01:34Z",
+      "published": "2026-12-22T11:11:31Z",
       "link": "https://es.investing.com/news/insider-trading-news/directora-de-pagaya-technologies-tami-rosen-vende-131800-dolares-en-acciones-93CH-3972356",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -40,7 +75,7 @@
     {
       "title": "Las bolsas cogen ritmo alcista: ¿viene el rally de Navidad?",
       "source": "Investing.com ES",
-      "published": "2026-12-22T11:01:34Z",
+      "published": "2026-12-22T11:11:31Z",
       "link": "https://es.investing.com/news/stock-market-news/las-bolsas-cogen-ritmo-alcista-viene-el-rally-de-navidad-3972355",
       "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
@@ -52,7 +87,7 @@
     {
       "title": "CIGL recupera el cumplimiento del precio un mínimo de oferta en Nasdaq",
       "source": "Investing.com ES",
-      "published": "2026-12-22T11:01:34Z",
+      "published": "2026-12-22T11:11:31Z",
       "link": "https://es.investing.com/news/company-news/cigl-recupera-el-cumplimiento-del-precio-un-minimo-de-oferta-en-nasdaq-93CH-3972354",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -64,7 +99,7 @@
     {
       "title": "Morgan Stanley rebaja AU Optronics a infraponderar por perspectivas débiles",
       "source": "Investing.com ES",
-      "published": "2026-12-22T11:01:34Z",
+      "published": "2026-12-22T11:11:31Z",
       "link": "https://es.investing.com/news/analyst-ratings/morgan-stanley-rebaja-au-optronics-a-infraponderar-por-perspectivas-debiles-93CH-3972353",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -74,7 +109,7 @@
     {
       "title": "El director de RRHH de Casey’s General Stores vende 1,57 millones de dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-22T11:01:34Z",
+      "published": "2026-12-22T11:11:31Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-de-rrhh-de-caseys-general-stores-vende-157-millones-de-dolares-en-acciones-93CH-3972352",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -82,37 +117,16 @@
       "summary": ""
     },
     {
-      "title": "Director de Mercury Systems vende acciones por 26.371 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T11:01:34Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-mercury-systems-vende-acciones-por-26371-dolares-93CH-3972351",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Jefferies mejora la calificación de Askul por perspectivas de beneficios",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T11:01:34Z",
-      "link": "https://es.investing.com/news/stock-market-news/jefferies-mejora-la-calificacion-de-askul-por-perspectivas-de-beneficios-93CH-3972348",
+      "title": "Why history suggests the S&P 500 can reach 8,500 by May, according to Tom Lee",
+      "source": "MarketWatch",
+      "published": "2026-12-22T11:02:00Z",
+      "link": "https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12?mod=mw_rss_topstories",
       "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Raiffeisen Bank International?",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T11:01:34Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-raiffeisen-bank-international-93CH-3972347",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "XLK",
-        "PLTR"
+        "SPY"
       ],
-      "summary": ""
+      "summary": "A record high may come in 2027, but here’s why investors should not try and time the market"
     },
     {
       "title": "AI backlash is going mainstream — and things are actually getting done",
@@ -456,18 +470,6 @@
         "FER.MC"
       ],
       "summary": "Una de las compañías de mayor tamaño del Ibex es la que más gusta a los expertos. No tiene ninguna recomendación de venta. De las 29 firmas que cubren su cotización, 22 aconsejan comprar sus títulos en estos momentos...."
-    },
-    {
-      "title": "El valor que pisa el acelerador este mes y adelanta al segundo puesto del año",
-      "source": "Expansión Mercados",
-      "published": "2026-12-21T23:38:30Z",
-      "link": "https://www.expansion.com/inversion/2026/12/22/valor-pisa-acelerador-mes-adelanta-segundo-puesto-ano.html",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "LLY"
-      ],
-      "summary": "La compañía española marcó ayer récord histórico y se comporta mucho mejor que la media de su sector y gigantes de la industria europea. Pese al rally que vive, el valor aún tiene recorrido alcista porque está en un s..."
     }
   ]
 }
