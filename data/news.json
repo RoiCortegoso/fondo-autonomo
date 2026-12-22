@@ -1,13 +1,55 @@
 {
-  "last_updated": "2026-12-22T03:01:19Z",
-  "overall_sentiment": 0.1,
+  "last_updated": "2026-12-22T03:11:19Z",
+  "overall_sentiment": 0.086,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Neil Subin compra 2,5 millones de dólares en acciones de Optimum Communications",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T03:11:19Z",
+      "link": "https://es.investing.com/news/insider-trading-news/neil-subin-compra-25-millones-de-dolares-en-acciones-de-optimum-communications-93CH-3972093",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "CAT"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El director ejecutivo interino de Ultragenyx, Howard Horn, vende 87.040 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T03:11:19Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-interino-de-ultragenyx-howard-horn-vende-87040-dolares-en-acciones-93CH-3972092",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director ejecutivo de Protagonist Therapeutics vende 920.066 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T03:11:19Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-protagonist-therapeutics-vende-920066-dolares-en-acciones-93CH-3972091",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La holding irlandesa de Binance registra 2.800 millones de euros de beneficio antes de impuestos",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T03:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/la-holding-irlandesa-de-binance-registra-2800-millones-de-euros-de-beneficio-antes-de-impuestos-3972090",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "El director ejecutivo de Viant Technology vende 303.900 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-22T03:01:19Z",
+      "published": "2026-12-22T03:11:19Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-viant-technology-vende-303900-dolares-en-acciones-93CH-3972088",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +59,7 @@
     {
       "title": "SpaceX apunta a la recuperación histórica del Starship tras el vuelo 16",
       "source": "Investing.com ES",
-      "published": "2026-12-22T03:01:19Z",
+      "published": "2026-12-22T03:11:19Z",
       "link": "https://es.investing.com/news/stock-market-news/spacex-apunta-a-la-recuperacion-historica-del-starship-tras-el-vuelo-16-3972087",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +69,7 @@
     {
       "title": "Director de Dorman Products vende acciones por 365.708 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-22T03:01:19Z",
+      "published": "2026-12-22T03:11:19Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-dorman-products-vende-acciones-por-365708-dolares-93CH-3972082",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -35,9 +77,9 @@
       "summary": ""
     },
     {
-      "title": "543% y contando: la mejor selección de nuestra IA para 2026 aún no se ha vendido",
+      "title": "543% y contando: la mejor selección de nuestra IA para 2026 sigue en cartera. Ya hay 10 que han doblado",
       "source": "Investing.com ES",
-      "published": "2026-12-22T03:01:19Z",
+      "published": "2026-12-22T03:11:19Z",
       "link": "https://es.investing.com/news/stock-market-news/543-y-contando-la-mejor-seleccion-de-nuestra-ia-para-2026-aun-no-se-ha-vendido-3972085",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,7 +89,7 @@
     {
       "title": "Director de Natera Jonathan Sheena vende acciones por 480.052 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-22T03:01:19Z",
+      "published": "2026-12-22T03:11:19Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-natera-jonathan-sheena-vende-acciones-por-480052-dolares-93CH-3972081",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -57,50 +99,8 @@
     {
       "title": "Director de Dorman Products Steven L. Berman vende acciones por 992.294 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-22T03:01:19Z",
+      "published": "2026-12-22T03:11:19Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-dorman-products-steven-l-berman-vende-acciones-por-992294-dolares-93CH-3972080",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Corea del Sur mejora su previsión de crecimiento para 2027 por la IA",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T03:01:19Z",
-      "link": "https://es.investing.com/news/economy-news/corea-del-sur-mejora-su-prevision-de-crecimiento-para-2027-por-la-ia-3972083",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Tamron se desploman un 17% tras retirar Sony su oferta de adquisición",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T03:01:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-tamron-se-desploman-un-17-tras-retirar-sony-su-oferta-de-adquisicion-3972078",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SONY"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "El director ejecutivo de Ooma, Eric Stang, vende 2,98 millones de dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T03:01:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-ooma-eric-stang-vende-298-millones-de-dolares-en-acciones-93CH-3972077",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de ATI vende acciones por valor de 505.518 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T03:01:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-ati-vende-acciones-por-valor-de-505518-dolares-93CH-3972076",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
