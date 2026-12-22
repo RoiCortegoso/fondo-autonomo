@@ -1,13 +1,89 @@
 {
-  "last_updated": "2026-12-22T07:11:19Z",
-  "overall_sentiment": 0.114,
+  "last_updated": "2026-12-22T07:21:16Z",
+  "overall_sentiment": 0.071,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "El PIB del Reino Unido en el tercer trimestre se revisa a la baja hasta el 0,6%",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T07:21:16Z",
+      "link": "https://es.investing.com/news/economy-news/el-pib-del-reino-unido-en-el-tercer-trimestre-se-revisa-a-la-baja-hasta-el-06-3972176",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "V"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Ventas minoristas de Suecia sin cambios en noviembre, +4,7% interanual",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T07:21:16Z",
+      "link": "https://es.investing.com/news/economic-indicators/ventas-minoristas-de-suecia-sin-cambios-en-noviembre-47-interanual-93CH-3972174",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El director ejecutivo de Casey’s General Stores vende acciones por 5,29 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T07:21:16Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-caseys-general-stores-vende-acciones-por-529-millones-de-dolares-93CH-3972173",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La directora médica de Tarsus Pharmaceuticals vende 285.563 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T07:21:16Z",
+      "link": "https://es.investing.com/news/insider-trading-news/la-directora-medica-de-tarsus-pharmaceuticals-vende-285563-dolares-en-acciones-93CH-3972172",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV",
+        "JNJ",
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Italia advierte de ciberataques con IA durante el periodo festivo",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T07:21:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/italia-advierte-de-ciberataques-con-ia-durante-el-periodo-festivo-93CH-3972171",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Nordex logra pedidos de 550 MW en EE.UU., su mayor proyecto en Norteamérica",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T07:21:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/nordex-logra-pedidos-de-550-mw-en-eeuu-su-mayor-proyecto-en-norteamerica-93CH-3972169",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Citi selecciona sus valores químicos favoritos de Norteamérica para 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T07:21:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/citi-selecciona-sus-valores-quimicos-favoritos-de-norteamerica-para-2027-3972168",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Las tecnológicas más rentables: +564% desde que nuestra IA la eligió",
       "source": "Investing.com ES",
-      "published": "2026-12-22T07:11:19Z",
+      "published": "2026-12-22T07:21:16Z",
       "link": "https://es.investing.com/news/stock-market-news/las-tecnologicas-son-las-mas-rentables-564-desde-que-nuestra-ia-la-eligio-3972164",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -19,7 +95,7 @@
     {
       "title": "UE y Reino Unido suspenden aranceles a los vehículos eléctricos durante dos años",
       "source": "Investing.com ES",
-      "published": "2026-12-22T07:11:19Z",
+      "published": "2026-12-22T07:21:16Z",
       "link": "https://es.investing.com/news/economy-news/ue-y-reino-unido-suspenden-aranceles-a-los-vehiculos-electricos-durante-dos-anos-3972165",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -29,7 +105,7 @@
     {
       "title": "Sivers Semiconductors recibe un pedido de láseres por 5,8 millones de dólares de WT Micro",
       "source": "Investing.com ES",
-      "published": "2026-12-22T07:11:19Z",
+      "published": "2026-12-22T07:21:16Z",
       "link": "https://es.investing.com/news/company-news/sivers-semiconductors-recibe-un-pedido-de-laseres-por-58-millones-de-dolares-de-wt-micro-93CH-3972161",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,94 +113,6 @@
         "SMH",
         "AVGO",
         "TXN"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "China convoca a CXMT e YMTC por las restricciones de EE.UU. a equipos de chips",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T07:11:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/china-convoca-a-cxmt-e-ymtc-por-las-restricciones-de-eeuu-a-equipos-de-chips-3972160",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SMH",
-        "QCOM",
-        "INTC",
-        "NVO",
-        "TSM"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Jefferies ve a SIG superando objetivos por poder de fijación de precios y mejora de márgenes",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T07:11:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/jefferies-ve-a-sig-superando-objetivos-por-poder-de-fijacion-de-precios-y-mejora-de-margenes-3972159",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La bolsa hoy: IBEX 35, Euro Dólar, Euríbor y datos macro en Europa y EEUU",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T07:11:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/la-bolsa-hoy-ibex-35-euro-dolar-euribor-y-datos-macro-en-europa-y-eeuu-3972158",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ITX.MC",
-        "IBE.MC",
-        "BBVA.MC",
-        "CABK.MC",
-        "AMS.MC",
-        "TEF.MC",
-        "FER.MC"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Seer Tech suben un 12% por recompra y noticias de robótica con IA",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T07:11:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-seer-tech-suben-un-12-por-recompra-y-noticias-de-robotica-con-ia-93CH-3972157",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Bitcoin cae por debajo de los 45.000 dólares mientras continúan las salidas de los ETF",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T07:11:19Z",
-      "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-cae-por-debajo-de-los-45000-dolares-mientras-continuan-las-salidas-de-los-etf-3972156",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "BTC-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Suzhou Ribo Life Science lanza recompra de acciones por 300 millones de yuanes; sube un 2%",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T07:11:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/suzhou-ribo-life-science-lanza-recompra-de-acciones-por-300-millones-de-yuanes-sube-un-2-93CH-3972154",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "United Laboratories sube tras aprobación de ensayo de fármaco para diabetes en China",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T07:11:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/united-laboratories-sube-tras-aprobacion-de-ensayo-de-farmaco-para-diabetes-en-china-93CH-3972153",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "BAC"
       ],
       "summary": ""
     },
