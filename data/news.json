@@ -1,13 +1,67 @@
 {
-  "last_updated": "2026-12-22T06:31:18Z",
-  "overall_sentiment": 0.143,
+  "last_updated": "2026-12-22T06:41:21Z",
+  "overall_sentiment": 0.129,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Las acciones de Seer Tech suben un 12% por recompra y noticias de robótica con IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T06:41:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-seer-tech-suben-un-12-por-recompra-y-noticias-de-robotica-con-ia-93CH-3972157",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Bitcoin cae por debajo de los 45.000 dólares mientras continúan las salidas de los ETF",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T06:41:21Z",
+      "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-cae-por-debajo-de-los-45000-dolares-mientras-continuan-las-salidas-de-los-etf-3972156",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "BTC-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Suzhou Ribo Life Science lanza recompra de acciones por 300 millones de yuanes; sube un 2%",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T06:41:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/suzhou-ribo-life-science-lanza-recompra-de-acciones-por-300-millones-de-yuanes-sube-un-2-93CH-3972154",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "United Laboratories sube tras aprobación de ensayo de fármaco para diabetes en China",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T06:41:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/united-laboratories-sube-tras-aprobacion-de-ensayo-de-farmaco-para-diabetes-en-china-93CH-3972153",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "BAC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "PLS Group planea aumentar las ventas al contado de litio, según Bloomberg",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T06:41:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/pls-group-planea-aumentar-las-ventas-al-contado-de-litio-segun-bloomberg-93CH-3972152",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Las ventas de coches en la UE suben un 7,8% en noviembre",
       "source": "Investing.com ES",
-      "published": "2026-12-22T06:31:18Z",
+      "published": "2026-12-22T06:41:21Z",
       "link": "https://es.investing.com/news/economy-news/las-ventas-de-coches-en-la-ue-suben-un-78-en-noviembre-3972149",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -17,7 +71,7 @@
     {
       "title": "El CFO de Satellogic, Dustin Greer, compra 43.596 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-22T06:31:18Z",
+      "published": "2026-12-22T06:41:21Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-satellogic-dustin-greer-compra-43596-dolares-en-acciones-93CH-3972148",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +81,7 @@
     {
       "title": "Nike pone fin a su acuerdo vitalicio con la estrella de la NBA Kevin Durant",
       "source": "Investing.com ES",
-      "published": "2026-12-22T06:31:18Z",
+      "published": "2026-12-22T06:41:21Z",
       "link": "https://es.investing.com/news/stock-market-news/nike-pone-fin-a-su-acuerdo-vitalicio-con-la-estrella-de-la-nba-kevin-durant-93CH-3972147",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +91,7 @@
     {
       "title": "Global GP LLC compra 292.120 dólares en participaciones de Global Partners LP",
       "source": "Investing.com ES",
-      "published": "2026-12-22T06:31:18Z",
+      "published": "2026-12-22T06:41:21Z",
       "link": "https://es.investing.com/news/insider-trading-news/global-gp-llc-compra-292120-dolares-en-participaciones-de-global-partners-lp-93CH-3972146",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,7 +101,7 @@
     {
       "title": "El CFO de Smith & Wesson vende acciones por 180.743 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-22T06:31:18Z",
+      "published": "2026-12-22T06:41:21Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-smith--wesson-vende-acciones-por-180743-dolares-93CH-3972145",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -55,56 +109,35 @@
       "summary": ""
     },
     {
-      "title": "Malasia nombra nuevo ministro de Finanzas tras remodelación del gabinete",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T06:31:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/malasia-nombra-nuevo-ministro-de-finanzas-tras-remodelacion-del-gabinete-93CH-3972143",
+      "title": "Is Broadcom a Millionaire-Maker Stock?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T06:20:02Z",
+      "link": "https://www.fool.com/investing/2026/12/22/is-broadcom-a-millionaire-maker-stock/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "EE.UU. aprueba la venta de un sistema antimisiles a Arabia Saudí por 12.000 millones",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T06:31:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/eeuu-aprueba-la-venta-de-un-sistema-antimisiles-a-arabia-saudi-por-12000-millones-93CH-3972141",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La Administración Trump acuerda vender sede de Cruz Roja a fundación de biblioteca",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T06:31:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/la-administracion-trump-acuerda-vender-sede-de-cruz-roja-a-fundacion-de-biblioteca-93CH-3972140",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "+64%, +50%, +43% en 2026: las selecciones de IA que superaron el rally de 4 días de Wall St.",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T06:31:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/64-50-43-en-2026-las-selecciones-de-ia-que-superaron-el-rally-de-4-dias-de-wall-st-3972139",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "LLY"
+        "XLK",
+        "AVGO",
+        "PLTR",
+        "SOL-EUR"
       ],
-      "summary": ""
+      "summary": "Broadcom has produced solid returns over the past decade, and it looks poised to reward long-term shareholders."
     },
     {
-      "title": "¿Por qué se desploma hoy la acción de Tamron?",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T06:31:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-tamron-93CH-3972138",
+      "title": "Michael Burry Vs. Steve Eisman — The ‘Big Short’ Investors Saw Trouble In AI Stocks But Had Very Different NVDA, MU And AAPL Bets In 2026",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T06:15:06Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-steve-eisman-nvidia-micron-apple-2026-stock-bets/cNdh37lRa4R?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "AAPL",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Micron surged 180% in 2026 but fell 23% from the day Burry shorted it and gained 10% after Eisman disclosed ownership."
     },
     {
       "title": "Opinion: 2027 Will Be “a Show Me Market for Tech.” Microsoft and Meta Have to Deliver, Not Talk",
@@ -239,6 +272,20 @@
       "summary": "The chip index tells a different story about Lutnick’s testimony than the headlines did."
     },
     {
+      "title": "Every Christmas Since 2015, a Grandmother Gave Each of Her 3 Grandchildren a 1-Ounce Gold Coin. Now 76, the 33 Coins She Paid About $61,800 For Are Worth About $121,800",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T04:24:00Z",
+      "link": "https://247wallst.com/personal-finance/2026/12/21/every-christmas-since-2015-a-grandmother-gave-each-of-her-3-grandchildren-a-1-ounce-gold-coin-now-76-the-33-coins-she-paid-about-61800-for-are-worth-about-121800/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "GLD",
+        "PLTR"
+      ],
+      "summary": "A 76-year-old grandmother has given each of her three grandchildren a one-ounce gold coin every Christmas since 2015. The 33 coins cost about $61,809 and are worth about $121,788 as of the Dec. 17 close."
+    },
+    {
       "title": "Nvidia And Palantir Face Selling From ARK – But Cathie Wood Is Doubling Down On This Beaten-Down Air-Taxi Stock",
       "source": "Yahoo Finance",
       "published": "2026-12-22T04:07:20Z",
@@ -256,55 +303,6 @@
         "AIR.PA"
       ],
       "summary": "Through its ARK Innovation ETF, Cathie Wood’s asset management firm purchased 570,260 shares in Archer Aviation worth $1.7 million on Monday."
-    },
-    {
-      "title": "Will Netflix Bounce Back in 2027? Hollywood Execs Think It's a Buy.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T02:50:02Z",
-      "link": "https://www.fool.com/investing/2026/12/21/will-netflix-bounce-back-in-2027-hollywood-execs-think-it-s-a-buy/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "AMZN",
-        "NFLX",
-        "BAC",
-        "LLY"
-      ],
-      "summary": "Netflix looks primed for a recovery in 2027. Will it come through for investors?"
-    },
-    {
-      "title": "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T02:15:43Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/2027-stocks-to-watch-avgo-lhx-clx-lpla-dvn-morningstar/cNdWCu6RaEo?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "AVGO",
-        "QCOM",
-        "INTC",
-        "TXN",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": "Morningstar’s chief U.S. market strategist Dave Sekera said the market is likely underestimating growth in Broadcom’s semiconductors."
-    },
-    {
-      "title": "How Investors Are Reacting To Microsoft (MSFT) AI Cyber Threat Warning",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T02:09:10Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-microsoft-msft-ai-020910685.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "PLTR"
-      ],
-      "summary": "In recent days, Microsoft CEO Satya Nadella has warned that AI driven cyberattacks are raising security costs, calling this a potential permanent tax on businesses and urging tighter controls on powerful models alongs..."
     },
     {
       "title": "Is it fair to ask a family member for a loan right before Christmas?",
