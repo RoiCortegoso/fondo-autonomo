@@ -1,13 +1,85 @@
 {
-  "last_updated": "2026-12-22T03:41:19Z",
-  "overall_sentiment": 0.1,
+  "last_updated": "2026-12-22T03:51:34Z",
+  "overall_sentiment": 0.086,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Directivo de Rimini Street vende acciones por 58.744 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T03:51:34Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-rimini-street-vende-acciones-por-58744-dolares-93CH-3972108",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El director científico de FibroBiologics compra 50.570 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T03:51:34Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-cientifico-de-fibrobiologics-compra-50570-dolares-en-acciones-93CH-3972107",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de Arrowhead Pharmaceuticals vende acciones por 134.079 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T03:51:34Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-arrowhead-pharmaceuticals-vende-acciones-por-134079-dolares-93CH-3972106",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV",
+        "JNJ",
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Directiva de Rimini Street Nancy Lyskawa vende 47.053 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T03:51:34Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directiva-de-rimini-street-nancy-lyskawa-vende-47053-dolares-en-acciones-93CH-3972105",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Ejecutivo de Rimini Street vende acciones por valor de 58.744 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T03:51:34Z",
+      "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-rimini-street-vende-acciones-por-valor-de-58744-dolares-93CH-3972104",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de semiconductores asiáticas caen por nuevas restricciones de EE.UU. a las exportaciones de chips",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T03:51:34Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-semiconductores-asiaticas-caen-por-nuevas-restricciones-de-eeuu-a-las-exportaciones-de-chips-3972103",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SMH",
+        "AVGO",
+        "QCOM",
+        "INTC",
+        "TXN",
+        "ASML.AS",
+        "TSM"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Director de Arrowhead Mauro Ferrari vende 144.978 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-22T03:41:19Z",
+      "published": "2026-12-22T03:51:34Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-arrowhead-mauro-ferrari-vende-144978-dolares-en-acciones-93CH-3972100",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -19,7 +91,7 @@
     {
       "title": "Director de Arrowhead Pharmaceuticals vende acciones por 148.582 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-22T03:41:19Z",
+      "published": "2026-12-22T03:51:34Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-arrowhead-pharmaceuticals-vende-acciones-por-148582-dolares-93CH-3972099",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -33,7 +105,7 @@
     {
       "title": "Director de Arrowhead Adeoye Olukotun vende 362.377 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-22T03:41:19Z",
+      "published": "2026-12-22T03:51:34Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-arrowhead-adeoye-olukotun-vende-362377-dolares-en-acciones-93CH-3972098",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -43,74 +115,8 @@
     {
       "title": "Directora de Arrowhead vende acciones por valor de 199.283 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-22T03:41:19Z",
+      "published": "2026-12-22T03:51:34Z",
       "link": "https://es.investing.com/news/insider-trading-news/directora-de-arrowhead-vende-acciones-por-valor-de-199283-dolares-93CH-3972097",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de Arrowhead Pharmaceuticals vende acciones por 181.000 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T03:41:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-arrowhead-pharmaceuticals-vende-acciones-por-181000-dolares-93CH-3972096",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLV",
-        "JNJ",
-        "SAN.PA"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Neuraxis Adrian Miranda vende 15.019 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T03:41:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-neuraxis-adrian-miranda-vende-15019-dolares-en-acciones-93CH-3972095",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El CEO de NRXS vende 15.015 dólares en acciones de Neuraxis",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T03:41:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-ceo-de-nrxs-vende-15015-dolares-en-acciones-de-neuraxis-93CH-3972094",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Neil Subin compra 2,5 millones de dólares en acciones de Optimum Communications",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T03:41:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/neil-subin-compra-25-millones-de-dolares-en-acciones-de-optimum-communications-93CH-3972093",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "CAT"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "El director ejecutivo interino de Ultragenyx, Howard Horn, vende 87.040 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T03:41:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-interino-de-ultragenyx-howard-horn-vende-87040-dolares-en-acciones-93CH-3972092",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director ejecutivo de Protagonist Therapeutics vende 920.066 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T03:41:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-protagonist-therapeutics-vende-920066-dolares-en-acciones-93CH-3972091",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
