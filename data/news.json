@@ -1,13 +1,57 @@
 {
-  "last_updated": "2026-12-22T10:21:19Z",
+  "last_updated": "2026-12-22T10:31:22Z",
   "overall_sentiment": 0.181,
   "overall_sentiment_label": "Positivo",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Directora de Pagaya Technologies Tami Rosen vende 131.800 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T10:31:22Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directora-de-pagaya-technologies-tami-rosen-vende-131800-dolares-en-acciones-93CH-3972356",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las bolsas cogen ritmo alcista: ¿viene el rally de Navidad?",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T10:31:22Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-bolsas-cogen-ritmo-alcista-viene-el-rally-de-navidad-3972355",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "LLY"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "CIGL recupera el cumplimiento del precio un mínimo de oferta en Nasdaq",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T10:31:22Z",
+      "link": "https://es.investing.com/news/company-news/cigl-recupera-el-cumplimiento-del-precio-un-minimo-de-oferta-en-nasdaq-93CH-3972354",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Morgan Stanley rebaja AU Optronics a infraponderar por perspectivas débiles",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T10:31:22Z",
+      "link": "https://es.investing.com/news/analyst-ratings/morgan-stanley-rebaja-au-optronics-a-infraponderar-por-perspectivas-debiles-93CH-3972353",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "El director de RRHH de Casey’s General Stores vende 1,57 millones de dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-22T10:21:19Z",
+      "published": "2026-12-22T10:31:22Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-de-rrhh-de-caseys-general-stores-vende-157-millones-de-dolares-en-acciones-93CH-3972352",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +61,7 @@
     {
       "title": "Director de Mercury Systems vende acciones por 26.371 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-22T10:21:19Z",
+      "published": "2026-12-22T10:31:22Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-mercury-systems-vende-acciones-por-26371-dolares-93CH-3972351",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +71,7 @@
     {
       "title": "Jefferies mejora la calificación de Askul por perspectivas de beneficios",
       "source": "Investing.com ES",
-      "published": "2026-12-22T10:21:19Z",
+      "published": "2026-12-22T10:31:22Z",
       "link": "https://es.investing.com/news/stock-market-news/jefferies-mejora-la-calificacion-de-askul-por-perspectivas-de-beneficios-93CH-3972348",
       "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
@@ -37,7 +81,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Raiffeisen Bank International?",
       "source": "Investing.com ES",
-      "published": "2026-12-22T10:21:19Z",
+      "published": "2026-12-22T10:31:22Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-raiffeisen-bank-international-93CH-3972347",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -50,7 +94,7 @@
     {
       "title": "Las acciones de Raiffeisen Bank suben tras la aprobación del BCE para Addiko",
       "source": "Investing.com ES",
-      "published": "2026-12-22T10:21:19Z",
+      "published": "2026-12-22T10:31:22Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-raiffeisen-bank-suben-tras-la-aprobacion-del-bce-para-addiko-93CH-3972346",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -66,7 +110,7 @@
     {
       "title": "El director de contabilidad de Vivmark Residential vende acciones por 19.878 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-22T10:21:19Z",
+      "published": "2026-12-22T10:31:22Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-de-contabilidad-de-vivmark-residential-vende-acciones-por-19878-dolares-93CH-3972345",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -74,44 +118,14 @@
       "summary": ""
     },
     {
-      "title": "¿Por qué las acciones de Amrize se disparan hoy?",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T10:21:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-amrize-se-disparan-hoy-93CH-3972325",
+      "title": "El imperio de Carl Icahn se reduce en miles de millones por culpa de una mala apuesta",
+      "source": "Expansión Mercados",
+      "published": "2026-12-22T10:25:45Z",
+      "link": "https://www.expansion.com/economia/financial-times/2026/12/22/imperio-carl-icahn-reduce-miles-millones-culpa-mala-apuesta.html",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Casey’s General Stores vende acciones por 907.525 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T10:21:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-caseys-general-stores-vende-acciones-por-907525-dolares-93CH-3972323",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directivo de Robinhood vende acciones por valor de 84.980 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T10:21:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-robinhood-vende-acciones-por-valor-de-84980-dolares-93CH-3972322",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué se desploma hoy la acción de BKW?",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T10:21:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-bkw-93CH-3972321",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "El famoso inversor activista se enfrenta a duras consecuencias tras el fracaso de una serie de inversiones. Leer"
     },
     {
       "title": "Goldman’s economics team got more right than wrong — except the part that mattered most to your wallet",
@@ -151,6 +165,25 @@
         "PLTR"
       ],
       "summary": "Earnings revisions have slowed markedly in the last quarter of 2026, removing some of the impetus behind stocks. Good fourth-quarter numbers hitting the tape in January could fuel further gains."
+    },
+    {
+      "title": "Nvidia Stock Investors Just Got Bad News From Broadcom CEO Hock Tan",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T10:08:01Z",
+      "link": "https://www.fool.com/investing/2026/12/22/nvidia-stock-bad-news-from-broadcom-ceo-hock-tan/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "NVDA",
+        "AVGO",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
+      ],
+      "summary": "Custom AI chips are gaining market share among major technology companies, raising questions about Nvidia’s ability"
     },
     {
       "title": "The $537 million personal real-estate portfolio of Mark Zuckerberg and Priscilla Chan",
@@ -264,19 +297,6 @@
         "TSM"
       ],
       "summary": "Nvidia's chips will remain in high demand next year, despite the company's recent leadership crisis."
-    },
-    {
-      "title": "Better Buy for 2027: Amazon vs Costco",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T09:30:02Z",
-      "link": "https://www.fool.com/investing/2026/12/22/better-buy-for-2027-amazon-vs-costco/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "AMZN",
-        "COST"
-      ],
-      "summary": "Their valuations have declined in recent years."
     },
     {
       "title": "Market Chatter: Intel Secures Major China AI Chip Commitments From Tech Giants",
@@ -447,21 +467,6 @@
         "PLTR"
       ],
       "summary": "More than 70 million children have a Trump account in their name, and more than 30 million accounts have funds waiting to be claimed"
-    },
-    {
-      "title": "Las energéticas europeas cerrarán el mejor año en Bolsa de su historia",
-      "source": "Expansión Mercados",
-      "published": "2026-12-21T23:17:10Z",
-      "link": "https://www.expansion.com/mercados/2026/12/22/energeticas-europeas-cerraran-mejor-ano-bolsa-historia.html",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "ENEL.MI",
-        "SAN.MC",
-        "BBVA.MC",
-        "SOL-EUR"
-      ],
-      "summary": "Las energéticas europeas suben el 35,21% en 2026. Su solidez bursátil va más allá del alza del precio de la energía, dice la banca de inversión, y sus perspectivas para 2027 son más halagüeñas que las de sus homólogas..."
     }
   ]
 }
