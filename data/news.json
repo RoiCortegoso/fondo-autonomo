@@ -1,114 +1,177 @@
 {
-  "last_updated": "2026-12-22T17:21:19Z",
-  "overall_sentiment": 0.0,
+  "last_updated": "2026-12-22T17:31:20Z",
+  "overall_sentiment": -0.014,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "¿Por qué caen hoy las acciones de SanDisk?",
+      "title": "Japón Post vende acciones de Aflac por 1,24 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-22T17:21:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-sandisk-93CH-3972894",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Advanced Micro Devices?",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T17:21:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-advanced-micro-devices-93CH-3972893",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Marvell Technology?",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T17:21:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-marvell-technology-93CH-3972892",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Chubb comprará ASSA Seguros por 1.200 millones de dólares para crecer en Centroamérica",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T17:21:19Z",
-      "link": "https://es.investing.com/news/company-news/chubb-comprara-assa-seguros-por-1200-millones-de-dolares-para-crecer-en-centroamerica-93CH-3972891",
+      "published": "2026-12-22T17:31:20Z",
+      "link": "https://es.investing.com/news/insider-trading-news/japon-post-vende-acciones-de-aflac-por-124-millones-de-dolares-93CH-3972929",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "ALV.DE"
+        "EWJ"
       ],
       "summary": ""
     },
     {
-      "title": "¿Por qué caen hoy las acciones de Lumentum?",
+      "title": "El director de First Merchants Michael J. Fisher compra 15.014 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-22T17:21:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-lumentum-93CH-3972890",
+      "published": "2026-12-22T17:31:20Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-first-merchants-michael-j-fisher-compra-15014-dolares-en-acciones-93CH-3972928",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "S&P rebaja la calificación de Nvidia y aplica perspectiva negativa",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T17:31:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/sp-rebaja-la-calificacion-de-nvidia-y-aplica-perspectiva-negativa-3972930",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Boral Capital eleva el precio objetivo de Clene a 15 dólares tras revisión prioritaria de la FDA",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T17:31:20Z",
+      "link": "https://es.investing.com/news/analyst-ratings/boral-capital-eleva-el-precio-objetivo-de-clene-a-15-dolares-tras-revision-prioritaria-de-la-fda-93CH-3972926",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de Chubb?",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T17:31:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-chubb-93CH-3972925",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Oracle?",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T17:31:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-oracle-93CH-3972923",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "ORCL"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué caen hoy las acciones de Micron Technology?",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T17:31:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-micron-technology-93CH-3972920",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Tribunal de apelaciones de EE.UU. ordena revisar el slot de Alaska Airlines en el aeropuerto Reagan",
+      "title": "¿Por qué caen hoy las acciones de Dell Technologies?",
       "source": "Investing.com ES",
-      "published": "2026-12-22T17:21:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/tribunal-de-apelaciones-de-eeuu-ordena-revisar-el-slot-de-alaska-airlines-en-el-aeropuerto-reagan-93CH-3972889",
+      "published": "2026-12-22T17:31:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-dell-technologies-93CH-3972915",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Nvidia se enriquece vendiendo chips de IA y ahora quiere alquilarlos",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T17:31:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/nvidia-se-enriquece-vendiendo-chips-de-ia-y-ahora-quiere-alquilarlos-3972914",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "TSM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Bloom Energy?",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T17:31:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-bloom-energy-93CH-3972909",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Acora One Launches Four New AI Services to Help UK SMEs Adopt Microsoft Copilot Safely",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T17:19:00Z",
+      "link": "https://finance.yahoo.com/small-business/articles/acora-one-launches-four-ai-171900313.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "XLK",
+        "MSFT",
         "PLTR",
-        "V"
+        "SOL-EUR"
       ],
-      "summary": ""
+      "summary": "Acora One, the SME-focused managed IT services provider within the Acora Group and an accredited Microsoft Solutions Partner, has launched four AI Enablement services for UK small and medium-sized businesses. The serv..."
     },
     {
-      "title": "¿Por qué se desploman hoy las acciones de Coherent?",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T17:21:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploman-hoy-las-acciones-de-coherent-93CH-3972888",
+      "title": "Microsoft Corporation (MSFT) Outperformed on Accelerated Azure Cloud Business",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T17:18:25Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-corporation-msft-outperformed-accelerated-171825575.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "DIA",
+        "MSFT",
+        "ORCL"
+      ],
+      "summary": "Silvant Capital Management, an institutional asset management company, released its third-quarter 2026 investor letter for Silvant Large Cap Core Growth Strategy. The letter can be downloaded here. The composite fell..."
     },
     {
-      "title": "La acción de Immunome cae a su mínimos de 52 semanas en 13,49 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T17:21:19Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-immunome-cae-a-su-minimos-de-52-semanas-en-1349-dolares-93CH-3972887",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué las acciones de MP Materials se disparan hoy?",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T17:21:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-mp-materials-se-disparan-hoy-93CH-3972884",
+      "title": "Managed AI-SOC Operations Services Market Forecast to Grow from $8.52 Billion (2026) to $26.38 Billion by 2032, Profiling IBM, Microsoft, CrowdStrike & 16 Other Key Players",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T17:16:00Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/managed-ai-soc-operations-services-171600633.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "PLTR"
+      ],
+      "summary": "Multi-surface cyberattacks, security staffing shortages and incident-reporting rules such as NIS2 and DORA are driving demand, with AI-augmented managed detection and response holding 39.84% of the market in 2026.Dubl..."
     },
     {
-      "title": "Justicia de EE.UU. amplía la revisión de la compra de Instacart por DoorDash por 17.000 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T17:21:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/justicia-de-eeuu-amplia-la-revision-de-la-compra-de-instacart-por-doordash-por-17000-millones-de-dolares-3972885",
+      "title": "Applied Materials’ (AMAT) Strategic AI Enabler Status Supports Long-Term Thesis",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T17:13:55Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/applied-materials-amat-strategic-ai-171355914.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "DIA",
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "Silvant Capital Management, an institutional asset management company, released its third-quarter 2026 investor letter for Silvant Large Cap Core Growth Strategy. The letter can be downloaded here. The composite fell..."
     },
     {
       "title": "Humana’s stock is surging thanks to Medicare Advantage. Here’s what could test it next year.",
@@ -119,6 +182,30 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "The health insurer’s stock has soared 72% so far this year. Will 2027 be another banner year?"
+    },
+    {
+      "title": "KLA Corporation (KLAC) Fell Despite Reporting Strong Results",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T17:11:30Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/kla-corporation-klac-fell-despite-171130226.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIA"
+      ],
+      "summary": "Silvant Capital Management, an institutional asset management company, released its third-quarter 2026 investor letter for Silvant Large Cap Core Growth Strategy. The letter can be downloaded here. The composite fell..."
+    },
+    {
+      "title": "Morgan Stanley Sees a 2027 Twist for SpaceX and Tesla Stocks",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T17:10:50Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-sees-2027-twist-171050744.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "TSLA"
+      ],
+      "summary": "SpaceX's most important growth engine may surprise some investors."
     },
     {
       "title": "MP Materials (MP) Stock Looks Above Fair Value Following Its 78% Run",
@@ -134,45 +221,6 @@
         "LLY"
       ],
       "summary": "MP Materials has ridden a volatile few years, with the stock up 78.3% over the past three years, and fresh government backing now sharpening the question of what investors are really paying for in terms of its sales...."
-    },
-    {
-      "title": "How Often Has Bitcoin Outperformed the S&P 500 Over 5 Years?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T17:07:14Z",
-      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/22/how-often-has-bitcoin-outperformed-the-sp-500-over-5-years/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "XLK",
-        "PLTR",
-        "BTC-EUR"
-      ],
-      "summary": "Bitcoin has crushed the stock market in most long stretches, yet today's holders are staring at a painful gap. One bad starting point in the past broke the pattern, and the clock may be repeating itself."
-    },
-    {
-      "title": "Planning for Income at 95, Not 85, Changes What a 62-Year-Old Couple Can Safely Pull From $1.2 Million in Dividends",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T17:03:46Z",
-      "link": "https://247wallst.com/personal-finance/2026/12/22/planning-for-income-at-95-not-85-changes-what-a-62-year-old-couple-can-safely-pull-from-1-2-million-in-dividends/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": "A $68,400 dividend paycheck looks like the clear winner at 62. Stretch the plan to 95, and a much smaller check starts to look smarter. Two portfolios, one extra decade, and a surprising crossover."
-    },
-    {
-      "title": "Top Midday Stories: Intel Reportedly Secures Major Chip Commitments From Chinese Firms; Shell to Sell Silicon Ranch Stake to Apollo for $1.46 Billion",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T17:03:26Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/top-midday-stories-intel-reportedly-170326000.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "INTC"
-      ],
-      "summary": "Wall Street's major market averages were down in late-morning trading Tuesday, as investors moved aw"
     },
     {
       "title": "Scams are still big business: How to prevent fraud and put a wall around your assets",
@@ -263,50 +311,6 @@
         "PLTR"
       ],
       "summary": "Quadriga Asset Managers CIO Diego Parrilla warns that hidden exposure to the AI bubble could leave investors vulnerable"
-    },
-    {
-      "title": "Why Did General Motors Stock Move?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T16:50:31Z",
-      "link": "https://www.trefis.com/stock/gm/articles/637698/why-did-general-motors-stock-move/2026-12-22?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "General Motors stock rose 7.4% on Monday, December 21. The S&P 500 gained 0.7% that day. The earnings calendar and S&P index releases from December 16 to December 21 showed nothing for the company, and it filed nothin..."
-    },
-    {
-      "title": "Threat of renewed US-China chip war hits stocks",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T16:48:56Z",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-pause-global-rebound-072122670.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "TSM"
-      ],
-      "summary": "Tech stocks took a beating on Tuesday after US lawmakers approved tighter restrictions on chip exports and China vowed retaliatory measures.The controversy has intensified scrutiny of how advanced Nvidia chips reached..."
-    },
-    {
-      "title": "Elon Musk Is Giving Away SpaceX Stock. Would I Actually Buy It With My Own Money in 2027?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T16:47:02Z",
-      "link": "https://www.fool.com/investing/2026/12/22/elon-musk-is-giving-away-spacex-stock-would-i-actually-buy-it-with-my-own-money-in-2027/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "TSLA",
-        "LLY"
-      ],
-      "summary": "Elon Musk is giving away shares of his space and technology company to eligible children. While SpaceX has tremendous growth potential, its valuation is another matter entirely."
     },
     {
       "title": "Cybersecurity is turning into the next big AI trade after an ‘unprecedented’ wave of attacks",
