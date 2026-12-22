@@ -1,13 +1,62 @@
 {
-  "last_updated": "2026-12-22T16:21:20Z",
-  "overall_sentiment": -0.029,
+  "last_updated": "2026-12-22T16:31:26Z",
+  "overall_sentiment": 0.029,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Volúmenes nocturnos se moderan con la entrada de grandes bolsas, según el director ejecutivo de RQD Clearing",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T16:31:26Z",
+      "link": "https://es.investing.com/news/stock-market-news/volumenes-nocturnos-se-moderan-con-la-entrada-de-grandes-bolsas-segun-el-director-ejecutivo-de-rqd-clearing-3972876",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Photronics alcanza un mínimos de 52 semanas en 18,68 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T16:31:26Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-photronics-alcanza-un-minimos-de-52-semanas-en-1868-dolares-93CH-3972873",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La CFTC desafía el intento de California de frenar los contratos deportivos de Kalshi",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T16:31:26Z",
+      "link": "https://es.investing.com/news/stock-market-news/la-cftc-desafia-el-intento-de-california-de-frenar-los-contratos-deportivos-de-kalshi-3972874",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El dólar canadiense se estabiliza tras un rally de tres días por el petróleo",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T16:31:26Z",
+      "link": "https://es.investing.com/news/forex-news/el-dolar-canadiense-se-estabiliza-tras-un-rally-de-tres-dias-por-el-petroleo-3972872",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLE",
+        "USO",
+        "LLY",
+        "XOM",
+        "CVX",
+        "TTE.PA"
+      ],
+      "summary": ""
+    },
+    {
       "title": "La caída de Xbox Live deja a los jugadores sin acceso tres días antes de Navidad",
       "source": "Investing.com ES",
-      "published": "2026-12-22T16:21:20Z",
+      "published": "2026-12-22T16:31:26Z",
       "link": "https://es.investing.com/news/stock-market-news/la-interrupcion-de-xbox-live-deja-a-jugadores-sin-acceso-antes-de-navidad-3972867",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -17,7 +66,7 @@
     {
       "title": "¿Por qué caen hoy los futuros de la plata?",
       "source": "Investing.com ES",
-      "published": "2026-12-22T16:21:20Z",
+      "published": "2026-12-22T16:31:26Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-los-futuros-de-la-plata-93CH-3972863",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -29,7 +78,7 @@
     {
       "title": "Versant Media sube tras acuerdo de Len Blavatnik para adquirir un tercio del capital con derecho a voto",
       "source": "Investing.com ES",
-      "published": "2026-12-22T16:21:20Z",
+      "published": "2026-12-22T16:31:26Z",
       "link": "https://es.investing.com/news/stock-market-news/versant-media-sube-tras-acuerdo-de-len-blavatnik-para-adquirir-un-tercio-del-capital-con-derecho-a-voto-3972865",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -39,7 +88,7 @@
     {
       "title": "¿Por qué suben hoy las acciones de Smith & Wesson Brands?",
       "source": "Investing.com ES",
-      "published": "2026-12-22T16:21:20Z",
+      "published": "2026-12-22T16:31:26Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-suben-hoy-las-acciones-de-smith--wesson-brands-93CH-3972861",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -49,7 +98,7 @@
     {
       "title": "¿Por qué caen hoy las acciones de CAE?",
       "source": "Investing.com ES",
-      "published": "2026-12-22T16:21:20Z",
+      "published": "2026-12-22T16:31:26Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-cae-93CH-3972860",
       "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
@@ -59,7 +108,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Sylvamo?",
       "source": "Investing.com ES",
-      "published": "2026-12-22T16:21:20Z",
+      "published": "2026-12-22T16:31:26Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-sylvamo-93CH-3972859",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -67,46 +116,79 @@
       "summary": ""
     },
     {
-      "title": "Director de Energy Services of America Farrell compra 28.390 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T16:21:20Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-energy-services-of-america-farrell-compra-28390-dolares-en-acciones-93CH-3972858",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "Prediction: A $5,000 Investment in Nvidia Will Be Worth This Much By the End of 2027. (But There’s 1 Caveat).",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T16:25:01Z",
+      "link": "https://www.fool.com/investing/2026/12/22/prediction-a-usd5-000-investment-in-nvidia-will-be-worth-this-much-by-the-end-of-2027-but-there-s-1-caveat/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "Nvidia has seen earnings soar year after year."
     },
     {
-      "title": "Collective Acquisition recibe aviso de Nasdaq por incumplimiento de titulares mínimos",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T16:21:20Z",
-      "link": "https://es.investing.com/news/sec-filings/collective-acquisition-recibe-aviso-de-nasdaq-por-incumplimiento-de-titulares-minimos-93CH-3972856",
+      "title": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
+      "source": "MarketWatch",
+      "published": "2026-12-22T16:25:00Z",
+      "link": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "Nvidia is “pressure testing” its succession planning and creating an “interim chief operating team,” according to Huang’s first podcast appearance since his scandal broke."
+    },
+    {
+      "title": "Robotaxi Market Forecast to Grow from $0.7 Billion (2025) to $40 Billion by 2030, Profiling Tesla, Waymo, Baidu & 2 Other Key Players",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T16:22:00Z",
+      "link": "https://finance.yahoo.com/technology/articles/robotaxi-market-forecast-grow-0-162200860.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "TSLA",
+        "PLTR",
+        "UBER"
+      ],
+      "summary": "Tesla's camera-first and Waymo's LiDAR-centric strategies are reshaping sensor choices, thermal management needs and in-cabin sensing requirements for component and material suppliers.Dublin, Dec. 22, 2026 (GLOBE NEWS..."
+    },
+    {
+      "title": "Treasuries Are Yielding Nearly 5%. Why Would Anyone Still Buy Dividend Stocks in 2027?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T16:20:02Z",
+      "link": "https://www.fool.com/investing/2026/12/22/treasuries-are-yielding-nearly-5-why-would-anyone-still-buy-dividend-stocks-in-2027/?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": "The question shouldn't be why dividend stocks, but what dividend stocks are superior to Treasuries next year."
+    },
+    {
+      "title": "Nvidia Stock Just Did Something It’s Done Only Twice Since April 2025. Here’s What History Says Is Coming Next.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T16:16:57Z",
+      "link": "https://www.fool.com/investing/2026/12/22/nvidia-stock-just-had-another-double-digit-rally-here-s-what-history-can-tell-us-about-what-happens-next/?.tsrc=rss",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [
-        "QQQ"
+        "NVDA",
+        "LLY",
+        "ETH-EUR"
       ],
-      "summary": ""
+      "summary": "If you missed Nvidia's recent tally, history might have some good news for you."
     },
     {
-      "title": "First Internet Bancorp nombra a Michael Langellier miembro de su consejo de administración",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T16:21:20Z",
-      "link": "https://es.investing.com/news/company-news/first-internet-bancorp-nombra-a-michael-langellier-miembro-de-su-consejo-de-administracion-93CH-3972855",
+      "title": "Did NetApp's Business Earn Its Stock's Big Rise?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T16:12:14Z",
+      "link": "https://www.trefis.com/stock/ntap/articles/637316/did-netapp-s-business-earn-its-stock-s-big-rise/2026-12-21?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La autoridad antimonopolio de México aprueba la fusión Volaris-Viva",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T16:21:20Z",
-      "link": "https://es.investing.com/news/company-news/la-autoridad-antimonopolio-de-mexico-aprueba-la-fusion-volarisviva-93CH-3972854",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "ORCL"
+      ],
+      "summary": "NetApp sells the storage systems and cloud storage services that companies use to keep their data. Its stock has risen about 122% since late October 2021, not counting dividends. It's natural to credit a business that..."
     },
     {
       "title": "I’m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?",
@@ -123,6 +205,18 @@
       "summary": "“Would allocating 1% to 5% of my portfolio to prediction markets be prudent, and could it provide a meaningful hedge against broader market risk?”"
     },
     {
+      "title": "3 ETFs For Owning AMD Without Making The Same Bet",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T16:10:51Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-owning-amd-without-161051956.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "AMD"
+      ],
+      "summary": "Owning Advanced Micro Devices directly means your results lean heavily on how that single stock behaves. Simply Wall St flags significant insider selling over the past 3 months and a share price that has been more jum..."
+    },
+    {
       "title": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
       "source": "MarketWatch",
       "published": "2026-12-22T16:10:00Z",
@@ -134,6 +228,21 @@
         "PLTR"
       ],
       "summary": "Americans’ financial lives are quickly getting tied to AI’s future — and all the challenges and opportunities of the technology."
+    },
+    {
+      "title": "Apple’s Next Big Move Could Catch Wall Street Off Guard",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T16:03:37Z",
+      "link": "https://247wallst.com/investing/2026/12/22/apples-next-big-move-could-catch-wall-street-off-guard/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "AAPL",
+        "CAT"
+      ],
+      "summary": "Analysts see barely any upside for Apple, yet the company keeps beating their forecasts while a supply-starved foldable and a monetizable Siri loom. What would it take for the stock to leave the Street's expectations..."
     },
     {
       "title": "Why You Should Think About Qualcomm Stock Differently Now?",
@@ -207,120 +316,6 @@
         "NVDA"
       ],
       "summary": "Congress just passed the Export Controls Modernization Act (ECMA), and Nvidia investors aren't happy about it."
-    },
-    {
-      "title": "Application Virtualization Market Forecast to Grow from $5.10 Billion (2026) to $13 Billion by 2033, Profiling Microsoft, Citrix, VMware & 12 Other Key Players",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T15:44:00Z",
-      "link": "https://finance.yahoo.com/technology/articles/application-virtualization-market-forecast-grow-154400975.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "ORCL",
-        "PLTR",
-        "CAT",
-        "TM"
-      ],
-      "summary": "Hybrid work, cloud migration and the need for centralized, secure application delivery across devices are driving adoption, with North America expected to remain a leading market.Dublin, Dec. 22, 2026 (GLOBE NEWSWIRE)..."
-    },
-    {
-      "title": "Is Microsoft Too Big A Part Of Your Savings?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T15:40:13Z",
-      "link": "https://www.trefis.com/stock/msft/articles/637511/is-microsoft-too-big-a-part-of-your-savings/2026-12-22?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "PLTR",
-        "BAC"
-      ],
-      "summary": "Will Microsoft stock recover? It has come back from every big fall so far, but for your money the more useful question is how much of it you can hold while you wait. If you had put $1 million into Microsoft five years..."
-    },
-    {
-      "title": "Voice and Speech Recognition Market Forecast to Grow from $15.2 Billion (2025) to $51.5 Billion by 2034, Profiling Microsoft, Google, Amazon & 10 Other Key Players",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T15:40:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/voice-speech-recognition-market-forecast-154000704.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "XLV",
-        "MSFT",
-        "GOOGL",
-        "AMZN",
-        "PLTR",
-        "UNH",
-        "CAT"
-      ],
-      "summary": "Voice-based authentication in banking, clinical documentation in healthcare and in-car infotainment controls are driving adoption, with North America holding the largest share in 2025.Dublin, Dec. 22, 2026 (GLOBE NEWS..."
-    },
-    {
-      "title": "Anthropic’s $17 Billion Nvidia Financing Talks Make the Stock a Risky Chase Above $135",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T15:37:27Z",
-      "link": "https://247wallst.com/investing/2026/12/22/anthropics-17-billion-nvidia-financing-talks-make-the-stock-a-risky-chase-above-135/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "PLTR",
-        "LLY",
-        "LINK-EUR"
-      ],
-      "summary": "Nvidia trades at a single-digit forward multiple on booming earnings, yet a reported Anthropic loan hints at a deeper problem. Who is really funding the AI chip boom, and what happens if the lenders blink?"
-    },
-    {
-      "title": "Jensen Huang: AI Attacks “Should Be Defended by Swarms of Free Models.” That’s Bad News for Anthropic’s Cyber Business",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T15:36:42Z",
-      "link": "https://www.tikr.com/blog/jensen-huang-ai-attacks-should-be-defended-by-swarms-of-free-models-thats-bad-news-for-anthropics-cyber-business?ref=yahoofinance&tlnk=yf-261222-7rmv9rfw&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysNvidia CEO Jensen Huang said on the No Priors podcast that AI cyberattacks should be met by swarms of free, open models. That weakens what paid frontier models can charge for cyber defense, one of the new..."
-    },
-    {
-      "title": "$10,000 in Apple Stock vs. $10,000 in Spotify: Which Could Be Worth More by 2030?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T15:33:28Z",
-      "link": "https://247wallst.com/investing/2026/12/22/10000-in-apple-stock-vs-10000-in-spotify-which-could-be-worth-more-by-2030/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "AAPL",
-        "NFLX",
-        "DIS"
-      ],
-      "summary": "One stock is a record-setting ecosystem squeezed by soaring memory costs. The other is a streaming giant with rich valuation and label contracts on the horizon. A $10,000 bet on either could land very differently by 2..."
-    },
-    {
-      "title": "Global Custom AI ASIC and Inference Accelerator Market Outlook, 2030 | $139.3 Billion Opportunity Driven by 58.8% CAGR and Merchant Decode Chips in NVIDIA Racks",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T15:31:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/global-custom-ai-asic-inference-153100243.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": "Dublin, Dec. 22, 2026 (GLOBE NEWSWIRE) -- \"Custom AI ASIC and Inference Accelerator Market, 2025-2030: Merchant Chips Get a Decode Slot in NVIDIA's Racks\" has been added to ResearchAndMarkets.com's offering. Rebellion..."
     },
     {
       "title": "‘She has no plans for marriage’: My daughter, 39, earns $115,000, lives rent-free — but only has $30,000 for retirement. What should she do?",
@@ -403,21 +398,6 @@
         "PLTR"
       ],
       "summary": "“We’re both married, and over the decades we’ve raised children.”"
-    },
-    {
-      "title": "How Dell’s stock defied the doubters to become one of the S&P 500’s biggest winners this year",
-      "source": "MarketWatch",
-      "published": "2026-12-22T14:00:00Z",
-      "link": "https://www.marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51?mod=mw_rss_topstories",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "XLK",
-        "PLTR",
-        "LINK-EUR"
-      ],
-      "summary": "Dell pushed past elevated memory-chip costs and a sluggish PC market as it rode strong AI server demand to massive outperformance."
     },
     {
       "title": "Euríbor hoy, 22 de diciembre: baja al 3,352%, pero la hipoteca variable se encarece unos 86 euros al mes",
