@@ -1,13 +1,107 @@
 {
-  "last_updated": "2026-12-22T09:11:23Z",
-  "overall_sentiment": 0.229,
+  "last_updated": "2026-12-22T09:21:21Z",
+  "overall_sentiment": 0.171,
   "overall_sentiment_label": "Positivo",
   "sources_checked": 4,
   "items": [
     {
+      "title": "¿Por qué sube hoy la acción de SIG?",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T09:21:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-sig-93CH-3972294",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Bekaert busca vender su división de neumáticos por más de 2.000 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T09:21:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/bekaert-busca-vender-su-division-de-neumaticos-por-mas-de-2000-millones-de-dolares-93CH-3972290",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Futuros del Nasdaq caen; el Congreso aprueba nuevas restricciones a exportación de chips",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T09:21:21Z",
+      "link": "https://es.investing.com/news/economy-news/futuros-del-nasdaq-caen-el-congreso-aprueba-nuevas-restricciones-a-exportacion-de-chips-3972292",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "QQQ",
+        "SMH",
+        "QCOM",
+        "INTC",
+        "TSM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Toivo?",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T09:21:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-toivo-93CH-3972287",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Hasta un +48% de potencial alcista: estas gangas seleccionadas por IA suben, pero siguen baratas",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T09:21:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/hasta-un-48-de-potencial-alcista-estas-gangas-seleccionadas-por-ia-suben-pero-siguen-baratas-3972293",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Director de Casey’s vende acciones comunes por 254.280 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T09:21:21Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-caseys-vende-acciones-comunes-por-254280-dolares-93CH-3972286",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones europeas de chips caen tras aprobación de ley de control de exportaciones en EE.UU.",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T09:21:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-europeas-de-chips-caen-tras-aprobacion-de-ley-de-control-de-exportaciones-en-eeuu-3972268",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SMH",
+        "QCOM",
+        "INTC",
+        "BAC",
+        "TSM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Lotería de Navidad: ¿Dónde invertir si te toca El Gordo?",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T09:21:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/loteria-de-navidad-donde-invertir-si-te-toca-el-gordo-3972257",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "¿Por qué se dispara hoy la acción de West International?",
       "source": "Investing.com ES",
-      "published": "2026-12-22T09:11:23Z",
+      "published": "2026-12-22T09:21:21Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-west-international-93CH-3972255",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +111,7 @@
     {
       "title": "Acciones de Amrize suben un 4% tras interés de Elliott",
       "source": "Investing.com ES",
-      "published": "2026-12-22T09:11:23Z",
+      "published": "2026-12-22T09:21:21Z",
       "link": "https://es.investing.com/news/stock-market-news/acciones-de-amrize-suben-4-tras-interes-del-fondo-elliott-3972254",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -25,93 +119,32 @@
       "summary": ""
     },
     {
-      "title": "Directora de Impinj Meera Rao vende 619.219 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T09:11:23Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directora-de-impinj-meera-rao-vende-619219-dolares-en-acciones-93CH-3972253",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las ventas minoristas de Polonia suben un 5,4% en noviembre",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T09:11:23Z",
-      "link": "https://es.investing.com/news/economic-indicators/las-ventas-minoristas-de-polonia-suben-un-54-en-noviembre-93CH-3972251",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Tritax Big Box REIT?",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T09:11:23Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-tritax-big-box-reit-93CH-3972249",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "VNQ"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¡Oferta de Año Nuevo! No esperes más: consigue un 55% de descuento en InvestingPro",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T09:11:23Z",
-      "link": "https://es.investing.com/news/stock-market-news/oferta-de-ano-nuevo-no-esperes-mas-consigue-un-55-de-descuento-en-investingpro-3972247",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Westpay se duplican tras la oferta de compra de Shift4",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T09:11:23Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-westpay-se-duplican-tras-la-oferta-de-compra-de-shift4-3972248",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "BMW retira del mercado 106.405 vehículos en EE.UU. por un fallo en el panel de instrumentos",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T09:11:23Z",
-      "link": "https://es.investing.com/news/stock-market-news/bmw-retira-del-mercado-106405-vehiculos-en-eeuu-por-un-fallo-en-el-panel-de-instrumentos-93CH-3972239",
+      "title": "Is This the Start of a Bear Market? History Says There's Good and Bad News for Investors.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T09:10:01Z",
+      "link": "https://www.fool.com/investing/2026/12/22/start-bear-market-history-says-good-bad-news-for-investors/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "BMW.DE"
+        "SLV",
+        "ETH-EUR"
       ],
-      "summary": ""
+      "summary": "Not every market correction turns into something worse. But if this one does, there's a silver lining."
     },
     {
-      "title": "FTSE 100: Las acciones suben impulsadas por el rally global",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T09:11:23Z",
-      "link": "https://es.investing.com/news/stock-market-news/ftse-100-las-acciones-suben-impulsadas-por-el-rally-global-3972237",
+      "title": "Stock market today: Dow futures rise, S&P 500 and Nasdaq slip as chip stock rally pauses",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T09:04:06Z",
+      "link": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html?.tsrc=rss",
       "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
       "matched_tickers": [
-        "LLY",
-        "ADA-EUR"
+        "SPY",
+        "QQQ",
+        "DIA",
+        "LLY"
       ],
-      "summary": ""
-    },
-    {
-      "title": "SAP negocia la adquisición de Pigment, firma de planificación con IA",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T09:11:23Z",
-      "link": "https://es.investing.com/news/stock-market-news/sap-negocia-la-adquisicion-de-pigment-firma-de-planificacion-con-ia-93CH-3972235",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SAP.DE"
-      ],
-      "summary": ""
+      "summary": "Stocks churned as investors eyed the direction markets will take going into the Santa Claus rally period."
     },
     {
       "title": "Nvidia’s Jensen Huang Backs Open Model Cybersecurity As OpenAI Builds Its Own AI Stack — ‘Should Be Defended By Swarms Of Free Models’",
@@ -252,37 +285,6 @@
         "SOL-EUR"
       ],
       "summary": "Broadcom has produced solid returns over the past decade, and it looks poised to reward long-term shareholders."
-    },
-    {
-      "title": "Michael Burry Vs. Steve Eisman — The ‘Big Short’ Investors Saw Trouble In AI Stocks But Had Very Different NVDA, MU And AAPL Bets In 2026",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T06:15:06Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-steve-eisman-nvidia-micron-apple-2026-stock-bets/cNdh37lRa4R?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "AAPL",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Micron surged 180% in 2026 but fell 23% from the day Burry shorted it and gained 10% after Eisman disclosed ownership."
-    },
-    {
-      "title": "Opinion: 2027 Will Be “a Show Me Market for Tech.” Microsoft and Meta Have to Deliver, Not Talk",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T05:56:55Z",
-      "link": "https://www.tikr.com/blog/opinion-2027-will-be-a-show-me-market-for-tech-microsoft-and-meta-have-to-deliver-not-talk?ref=yahoofinance&tlnk=yf-261222-58w7p6v9&.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "META",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysMicrosoft (MSFT) is already demonstrating earnings growth, with adjusted EPS rising 18% in its fiscal first quarter against analysts’ expectations of 16% growth for the full fiscal year. Meta Platforms (M..."
     },
     {
       "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
