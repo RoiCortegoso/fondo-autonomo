@@ -1,13 +1,36 @@
 {
-  "last_updated": "2026-12-22T10:43:02Z",
-  "overall_sentiment": 0.195,
+  "last_updated": "2026-12-22T10:51:22Z",
+  "overall_sentiment": 0.162,
   "overall_sentiment_label": "Positivo",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Las bolsas europeas suben con ganancias generalizadas pese a la caída de ASML",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T10:51:22Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-bolsas-europeas-suben-con-ganancias-generalizadas-pese-a-la-caida-de-asml-3972359",
+      "sentiment_score": 0.333,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "ASML.AS",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La libra sube levemente antes de los datos de inflación de EE.UU.",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T10:51:22Z",
+      "link": "https://es.investing.com/news/forex-news/la-libra-sube-levemente-antes-de-los-datos-de-inflacion-de-eeuu-3972358",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Directora de Pagaya Technologies Tami Rosen vende 131.800 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-22T10:43:02Z",
+      "published": "2026-12-22T10:51:22Z",
       "link": "https://es.investing.com/news/insider-trading-news/directora-de-pagaya-technologies-tami-rosen-vende-131800-dolares-en-acciones-93CH-3972356",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +40,7 @@
     {
       "title": "Las bolsas cogen ritmo alcista: ¿viene el rally de Navidad?",
       "source": "Investing.com ES",
-      "published": "2026-12-22T10:43:02Z",
+      "published": "2026-12-22T10:51:22Z",
       "link": "https://es.investing.com/news/stock-market-news/las-bolsas-cogen-ritmo-alcista-viene-el-rally-de-navidad-3972355",
       "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
@@ -29,7 +52,7 @@
     {
       "title": "CIGL recupera el cumplimiento del precio un mínimo de oferta en Nasdaq",
       "source": "Investing.com ES",
-      "published": "2026-12-22T10:43:02Z",
+      "published": "2026-12-22T10:51:22Z",
       "link": "https://es.investing.com/news/company-news/cigl-recupera-el-cumplimiento-del-precio-un-minimo-de-oferta-en-nasdaq-93CH-3972354",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -41,7 +64,7 @@
     {
       "title": "Morgan Stanley rebaja AU Optronics a infraponderar por perspectivas débiles",
       "source": "Investing.com ES",
-      "published": "2026-12-22T10:43:02Z",
+      "published": "2026-12-22T10:51:22Z",
       "link": "https://es.investing.com/news/analyst-ratings/morgan-stanley-rebaja-au-optronics-a-infraponderar-por-perspectivas-debiles-93CH-3972353",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -51,7 +74,7 @@
     {
       "title": "El director de RRHH de Casey’s General Stores vende 1,57 millones de dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-22T10:43:02Z",
+      "published": "2026-12-22T10:51:22Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-de-rrhh-de-caseys-general-stores-vende-157-millones-de-dolares-en-acciones-93CH-3972352",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -61,7 +84,7 @@
     {
       "title": "Director de Mercury Systems vende acciones por 26.371 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-22T10:43:02Z",
+      "published": "2026-12-22T10:51:22Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-mercury-systems-vende-acciones-por-26371-dolares-93CH-3972351",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -71,7 +94,7 @@
     {
       "title": "Jefferies mejora la calificación de Askul por perspectivas de beneficios",
       "source": "Investing.com ES",
-      "published": "2026-12-22T10:43:02Z",
+      "published": "2026-12-22T10:51:22Z",
       "link": "https://es.investing.com/news/stock-market-news/jefferies-mejora-la-calificacion-de-askul-por-perspectivas-de-beneficios-93CH-3972348",
       "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
@@ -81,7 +104,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Raiffeisen Bank International?",
       "source": "Investing.com ES",
-      "published": "2026-12-22T10:43:02Z",
+      "published": "2026-12-22T10:51:22Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-raiffeisen-bank-international-93CH-3972347",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -92,30 +115,19 @@
       "summary": ""
     },
     {
-      "title": "Las acciones de Raiffeisen Bank suben tras la aprobación del BCE para Addiko",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T10:43:02Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-raiffeisen-bank-suben-tras-la-aprobacion-del-bce-para-addiko-93CH-3972346",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "BAC",
-        "SAN.MC",
-        "BBVA.MC"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "El director de contabilidad de Vivmark Residential vende acciones por 19.878 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T10:43:02Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-contabilidad-de-vivmark-residential-vende-acciones-por-19878-dolares-93CH-3972345",
+      "title": "Better Bargain AI Stock For 2027: Nvidia vs. Alphabet",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T10:30:01Z",
+      "link": "https://www.fool.com/investing/2026/12/22/better-bargain-ai-stock-for-2027-nvidia-vs-alphabet/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "GOOGL",
+        "PLTR"
+      ],
+      "summary": "Both stocks look cheap right now."
     },
     {
       "title": "El imperio de Carl Icahn se reduce en miles de millones por culpa de una mala apuesta",
@@ -366,21 +378,6 @@
         "ETH-EUR"
       ],
       "summary": "Nvidia's ability to convert growing AI chip sales into cash could determine whether its stock is a bargain."
-    },
-    {
-      "title": "Stock market today: Dow futures rise, S&P 500 and Nasdaq slip as chip stock rally pauses",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T09:04:06Z",
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "QQQ",
-        "DIA",
-        "LLY"
-      ],
-      "summary": "Stocks churned as investors eyed the direction markets will take going into the Santa Claus rally period."
     },
     {
       "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
