@@ -1,122 +1,210 @@
 {
-  "last_updated": "2026-12-22T09:31:19Z",
-  "overall_sentiment": 0.171,
-  "overall_sentiment_label": "Positivo",
+  "last_updated": "2026-12-22T09:41:15Z",
+  "overall_sentiment": 0.086,
+  "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "¿Por qué sube hoy la acción de SIG?",
+      "title": "¿Por qué se desploma hoy la acción de BKW?",
       "source": "Investing.com ES",
-      "published": "2026-12-22T09:31:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-sig-93CH-3972294",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Bekaert busca vender su división de neumáticos por más de 2.000 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T09:31:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/bekaert-busca-vender-su-division-de-neumaticos-por-mas-de-2000-millones-de-dolares-93CH-3972290",
+      "published": "2026-12-22T09:41:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-bkw-93CH-3972321",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Futuros del Nasdaq caen; el Congreso aprueba nuevas restricciones a exportación de chips",
+      "title": "Acciones de Gaming and Leisure iniciadas con compra por Texas Capital por valoración incorrecta",
       "source": "Investing.com ES",
-      "published": "2026-12-22T09:31:19Z",
-      "link": "https://es.investing.com/news/economy-news/futuros-del-nasdaq-caen-el-congreso-aprueba-nuevas-restricciones-a-exportacion-de-chips-3972292",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "QQQ",
-        "SMH",
-        "QCOM",
-        "INTC",
-        "TSM"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Toivo?",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T09:31:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-toivo-93CH-3972287",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Hasta un +48% de potencial alcista: estas gangas seleccionadas por IA suben, pero siguen baratas",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T09:31:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/hasta-un-48-de-potencial-alcista-estas-gangas-seleccionadas-por-ia-suben-pero-siguen-baratas-3972293",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
+      "published": "2026-12-22T09:41:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/acciones-de-gaming-and-leisure-iniciadas-con-compra-por-texas-capital-por-valoracion-incorrecta-93CH-3972320",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [
         "ADA-EUR"
       ],
       "summary": ""
     },
     {
-      "title": "Director de Casey’s vende acciones comunes por 254.280 dólares",
+      "title": "Bank of America advierte de un posible rebote en el EUR/USD",
       "source": "Investing.com ES",
-      "published": "2026-12-22T09:31:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-caseys-vende-acciones-comunes-por-254280-dolares-93CH-3972286",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones europeas de chips caen tras aprobación de ley de control de exportaciones en EE.UU.",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T09:31:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-europeas-de-chips-caen-tras-aprobacion-de-ley-de-control-de-exportaciones-en-eeuu-3972268",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
+      "published": "2026-12-22T09:41:15Z",
+      "link": "https://es.investing.com/news/forex-news/bank-of-america-advierte-de-un-posible-rebote-en-el-eurusd-93CH-3972318",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "SMH",
-        "QCOM",
-        "INTC",
-        "BAC",
-        "TSM"
+        "BAC"
       ],
       "summary": ""
     },
     {
-      "title": "Lotería de Navidad: ¿Dónde invertir si te toca El Gordo?",
+      "title": "¿Por qué cae hoy la acción de Soitec?",
       "source": "Investing.com ES",
-      "published": "2026-12-22T09:31:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/loteria-de-navidad-donde-invertir-si-te-toca-el-gordo-3972257",
+      "published": "2026-12-22T09:41:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-soitec-93CH-3972317",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de BE Semiconductor Industries?",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T09:41:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-be-semiconductor-industries-93CH-3972316",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SMH",
+        "AVGO",
+        "TXN"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de ASM International?",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T09:41:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-asm-international-93CH-3972315",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Roblox?",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T09:41:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-roblox-93CH-3972311",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de ASML?",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T09:41:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-asml-93CH-3972310",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "ASML.AS"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Entidades de Silver Lake venden 1,57 millones de dólares en acciones de First Advantage",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T09:41:15Z",
+      "link": "https://es.investing.com/news/insider-trading-news/entidades-de-silver-lake-venden-157-millones-de-dolares-en-acciones-de-first-advantage-93CH-3972309",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SLV"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Director de Vivmark Residential Neithercut vende 6,63 millones de dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T09:41:15Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-vivmark-residential-neithercut-vende-663-millones-de-dolares-en-acciones-93CH-3972308",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "¿Por qué se dispara hoy la acción de West International?",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T09:31:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-west-international-93CH-3972255",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Acciones de Amrize suben un 4% tras interés de Elliott",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T09:31:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/acciones-de-amrize-suben-4-tras-interes-del-fondo-elliott-3972254",
+      "title": "Better Buy for 2027: Amazon vs Costco",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T09:30:02Z",
+      "link": "https://www.fool.com/investing/2026/12/22/better-buy-for-2027-amazon-vs-costco/?.tsrc=rss",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "AMZN",
+        "COST"
+      ],
+      "summary": "Their valuations have declined in recent years."
+    },
+    {
+      "title": "Tech analyst shares his rules for investing in AI stocks",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T09:30:00Z",
+      "link": "https://finance.yahoo.com/markets/stocks/article/tech-analyst-shares-his-rules-for-investing-in-ai-stocks-093000130.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "It's put up or shut up for AI companies in 2027."
+    },
+    {
+      "title": "Market Chatter: Intel Secures Major China AI Chip Commitments From Tech Giants",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T09:28:57Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-intel-secures-major-092857615.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
+      ],
+      "summary": "Intel (INTC) secured commitments for more than 2 million Crescent Island AI chips from Chinese tech"
+    },
+    {
+      "title": "European chip stocks slide after U.S. House passes sweeping export-control bill",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T09:27:30Z",
+      "link": "https://finance.yahoo.com/technology/articles/european-chip-stocks-slide-u-092730837.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SMH",
+        "AVGO",
+        "TXN"
+      ],
+      "summary": "Investing.com -- European semiconductor stocks slid Tuesday after the U.S. House of Representatives approved sweeping chip export-control legislation, sending the measure to President Donald Trump."
+    },
+    {
+      "title": "INTC, NVDA Stocks In Focus: Nvidia’s China Setback Reportedly Opens A $20B Door For Intel",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T09:27:25Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/intc-nvda-stocks-in-focus-nvidia-china-setback-opens-20-billion-door-for-intel/cNdh9X2Ra4g?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "INTC",
+        "PLTR",
+        "BAC"
+      ],
+      "summary": "Intel is gaining potential traction with Chinese tech giants amid Nvidia’s regulatory woes."
+    },
+    {
+      "title": "3 Signs Nvidia's Sell-Off Is Overdone, and 1 Sign It Isn't",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T09:15:02Z",
+      "link": "https://www.fool.com/investing/2026/12/22/signs-nvidia-sell-off-overdone-and-1-sign-it-isnt/?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "NVDA",
+        "PLTR",
+        "ETH-EUR"
+      ],
+      "summary": "Nvidia's ability to convert growing AI chip sales into cash could determine whether its stock is a bargain."
     },
     {
       "title": "Is This the Start of a Bear Market? History Says There's Good and Bad News for Investors.",
@@ -164,6 +252,21 @@
       "summary": "Nvidia CEO Jensen Huang backs free AI models for cybersecurity as OpenAI challenges its software advantage."
     },
     {
+      "title": "The Zacks Analyst Blog Highlights NVIDIA, Walmart, Merck, Precipio and SOAR AI",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T08:38:00Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-nvidia-083800634.html?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR",
+        "WMT"
+      ],
+      "summary": "NVDA, WMT and MRK headline the latest research coverage, alongside micro-cap opportunities PRPO and SOAR, with growth drivers and risks in focus."
+    },
+    {
       "title": "Is Microsoft Stock a Buy After Its Best 4-Day Run Since August?",
       "source": "Yahoo Finance",
       "published": "2026-12-22T08:28:01Z",
@@ -175,16 +278,6 @@
         "BAC"
       ],
       "summary": "The software giant's enormous backlog sheds some light on how fast the business could grow from here."
-    },
-    {
-      "title": "Asian stocks take a pause as global rebound runs out of steam",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T08:25:32Z",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-pause-global-rebound-072122670.html?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": "Asian stocks struggled to make headway Tuesday as a global rebound across markets appeared to peter out, with traders assessing the impact of fresh US curbs on chip exports that drew the ire of China.The US president..."
     },
     {
       "title": "Should You Buy the Best-Performing Magnificent Seven Stock of 2026?",
@@ -199,92 +292,6 @@
         "PLTR"
       ],
       "summary": "Apple's AI strategy is winning, and the run may not be over."
-    },
-    {
-      "title": "Nvidia Stock Just Had Its Second-Best Day of 2026. Is the Worst Over?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T07:48:11Z",
-      "link": "https://www.fool.com/investing/2026/12/22/nvidia-stock-just-had-its-second-best-day-of-2026-is-the-worst-over/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Nvidia's fortunes could be turning."
-    },
-    {
-      "title": "MU, NVDA, AMD In Spotlight As Beth Kindig Warns Next-Gen AI Memory Could Worsen DRAM Shortage",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T07:33:32Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/mu-nvda-amd-beth-kindig-next-gen-ai-memory-worsen-dram-shortage/cNdhIOaRa4B?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "AMD",
-        "PLTR",
-        "ETH-EUR"
-      ],
-      "summary": "Kindig said HBM4 and HBM4E could require 33% more manufacturing capacity per bit than HBM3."
-    },
-    {
-      "title": "Dan Ives Sees A March 2027 Tech Recovery, But 3 Things Need To Go Right First — Jim Cramer Says NVDA, ORCL Are Already Turning The Tide",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T07:25:51Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-march-2027-tech-recovery-3-things-right-jim-cramer-nvda-orcl-turning-tide/cNdhIPYRa4I?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "NVDA",
-        "ORCL",
-        "SOL-EUR"
-      ],
-      "summary": "Jim Cramer credited deeply oversold market conditions and encouraging developments at Nvidia and Oracle for Wall Street’s rebound."
-    },
-    {
-      "title": "NVDA, MU, SNDK, APLD Slide Overnight — China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU Rentals",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T06:45:07Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nvda-mu-sndk-apld-china-pushback-us-chip-bill-gpu-rentals/cNdhEGzRa4d?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR",
-        "BAC"
-      ],
-      "summary": "Beijing reportedly summoned memory chipmakers CXMT and YMTC to assess equipment inventories and is weighing countermeasures against proposed U.S. restrictions."
-    },
-    {
-      "title": "Chip Operating Margins Are Forecast to Hit 60% Next Year, “Double the Previous Peak,” Podcast Says. Can Nvidia Hold Them?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T06:43:04Z",
-      "link": "https://www.tikr.com/blog/chip-operating-margins-are-forecast-to-hit-60-next-year-double-the-previous-peak-podcast-says-can-nvidia-hold-them?ref=yahoofinance&tlnk=yf-261222-4wq3xcqq&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Key TakeawaysNvidia (NVDA) reported a 66. 9% operating margin in its latest quarter, while its January-quarter guidance implies approximately 63%."
-    },
-    {
-      "title": "Is Broadcom a Millionaire-Maker Stock?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T06:20:02Z",
-      "link": "https://www.fool.com/investing/2026/12/22/is-broadcom-a-millionaire-maker-stock/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "AVGO",
-        "PLTR",
-        "SOL-EUR"
-      ],
-      "summary": "Broadcom has produced solid returns over the past decade, and it looks poised to reward long-term shareholders."
     },
     {
       "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
