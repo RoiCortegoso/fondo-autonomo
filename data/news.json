@@ -1,13 +1,71 @@
 {
-  "last_updated": "2026-12-22T19:01:19Z",
-  "overall_sentiment": -0.138,
-  "overall_sentiment_label": "Neutral",
+  "last_updated": "2026-12-22T19:11:21Z",
+  "overall_sentiment": -0.171,
+  "overall_sentiment_label": "Negativo",
   "sources_checked": 4,
   "items": [
     {
+      "title": "El trigo europeo cae ante mejores perspectivas de exportación en el Mar Negro",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T19:11:21Z",
+      "link": "https://es.investing.com/news/commodities-news/el-trigo-europeo-cae-ante-mejores-perspectivas-de-exportacion-en-el-mar-negro-93CH-3972964",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "PharmaCorp completa una adquisición y amplía su red a 18 farmacias",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T19:11:21Z",
+      "link": "https://es.investing.com/news/company-news/pharmacorp-completa-una-adquisicion-y-amplia-su-red-a-18-farmacias-93CH-3972963",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV",
+        "JNJ",
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Amphastar Pharmaceuticals alcanzan un máximo de 52 semanas en 31,01 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T19:11:21Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-amphastar-pharmaceuticals-alcanzan-un-maximo-de-52-semanas-en-3101-dolares-93CH-3972961",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV",
+        "JNJ",
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Hurco Companies modifica su acuerdo de crédito para ampliar el vencimiento e incorporar normas de inversión",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T19:11:21Z",
+      "link": "https://es.investing.com/news/sec-filings/hurco-companies-modifica-su-acuerdo-de-credito-para-ampliar-el-vencimiento-e-incorporar-normas-de-inversion-93CH-3972960",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Stifel eleva el precio objetivo de Casey’s General Stores a 820 dólares por el crecimiento en ventas de pizza",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T19:11:21Z",
+      "link": "https://es.investing.com/news/analyst-ratings/stifel-eleva-el-precio-objetivo-de-caseys-general-stores-a-820-dolares-por-el-crecimiento-en-ventas-de-pizza-93CH-3972958",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Directiva de Dollar General vende acciones por 642.638 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-22T19:01:19Z",
+      "published": "2026-12-22T19:11:21Z",
       "link": "https://es.investing.com/news/insider-trading-news/directiva-de-dollar-general-vende-acciones-por-642638-dolares-93CH-3972955",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +75,7 @@
     {
       "title": "Wells Fargo elige sus principales valores biotecnológicos para 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-22T19:01:19Z",
+      "published": "2026-12-22T19:11:21Z",
       "link": "https://es.investing.com/news/stock-market-news/wells-fargo-elige-sus-principales-valores-biotecnologicos-para-2027-3972954",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +85,7 @@
     {
       "title": "Las acciones de Prosperity Bancshares alcanzan mínimos de 52 semanas",
       "source": "Investing.com ES",
-      "published": "2026-12-22T19:01:19Z",
+      "published": "2026-12-22T19:11:21Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-prosperity-bancshares-alcanzan-minimos-de-52-semanas-93CH-3972950",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -37,7 +95,7 @@
     {
       "title": "Cleveland-Cliffs ratifica nuevos acuerdos laborales con USW hasta 2030",
       "source": "Investing.com ES",
-      "published": "2026-12-22T19:01:19Z",
+      "published": "2026-12-22T19:11:21Z",
       "link": "https://es.investing.com/news/company-news/clevelandcliffs-ratifica-nuevos-acuerdos-laborales-con-usw-hasta-2030-93CH-3972949",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,7 +105,7 @@
     {
       "title": "Directivo de Dollar General Roderick West vende acciones por 169.155 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-22T19:01:19Z",
+      "published": "2026-12-22T19:11:21Z",
       "link": "https://es.investing.com/news/insider-trading-news/directivo-de-dollar-general-roderick-west-vende-acciones-por-169155-dolares-93CH-3972948",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -55,60 +113,56 @@
       "summary": ""
     },
     {
-      "title": "Piper Sandler elige sus valores favoritos en biotecnología para 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T19:01:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/piper-sandler-elige-sus-valores-favoritos-en-biotecnologia-para-2027-3972945",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "Stifel Says AI Chip Boom Is Slowing but Not Breaking",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T19:00:16Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/stifel-says-ai-chip-boom-190016031.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "PLTR"
+      ],
+      "summary": "Stifel Warns Rising Borrowing Costs Could Cool Powerful AI Buildout"
     },
     {
-      "title": "Accionista de ATN International Cornelius Prior vende 88.350 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T19:01:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/accionista-de-atn-international-cornelius-prior-vende-88350-dolares-en-acciones-93CH-3972944",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Coastlands Capital compra 670.496 dólares en acciones de Pasithea Therapeutics",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T19:01:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/coastlands-capital-compra-670496-dolares-en-acciones-de-pasithea-therapeutics-93CH-3972942",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Perma-Fix Environmental recibe su primera orden de trabajo de Hanford por 5,3 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T19:01:19Z",
-      "link": "https://es.investing.com/news/sec-filings/permafix-environmental-recibe-su-primera-orden-de-trabajo-de-hanford-por-53-millones-de-dolares-93CH-3972941",
+      "title": "WidePoint Soars on Contract Re-Award",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T18:50:44Z",
+      "link": "https://www.fool.com/investing/2026/12/22/widepoint-soars-on-contract-re-award/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "AMZN"
+        "XLK",
+        "PLTR"
       ],
-      "summary": ""
+      "summary": "Retaining the DHS contract removes WidePoint’s biggest risk factor."
     },
     {
-      "title": "Las acciones de American Healthcare REIT alcanzan máximos históricos a 64,67 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T19:01:19Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-american-healthcare-reit-alcanzan-maximos-historicos-a-6467-dolares-93CH-3972940",
+      "title": "An Activist Investor Just Took a Big Stake in Flowers Foods. Is the Stock Finally a Buy?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T18:50:43Z",
+      "link": "https://www.fool.com/investing/2026/12/22/an-activist-investor-just-took-a-big-stake-in-flowers-foods-is-the-stock-finally-a-buy/?.tsrc=rss",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
-        "XLV",
-        "VNQ",
-        "UNH"
+        "LLY"
       ],
-      "summary": ""
+      "summary": "An activist investor sees the potential for Flowers Foods stock to multiply in value over the next few years. But the bread maker faces some serious challenges."
+    },
+    {
+      "title": "Update: Equities Fall Intraday as Nvidia, Other Chip Makers Drive Tech Sell-Off",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T18:42:47Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/equities-fall-intraday-nvidia-other-184247992.html?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "NVDA",
+        "ADA-EUR"
+      ],
+      "summary": "US benchmark equity indexes dropped intraday Tuesday as potential chip export restrictions weighed o"
     },
     {
       "title": "Jensen Huang's Controversy Has Put Pressure on Nvidia. The Company's Credit Rating Sees a Downgrade.",
@@ -216,25 +270,6 @@
       "summary": "Nvidia CEO Jensen Huang has a long road ahead to repair his credibility with a lot of parties."
     },
     {
-      "title": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T18:24:03Z",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/?.tsrc=rss",
-      "sentiment_score": -0.333,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLK",
-        "SMH",
-        "NVDA",
-        "AVGO",
-        "TXN",
-        "PLTR"
-      ],
-      "summary": "Semiconductor stocks are leading Wall Street lower as new restrictions on AI chip exports to China raise concerns about the industry's growth outlook."
-    },
-    {
       "title": "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
       "source": "MarketWatch",
       "published": "2026-12-22T18:21:00Z",
@@ -272,34 +307,6 @@
       "summary": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say."
     },
     {
-      "title": "Jensen Huang ends Nvidia holiday email with 3 blunt words",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T18:07:00Z",
-      "link": "https://www.thestreet.com/investing/jensen-huang-ends-nvidia-holiday-email-with-3-blunt-words?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "The CEO’s message to staff arrives as Nvidia stock trades 24% below its level before the scandal broke."
-    },
-    {
-      "title": "A $93 Billion Hedge Fund Bought These 3 Stocks Last Quarter",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T18:05:39Z",
-      "link": "https://www.tikr.com/blog/a-93-billion-hedge-fund-bought-these-3-stocks-last-quarter?ref=yahoofinance&tlnk=yf-261222-8x2gwfv6&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "MSFT",
-        "META",
-        "INTC"
-      ],
-      "summary": "Key TakeawaysA firm managing $92. 71 billion more than doubled its Microsoft stake and added to Meta Platforms and Intel in the third quarter, its latest 13F shows."
-    },
-    {
       "title": "What ‘Trump accounts’ can teach children about investing",
       "source": "MarketWatch",
       "published": "2026-12-22T18:05:00Z",
@@ -310,20 +317,6 @@
         "LLY"
       ],
       "summary": "Introducing investing during childhood gives young people a chance to start building wealth years before retirement planning typically begins."
-    },
-    {
-      "title": "Cathie Wood Sells $8.5 Million in Tech Stocks, Buys Archer",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T18:02:42Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-sells-8-5-180242365.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "CAT"
-      ],
-      "summary": "The investor continues buying the struggling air-taxi stock."
     },
     {
       "title": "El euro se encamina hacia su mayor caída anual en más de una década",
