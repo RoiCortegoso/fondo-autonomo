@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-22T09:51:19Z",
-  "overall_sentiment": 0.1,
+  "last_updated": "2026-12-22T10:01:20Z",
+  "overall_sentiment": 0.038,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
       "title": "¿Por qué se desploma hoy la acción de BKW?",
       "source": "Investing.com ES",
-      "published": "2026-12-22T09:51:19Z",
+      "published": "2026-12-22T10:01:20Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-bkw-93CH-3972321",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +17,7 @@
     {
       "title": "Acciones de Gaming and Leisure iniciadas con compra por Texas Capital por valoración incorrecta",
       "source": "Investing.com ES",
-      "published": "2026-12-22T09:51:19Z",
+      "published": "2026-12-22T10:01:20Z",
       "link": "https://es.investing.com/news/analyst-ratings/acciones-de-gaming-and-leisure-iniciadas-con-compra-por-texas-capital-por-valoracion-incorrecta-93CH-3972320",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -29,7 +29,7 @@
     {
       "title": "Bank of America advierte de un posible rebote en el EUR/USD",
       "source": "Investing.com ES",
-      "published": "2026-12-22T09:51:19Z",
+      "published": "2026-12-22T10:01:20Z",
       "link": "https://es.investing.com/news/forex-news/bank-of-america-advierte-de-un-posible-rebote-en-el-eurusd-93CH-3972318",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -41,7 +41,7 @@
     {
       "title": "¿Por qué cae hoy la acción de Soitec?",
       "source": "Investing.com ES",
-      "published": "2026-12-22T09:51:19Z",
+      "published": "2026-12-22T10:01:20Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-soitec-93CH-3972317",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -51,7 +51,7 @@
     {
       "title": "¿Por qué cae hoy la acción de BE Semiconductor Industries?",
       "source": "Investing.com ES",
-      "published": "2026-12-22T09:51:19Z",
+      "published": "2026-12-22T10:01:20Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-be-semiconductor-industries-93CH-3972316",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -65,7 +65,7 @@
     {
       "title": "¿Por qué cae hoy la acción de ASM International?",
       "source": "Investing.com ES",
-      "published": "2026-12-22T09:51:19Z",
+      "published": "2026-12-22T10:01:20Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-asm-international-93CH-3972315",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -75,7 +75,7 @@
     {
       "title": "¿Por qué cae hoy la acción de Roblox?",
       "source": "Investing.com ES",
-      "published": "2026-12-22T09:51:19Z",
+      "published": "2026-12-22T10:01:20Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-roblox-93CH-3972311",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -85,7 +85,7 @@
     {
       "title": "¿Por qué cae hoy la acción de ASML?",
       "source": "Investing.com ES",
-      "published": "2026-12-22T09:51:19Z",
+      "published": "2026-12-22T10:01:20Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-asml-93CH-3972310",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -97,7 +97,7 @@
     {
       "title": "Entidades de Silver Lake venden 1,57 millones de dólares en acciones de First Advantage",
       "source": "Investing.com ES",
-      "published": "2026-12-22T09:51:19Z",
+      "published": "2026-12-22T10:01:20Z",
       "link": "https://es.investing.com/news/insider-trading-news/entidades-de-silver-lake-venden-157-millones-de-dolares-en-acciones-de-first-advantage-93CH-3972309",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -109,12 +109,85 @@
     {
       "title": "Director de Vivmark Residential Neithercut vende 6,63 millones de dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-22T09:51:19Z",
+      "published": "2026-12-22T10:01:20Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-vivmark-residential-neithercut-vende-663-millones-de-dolares-en-acciones-93CH-3972308",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
+    },
+    {
+      "title": "Big Tech's AI spending kept growing this year: Chart",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T10:00:00Z",
+      "link": "https://finance.yahoo.com/technology/article/big-techs-ai-spending-kept-growing-this-year-chart-100000636.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "Big Tech's AI spending big started off the year bigger than ever — and it managed to grow even bigger over the course of the year, adding $55 billion to an already huge bill."
+    },
+    {
+      "title": "Trump held millions in Nvidia just before scrutiny intensified and stock foundered",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T10:00:00Z",
+      "link": "https://finance.yahoo.com/markets/article/trump-held-millions-in-nvidia-just-before-scrutiny-intensified-and-stock-foundered-100000227.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "President Trump's Nvidia holdings could be as high as $87.6 million, according to a Yahoo Finance analysis of his financial disclosures."
+    },
+    {
+      "title": "‘Million Dollar Listing’ star Josh Flagg’s real estate empire grows with a $17.2 million NYC purchase",
+      "source": "MarketWatch",
+      "published": "2026-12-22T09:58:00Z",
+      "link": "https://www.marketwatch.com/story/million-dollar-listing-star-josh-flaggs-real-estate-empire-grows-with-a-17-2-million-nyc-purchase-82f36c33?mod=mw_rss_topstories",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ"
+      ],
+      "summary": "Josh Flagg has expanded his impressive real estate portfolio with the $17.2 million purchase of three buildings on New York City’s prestigious Upper East Side."
+    },
+    {
+      "title": "Market Chatter: Nvidia Supplier Ibiden's AI Chip-Related Capacity Nearly Fully Booked Through 2035",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T09:43:02Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-nvidia-supplier-ibiden-094302217.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "NVDA",
+        "PLTR",
+        "LLY"
+      ],
+      "summary": "Nvidia (NVDA) supplier Ibiden's existing and planned production capacity is almost fully booked thro"
+    },
+    {
+      "title": "Nvidia Stock Is Down 41%. Should You Buy the Dip, or Run for the Hills?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T09:39:02Z",
+      "link": "https://www.fool.com/investing/2026/12/22/nvidia-stock-down-41-should-buy-dip-run-for-the-hills/?.tsrc=rss",
+      "sentiment_score": 0.333,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "DIA",
+        "XLK",
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
+      ],
+      "summary": "Nvidia's chips will remain in high demand next year, despite the company's recent leadership crisis."
     },
     {
       "title": "Better Buy for 2027: Amazon vs Costco",
@@ -207,19 +280,6 @@
       "summary": "Nvidia's ability to convert growing AI chip sales into cash could determine whether its stock is a bargain."
     },
     {
-      "title": "Is This the Start of a Bear Market? History Says There's Good and Bad News for Investors.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T09:10:01Z",
-      "link": "https://www.fool.com/investing/2026/12/22/start-bear-market-history-says-good-bad-news-for-investors/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SLV",
-        "ETH-EUR"
-      ],
-      "summary": "Not every market correction turns into something worse. But if this one does, there's a silver lining."
-    },
-    {
       "title": "Stock market today: Dow futures rise, S&P 500 and Nasdaq slip as chip stock rally pauses",
       "source": "Yahoo Finance",
       "published": "2026-12-22T09:04:06Z",
@@ -250,44 +310,6 @@
         "BAC"
       ],
       "summary": "Nvidia CEO Jensen Huang backs free AI models for cybersecurity as OpenAI challenges its software advantage."
-    },
-    {
-      "title": "The Zacks Analyst Blog Highlights NVIDIA, Walmart, Merck, Precipio and SOAR AI",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T08:38:00Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-nvidia-083800634.html?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR",
-        "WMT"
-      ],
-      "summary": "NVDA, WMT and MRK headline the latest research coverage, alongside micro-cap opportunities PRPO and SOAR, with growth drivers and risks in focus."
-    },
-    {
-      "title": "Is Microsoft Stock a Buy After Its Best 4-Day Run Since August?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T08:28:01Z",
-      "link": "https://www.fool.com/investing/2026/12/22/is-microsoft-stock-a-buy-after-its-best-4-day-run-since-august/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "MSFT",
-        "BAC"
-      ],
-      "summary": "The software giant's enormous backlog sheds some light on how fast the business could grow from here."
-    },
-    {
-      "title": "Asian stocks take a pause as global rebound runs out of steam",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T08:25:32Z",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-pause-global-rebound-072122670.html?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": "Asian stocks struggled to make headway Tuesday as a global rebound across markets appeared to peter out, with traders assessing the impact of fresh US curbs on chip exports that drew the ire of China.The US president..."
     },
     {
       "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
@@ -445,18 +467,6 @@
         "QQQ"
       ],
       "summary": "Anthropic’s stock pares losses but still ends lower on its first day in the Nasdaq-100."
-    },
-    {
-      "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
-      "source": "MarketWatch",
-      "published": "2026-12-21T21:32:00Z",
-      "link": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "LINK-EUR"
-      ],
-      "summary": "A joint venture between AT&T, Verizon and T-Mobile is linking up with AST SpaceMobile, which acts as a chief rival to SpaceX in the satellite-technology market."
     }
   ]
 }
