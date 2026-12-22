@@ -1,13 +1,77 @@
 {
-  "last_updated": "2026-12-22T15:41:13Z",
-  "overall_sentiment": 0.043,
+  "last_updated": "2026-12-22T15:51:15Z",
+  "overall_sentiment": 0.014,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "BTIG recorta el precio objetivo de Cullinan Oncology a 31 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T15:51:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/btig-recorta-el-precio-objetivo-de-cullinan-oncology-a-31-dolares-93CH-3972851",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "TD Cowen reitera su recomendación de compra en Cullinan Oncology tras actualización de datos de CLN-978",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T15:51:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/td-cowen-reitera-su-recomendacion-de-compra-en-cullinan-oncology-tras-actualizacion-de-datos-de-cln978-93CH-3972850",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Mercury General Corp cae a mínimos de 52 semanas en 72,44 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T15:51:15Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-mercury-general-corp-cae-a-minimos-de-52-semanas-en-7244-dolares-93CH-3972849",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Welltower alcanza máximos históricos en 258,32 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T15:51:15Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-welltower-alcanza-maximos-historicos-en-25832-dolares-93CH-3972847",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Tigress Financial eleva el precio objetivo de Qualcomm a 285 dólares por IA y centros de datos",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T15:51:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/tigress-financial-eleva-el-precio-objetivo-de-qualcomm-a-285-dolares-por-ia-y-centros-de-datos-93CH-3972845",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QCOM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "REBAJAS de Año Nuevo: encuentra las mejores oportunidades de 2027 con un 55% de descuento en InvestingPro",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T15:51:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/rebajas-de-ano-nuevo-encuentra-las-mejores-oportunidades-de-2027-con-un-55-de-descuento-en-investingpro-3972848",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Baird reitera su calificación neutral sobre Gilead Sciences por las preocupaciones sobre la ficha técnica de Zendmya",
       "source": "Investing.com ES",
-      "published": "2026-12-22T15:41:13Z",
+      "published": "2026-12-22T15:51:15Z",
       "link": "https://es.investing.com/news/analyst-ratings/baird-reitera-su-calificacion-neutral-sobre-gilead-sciences-por-las-preocupaciones-sobre-la-ficha-tecnica-de-zendmya-93CH-3972842",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -21,7 +85,7 @@
     {
       "title": "La acción de Riskified alcanza su un máximo de 52 semanas en 11,17 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-22T15:41:13Z",
+      "published": "2026-12-22T15:51:15Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-riskified-alcanza-su-un-maximo-de-52-semanas-en-1117-dolares-93CH-3972839",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -31,7 +95,7 @@
     {
       "title": "Las acciones de Relay Therapeutics alcanzan un máximo de 52 semanas en 25,49 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-22T15:41:13Z",
+      "published": "2026-12-22T15:51:15Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-relay-therapeutics-alcanzan-un-maximo-de-52-semanas-en-2549-dolares-93CH-3972837",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -41,7 +105,7 @@
     {
       "title": "Insulet inicia cobertura con Underperform: Mizuho advierte sobre nuevos rivales",
       "source": "Investing.com ES",
-      "published": "2026-12-22T15:41:13Z",
+      "published": "2026-12-22T15:51:15Z",
       "link": "https://es.investing.com/news/stock-market-news/insulet-inicia-cobertura-con-underperform-mizuho-advierte-sobre-nuevos-rivales-3972835",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -49,64 +113,36 @@
       "summary": ""
     },
     {
-      "title": "La confianza del consumidor estadounidense cae en diciembre, según el Conference Board",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T15:41:13Z",
-      "link": "https://es.investing.com/news/economic-indicators/la-confianza-del-consumidor-estadounidense-cae-en-diciembre-segun-el-conference-board-3972833",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Cullinan Therapeutics?",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T15:41:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-cullinan-therapeutics-93CH-3972832",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué se dispara hoy la acción de SIFCO Industries?",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T15:41:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-sifco-industries-93CH-3972830",
+      "title": "$10,000 in Apple Stock vs. $10,000 in Spotify: Which Could Be Worth More by 2030?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T15:33:28Z",
+      "link": "https://247wallst.com/investing/2026/12/22/10000-in-apple-stock-vs-10000-in-spotify-which-could-be-worth-more-by-2030/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "AAPL",
+        "NFLX",
+        "DIS"
+      ],
+      "summary": "One stock is a record-setting ecosystem squeezed by soaring memory costs. The other is a streaming giant with rich valuation and label contracts on the horizon. A $10,000 bet on either could land very differently by 2..."
     },
     {
-      "title": "¿Por qué se dispara hoy la acción de WidePoint?",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T15:41:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-widepoint-93CH-3972829",
+      "title": "Global Custom AI ASIC and Inference Accelerator Market Outlook, 2030 | $139.3 Billion Opportunity Driven by 58.8% CAGR and Merchant Decode Chips in NVIDIA Racks",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T15:31:00Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/global-custom-ai-asic-inference-153100243.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Unidad de E-Power se une a proyecto de investigación de ánodos silicio-carbono en Guizhou",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T15:41:13Z",
-      "link": "https://es.investing.com/news/company-news/unidad-de-epower-se-une-a-proyecto-de-investigacion-de-anodos-siliciocarbono-en-guizhou-93CH-3972828",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Estudio de Humana vincula la farmacia postal con mejores resultados cardíacos",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T15:41:13Z",
-      "link": "https://es.investing.com/news/company-news/estudio-de-humana-vincula-la-farmacia-postal-con-mejores-resultados-cardiacos-93CH-3972827",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
+      ],
+      "summary": "Dublin, Dec. 22, 2026 (GLOBE NEWSWIRE) -- \"Custom AI ASIC and Inference Accelerator Market, 2025-2030: Merchant Chips Get a Decode Slot in NVIDIA's Racks\" has been added to ResearchAndMarkets.com's offering. Rebellion..."
     },
     {
       "title": "‘She has no plans for marriage’: My daughter, 39, earns $115,000, lives rent-free — but only has $30,000 for retirement. What should she do?",
@@ -127,6 +163,18 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "For decades, the paycheck got you out of bed. Now, you need a new reason."
+    },
+    {
+      "title": "Tesla’s EU Registrations Soar 141% In November, But Piper Sandler Cuts Q4 Delivery Forecast On China Weakness",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T15:21:40Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/tesla-eu-registrations-soar-in-november-but-piper-sandler-cuts-q4-delivery-forecast-on-china-weakness/cNdhjMWRaIb?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "TSLA"
+      ],
+      "summary": "Piper Sandler believes Tesla’s growing market share in the U.S. and Europe, where the company brings in higher margins, could help offset weakness in China."
     },
     {
       "title": "Prediction: The Invesco QQQ Trust Will Be the Top-Performing Index ETF in 2027",
@@ -156,6 +204,21 @@
       "summary": "Cybersecurity demand is expected to grow in 2027 and beyond as rapid advances in artificial intellig"
     },
     {
+      "title": "Chip Stocks Sink As Congress Mails Trump A 331-0 Export Bill",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T15:17:02Z",
+      "link": "https://app.moby.co/home/news/news-chip-stocks-sink-as-congress-mails-trump-a-331-0-export-bill?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "BAC",
+        "ASML.AS"
+      ],
+      "summary": "The House sent Trump export curbs that reach all the way to ASML’s Dutch backyard, and the man who has to sign them has spent the year resisting chip controls"
+    },
+    {
       "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
       "source": "MarketWatch",
       "published": "2026-12-22T15:15:00Z",
@@ -179,14 +242,19 @@
       "summary": "Allianz Chief Economic Adviser, The Wharton School Professor Mohamed El-Erian, joins Yahoo Finance's Executive Editor Brian Sozzi to discuss whether the buy-the-dip strategy will continue to work in the coming year, a..."
     },
     {
-      "title": "Lululemon Is Walking Away From Shoes. Here's Why Shareholders Should Cheer.",
+      "title": "Michael Burry: “The AI Bubble Has Popped.” He’s Shorting Palantir Again and Circling Anthropic",
       "source": "Yahoo Finance",
-      "published": "2026-12-22T15:12:02Z",
-      "link": "https://www.fool.com/investing/2026/12/22/lululemon-is-walking-away-from-shoes-heres-why-shareholders-should-cheer/?.tsrc=rss",
+      "published": "2026-12-22T15:10:18Z",
+      "link": "https://www.tikr.com/blog/michael-burry-the-ai-bubble-has-popped-hes-shorting-palantir-again-and-circling-anthropic?ref=yahoofinance&tlnk=yf-261222-99vgc3hf&.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "Lululemon is narrowing its product approach, but that's not a bad thing."
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR",
+        "SOL-EUR"
+      ],
+      "summary": "Key TakeawaysMichael Burry sold his Nvidia call options five days after buying them, and he is shorting Palantir again at around $208. He says the AI bubble has popped, that a short on Anthropic is getting close, and..."
     },
     {
       "title": "Mobile Energy Storage Systems Market Forecast to Grow from $30.67 Billion (2026) to $56.65 Billion by 2030, Profiling Tesla, BYD, EcoFlow & 17 Other Key Players",
@@ -229,18 +297,6 @@
       "summary": "Pumped hydro held 57.4% of the market in 2025, while battery storage is the fastest-growing technology at 11.3% a year through 2030 and Asia-Pacific accounts for 44.1% of revenue.Dublin, Dec. 22, 2026 (GLOBE NEWSWIRE)..."
     },
     {
-      "title": "Jensen Huang is ’all in.’ But has Nvidia stock already peaked?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T15:05:55Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-nvidia-stock-already-150555213.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Investing.com -- Jensen Huang closed his year-end apology to Nvidia employees Monday with a three-word pledge."
-    },
-    {
       "title": "Takeaways from Jensen Haung's first podcast interview since returning",
       "source": "Yahoo Finance",
       "published": "2026-12-22T15:04:18Z",
@@ -251,20 +307,6 @@
         "NVDA"
       ],
       "summary": "Yahoo Finance Executive Editor Brian Sozzi questioned much of Nvidia (NVDA) CEO Jensen Huang's appearance on the \"No Priors\" podcast and his first interview since returning to the role."
-    },
-    {
-      "title": "Morgan Stanley Sends Bullish Message for Tesla and SpaceX Investors",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T15:02:05Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-sends-bullish-message-150205977.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "PLTR"
-      ],
-      "summary": "Morgan Stanley Sees SpaceX, Tesla at the Center of a Major AI and Robotics Shift"
     },
     {
       "title": "Is it fair to ask a family member for a loan right before Christmas?",
@@ -279,42 +321,6 @@
         "ETH-EUR"
       ],
       "summary": "“I participate in a 12-step program and enabling is something we don’t do.”"
-    },
-    {
-      "title": "Prospect of renewed US-China chip war hit stocks",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T14:55:18Z",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-pause-global-rebound-072122670.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "TSM"
-      ],
-      "summary": "Tech stocks took a beating on Tuesday after US lawmakers approved tighter restrictions on chip exports, with China vowing retaliatory measures.The controversy has intensified scrutiny of how advanced Nvidia chips reac..."
-    },
-    {
-      "title": "Mizuho TMT specialist favors these 3 chip stocks over Nvidia",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T14:53:00Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/mizuho-tmt-specialist-favors-3-145300569.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "AVGO",
-        "AMD",
-        "TXN",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": "Investing.com -- Mizuho TMT sector specialist Jordan Klein told clients in a new note that he prefers Broadcom, Taiwan Semiconductor and AMD to Nvidia, as chip stocks slide on Tuesday after the House passed tighter U...."
     },
     {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
