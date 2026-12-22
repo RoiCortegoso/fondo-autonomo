@@ -1,13 +1,112 @@
 {
-  "last_updated": "2026-12-22T10:01:20Z",
-  "overall_sentiment": 0.038,
-  "overall_sentiment_label": "Neutral",
+  "last_updated": "2026-12-22T10:11:12Z",
+  "overall_sentiment": 0.181,
+  "overall_sentiment_label": "Positivo",
   "sources_checked": 4,
   "items": [
     {
+      "title": "El director de RRHH de Casey’s General Stores vende 1,57 millones de dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T10:11:12Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-rrhh-de-caseys-general-stores-vende-157-millones-de-dolares-en-acciones-93CH-3972352",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de Mercury Systems vende acciones por 26.371 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T10:11:12Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-mercury-systems-vende-acciones-por-26371-dolares-93CH-3972351",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Jefferies mejora la calificación de Askul por perspectivas de beneficios",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T10:11:12Z",
+      "link": "https://es.investing.com/news/stock-market-news/jefferies-mejora-la-calificacion-de-askul-por-perspectivas-de-beneficios-93CH-3972348",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de Raiffeisen Bank International?",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T10:11:12Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-raiffeisen-bank-international-93CH-3972347",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Raiffeisen Bank suben tras la aprobación del BCE para Addiko",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T10:11:12Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-raiffeisen-bank-suben-tras-la-aprobacion-del-bce-para-addiko-93CH-3972346",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "BAC",
+        "SAN.MC",
+        "BBVA.MC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El director de contabilidad de Vivmark Residential vende acciones por 19.878 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T10:11:12Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-contabilidad-de-vivmark-residential-vende-acciones-por-19878-dolares-93CH-3972345",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué las acciones de Amrize se disparan hoy?",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T10:11:12Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-amrize-se-disparan-hoy-93CH-3972325",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Directivo de Casey’s General Stores vende acciones por 907.525 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T10:11:12Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-caseys-general-stores-vende-acciones-por-907525-dolares-93CH-3972323",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Directivo de Robinhood vende acciones por valor de 84.980 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T10:11:12Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-robinhood-vende-acciones-por-valor-de-84980-dolares-93CH-3972322",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "¿Por qué se desploma hoy la acción de BKW?",
       "source": "Investing.com ES",
-      "published": "2026-12-22T10:01:20Z",
+      "published": "2026-12-22T10:11:12Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-bkw-93CH-3972321",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -15,106 +114,17 @@
       "summary": ""
     },
     {
-      "title": "Acciones de Gaming and Leisure iniciadas con compra por Texas Capital por valoración incorrecta",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T10:01:20Z",
-      "link": "https://es.investing.com/news/analyst-ratings/acciones-de-gaming-and-leisure-iniciadas-con-compra-por-texas-capital-por-valoracion-incorrecta-93CH-3972320",
+      "title": "The $537 million personal real-estate portfolio of Mark Zuckerberg and Priscilla Chan",
+      "source": "MarketWatch",
+      "published": "2026-12-22T10:05:00Z",
+      "link": "https://www.marketwatch.com/story/the-537-million-personal-real-estate-portfolio-of-mark-zuckerberg-and-priscilla-chan-490bd6ee?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "ADA-EUR"
+        "META",
+        "LLY"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Bank of America advierte de un posible rebote en el EUR/USD",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T10:01:20Z",
-      "link": "https://es.investing.com/news/forex-news/bank-of-america-advierte-de-un-posible-rebote-en-el-eurusd-93CH-3972318",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "BAC"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Soitec?",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T10:01:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-soitec-93CH-3972317",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de BE Semiconductor Industries?",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T10:01:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-be-semiconductor-industries-93CH-3972316",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SMH",
-        "AVGO",
-        "TXN"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de ASM International?",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T10:01:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-asm-international-93CH-3972315",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Roblox?",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T10:01:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-roblox-93CH-3972311",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de ASML?",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T10:01:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-asml-93CH-3972310",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "ASML.AS"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Entidades de Silver Lake venden 1,57 millones de dólares en acciones de First Advantage",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T10:01:20Z",
-      "link": "https://es.investing.com/news/insider-trading-news/entidades-de-silver-lake-venden-157-millones-de-dolares-en-acciones-de-first-advantage-93CH-3972309",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SLV"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Director de Vivmark Residential Neithercut vende 6,63 millones de dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T10:01:20Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-vivmark-residential-neithercut-vende-663-millones-de-dolares-en-acciones-93CH-3972308",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "Mark Zuckerberg and his wife, Priscilla Chan, have officially become a family of six—and their newborn son will have no shortage of extraordinary places to call home."
     },
     {
       "title": "Big Tech's AI spending kept growing this year: Chart",
@@ -153,6 +163,33 @@
         "VNQ"
       ],
       "summary": "Josh Flagg has expanded his impressive real estate portfolio with the $17.2 million purchase of three buildings on New York City’s prestigious Upper East Side."
+    },
+    {
+      "title": "Appl Group Orders 5 MWh Battery From ADS-TEC Energy to Power Night Shifts With Solar Energy",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T09:56:00Z",
+      "link": "https://finance.yahoo.com/energy/articles/appl-group-orders-5-mwh-095600317.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "EXS1.DE",
+        "CAT",
+        "SOL-EUR"
+      ],
+      "summary": "NÜRTINGEN, Germany & WEMDING, Germany, December 22, 2026--Appl Group has ordered a 2.5 MW/5 MWh BESS5000 battery energy storage system from ADS-TEC Energy as part of its ongoing investment in energy infrastructure. Th..."
+    },
+    {
+      "title": "Nscale probes collapse at West Virginia Anthropic site amid funding woes",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T09:49:28Z",
+      "link": "https://www.worldconstructionnetwork.com/news/nscale-data-centre-anthropic/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "The campus, which aims to deliver 460MW of initial AI computing capacity under a $45bn supply deal, accounts for roughly 40% of the start-up’s projected future revenue."
     },
     {
       "title": "Market Chatter: Nvidia Supplier Ibiden's AI Chip-Related Capacity Nearly Fully Booked Through 2035",
@@ -201,20 +238,6 @@
         "COST"
       ],
       "summary": "Their valuations have declined in recent years."
-    },
-    {
-      "title": "Tech analyst shares his rules for investing in AI stocks",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T09:30:00Z",
-      "link": "https://finance.yahoo.com/markets/stocks/article/tech-analyst-shares-his-rules-for-investing-in-ai-stocks-093000130.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "It's put up or shut up for AI companies in 2027."
     },
     {
       "title": "Market Chatter: Intel Secures Major China AI Chip Commitments From Tech Giants",
@@ -293,23 +316,6 @@
         "LLY"
       ],
       "summary": "Stocks churned as investors eyed the direction markets will take going into the Santa Claus rally period."
-    },
-    {
-      "title": "Nvidia’s Jensen Huang Backs Open Model Cybersecurity As OpenAI Builds Its Own AI Stack — ‘Should Be Defended By Swarms Of Free Models’",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T08:42:42Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-jensen-huang-open-weight-models-cybersecurity-open-ai/cNdhJ3BRa4Q?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "NVDA",
-        "PLTR",
-        "PANW",
-        "BAC"
-      ],
-      "summary": "Nvidia CEO Jensen Huang backs free AI models for cybersecurity as OpenAI challenges its software advantage."
     },
     {
       "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
@@ -455,18 +461,6 @@
         "TSM"
       ],
       "summary": "The House approved an export-controls package after the Senate gave its OK over the weekend."
-    },
-    {
-      "title": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
-      "source": "MarketWatch",
-      "published": "2026-12-21T21:47:00Z",
-      "link": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "QQQ"
-      ],
-      "summary": "Anthropic’s stock pares losses but still ends lower on its first day in the Nasdaq-100."
     }
   ]
 }
