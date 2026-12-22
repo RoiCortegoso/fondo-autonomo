@@ -1,116 +1,163 @@
 {
-  "last_updated": "2026-12-22T16:01:22Z",
-  "overall_sentiment": 0.014,
+  "last_updated": "2026-12-22T16:11:21Z",
+  "overall_sentiment": 0.029,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "BTIG recorta el precio objetivo de Cullinan Oncology a 31 dólares",
+      "title": "La caída de Xbox Live deja a los jugadores sin acceso tres días antes de Navidad",
       "source": "Investing.com ES",
-      "published": "2026-12-22T16:01:22Z",
-      "link": "https://es.investing.com/news/analyst-ratings/btig-recorta-el-precio-objetivo-de-cullinan-oncology-a-31-dolares-93CH-3972851",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "TD Cowen reitera su recomendación de compra en Cullinan Oncology tras actualización de datos de CLN-978",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T16:01:22Z",
-      "link": "https://es.investing.com/news/analyst-ratings/td-cowen-reitera-su-recomendacion-de-compra-en-cullinan-oncology-tras-actualizacion-de-datos-de-cln978-93CH-3972850",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "VNQ"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Mercury General Corp cae a mínimos de 52 semanas en 72,44 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T16:01:22Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-mercury-general-corp-cae-a-minimos-de-52-semanas-en-7244-dolares-93CH-3972849",
-      "sentiment_score": -1.0,
+      "published": "2026-12-22T16:11:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/la-interrupcion-de-xbox-live-deja-a-jugadores-sin-acceso-antes-de-navidad-3972867",
+      "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "La acción de Welltower alcanza máximos históricos en 258,32 dólares",
+      "title": "¿Por qué caen hoy los futuros de la plata?",
       "source": "Investing.com ES",
-      "published": "2026-12-22T16:01:22Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-welltower-alcanza-maximos-historicos-en-25832-dolares-93CH-3972847",
+      "published": "2026-12-22T16:11:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-los-futuros-de-la-plata-93CH-3972863",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SLV"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Versant Media sube tras acuerdo de Len Blavatnik para adquirir un tercio del capital con derecho a voto",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T16:11:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/versant-media-sube-tras-acuerdo-de-len-blavatnik-para-adquirir-un-tercio-del-capital-con-derecho-a-voto-3972865",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Tigress Financial eleva el precio objetivo de Qualcomm a 285 dólares por IA y centros de datos",
+      "title": "¿Por qué suben hoy las acciones de Smith & Wesson Brands?",
       "source": "Investing.com ES",
-      "published": "2026-12-22T16:01:22Z",
-      "link": "https://es.investing.com/news/analyst-ratings/tigress-financial-eleva-el-precio-objetivo-de-qualcomm-a-285-dolares-por-ia-y-centros-de-datos-93CH-3972845",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QCOM"
-      ],
+      "published": "2026-12-22T16:11:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-suben-hoy-las-acciones-de-smith--wesson-brands-93CH-3972861",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "REBAJAS de Año Nuevo: encuentra las mejores oportunidades de 2027 con un 55% de descuento en InvestingPro",
+      "title": "¿Por qué caen hoy las acciones de CAE?",
       "source": "Investing.com ES",
-      "published": "2026-12-22T16:01:22Z",
-      "link": "https://es.investing.com/news/stock-market-news/rebajas-de-ano-nuevo-encuentra-las-mejores-oportunidades-de-2027-con-un-55-de-descuento-en-investingpro-3972848",
+      "published": "2026-12-22T16:11:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-cae-93CH-3972860",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de Sylvamo?",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T16:11:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-sylvamo-93CH-3972859",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de Energy Services of America Farrell compra 28.390 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T16:11:21Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-energy-services-of-america-farrell-compra-28390-dolares-en-acciones-93CH-3972858",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Baird reitera su calificación neutral sobre Gilead Sciences por las preocupaciones sobre la ficha técnica de Zendmya",
+      "title": "Collective Acquisition recibe aviso de Nasdaq por incumplimiento de titulares mínimos",
       "source": "Investing.com ES",
-      "published": "2026-12-22T16:01:22Z",
-      "link": "https://es.investing.com/news/analyst-ratings/baird-reitera-su-calificacion-neutral-sobre-gilead-sciences-por-las-preocupaciones-sobre-la-ficha-tecnica-de-zendmya-93CH-3972842",
+      "published": "2026-12-22T16:11:21Z",
+      "link": "https://es.investing.com/news/sec-filings/collective-acquisition-recibe-aviso-de-nasdaq-por-incumplimiento-de-titulares-minimos-93CH-3972856",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "QQQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "First Internet Bancorp nombra a Michael Langellier miembro de su consejo de administración",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T16:11:21Z",
+      "link": "https://es.investing.com/news/company-news/first-internet-bancorp-nombra-a-michael-langellier-miembro-de-su-consejo-de-administracion-93CH-3972855",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La autoridad antimonopolio de México aprueba la fusión Volaris-Viva",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T16:11:21Z",
+      "link": "https://es.investing.com/news/company-news/la-autoridad-antimonopolio-de-mexico-aprueba-la-fusion-volarisviva-93CH-3972854",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
+      "source": "MarketWatch",
+      "published": "2026-12-22T16:06:00Z",
+      "link": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "XLK",
-        "VNQ",
         "PLTR"
       ],
-      "summary": ""
+      "summary": "Americans’ financial lives are quickly getting tied to AI’s future — and all the challenges and opportunities of the technology."
     },
     {
-      "title": "La acción de Riskified alcanza su un máximo de 52 semanas en 11,17 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T16:01:22Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-riskified-alcanza-su-un-maximo-de-52-semanas-en-1117-dolares-93CH-3972839",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "Anthropic Soars 21% in a Week Into Its Nasdaq-100 Debut: Every Fund “Has to Own Anthropic,” per Nomura",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T15:53:34Z",
+      "link": "https://www.tikr.com/blog/anthropic-soars-21-in-a-week-into-its-nasdaq-100-debut-every-fund-has-to-own-anthropic-per-nomura?ref=yahoofinance&tlnk=yf-261222-4fcvmw9f&.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "QQQ"
+      ],
+      "summary": "Key TakeawaysAnthropic stock rose 21% in the week through Monday, Dec. 21, and closed above a $2 trillion market value on Friday, its last session before joining the Nasdaq-100."
     },
     {
-      "title": "Las acciones de Relay Therapeutics alcanzan un máximo de 52 semanas en 25,49 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T16:01:22Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-relay-therapeutics-alcanzan-un-maximo-de-52-semanas-en-2549-dolares-93CH-3972837",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "Nvidia Is Falling Today. Is the Stock a Buy for 2027?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T15:50:02Z",
+      "link": "https://www.fool.com/investing/2026/12/22/nvidia-is-falling-today-is-the-stock-a-buy-for-2027/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Export concerns are weighing on Nvidia stock again. Is this a buying opportunity?"
     },
     {
-      "title": "Insulet inicia cobertura con Underperform: Mizuho advierte sobre nuevos rivales",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T16:01:22Z",
-      "link": "https://es.investing.com/news/stock-market-news/insulet-inicia-cobertura-con-underperform-mizuho-advierte-sobre-nuevos-rivales-3972835",
+      "title": "Why Nvidia Stock Dropped on Tuesday",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T15:47:34Z",
+      "link": "https://www.fool.com/investing/2026/12/22/why-nvidia-stock-dropped-on-tuesday/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "Congress just passed the Export Controls Modernization Act (ECMA), and Nvidia investors aren't happy about it."
     },
     {
       "title": "Application Virtualization Market Forecast to Grow from $5.10 Billion (2026) to $13 Billion by 2033, Profiling Microsoft, Citrix, VMware & 12 Other Key Players",
@@ -128,6 +175,21 @@
         "TM"
       ],
       "summary": "Hybrid work, cloud migration and the need for centralized, secure application delivery across devices are driving adoption, with North America expected to remain a leading market.Dublin, Dec. 22, 2026 (GLOBE NEWSWIRE)..."
+    },
+    {
+      "title": "Is Microsoft Too Big A Part Of Your Savings?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T15:40:13Z",
+      "link": "https://www.trefis.com/stock/msft/articles/637511/is-microsoft-too-big-a-part-of-your-savings/2026-12-22?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "PLTR",
+        "BAC"
+      ],
+      "summary": "Will Microsoft stock recover? It has come back from every big fall so far, but for your money the more useful question is how much of it you can hold while you wait. If you had put $1 million into Microsoft five years..."
     },
     {
       "title": "Voice and Speech Recognition Market Forecast to Grow from $15.2 Billion (2025) to $51.5 Billion by 2034, Profiling Microsoft, Google, Amazon & 10 Other Key Players",
@@ -164,6 +226,20 @@
         "LINK-EUR"
       ],
       "summary": "Nvidia trades at a single-digit forward multiple on booming earnings, yet a reported Anthropic loan hints at a deeper problem. Who is really funding the AI chip boom, and what happens if the lenders blink?"
+    },
+    {
+      "title": "Jensen Huang: AI Attacks “Should Be Defended by Swarms of Free Models.” That’s Bad News for Anthropic’s Cyber Business",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T15:36:42Z",
+      "link": "https://www.tikr.com/blog/jensen-huang-ai-attacks-should-be-defended-by-swarms-of-free-models-thats-bad-news-for-anthropics-cyber-business?ref=yahoofinance&tlnk=yf-261222-7rmv9rfw&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Key TakeawaysNvidia CEO Jensen Huang said on the No Priors podcast that AI cyberattacks should be met by swarms of free, open models. That weakens what paid frontier models can charge for cyber defense, one of the new..."
     },
     {
       "title": "$10,000 in Apple Stock vs. $10,000 in Spotify: Which Could Be Worth More by 2030?",
@@ -242,36 +318,6 @@
       "summary": "After underperforming in 2026, expect the Invesco QQQ Trust to see a big rebound in 2027."
     },
     {
-      "title": "Cybersecurity Vendors Positioned to Win as AI-Fueled Attacks Grow",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T15:17:31Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-vendors-positioned-win-ai-151731217.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "INTC",
-        "PLTR",
-        "PANW"
-      ],
-      "summary": "Cybersecurity demand is expected to grow in 2027 and beyond as rapid advances in artificial intellig"
-    },
-    {
-      "title": "Chip Stocks Sink As Congress Mails Trump A 331-0 Export Bill",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T15:17:02Z",
-      "link": "https://app.moby.co/home/news/news-chip-stocks-sink-as-congress-mails-trump-a-331-0-export-bill?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "BAC",
-        "ASML.AS"
-      ],
-      "summary": "The House sent Trump export curbs that reach all the way to ASML’s Dutch backyard, and the man who has to sign them has spent the year resisting chip controls"
-    },
-    {
       "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
       "source": "MarketWatch",
       "published": "2026-12-22T15:15:00Z",
@@ -280,46 +326,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "“If they can afford a $1,000 dog, they don’t need my help.”"
-    },
-    {
-      "title": "Will the buy-the-dip strategy still work in 2027?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T15:12:16Z",
-      "link": "https://finance.yahoo.com/video/will-the-buy-the-dip-strategy-still-work-in-2027-151216175.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ALV.DE",
-        "ETH-EUR"
-      ],
-      "summary": "Allianz Chief Economic Adviser, The Wharton School Professor Mohamed El-Erian, joins Yahoo Finance's Executive Editor Brian Sozzi to discuss whether the buy-the-dip strategy will continue to work in the coming year, a..."
-    },
-    {
-      "title": "Michael Burry: “The AI Bubble Has Popped.” He’s Shorting Palantir Again and Circling Anthropic",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T15:10:18Z",
-      "link": "https://www.tikr.com/blog/michael-burry-the-ai-bubble-has-popped-hes-shorting-palantir-again-and-circling-anthropic?ref=yahoofinance&tlnk=yf-261222-99vgc3hf&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR",
-        "SOL-EUR"
-      ],
-      "summary": "Key TakeawaysMichael Burry sold his Nvidia call options five days after buying them, and he is shorting Palantir again at around $208. He says the AI bubble has popped, that a short on Anthropic is getting close, and..."
-    },
-    {
-      "title": "Mobile Energy Storage Systems Market Forecast to Grow from $30.67 Billion (2026) to $56.65 Billion by 2030, Profiling Tesla, BYD, EcoFlow & 17 Other Key Players",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T15:10:00Z",
-      "link": "https://finance.yahoo.com/energy/articles/mobile-energy-storage-systems-market-151000212.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TSLA"
-      ],
-      "summary": "Renewable integration, EV charging networks and the shift from diesel generators to transportable battery systems on construction, event and emergency sites are driving demand.Dublin, Dec. 22, 2026 (GLOBE NEWSWIRE) --..."
     },
     {
       "title": "Is it fair to ask a family member for a loan right before Christmas?",
@@ -397,20 +403,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it."
-    },
-    {
-      "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
-      "source": "MarketWatch",
-      "published": "2026-12-22T13:54:00Z",
-      "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "BAC"
-      ],
-      "summary": "Coverage for first aid and safety supplies dropped the most, followed by eyewear"
     },
     {
       "title": "Euríbor hoy, 22 de diciembre: baja al 3,352%, pero la hipoteca variable se encarece unos 86 euros al mes",
