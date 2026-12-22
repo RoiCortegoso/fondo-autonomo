@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 2,
   "eur_usd_rate": 1.0693,
-  "last_updated": "2026-12-22T02:11:20Z",
+  "last_updated": "2026-12-22T02:21:20Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.07).",
   "positions": [
@@ -444,10 +444,10 @@
       "ticker": "ETH-EUR",
       "name": "Ethereum (EUR)",
       "category": "Cripto",
-      "price_eur": 1390.48,
-      "change_1d_pct": -3.58,
-      "rsi_14": 45.89,
-      "momentum_5d": 9.2,
+      "price_eur": 1391.76,
+      "change_1d_pct": -3.49,
+      "rsi_14": 45.99,
+      "momentum_5d": 9.3,
       "sentiment": 0.018,
       "score": 0.359,
       "above_sma20": true
@@ -517,9 +517,9 @@
       "name": "Chainlink (EUR)",
       "category": "Cripto",
       "price_eur": 7.17,
-      "change_1d_pct": -2.53,
-      "rsi_14": 46.42,
-      "momentum_5d": 10.07,
+      "change_1d_pct": -2.52,
+      "rsi_14": 46.44,
+      "momentum_5d": 10.08,
       "sentiment": 0.393,
       "score": 0.259,
       "above_sma20": true
@@ -825,18 +825,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "ADA-EUR",
-      "name": "Cardano (EUR)",
-      "category": "Cripto",
-      "price_eur": 0.12,
-      "change_1d_pct": -5.25,
-      "rsi_14": 42.37,
-      "momentum_5d": 4.12,
-      "sentiment": 0.768,
-      "score": 0.053,
-      "above_sma20": false
-    },
-    {
       "ticker": "EEM",
       "name": "MSCI Emerging Markets",
       "category": "ETF Global",
@@ -847,6 +835,18 @@
       "sentiment": 0.018,
       "score": 0.045,
       "above_sma20": true
+    },
+    {
+      "ticker": "ADA-EUR",
+      "name": "Cardano (EUR)",
+      "category": "Cripto",
+      "price_eur": 0.12,
+      "change_1d_pct": -5.49,
+      "rsi_14": 42.11,
+      "momentum_5d": 3.86,
+      "sentiment": 0.768,
+      "score": 0.045,
+      "above_sma20": false
     },
     {
       "ticker": "DIA",
@@ -861,18 +861,6 @@
       "above_sma20": true
     },
     {
-      "ticker": "SOL-EUR",
-      "name": "Solana (EUR)",
-      "category": "Cripto",
-      "price_eur": 53.83,
-      "change_1d_pct": -3.28,
-      "rsi_14": 40.65,
-      "momentum_5d": 6.08,
-      "sentiment": 0.393,
-      "score": 0.041,
-      "above_sma20": false
-    },
-    {
       "ticker": "PEP",
       "name": "PepsiCo Inc.",
       "category": "EEUU Blue Chip",
@@ -882,6 +870,18 @@
       "momentum_5d": 2.41,
       "sentiment": 0.071,
       "score": 0.04,
+      "above_sma20": false
+    },
+    {
+      "ticker": "SOL-EUR",
+      "name": "Solana (EUR)",
+      "category": "Cripto",
+      "price_eur": 53.74,
+      "change_1d_pct": -3.44,
+      "rsi_14": 40.49,
+      "momentum_5d": 5.9,
+      "sentiment": 0.393,
+      "score": 0.038,
       "above_sma20": false
     },
     {
@@ -957,27 +957,27 @@
       "above_sma20": false
     },
     {
+      "ticker": "BTC-EUR",
+      "name": "Bitcoin (EUR)",
+      "category": "Cripto",
+      "price_eur": 42179.9,
+      "change_1d_pct": -2.92,
+      "rsi_14": 35.37,
+      "momentum_5d": 2.33,
+      "sentiment": 0.071,
+      "score": -0.146,
+      "above_sma20": false
+    },
+    {
       "ticker": "XRP-EUR",
       "name": "XRP (EUR)",
       "category": "Cripto",
       "price_eur": 0.7,
-      "change_1d_pct": -3.48,
-      "rsi_14": 37.36,
-      "momentum_5d": 2.29,
+      "change_1d_pct": -3.56,
+      "rsi_14": 37.28,
+      "momentum_5d": 2.21,
       "sentiment": 0.071,
-      "score": -0.147,
-      "above_sma20": false
-    },
-    {
-      "ticker": "BTC-EUR",
-      "name": "Bitcoin (EUR)",
-      "category": "Cripto",
-      "price_eur": 42105.9,
-      "change_1d_pct": -3.09,
-      "rsi_14": 35.22,
-      "momentum_5d": 2.15,
-      "sentiment": 0.071,
-      "score": -0.152,
+      "score": -0.15,
       "above_sma20": false
     },
     {
