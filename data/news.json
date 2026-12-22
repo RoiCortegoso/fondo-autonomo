@@ -1,58 +1,30 @@
 {
-  "last_updated": "2026-12-22T12:01:20Z",
-  "overall_sentiment": 0.01,
+  "last_updated": "2026-12-22T12:11:16Z",
+  "overall_sentiment": 0.024,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Raymond James rebaja la calificación de Chubb y recorta el precio objetivo a 400 dólares",
+      "title": "H.C. Wainwright reitera su recomendación de compra en Emergent BioSolutions tras aprobación en Arabia Saudí",
       "source": "Investing.com ES",
-      "published": "2026-12-22T12:01:20Z",
-      "link": "https://es.investing.com/news/analyst-ratings/raymond-james-rebaja-la-calificacion-de-chubb-y-recorta-el-precio-objetivo-a-400-dolares-93CH-3972435",
+      "published": "2026-12-22T12:11:16Z",
+      "link": "https://es.investing.com/news/analyst-ratings/hc-wainwright-reitera-su-recomendacion-de-compra-en-emergent-biosolutions-tras-aprobacion-en-arabia-saudi-93CH-3972483",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El manual de BofA para el rally de Navidad 2026: señales y niveles del S&P 500",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T12:01:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/el-manual-de-bofa-para-el-rally-de-navidad-2026-senales-y-niveles-del-sp-500-3972436",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "SPY",
+        "XLK",
+        "VNQ",
+        "PLTR",
         "BAC",
-        "LLY"
+        "SOL-EUR"
       ],
       "summary": ""
     },
     {
-      "title": "International Paper completa su exclusión de la Bolsa de Londres",
+      "title": "H.C. Wainwright inicia cobertura de General Fusion con compra y objetivo de 10 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-22T12:01:20Z",
-      "link": "https://es.investing.com/news/sec-filings/international-paper-completa-su-exclusion-de-la-bolsa-de-londres-93CH-3972427",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de FMC?",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T12:01:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-fmc-93CH-3972426",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Paradium.AI informa los resultados de su junta anual de accionistas y elecciones de directores",
-      "source": "Investing.com ES",
-      "published": "2026-12-22T12:01:20Z",
-      "link": "https://es.investing.com/news/sec-filings/paradiumai-informa-los-resultados-de-su-junta-anual-de-accionistas-y-elecciones-de-directores-93CH-3972425",
+      "published": "2026-12-22T12:11:16Z",
+      "link": "https://es.investing.com/news/analyst-ratings/hc-wainwright-inicia-cobertura-de-general-fusion-con-compra-y-objetivo-de-10-dolares-93CH-3972481",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
@@ -62,50 +34,94 @@
       "summary": ""
     },
     {
-      "title": "IonQ presenta un suplemento de prospecto para la reventa de 3,45 millones de acciones",
+      "title": "Evaxion Biotech mantiene calificación de compra tras nuevo acuerdo con MSD",
       "source": "Investing.com ES",
-      "published": "2026-12-22T12:01:20Z",
-      "link": "https://es.investing.com/news/sec-filings/ionq-presenta-un-suplemento-de-prospecto-para-la-reventa-de-345-millones-de-acciones-93CH-3972421",
+      "published": "2026-12-22T12:11:16Z",
+      "link": "https://es.investing.com/news/analyst-ratings/evaxion-biotech-mantiene-calificacion-de-compra-tras-nuevo-acuerdo-con-msd-93CH-3972482",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "H.C. Wainwright mantiene el precio objetivo de Autolus en 10 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T12:11:16Z",
+      "link": "https://es.investing.com/news/analyst-ratings/hc-wainwright-mantiene-el-precio-objetivo-de-autolus-en-10-dolares-93CH-3972480",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "H.C. Wainwright mantiene su recomendación de compra en Lifeward tras el acuerdo con Numotion",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T12:11:16Z",
+      "link": "https://es.investing.com/news/analyst-ratings/hc-wainwright-mantiene-su-recomendacion-de-compra-en-lifeward-tras-el-acuerdo-con-numotion-93CH-3972479",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Brookfield Renewable Partners se reorganiza y debuta en NYSE y TSX",
+      "source": "Investing.com ES",
+      "published": "2026-12-22T12:11:16Z",
+      "link": "https://es.investing.com/news/sec-filings/brookfield-renewable-partners-se-reorganiza-y-debuta-en-nyse-y-tsx-93CH-3972478",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Omeros recomprará hasta 7,5 millones de dólares en pagarés convertibles en acuerdos privados",
+      "title": "¿El rally de Navidad en pausa? Los bajistas en acciones de EE. UU. no ceden",
       "source": "Investing.com ES",
-      "published": "2026-12-22T12:01:20Z",
-      "link": "https://es.investing.com/news/sec-filings/omeros-recomprara-hasta-75-millones-de-dolares-en-pagares-convertibles-en-acuerdos-privados-93CH-3972420",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
+      "published": "2026-12-22T12:11:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/el-rally-de-navidad-en-pausa-los-bajistas-en-acciones-de-ee-uu-no-ceden-3972476",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "LLY"
+      ],
       "summary": ""
     },
     {
-      "title": "BTIG inicia cobertura de Xilio Therapeutics con recomendación de compra y objetivo de 17 dólares",
+      "title": "La FDA acepta la solicitud de la terapia contra el melanoma de Merck y Moderna",
       "source": "Investing.com ES",
-      "published": "2026-12-22T12:01:20Z",
-      "link": "https://es.investing.com/news/analyst-ratings/btig-inicia-cobertura-de-xilio-therapeutics-con-recomendacion-de-compra-y-objetivo-de-17-dolares-93CH-3972418",
+      "published": "2026-12-22T12:11:16Z",
+      "link": "https://es.investing.com/news/company-news/la-fda-acepta-la-solicitud-de-la-terapia-contra-el-melanoma-de-merck-y-moderna-93CH-3972474",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
+      "matched_tickers": [
+        "SOL-EUR"
+      ],
       "summary": ""
     },
     {
-      "title": "News Corp actualiza su programa de recompra de acciones por valor de 1.000 millones de dólares",
+      "title": "Guggenheim reitera su recomendación de compra en Guidewire tras el cierre del acuerdo con hyperexponential",
       "source": "Investing.com ES",
-      "published": "2026-12-22T12:01:20Z",
-      "link": "https://es.investing.com/news/sec-filings/news-corp-actualiza-su-programa-de-recompra-de-acciones-por-valor-de-1000-millones-de-dolares-93CH-3972417",
+      "published": "2026-12-22T12:11:16Z",
+      "link": "https://es.investing.com/news/analyst-ratings/guggenheim-reitera-su-recomendacion-de-compra-en-guidewire-tras-el-cierre-del-acuerdo-con-hyperexponential-93CH-3972468",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
+      "matched_tickers": [
+        "VNQ"
+      ],
       "summary": ""
     },
     {
-      "title": "Deutsche Bank logra un retorno del 67% tras señal de valor justo de InvestingPro",
+      "title": "Guggenheim eleva el precio objetivo de MBX Biosciences a 175 dólares por datos sobre obesidad",
       "source": "Investing.com ES",
-      "published": "2026-12-22T12:01:20Z",
-      "link": "https://es.investing.com/news/investment-ideas/deutsche-bank-logra-un-retorno-del-67-tras-senal-de-valor-justo-de-investingpro-93CH-3972415",
+      "published": "2026-12-22T12:11:16Z",
+      "link": "https://es.investing.com/news/analyst-ratings/guggenheim-eleva-el-precio-objetivo-de-mbx-biosciences-a-175-dolares-por-datos-sobre-obesidad-93CH-3972467",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
@@ -346,7 +362,7 @@
       "summary": "Key TakeawaysBloomberg’s Mark Gurman says hardly anyone is buying Apple’s Vision Pro, and he thinks Apple decided months ago to stop making the latest model. The headset barely touches Wall Street’s estimates."
     },
     {
-      "title": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire.",
+      "title": "Nvidia and ASML’s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.",
       "source": "MarketWatch",
       "published": "2026-12-22T10:57:00Z",
       "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
@@ -362,7 +378,7 @@
         "PLTR",
         "ASML.AS"
       ],
-      "summary": "Semiconductor stocks are slumping Tuesday in premarket trade in the wake of the House following the Senate in passing export restriction laws, though analysts say China may wait before retaliating."
+      "summary": "Semiconductor stocks are slumping Tuesday in premarket trade in the wake of the House following the Senate in passing export-restriction laws, though analysts say China may wait before retaliating."
     },
     {
       "title": "El imperio de Carl Icahn se reduce en miles de millones por culpa de una mala apuesta",
