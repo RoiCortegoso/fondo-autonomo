@@ -1,13 +1,79 @@
 {
-  "last_updated": "2026-12-23T01:41:36Z",
-  "overall_sentiment": 0.214,
+  "last_updated": "2026-12-23T01:51:20Z",
+  "overall_sentiment": 0.186,
   "overall_sentiment_label": "Positivo",
   "sources_checked": 4,
   "items": [
     {
+      "title": "El regulador de PJM pide detener nuevas conexiones de centros de datos",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T01:51:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/el-regulador-de-pjm-pide-detener-nuevas-conexiones-de-centros-de-datos-93CH-3973244",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Ejecutivo de Upwork vende acciones comunes por 80.003 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T01:51:20Z",
+      "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-upwork-vende-acciones-comunes-por-80003-dolares-93CH-3973243",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de AppLovin Maynard G. Webb Jr. vende 7,70 millones de dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T01:51:20Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-applovin-maynard-g-webb-jr-vende-770-millones-de-dolares-en-acciones-93CH-3973242",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El director ejecutivo de Upwork vende acciones por valor de 167.192 dólares para cubrir impuestos",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T01:51:20Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-upwork-vende-acciones-por-valor-de-167192-dolares-para-cubrir-impuestos-93CH-3973241",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La CFO de Upwork, Erica Gessert, vende acciones por 65.320 dólares para cubrir impuestos",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T01:51:20Z",
+      "link": "https://es.investing.com/news/insider-trading-news/la-cfo-de-upwork-erica-gessert-vende-acciones-por-65320-dolares-para-cubrir-impuestos-93CH-3973240",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El petróleo se estabiliza tras subir un 3% por ataques en Oriente Próximo",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T01:51:20Z",
+      "link": "https://es.investing.com/news/commodities-news/el-petroleo-se-estabiliza-tras-subir-un-3-por-ataques-en-oriente-proximo-3973238",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLE",
+        "USO",
+        "XOM",
+        "CVX",
+        "TTE.PA"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Directivo de Relay Therapeutics vende 375.425 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-23T01:41:36Z",
+      "published": "2026-12-23T01:51:20Z",
       "link": "https://es.investing.com/news/insider-trading-news/directivo-de-relay-therapeutics-vende-375425-dolares-en-acciones-93CH-3973237",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +83,7 @@
     {
       "title": "Owl Creek compra 1,74 millones de dólares en acciones de Pyxus International",
       "source": "Investing.com ES",
-      "published": "2026-12-23T01:41:36Z",
+      "published": "2026-12-23T01:51:20Z",
       "link": "https://es.investing.com/news/insider-trading-news/owl-creek-compra-174-millones-de-dolares-en-acciones-de-pyxus-international-93CH-3973236",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +93,7 @@
     {
       "title": "Directivo de United Natural Foods vende acciones por 1,18 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-23T01:41:36Z",
+      "published": "2026-12-23T01:51:20Z",
       "link": "https://es.investing.com/news/insider-trading-news/directivo-de-united-natural-foods-vende-acciones-por-118-millones-de-dolares-93CH-3973235",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +103,7 @@
     {
       "title": "Director ejecutivo de Pro-Dex vende 257.052 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-23T01:41:36Z",
+      "published": "2026-12-23T01:51:20Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-prodex-vende-257052-dolares-en-acciones-93CH-3973234",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -45,75 +111,19 @@
       "summary": ""
     },
     {
-      "title": "El presidente de FitLife Brands vende 150.592 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T01:41:36Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-presidente-de-fitlife-brands-vende-150592-dolares-en-acciones-93CH-3973233",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "ARK de Cathie Wood compra Archer Aviation y reduce Palantir",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T01:41:36Z",
-      "link": "https://es.investing.com/news/company-news/ark-de-cathie-wood-compra-archer-aviation-y-reduce-palantir-93CH-3973232",
+      "title": "From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T01:27:22Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-5-stocks-to-gift-kids-spacex-ant-aapl-lly-amzn/cNdKdoARaIK?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "PLTR",
-        "CAT",
-        "BA",
-        "GE",
-        "AIR.PA"
+        "SPY",
+        "AAPL",
+        "AMZN",
+        "LLY"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Saba Capital vende 285.292 dólares en acciones de BlackRock ESG",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T01:41:36Z",
-      "link": "https://es.investing.com/news/insider-trading-news/saba-capital-vende-285292-dolares-en-acciones-de-blackrock-esg-93CH-3973231",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Bitcoin supera los 49.000 dólares tras investigación de Anthropic sobre amenazas cuánticas",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T01:41:36Z",
-      "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-supera-los-49000-dolares-tras-investigacion-de-anthropic-sobre-amenazas-cuanticas-3973228",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "BTC-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "El director ejecutivo de Wayfair, Niraj Shah, vende acciones por 3,9 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T01:41:36Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-wayfair-niraj-shah-vende-acciones-por-39-millones-de-dolares-93CH-3973227",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "El consejero general de Oklo vende acciones por valor de 2.002 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T01:41:36Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-consejero-general-de-oklo-vende-acciones-por-valor-de-2002-dolares-93CH-3973226",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "CNBC’s Jim Cramer recommended investing in SpaceX, Anthropic, Eli Lilly, Amazon and Apple alongside S&P 500 index funds as gifts for your kids this Christmas."
     },
     {
       "title": "Las divisas latinoamericanas con mejores perspectivas para 2027",
@@ -408,21 +418,6 @@
         "PLTR"
       ],
       "summary": "“We’re both married, and over the decades we’ve raised children.”"
-    },
-    {
-      "title": "Cardinal Health (CAH) Overtook Nvidia in November. What Changed?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23T00:13:28Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/cardinal-health-cah-overtook-nvidia-001328775.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Cardinal Health, Inc. (NYSE:CAH) holds seventh place on our list of 10 non-tech stocks that beat the leading AI chipmaker over five years. An investor who put $10,000 into the AI chipmaker at the end of November 2021..."
     },
     {
       "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
