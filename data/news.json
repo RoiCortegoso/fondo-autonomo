@@ -1,13 +1,51 @@
 {
-  "last_updated": "2026-12-23T16:41:16Z",
-  "overall_sentiment": 0.0,
+  "last_updated": "2026-12-23T16:51:20Z",
+  "overall_sentiment": -0.005,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Francia adelanta las elecciones presidenciales de 2027 al 11 y 25 de abril",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T16:51:20Z",
+      "link": "https://es.investing.com/news/world-news/francia-adelanta-las-elecciones-presidenciales-de-2027-al-11-y-25-de-abril-3973827",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Shift4 ve un crecimiento \"alentador\" pese al difícil entorno, según su director ejecutivo Lauber",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T16:51:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/shift4-ve-un-crecimiento-alentador-pese-al-dificil-entorno-segun-su-director-ejecutivo-lauber-3973824",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "UBER"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué se dispara hoy la acción de FTAI Aviation?",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T16:51:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-ftai-aviation-93CH-3973822",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "BA",
+        "GE",
+        "AIR.PA"
+      ],
+      "summary": ""
+    },
+    {
       "title": "H.C. Wainwright rebaja la calificación de MediciNova por incertidumbre clínica",
       "source": "Investing.com ES",
-      "published": "2026-12-23T16:41:16Z",
+      "published": "2026-12-23T16:51:20Z",
       "link": "https://es.investing.com/news/analyst-ratings/hc-wainwright-rebaja-la-calificacion-de-medicinova-por-incertidumbre-clinica-93CH-3973820",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -20,7 +58,7 @@
     {
       "title": "Mizuho estudia la estructura POWL para ampliar ventas de acciones de EE.UU. en Japón",
       "source": "Investing.com ES",
-      "published": "2026-12-23T16:41:16Z",
+      "published": "2026-12-23T16:51:20Z",
       "link": "https://es.investing.com/news/stock-market-news/mizuho-estudia-la-estructura-powl-para-ampliar-ventas-de-acciones-de-eeuu-en-japon-3973819",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -32,7 +70,7 @@
     {
       "title": "¿Por qué cae hoy la acción de CareDx?",
       "source": "Investing.com ES",
-      "published": "2026-12-23T16:41:16Z",
+      "published": "2026-12-23T16:51:20Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-caredx-93CH-3973817",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -42,7 +80,7 @@
     {
       "title": "La acción de American Financial Group alcanza su un mínimo anual a 16,2 USD",
       "source": "Investing.com ES",
-      "published": "2026-12-23T16:41:16Z",
+      "published": "2026-12-23T16:51:20Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-american-financial-group-alcanza-su-un-minimo-anual-a-162-usd-93CH-3973816",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -52,7 +90,7 @@
     {
       "title": "¿Por qué las acciones de Figma caen a un nuevo mínimos de 52 semanas?",
       "source": "Investing.com ES",
-      "published": "2026-12-23T16:41:16Z",
+      "published": "2026-12-23T16:51:20Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-figma-caen-a-un-nuevo-minimos-de-52-semanas-93CH-3973815",
       "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
@@ -62,7 +100,7 @@
     {
       "title": "¿Por qué cae hoy la acción de Xpeng?",
       "source": "Investing.com ES",
-      "published": "2026-12-23T16:41:16Z",
+      "published": "2026-12-23T16:51:20Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-xpeng-93CH-3973813",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -72,7 +110,7 @@
     {
       "title": "¿Por qué caen hoy las acciones de Vishay Precision?",
       "source": "Investing.com ES",
-      "published": "2026-12-23T16:41:16Z",
+      "published": "2026-12-23T16:51:20Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-vishay-precision-93CH-3973812",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -80,36 +118,33 @@
       "summary": ""
     },
     {
-      "title": "¿Por qué cae hoy la acción de DXC Technology?",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T16:41:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-dxc-technology-93CH-3973811",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de GameStop?",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T16:41:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-gamestop-93CH-3973810",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Churchill Downs vende dos casinos por 940 millones de dólares para reducir deuda",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T16:41:16Z",
-      "link": "https://es.investing.com/news/company-news/churchill-downs-vende-dos-casinos-por-940-millones-de-dolares-para-reducir-deuda-93CH-3973809",
+      "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+      "source": "MarketWatch",
+      "published": "2026-12-23T16:43:00Z",
+      "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": "For decades, the paycheck got you out of bed. Now, you need a new reason."
+    },
+    {
+      "title": "North America AI Model Risk Management Market Forecast to Reach $5.5 Billion by 2032 as BFSI and Cloud Deployments Lead Adoption, Profiling SAS, IBM, Microsoft & 7 Other Key Players",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T16:35:00Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/north-america-ai-model-risk-163500015.html?.tsrc=rss",
+      "sentiment_score": 0.333,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "DIA"
+        "XLK",
+        "MSFT",
+        "ORCL",
+        "PLTR",
+        "COST",
+        "HD",
+        "TM",
+        "ADA-EUR"
       ],
-      "summary": ""
+      "summary": "Retail is expected to post the highest industry growth and hybrid deployment the fastest deployment growth, while the US remains the largest country market and Canada grows fastest at 14.6% a year.Dublin, Dec. 23, 202..."
     },
     {
       "title": "The AI investment boom drove the economy in 2026. Is it running out of steam?",
@@ -133,6 +168,19 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild."
+    },
+    {
+      "title": "Fidelity becomes latest UK firm hit by data breach as customer warned of scam risk",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T16:22:05Z",
+      "link": "https://www.independent.co.uk/tech/fidelity-customer-information-stolen-uk-data-breach-b3107700.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "Fidelity said the third party accessed the information through a platform the business uses to email customers"
     },
     {
       "title": "Natural Language Processing Market Forecast to Grow from $47.37 Billion (2026) to $117.57 Billion by 2031, Profiling Microsoft, Google, IBM & 18 Other Key Players",
@@ -295,22 +343,6 @@
       "summary": "Most people think of Qualcomm as a phone chip company, and phones are where the bad news is, because Apple is winding down its purchases of Qualcomm's chips. Yet the part of the business growing fastest is chips for c..."
     },
     {
-      "title": "Is Now a Good Time to Buy Amazon Stock?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23T15:50:01Z",
-      "link": "https://www.fool.com/investing/2026/12/23/is-now-a-good-time-to-buy-amazon-stock/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "AMZN",
-        "PLTR",
-        "MELI",
-        "SHOP"
-      ],
-      "summary": "Shares of the e-commerce giant are trading sideways as investors await greater clarity on the future of its AI business. They may not need it."
-    },
-    {
       "title": "Why USA Rare Earth Stock Popped on Wednesday",
       "source": "Yahoo Finance",
       "published": "2026-12-23T15:49:27Z",
@@ -360,20 +392,6 @@
       "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it."
     },
     {
-      "title": "Warren Buffett Once Recommended Putting 90% of Your Money in the S&P 500. Here's Why I'd Make 1 Change.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23T15:35:01Z",
-      "link": "https://www.fool.com/investing/2026/12/23/warren-buffett-recommended-putting-90-money-sp-500-why-id-make-1-change/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "BRK-B",
-        "CAT"
-      ],
-      "summary": "Warren Buffett's famous instructions for his wife's trust leave out one thing: stocks outside the United States. Here's how a 20% international slice changes the mix without making it complicated."
-    },
-    {
       "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
       "source": "MarketWatch",
       "published": "2026-12-23T15:18:00Z",
@@ -414,18 +432,6 @@
         "TTE.PA"
       ],
       "summary": "The price tracker used by the Federal Reserve to influence interest rates showed sticky inflation in November aside from the cost of oil, putting the U.S. on track to end 2026 with the highest inflation rate in four y..."
-    },
-    {
-      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-      "source": "MarketWatch",
-      "published": "2026-12-23T14:15:00Z",
-      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "CAT"
-      ],
-      "summary": "“Her employer does not offer any retirement plan.”"
     },
     {
       "title": "El precio del Bitcoin hoy, 23 de diciembre: el Bitcoin desciende de los 48.000 dólares",
