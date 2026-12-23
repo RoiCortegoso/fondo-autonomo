@@ -1,13 +1,63 @@
 {
-  "last_updated": "2026-12-23T07:41:22Z",
-  "overall_sentiment": 0.214,
+  "last_updated": "2026-12-23T07:51:22Z",
+  "overall_sentiment": 0.2,
   "overall_sentiment_label": "Positivo",
   "sources_checked": 4,
   "items": [
     {
+      "title": "El banco central de Tailandia mantiene los tipos de interés en el 1%",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T07:51:22Z",
+      "link": "https://es.investing.com/news/stock-market-news/el-banco-central-de-tailandia-mantiene-los-tipos-de-interes-en-el-1-93CH-3973373",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "TLT",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Bybit Pay lanza el pago de facturas con criptomonedas en mercados seleccionados de Latinoamérica",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T07:51:22Z",
+      "link": "https://es.investing.com/news/cryptocurrency-news/bybit-pay-lanza-el-pago-de-facturas-con-criptomonedas-en-mercados-seleccionados-de-latinoamerica-3973371",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "BTC-EUR",
+        "ETH-EUR",
+        "SOL-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Freenet eleva sus previsiones para 2026 tras el acuerdo con Telefónica",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T07:51:22Z",
+      "link": "https://es.investing.com/news/stock-market-news/freenet-eleva-sus-previsiones-para-2026-tras-el-acuerdo-con-telefonica-3973370",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "TEF.MC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El IPP de Suecia sube un 2,7% en noviembre y un 13,5% interanual",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T07:51:22Z",
+      "link": "https://es.investing.com/news/economic-indicators/el-ipp-de-suecia-sube-un-27-en-noviembre-y-un-135-interanual-93CH-3973369",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Barclays inicia cobertura de Innovage con calificación de Igual Ponderación",
       "source": "Investing.com ES",
-      "published": "2026-12-23T07:41:22Z",
+      "published": "2026-12-23T07:51:22Z",
       "link": "https://es.investing.com/news/analyst-ratings/barclays-inicia-cobertura-de-innovage-con-calificacion-de-igual-ponderacion-93CH-3973368",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +67,7 @@
     {
       "title": "Raymond James reitera la calificación de Compra Fuerte en Palvella tras el inicio del ensayo DSAP",
       "source": "Investing.com ES",
-      "published": "2026-12-23T07:41:22Z",
+      "published": "2026-12-23T07:51:22Z",
       "link": "https://es.investing.com/news/analyst-ratings/raymond-james-reitera-la-calificacion-de-compra-fuerte-en-palvella-tras-el-inicio-del-ensayo-dsap-93CH-3973366",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -30,7 +80,7 @@
     {
       "title": "Skanska gana un contrato de aguas residuales de unos 490 millones de SEK en Malmö",
       "source": "Investing.com ES",
-      "published": "2026-12-23T07:41:22Z",
+      "published": "2026-12-23T07:51:22Z",
       "link": "https://es.investing.com/news/stock-market-news/skanska-gana-un-contrato-de-aguas-residuales-de-unos-490-millones-de-sek-en-malmo-93CH-3973365",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -40,7 +90,7 @@
     {
       "title": "MVB Financial recibe calificación de compra y precio objetivo de 28 dólares por parte de StoneX",
       "source": "Investing.com ES",
-      "published": "2026-12-23T07:41:22Z",
+      "published": "2026-12-23T07:51:22Z",
       "link": "https://es.investing.com/news/analyst-ratings/mvb-financial-recibe-calificacion-de-compra-y-precio-objetivo-de-28-dolares-por-parte-de-stonex-93CH-3973363",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -50,7 +100,7 @@
     {
       "title": "Piper Sandler inicia cobertura de Talawar Tx con Sobreponderar por potencial bispecífico",
       "source": "Investing.com ES",
-      "published": "2026-12-23T07:41:22Z",
+      "published": "2026-12-23T07:51:22Z",
       "link": "https://es.investing.com/news/analyst-ratings/piper-sandler-inicia-cobertura-de-talawar-tx-con-sobreponderar-por-potencial-bispecifico-93CH-3973362",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -60,50 +110,8 @@
     {
       "title": "Harbour Energy vende activos en Indonesia a POSCO por 120 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-23T07:41:22Z",
+      "published": "2026-12-23T07:51:22Z",
       "link": "https://es.investing.com/news/stock-market-news/harbour-energy-vende-activos-en-indonesia-a-posco-por-120-millones-de-dolares-93CH-3973361",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "FinWise Bancorp recibe calificación de compra y precio objetivo de 18 dólares por parte de StoneX",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T07:41:22Z",
-      "link": "https://es.investing.com/news/analyst-ratings/finwise-bancorp-recibe-calificacion-de-compra-y-precio-objetivo-de-18-dolares-por-parte-de-stonex-93CH-3973359",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Munters vende su unidad FoodTech Speria a Big Dutchman por 2.700 millones de coronas suecas",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T07:41:22Z",
-      "link": "https://es.investing.com/news/stock-market-news/munters-vende-su-unidad-foodtech-speria-a-big-dutchman-por-2700-millones-de-coronas-suecas-93CH-3973354",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "GLD"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Stephens sube Trex a Sobreponderar por la fuerte demanda de tarimas",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T07:41:22Z",
-      "link": "https://es.investing.com/news/analyst-ratings/stephens-sube-trex-a-sobreponderar-por-la-fuerte-demanda-de-tarimas-93CH-3973351",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "UBS rebaja Intertek a Neutral por el avance de la adquisición de EQT",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T07:41:22Z",
-      "link": "https://es.investing.com/news/analyst-ratings/ubs-rebaja-intertek-a-neutral-por-el-avance-de-la-adquisicion-de-eqt-93CH-3973348",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
