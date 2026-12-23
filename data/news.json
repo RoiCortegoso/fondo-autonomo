@@ -1,13 +1,92 @@
 {
-  "last_updated": "2026-12-23T18:01:37Z",
+  "last_updated": "2026-12-23T18:11:21Z",
   "overall_sentiment": 0.143,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "¿El mejor regalo de Navidad? Invertir con la IA que bate al S&P 500 por 66 puntos",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T18:11:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/el-mejor-regalo-de-navidad-invertir-con-la-ia-que-bate-al-sp-500-por-66-puntos-3973867",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Inflación en México da una mala sorpresa: salta a 4.68% y rebasa techo de Banxico",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T18:11:21Z",
+      "link": "https://es.investing.com/news/economic-indicators/inflacion-en-mexico-da-una-mala-sorpresa-salta-a-468-y-rebasa-techo-de-banxico-3973864",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿No sabes si te conviene invertir en Nvidia? Responde 5 preguntas y descúbrelo",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T18:11:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/no-sabes-si-te-conviene-invertir-en-nvidia-responde-5-preguntas-y-descubrelo-3973865",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Rally de Santa Claus 2026: ¿romperá el S&P 500 tres años de sequía?",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T18:11:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/rally-de-santa-claus-2026-rompera-el-sp-500-tres-anos-de-sequia-3973866",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "LLY"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Nissan sube más de un 10% por las negociaciones con Honda y Toyota",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T18:11:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/toyota-y-nissan-negocian-suministro-de-motores-hibridos-y-alianza-de-capital-3973862",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "TM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El presidente de Energy Services of America compra acciones por 101.001 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T18:11:21Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-presidente-de-energy-services-of-america-compra-acciones-por-101001-dolares-93CH-3973860",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director compra 865.000 dólares en acciones de Energy Services of America",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T18:11:21Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-compra-865000-dolares-en-acciones-de-energy-services-of-america-93CH-3973859",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Mario Gabelli vende acciones de Bancroft Fund por 114.025 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-23T18:01:37Z",
+      "published": "2026-12-23T18:11:21Z",
       "link": "https://es.investing.com/news/insider-trading-news/mario-gabelli-vende-acciones-de-bancroft-fund-por-114025-dolares-93CH-3973857",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +96,7 @@
     {
       "title": "Unicat refuerza la prevención de riesgos laborales con una amplia gama de equipos de protección individual",
       "source": "Investing.com ES",
-      "published": "2026-12-23T18:01:37Z",
+      "published": "2026-12-23T18:11:21Z",
       "link": "https://es.investing.com/news/stock-market-news/unicat-refuerza-la-prevencion-de-riesgos-laborales-con-una-amplia-gama-de-equipos-de-proteccion-individual-3973856",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -29,7 +108,7 @@
     {
       "title": "Infinite Group acuerda vender su negocio Nodeware a Data Storage Corporation",
       "source": "Investing.com ES",
-      "published": "2026-12-23T18:01:37Z",
+      "published": "2026-12-23T18:11:21Z",
       "link": "https://es.investing.com/news/sec-filings/infinite-group-acuerda-vender-su-negocio-nodeware-a-data-storage-corporation-93CH-3973855",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,81 +116,27 @@
       "summary": ""
     },
     {
-      "title": "La acción de American Financial Group toca mínimos de 52 semanas en 18,11 USD",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T18:01:37Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-american-financial-group-toca-minimos-de-52-semanas-en-1811-usd-93CH-3973854",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Axogen alcanza máximos históricos en 66,86 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T18:01:37Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-axogen-alcanza-maximos-historicos-en-6686-dolares-93CH-3973842",
+      "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
+      "source": "MarketWatch",
+      "published": "2026-12-23T18:08:00Z",
+      "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
-      "summary": ""
+      "summary": "President Donald Trump is expected to sign the farm bill at an event at around 4 p.m. Eastern time today."
     },
     {
-      "title": "Carson, LLC adquiere acciones de Gaia por 177.293 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T18:01:37Z",
-      "link": "https://es.investing.com/news/insider-trading-news/carson-llc-adquiere-acciones-de-gaia-por-177293-dolares-93CH-3973841",
+      "title": "Why Jensen Huang's apology tour doesn't matter",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T17:57:03Z",
+      "link": "https://finance.yahoo.com/video/why-jensen-huangs-apology-tour-doesnt-matter-175703591.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "XLK",
-        "PLTR"
+        "NVDA",
+        "ETH-EUR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Santa Lucía negocia la compra de Medvida Partners de Elliott",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T18:01:37Z",
-      "link": "https://es.investing.com/news/stock-market-news/santa-lucia-negocia-la-compra-de-medvida-partners-de-elliott-3973837",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué se dispara hoy la acción de Duos Technologies?",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T18:01:37Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-duos-technologies-93CH-3973833",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Los mejores minoristas online para las compras navideñas, según Bank of America",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T18:01:37Z",
-      "link": "https://es.investing.com/news/stock-market-news/los-mejores-minoristas-online-para-las-compras-navidenas-segun-bank-of-america-3973832",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "BAC"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "La fabricación de Ruconest de Pharming sigue pausada; actualización prevista para mediados de enero",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T18:01:37Z",
-      "link": "https://es.investing.com/news/company-news/la-fabricacion-de-ruconest-de-pharming-sigue-pausada-actualizacion-prevista-para-mediados-de-enero-93CH-3973831",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ADA-EUR"
-      ],
-      "summary": ""
+      "summary": "Yahoo Finance's Executive Editor Brian Sozzi welcomes his panelists to look beyond Nvidia (NVDA) CEO Jensen Huang's apology tour to discuss whether it will lead to meaningful change at the company or do little to rest..."
     },
     {
       "title": "Su consumo compulsivo de contenidos es el arma secreta de las grandes tecnológicas para maximizar sus beneficios",
@@ -124,6 +149,53 @@
         "QQQ"
       ],
       "summary": "Las objeciones de Europa al ‘scroll infinito’ de TikTok apuntan a uno de los mecanismos más eficaces para mantener enganchados a los usuarios de las redes sociales. Leer"
+    },
+    {
+      "title": "‘Oracle Could Fail, Yes,’ Says Michael Burry. Oracle Stock Is Down 39% This Year, and He Says It Did Something ‘Catastrophically Stupid’",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T17:51:54Z",
+      "link": "https://247wallst.com/investing/2026/12/23/oracle-could-fail-yes-says-michael-burry-oracle-stock-is-down-39-this-year-and-he-says-it-did-something-catastrophically-stupid/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIA",
+        "XLK",
+        "MSFT",
+        "ORCL",
+        "PLTR",
+        "LLY",
+        "CAT",
+        "ETH-EUR"
+      ],
+      "summary": "Michael Burry is putting Oracle's (NYSE:ORCL) AI buildout on trial. In a chat with subscribers on his Cassandra Unchained Substack, the \"Big Short\" investor was asked whether Oracle could itself fail if OpenAI went un..."
+    },
+    {
+      "title": "AMD CEO Lisa Su Sold $16 Million of Stock Last Week. Shares Have Climbed 14% in a Week and Are Up 121% This Year",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T17:50:12Z",
+      "link": "https://247wallst.com/investing/2026/12/23/amd-ceo-lisa-su-sold-16-million-of-stock-last-week-shares-have-climbed-14-in-a-week-and-are-up-121-this-year/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "AMD",
+        "PLTR",
+        "SOL-EUR"
+      ],
+      "summary": "The chief executive of Advanced Micro Devices (NASDAQ:AMD) sold a block of shares during a banner year for the chipmaker, and the stock has kept climbing since. Lisa Su, who serves as director, chair, president and CE..."
+    },
+    {
+      "title": "Tesla, SpaceX, and Rocket Lab Heading Into 2027: Here's the Price Where I'd Buy Each One.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T17:49:01Z",
+      "link": "https://www.fool.com/investing/2026/12/23/tesla-spacex-rocket-lab-head-into-2027-price-where-id-buy-each/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "TSLA"
+      ],
+      "summary": "Investors weren't happy with Tesla, Space Exploration Technologies, or Rocket Lab stocks for most of 2026 -- but they're warming to the idea."
     },
     {
       "title": "How AI helped us plan our 55th anniversary trip to Italy",
@@ -276,21 +348,6 @@
       "summary": "Apple shares rose 0.29% to $342.52 on Wednesday morning, keeping the iPhone maker on track to be the group's best performer for 2026."
     },
     {
-      "title": "Meta and SpaceX Just Scored Big Wins Against One of AI's Biggest Headwinds",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23T17:15:00Z",
-      "link": "https://www.marketbeat.com/articles/meta-and-spacex-just-scored-big-wins-against-one-of-ais-biggest-headwinds/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "META",
-        "PLTR",
-        "CAT"
-      ],
-      "summary": "Despite moratorium fears after Texas elections, Meta and SpaceX won regulatory approvals in Louisiana and Arizona for massive data center projects, signaling continued AI infrastructure growth."
-    },
-    {
       "title": "Software engineers are having an identity crisis: ‘No one here is writing code anymore’",
       "source": "MarketWatch",
       "published": "2026-12-23T17:12:00Z",
@@ -302,51 +359,6 @@
         "PLTR"
       ],
       "summary": "Some software engineers dread babysitting AI agents all day. Others like the challenge of delving deeper into product design."
-    },
-    {
-      "title": "Planet Labs (PL) Stock Looks Fully Valued On Future Cash Flow",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23T17:11:47Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/planet-labs-pl-stock-looks-171147847.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "LLY",
-        "ETH-EUR"
-      ],
-      "summary": "Planet Labs PBC has delivered a very large 3 year share price gain while more recent returns have been mixed, which puts a clear spotlight on whether the current US$13.04 price still lines up with the cash flows the b..."
-    },
-    {
-      "title": "Are You Overpaying For Microsoft Stock Versus Its Rivals?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23T17:02:43Z",
-      "link": "https://www.trefis.com/stock/msft/articles/637898/are-you-overpaying-for-microsoft-stock-versus-its-rivals-2/2026-12-23?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "MSFT"
-      ],
-      "summary": "Set Microsoft beside five of its big rivals and only one of them has a higher price-to-earnings ratio, yet Microsoft ranks just third of the six on sales growth. Where it beats all of them is in turning sales into ope..."
-    },
-    {
-      "title": "Trump Wants Only Nvidia's Top Chips Kept From China",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23T17:02:22Z",
-      "link": "https://finance.yahoo.com/economy/policy/articles/trump-wants-only-nvidias-top-170222945.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": "He said the U.S. should protect only Nvidia's Blackwell and more advanced chips"
     },
     {
       "title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
@@ -403,19 +415,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild."
-    },
-    {
-      "title": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
-      "source": "MarketWatch",
-      "published": "2026-12-23T16:00:00Z",
-      "link": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Americans’ financial lives are quickly getting tied to AI’s future — and all the challenges and opportunities of the technology."
     },
     {
       "title": "El precio del Bitcoin hoy, 23 de diciembre: el Bitcoin desciende de los 48.000 dólares",
