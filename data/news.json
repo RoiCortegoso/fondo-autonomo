@@ -1,13 +1,35 @@
 {
-  "last_updated": "2026-12-23T18:41:18Z",
-  "overall_sentiment": 0.057,
+  "last_updated": "2026-12-23T18:51:21Z",
+  "overall_sentiment": 0.086,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Con o sin rally de Santa Claus: acciones de EE.UU. y la BMV con señales para subir",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T18:51:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/con-o-sin-rally-de-santa-claus-acciones-de-eeuu-y-la-bmv-con-senales-para-subir-3973880",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "LLY"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Director ejecutivo de Ziff Davis vende 132.685 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T18:51:21Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-ziff-davis-vende-132685-dolares-en-acciones-93CH-3973878",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Schwab se muestra neutral ante las acciones de cara a 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-23T18:41:18Z",
+      "published": "2026-12-23T18:51:21Z",
       "link": "https://es.investing.com/news/stock-market-news/schwab-se-muestra-neutral-ante-las-acciones-de-cara-a-2027-3973875",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +39,7 @@
     {
       "title": "El director de First Merchants, Clark C. Kellogg, compra acciones por 14.778 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-23T18:41:18Z",
+      "published": "2026-12-23T18:51:21Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-de-first-merchants-clark-c-kellogg-compra-acciones-por-14778-dolares-93CH-3973872",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +49,7 @@
     {
       "title": "Mizuho señala sus mejores opciones en REITs sanitarios para 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-23T18:41:18Z",
+      "published": "2026-12-23T18:51:21Z",
       "link": "https://es.investing.com/news/stock-market-news/mizuho-senala-sus-mejores-opciones-en-reits-sanitarios-para-2027-3973873",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,7 +61,7 @@
     {
       "title": "¿El mejor regalo de Navidad? Invertir con la IA que bate al S&P 500 por 66 puntos",
       "source": "Investing.com ES",
-      "published": "2026-12-23T18:41:18Z",
+      "published": "2026-12-23T18:51:21Z",
       "link": "https://es.investing.com/news/stock-market-news/el-mejor-regalo-de-navidad-invertir-con-la-ia-que-bate-al-sp-500-por-66-puntos-3973867",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -51,7 +73,7 @@
     {
       "title": "Inflación en México da una mala sorpresa: salta a 4.68% y rebasa techo de Banxico",
       "source": "Investing.com ES",
-      "published": "2026-12-23T18:41:18Z",
+      "published": "2026-12-23T18:51:21Z",
       "link": "https://es.investing.com/news/economic-indicators/inflacion-en-mexico-da-una-mala-sorpresa-salta-a-468-y-rebasa-techo-de-banxico-3973864",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -61,7 +83,7 @@
     {
       "title": "¿No sabes si te conviene invertir en Nvidia? Responde 5 preguntas y descúbrelo",
       "source": "Investing.com ES",
-      "published": "2026-12-23T18:41:18Z",
+      "published": "2026-12-23T18:51:21Z",
       "link": "https://es.investing.com/news/stock-market-news/no-sabes-si-te-conviene-invertir-en-nvidia-responde-5-preguntas-y-descubrelo-3973865",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -73,7 +95,7 @@
     {
       "title": "Rally de Santa Claus 2026: ¿romperá el S&P 500 tres años de sequía?",
       "source": "Investing.com ES",
-      "published": "2026-12-23T18:41:18Z",
+      "published": "2026-12-23T18:51:21Z",
       "link": "https://es.investing.com/news/stock-market-news/rally-de-santa-claus-2026-rompera-el-sp-500-tres-anos-de-sequia-3973866",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -86,7 +108,7 @@
     {
       "title": "Nissan sube más de un 10% por las negociaciones con Honda y Toyota",
       "source": "Investing.com ES",
-      "published": "2026-12-23T18:41:18Z",
+      "published": "2026-12-23T18:51:21Z",
       "link": "https://es.investing.com/news/stock-market-news/toyota-y-nissan-negocian-suministro-de-motores-hibridos-y-alianza-de-capital-3973862",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -96,24 +118,57 @@
       "summary": ""
     },
     {
-      "title": "El presidente de Energy Services of America compra acciones por 101.001 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T18:41:18Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-presidente-de-energy-services-of-america-compra-acciones-por-101001-dolares-93CH-3973860",
+      "title": "Scams are still big business: How to prevent fraud and put a wall around your assets",
+      "source": "MarketWatch",
+      "published": "2026-12-23T18:47:00Z",
+      "link": "https://www.marketwatch.com/story/scams-are-still-big-business-how-to-prevent-fraud-and-put-a-wall-around-your-assets-c70cafbb?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
-      "summary": ""
+      "summary": "Protect yourself — and your family members — and limit any damage."
     },
     {
-      "title": "Director compra 865.000 dólares en acciones de Energy Services of America",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T18:41:18Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-compra-865000-dolares-en-acciones-de-energy-services-of-america-93CH-3973859",
+      "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+      "source": "MarketWatch",
+      "published": "2026-12-23T18:45:00Z",
+      "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "“We’re both married, and over the decades we’ve raised children.”"
+    },
+    {
+      "title": "Why The Metals Company Stock Rocketed Higher Today",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T18:42:38Z",
+      "link": "https://www.fool.com/investing/2026/12/23/why-the-metals-company-stock-is-rocketing-higher-today/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "META",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
+      ],
+      "summary": "China isn't quietly accepting the passage of AI chips legislation."
+    },
+    {
+      "title": "Elon Musk’s Tesla delivers first Cybercab to private customer, hitting major milestone despite probe",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T18:36:12Z",
+      "link": "https://nypost.com/2026/12/23/business/elon-musks-tesla-delivers-first-cybercab-to-private-customer-in-major-milestone/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "TSLA"
+      ],
+      "summary": "Tesla's push into driverless transportation has faced regulatory scrutiny over the safety of vehicles operating without conventional controls."
     },
     {
       "title": "Why Higher Interest Rates Threaten The AI Financing Boom",
@@ -292,35 +347,6 @@
       "summary": "Tesla's self-driving and autonomy initiatives hit a new milestone today with the first delivery of a Cybercab to a private individual."
     },
     {
-      "title": "Nvidia Fell 4.6% and AMD Dropped 5.8%. Should Investors Buy the AI Chip Sell-Off Heading Into 2027?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23T18:00:54Z",
-      "link": "https://247wallst.com/investing/2026/12/23/nvidia-fell-4-6-and-amd-dropped-5-8-should-investors-buy-the-ai-chip-sell-off-heading-into-2027/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "AMD",
-        "PLTR"
-      ],
-      "summary": "One vote in Congress sent three AI chip giants tumbling in a single afternoon, and Nvidia's latest forecast hints the damage may matter less than it looks. The bigger risk could be hiding inside your own retirement ac..."
-    },
-    {
-      "title": "Why Jensen Huang's apology tour doesn't matter",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23T17:57:03Z",
-      "link": "https://finance.yahoo.com/video/why-jensen-huangs-apology-tour-doesnt-matter-175703591.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA",
-        "ETH-EUR"
-      ],
-      "summary": "Yahoo Finance's Executive Editor Brian Sozzi welcomes his panelists to look beyond Nvidia (NVDA) CEO Jensen Huang's apology tour to discuss whether it will lead to meaningful change at the company or do little to rest..."
-    },
-    {
       "title": "Su consumo compulsivo de contenidos es el arma secreta de las grandes tecnológicas para maximizar sus beneficios",
       "source": "Expansión Mercados",
       "published": "2026-12-23T17:55:52Z",
@@ -395,29 +421,6 @@
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports."
-    },
-    {
-      "title": "AI is hungry for energy and debt — and individual investors could help feed it in 2027",
-      "source": "MarketWatch",
-      "published": "2026-12-23T16:55:00Z",
-      "link": "https://www.marketwatch.com/story/ai-is-hungry-for-energy-and-debt-and-individual-investors-could-help-feed-it-in-2027-fb6291e3?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "“Prepay” energy municipal bonds are a new frontier for AI funding."
-    },
-    {
-      "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-      "source": "MarketWatch",
-      "published": "2026-12-23T16:43:00Z",
-      "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "For decades, the paycheck got you out of bed. Now, you need a new reason."
     },
     {
       "title": "El precio del Bitcoin hoy, 23 de diciembre: el Bitcoin desciende de los 48.000 dólares",
