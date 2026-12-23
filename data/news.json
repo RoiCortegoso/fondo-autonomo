@@ -1,13 +1,86 @@
 {
-  "last_updated": "2026-12-23T07:21:19Z",
-  "overall_sentiment": 0.186,
+  "last_updated": "2026-12-23T07:31:16Z",
+  "overall_sentiment": 0.214,
   "overall_sentiment_label": "Positivo",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Barclays inicia cobertura de Innovage con calificación de Igual Ponderación",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T07:31:16Z",
+      "link": "https://es.investing.com/news/analyst-ratings/barclays-inicia-cobertura-de-innovage-con-calificacion-de-igual-ponderacion-93CH-3973368",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Raymond James reitera la calificación de Compra Fuerte en Palvella tras el inicio del ensayo DSAP",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T07:31:16Z",
+      "link": "https://es.investing.com/news/analyst-ratings/raymond-james-reitera-la-calificacion-de-compra-fuerte-en-palvella-tras-el-inicio-del-ensayo-dsap-93CH-3973366",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "VNQ",
+        "SAP.DE"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Skanska gana un contrato de aguas residuales de unos 490 millones de SEK en Malmö",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T07:31:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/skanska-gana-un-contrato-de-aguas-residuales-de-unos-490-millones-de-sek-en-malmo-93CH-3973365",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "MVB Financial recibe calificación de compra y precio objetivo de 28 dólares por parte de StoneX",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T07:31:16Z",
+      "link": "https://es.investing.com/news/analyst-ratings/mvb-financial-recibe-calificacion-de-compra-y-precio-objetivo-de-28-dolares-por-parte-de-stonex-93CH-3973363",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Piper Sandler inicia cobertura de Talawar Tx con Sobreponderar por potencial bispecífico",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T07:31:16Z",
+      "link": "https://es.investing.com/news/analyst-ratings/piper-sandler-inicia-cobertura-de-talawar-tx-con-sobreponderar-por-potencial-bispecifico-93CH-3973362",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Harbour Energy vende activos en Indonesia a POSCO por 120 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T07:31:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/harbour-energy-vende-activos-en-indonesia-a-posco-por-120-millones-de-dolares-93CH-3973361",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "FinWise Bancorp recibe calificación de compra y precio objetivo de 18 dólares por parte de StoneX",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T07:31:16Z",
+      "link": "https://es.investing.com/news/analyst-ratings/finwise-bancorp-recibe-calificacion-de-compra-y-precio-objetivo-de-18-dolares-por-parte-de-stonex-93CH-3973359",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Munters vende su unidad FoodTech Speria a Big Dutchman por 2.700 millones de coronas suecas",
       "source": "Investing.com ES",
-      "published": "2026-12-23T07:21:19Z",
+      "published": "2026-12-23T07:31:16Z",
       "link": "https://es.investing.com/news/stock-market-news/munters-vende-su-unidad-foodtech-speria-a-big-dutchman-por-2700-millones-de-coronas-suecas-93CH-3973354",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -19,7 +92,7 @@
     {
       "title": "Stephens sube Trex a Sobreponderar por la fuerte demanda de tarimas",
       "source": "Investing.com ES",
-      "published": "2026-12-23T07:21:19Z",
+      "published": "2026-12-23T07:31:16Z",
       "link": "https://es.investing.com/news/analyst-ratings/stephens-sube-trex-a-sobreponderar-por-la-fuerte-demanda-de-tarimas-93CH-3973351",
       "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
@@ -29,7 +102,7 @@
     {
       "title": "UBS rebaja Intertek a Neutral por el avance de la adquisición de EQT",
       "source": "Investing.com ES",
-      "published": "2026-12-23T07:21:19Z",
+      "published": "2026-12-23T07:31:16Z",
       "link": "https://es.investing.com/news/analyst-ratings/ubs-rebaja-intertek-a-neutral-por-el-avance-de-la-adquisicion-de-eqt-93CH-3973348",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,98 +110,30 @@
       "summary": ""
     },
     {
-      "title": "Bravida gana un contrato de 1.800 millones de SEK con atNorth para un centro de datos en Suecia",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T07:21:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/bravida-gana-un-contrato-de-1800-millones-de-sek-con-atnorth-para-un-centro-de-datos-en-suecia-93CH-3973347",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Perpetual enfrenta acción judicial de KKR por acuerdo cancelado de 2.180 millones de dólares australianos",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T07:21:19Z",
-      "link": "https://es.investing.com/news/forex-news/perpetual-enfrenta-accion-judicial-de-kkr-por-acuerdo-cancelado-de-2180-millones-de-dolares-australianos-3973327",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La bolsa hoy: IBEX 35, Euro Dólar, PCE, IA y liquidez navideña",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T07:21:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/la-bolsa-hoy-ibex-35-euro-dolar-pce-ia-y-liquidez-navidena-3973325",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ITX.MC",
-        "IBE.MC",
-        "BBVA.MC",
-        "CABK.MC",
-        "AMS.MC",
-        "TEF.MC",
-        "FER.MC"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Tencent y Alibaba suben por un posible acuerdo de chips de IA de Intel por 22.000 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T07:21:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/tencent-y-alibaba-suben-tras-informes-de-acuerdo-de-chips-ia-de-intel-por-22000-millones-de-dolares-3973323",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SMH",
-        "QCOM",
-        "INTC",
-        "TSM",
-        "BABA"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Baird inicia cobertura de Avalyn Pharma con Mejor Rendimiento y objetivo de 75 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T07:21:19Z",
-      "link": "https://es.investing.com/news/analyst-ratings/baird-inicia-cobertura-de-avalyn-pharma-con-mejor-rendimiento-y-objetivo-de-75-dolares-93CH-3973321",
+      "title": "Most Asian markets advance as Trump weighs chip bill veto",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T07:15:41Z",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-split-trump-weighs-030149937.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "XLK",
-        "XLV",
         "PLTR",
-        "JNJ",
-        "SAN.PA"
+        "ETH-EUR"
       ],
-      "summary": ""
+      "summary": "Asian stock markets mostly rose Wednesday as investors weighed US legislation to curb chip exports, with Donald Trump saying he was still deciding whether to veto its measures.But tech firms in Tokyo and Taipei weighe..."
     },
     {
-      "title": "La brecha de precios inmobiliarios regionales en el Reino Unido, la más estrecha desde 2011",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T07:21:19Z",
-      "link": "https://es.investing.com/news/economic-indicators/la-brecha-de-precios-inmobiliarios-regionales-en-el-reino-unido-la-mas-estrecha-desde-2011-93CH-3973315",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "Is Palantir Stock a Buy as It Nears a Record High?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T07:05:02Z",
+      "link": "https://www.fool.com/investing/2026/12/23/is-palantir-stock-a-buy-as-it-nears-a-record-high/?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "VNQ"
+        "PLTR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Startups europeas de robótica apuestan por experiencia industrial para competir con EE.UU. y China",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T07:21:19Z",
-      "link": "https://es.investing.com/news/economy-news/startups-europeas-de-robotica-apuestan-por-experiencia-industrial-para-competir-con-eeuu-y-china-93CH-3973313",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SIE.DE"
-      ],
-      "summary": ""
+      "summary": "The software company's earnings are growing considerably faster than its revenue, but how long can this last?"
     },
     {
       "title": "Tencent, Alibaba gain on reports of potential $22 bln Intel AI chip deal",
@@ -246,18 +251,6 @@
       "summary": "The White House ordered federal agencies on Tuesday to police artificial intelligence using existing laws rather than new regulations, just as Democrats prepare to take control of Congress next month and the industry..."
     },
     {
-      "title": "Asian markets split as Trump weighs chip bill veto",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23T03:01:49Z",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-split-trump-weighs-030149937.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ETH-EUR"
-      ],
-      "summary": "Asian stock markets diverged Wednesday as investors weighed US lawmakers' bill to curb chip exports, with Donald Trump saying he was still deciding whether to veto the measures, which have sparked anger in China.But t..."
-    },
-    {
       "title": "5 Stocks I'm Most Excited to Own in 2027",
       "source": "Yahoo Finance",
       "published": "2026-12-23T02:50:02Z",
@@ -284,21 +277,6 @@
         "BTC-EUR"
       ],
       "summary": "Forcing a post-quantum overhaul on Bitcoin right now would spike fees and strain the network. Smarter wallet defenses are already available, cutting risk with fewer downsides."
-    },
-    {
-      "title": "From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23T01:27:22Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-5-stocks-to-gift-kids-spacex-ant-aapl-lly-amzn/cNdKdoARaIK?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "AAPL",
-        "AMZN",
-        "LLY"
-      ],
-      "summary": "CNBC’s Jim Cramer recommended investing in SpaceX, Anthropic, Eli Lilly, Amazon and Apple alongside S&P 500 index funds as gifts for your kids this Christmas."
     },
     {
       "title": "Las divisas latinoamericanas con mejores perspectivas para 2027",
