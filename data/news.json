@@ -1,13 +1,43 @@
 {
-  "last_updated": "2026-12-23T09:21:21Z",
-  "overall_sentiment": 0.214,
+  "last_updated": "2026-12-23T09:31:15Z",
+  "overall_sentiment": 0.171,
   "overall_sentiment_label": "Positivo",
   "sources_checked": 4,
   "items": [
     {
+      "title": "¿Por qué cae hoy la acción de Harbour Energy?",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T09:31:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-harbour-energy-93CH-3973408",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué suben hoy las acciones de Freenet?",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T09:31:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-suben-hoy-las-acciones-de-freenet-93CH-3973407",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de Prosus?",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T09:31:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-prosus-93CH-3973404",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "¿Por qué sube hoy la acción de Alstom?",
       "source": "Investing.com ES",
-      "published": "2026-12-23T09:21:21Z",
+      "published": "2026-12-23T09:31:15Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-alstom-93CH-3973400",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -15,9 +45,24 @@
       "summary": ""
     },
     {
+      "title": "Trump sobre los controles a la exportación de chips; se esperan datos del PCE",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T09:31:15Z",
+      "link": "https://es.investing.com/news/economy-news/trump-sobre-los-controles-de-exportacion-de-chips-se-esperan-datos-del-pce-3973403",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SMH",
+        "QCOM",
+        "INTC",
+        "TSM"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Calificación de Hub Group rebajada por Raymond James por incertidumbre contable",
       "source": "Investing.com ES",
-      "published": "2026-12-23T09:21:21Z",
+      "published": "2026-12-23T09:31:15Z",
       "link": "https://es.investing.com/news/analyst-ratings/calificacion-de-hub-group-rebajada-por-raymond-james-por-incertidumbre-contable-93CH-3973397",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -29,7 +74,7 @@
     {
       "title": "China estudia prohibir exportaciones de tierras raras en represalia por ley de chips de EE.UU.",
       "source": "Investing.com ES",
-      "published": "2026-12-23T09:21:21Z",
+      "published": "2026-12-23T09:31:15Z",
       "link": "https://es.investing.com/news/economy-news/china-estudia-prohibir-exportaciones-de-tierras-raras-en-represalia-por-ley-de-chips-de-eeuu-3973399",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -44,7 +89,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Stellantis?",
       "source": "Investing.com ES",
-      "published": "2026-12-23T09:21:21Z",
+      "published": "2026-12-23T09:31:15Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-stellantis-93CH-3973395",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -54,7 +99,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Alibaba?",
       "source": "Investing.com ES",
-      "published": "2026-12-23T09:21:21Z",
+      "published": "2026-12-23T09:31:15Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-alibaba-93CH-3973394",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -66,7 +111,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Tencent?",
       "source": "Investing.com ES",
-      "published": "2026-12-23T09:21:21Z",
+      "published": "2026-12-23T09:31:15Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-tencent-93CH-3973393",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -74,49 +119,50 @@
       "summary": ""
     },
     {
-      "title": "Italia determina que Samsung, Novartis, Biogen y Genentech se coludieron para retrasar el lanzamiento de un fármaco",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T09:21:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/italia-determina-que-samsung-novartis-biogen-y-genentech-se-coludieron-para-retrasar-el-lanzamiento-de-un-farmaco-3973391",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Prosus suben tras el alza de Tencent por chips IA de Intel",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T09:21:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-prosus-suben-tras-el-alza-de-tencent-por-chips-ia-de-intel-3973389",
+      "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T09:30:00Z",
+      "link": "https://finance.yahoo.com/markets/article/google-meta-and-tesla-are-market-leaders-again-and-dan-niles-says-investors-may-have-to-chase-the-rally-093000177.html?.tsrc=rss",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "GOOGL",
+        "META",
+        "TSLA",
+        "PLTR",
+        "LLY"
+      ],
+      "summary": "Several key tech stocks are having a year end to remember."
+    },
+    {
+      "title": "Ganadores y perdedores en el mercado bursátil de 2026",
+      "source": "Expansión Mercados",
+      "published": "2026-12-23T09:20:35Z",
+      "link": "https://www.expansion.com/economia/financial-times/2026/12/23/ganadores-perdedores-mercado-bursatil-2026.html",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [
         "SMH",
         "QCOM",
         "INTC",
+        "MC.PA",
+        "RMS.PA",
         "TSM"
       ],
-      "summary": ""
+      "summary": "Las empresas de chips de memoria, las refinerías estadounidenses y Moderna despuntaron, mientras que el sector europeo del lujo y los fabricantes de automóviles fueron los grandes perjudicados. Leer"
     },
     {
-      "title": "El PIB de España crece un 0,7% en el tercer trimestre y un 2,7% interanual",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T09:21:21Z",
-      "link": "https://es.investing.com/news/economic-indicators/el-pib-de-espana-crece-un-07-en-el-tercer-trimestre-y-un-27-interanual-93CH-3973388",
+      "title": "Nvidia’s Jensen Huang Just Pledged to Do This in the New Year. Here’s What It Could Mean for the Stock Price.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T09:10:02Z",
+      "link": "https://www.fool.com/investing/2026/12/23/nvidia-s-jensen-huang-just-pledged-to-do-this-in-the-new-year-here-s-what-it-could-mean-for-the-stock-price/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Alstom suben tras contrato de metro en Brasil por 107 millones de euros",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T09:21:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-alstom-suben-tras-contrato-de-metro-en-brasil-por-107-millones-de-euros-3973385",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "Nvidia stock has dropped more than 20% in just a few weeks."
     },
     {
       "title": "Prosus shares rise after Tencent jumps on report of Intel AI chip commitments",
@@ -265,33 +311,6 @@
         "PLTR"
       ],
       "summary": "Huang said he hopes to build one of the world’s largest recurring revenue businesses through Nvidia’s rental model."
-    },
-    {
-      "title": "Moderna Is on Track for the Biggest S&P 500 Stock Gain Since Tesla’s 743% Rally in 2020, Says Market Commentator: Here’s What’s Driving It",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23T04:42:14Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/moderna-track-biggest-p-500-044214025.html?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "QQQ",
-        "XLK",
-        "TSLA",
-        "PLTR",
-        "LLY"
-      ],
-      "summary": "Moderna Inc. (NASDAQ:MRNA) is on track to finish 2026 as the best-performing stock in the S&P 500, driven by its personalized cancer vaccine, which could be the first of its kind to win regulatory approval. A Historic..."
-    },
-    {
-      "title": "The 1 Underappreciated ETF I'm Loading Up On Before 2027",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23T04:20:02Z",
-      "link": "https://www.fool.com/investing/2026/12/22/the-1-underappreciated-etf-im-loading-up-on-before-2027/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": "The iShares Core S&P Mid-Cap ETF doesn’t always get its due, but it’s entering 2027 on a strong note."
     },
     {
       "title": "Las divisas latinoamericanas con mejores perspectivas para 2027",
@@ -455,18 +474,6 @@
         "PLTR"
       ],
       "summary": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say."
-    },
-    {
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "source": "MarketWatch",
-      "published": "2026-12-22T21:45:00Z",
-      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ALV.DE"
-      ],
-      "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”"
     }
   ]
 }
