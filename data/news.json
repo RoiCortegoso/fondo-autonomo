@@ -1,13 +1,80 @@
 {
-  "last_updated": "2026-12-23T14:01:16Z",
-  "overall_sentiment": 0.052,
+  "last_updated": "2026-12-23T14:11:19Z",
+  "overall_sentiment": 0.067,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Baldwin Insurance Group modifica su acuerdo de fusión para actualizar el tratamiento de acciones restringidas",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T14:11:19Z",
+      "link": "https://es.investing.com/news/sec-filings/baldwin-insurance-group-modifica-su-acuerdo-de-fusion-para-actualizar-el-tratamiento-de-acciones-restringidas-93CH-3973692",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ALV.DE"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Advent Technologies nombra a Froso Markantoni como CAO y Directora de Contabilidad",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T14:11:19Z",
+      "link": "https://es.investing.com/news/company-news/advent-technologies-nombra-a-froso-markantoni-como-cao-y-directora-de-contabilidad-93CH-3973690",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Compass Pathways sube tras la aceptación por la FDA del NDA de COMP360 para la depresión",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T14:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/compass-pathways-sube-tras-la-aceptacion-por-la-fda-del-nda-de-comp360-para-la-depresion-93CH-3973689",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Alps Group informa de una tasa de formación de organoides del 90% en estudio de cáncer de mama",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T14:11:19Z",
+      "link": "https://es.investing.com/news/company-news/alps-group-informa-de-una-tasa-de-formacion-de-organoides-del-90-en-estudio-de-cancer-de-mama-93CH-3973682",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Los accionistas de MBody AI aprueban todas las propuestas y eligen dos directores",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T14:11:19Z",
+      "link": "https://es.investing.com/news/company-news/los-accionistas-de-mbody-ai-aprueban-todas-las-propuestas-y-eligen-dos-directores-93CH-3973649",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Indicador de inflación vigilado por la Fed sube un 3,4% interanual en noviembre",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T14:11:19Z",
+      "link": "https://es.investing.com/news/economic-indicators/el-indicador-de-inflacion-favorito-de-la-fed-sube-un-34-interanual-en-noviembre-3973643",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Ramp Metals cierra el primer tramo de su colocación privada",
       "source": "Investing.com ES",
-      "published": "2026-12-23T14:01:16Z",
+      "published": "2026-12-23T14:11:19Z",
       "link": "https://es.investing.com/news/company-news/ramp-metals-cierra-el-primer-tramo-de-su-colocacion-privada-93CH-3973642",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -21,7 +88,7 @@
     {
       "title": "FFR inaugura instalación robótica en San Bernardino con meta de 10.000 unidades",
       "source": "Investing.com ES",
-      "published": "2026-12-23T14:01:16Z",
+      "published": "2026-12-23T14:11:19Z",
       "link": "https://es.investing.com/news/company-news/ffr-inaugura-instalacion-robotica-en-san-bernardino-con-meta-de-10000-unidades-93CH-3973641",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -33,7 +100,7 @@
     {
       "title": "Unidad de Ondas gana contrato de defensa OTAN por 60 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-23T14:01:16Z",
+      "published": "2026-12-23T14:11:19Z",
       "link": "https://es.investing.com/news/company-news/unidad-de-ondas-gana-contrato-de-defensa-otan-por-60-millones-de-dolares-93CH-3973640",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -41,76 +108,27 @@
       "summary": ""
     },
     {
-      "title": "Route 109 Resources planea una colocación privada de 1 millón de dólares para exploración en Quebec",
+      "title": "Citi apuesta por el crecimiento impulsado por la IA en sus mejores valores de internet para 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-23T14:01:16Z",
-      "link": "https://es.investing.com/news/company-news/route-109-resources-planea-una-colocacion-privada-de-1-millon-de-dolares-para-exploracion-en-quebec-93CH-3973633",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Las mejores acciones químicas de EE.UU. según Jefferies",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T14:01:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-mejores-acciones-quimicas-de-eeuu-segun-jefferies-3973635",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "LightWave Acquisition pospone su junta anual de accionistas al 24 de diciembre",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T14:01:16Z",
-      "link": "https://es.investing.com/news/sec-filings/lightwave-acquisition-pospone-su-junta-anual-de-accionistas-al-24-de-diciembre-93CH-3973629",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de New Era Energy suben tras acuerdo de 5.200 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T14:01:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-new-era-energy-suben-tras-acuerdo-de-5200-millones-de-dolares-3973630",
+      "published": "2026-12-23T14:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/citi-apuesta-por-el-crecimiento-impulsado-por-la-ia-en-sus-mejores-valores-de-internet-para-2027-3973646",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "El analista ve a SpaceX y Anthropic beneficiándose del auge de la IA",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T14:01:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/el-analista-ve-a-spacex-y-anthropic-beneficiandose-del-auge-de-la-ia-3973627",
+      "title": "Xerox and Kodak shares are suddenly hot as cyberattacks fuel interest in paper and microfilm",
+      "source": "MarketWatch",
+      "published": "2026-12-23T14:04:00Z",
+      "link": "https://www.marketwatch.com/story/xerox-and-kodak-shares-are-suddenly-hot-as-cyberattacks-fuel-interest-in-paper-and-microfilm-835322d7?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El índice PCE subyacente de EE.UU. se mantendría estable interanual en noviembre, según Truflation",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T14:01:16Z",
-      "link": "https://es.investing.com/news/economic-indicators/el-indice-pce-subyacente-de-eeuu-se-mantendria-estable-interanual-en-noviembre-segun-truflation-3973626",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La FDA suspende los ensayos RESET de Cabaletta Bio tras muerte de paciente",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T14:01:16Z",
-      "link": "https://es.investing.com/news/sec-filings/la-fda-suspende-los-ensayos-reset-de-cabaletta-bio-tras-muerte-de-paciente-93CH-3973624",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "PANW",
+        "ETH-EUR"
+      ],
+      "summary": "The cybersecurity trade is red hot — and prompting investors to consider whether old-school technologies may be able to offer protections."
     },
     {
       "title": "Here’s something to talk about around the table this holiday: Your will and final wishes",
@@ -364,19 +382,6 @@
         "SOL-EUR"
       ],
       "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”"
-    },
-    {
-      "title": "Xerox and Kodak shares are suddenly hot as cyberattacks fuel interest in paper and microfilm",
-      "source": "MarketWatch",
-      "published": "2026-12-23T12:59:00Z",
-      "link": "https://www.marketwatch.com/story/xerox-and-kodak-shares-are-suddenly-hot-as-cyberattacks-fuel-interest-in-paper-and-microfilm-835322d7?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "PANW",
-        "ETH-EUR"
-      ],
-      "summary": "The cybersecurity trade is red hot — and prompting investors to consider whether old-school technologies may be able to offer protections."
     },
     {
       "title": "Humana’s stock is surging thanks to Medicare Advantage. Here’s what could test it next year.",
