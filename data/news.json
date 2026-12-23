@@ -1,14 +1,61 @@
 {
-  "last_updated": "2026-12-23T02:21:19Z",
-  "overall_sentiment": 0.186,
+  "last_updated": "2026-12-23T02:31:17Z",
+  "overall_sentiment": 0.171,
   "overall_sentiment_label": "Positivo",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Director de Guardian Pharmacy vende 9,53 millones de dólares en acciones clase A",
+      "title": "El director ejecutivo de Navan vende acciones por 1,4 millones de dólares para cubrir impuestos",
       "source": "Investing.com ES",
-      "published": "2026-12-23T02:21:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-guardian-pharmacy-vende-953-millones-de-dolares-en-acciones-clase-a-93CH-3973273",
+      "published": "2026-12-23T02:31:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-navan-vende-acciones-por-14-millones-de-dolares-para-cubrir-impuestos-93CH-3973283",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Directivo de Postal Realty Trust vende 169.009 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T02:31:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-postal-realty-trust-vende-169009-dolares-en-acciones-93CH-3973282",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El presidente de Navan vende acciones por 388.670 dólares para cubrir impuestos",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T02:31:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-presidente-de-navan-vende-acciones-por-388670-dolares-para-cubrir-impuestos-93CH-3973281",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El oro se mantiene cerca de mínimos recientes ante el alza del petróleo",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T02:31:17Z",
+      "link": "https://es.investing.com/news/commodities-news/el-oro-se-mantiene-cerca-de-minimos-recientes-ante-el-alza-del-petroleo-3973285",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLE",
+        "GLD",
+        "USO",
+        "XOM",
+        "CVX",
+        "TTE.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Director de Guardian Pharmacy vende acciones por 9,53 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T02:31:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-guardian-pharmacy-vende-acciones-por-953-millones-de-dolares-93CH-3973280",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
@@ -19,93 +66,69 @@
       "summary": ""
     },
     {
-      "title": "El CTO de Navan, Ilan Ezra Twig, vende 1,13 millones de dólares en acciones",
+      "title": "Director de Guardian Pharmacy informa ventas de acciones por 3,48 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-23T02:21:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-cto-de-navan-ilan-ezra-twig-vende-113-millones-de-dolares-en-acciones-93CH-3973272",
+      "published": "2026-12-23T02:31:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-guardian-pharmacy-informa-ventas-de-acciones-por-348-millones-de-dolares-93CH-3973279",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV",
+        "JNJ",
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Bindley Capital vende acciones de Guardian Pharmacy por 9,53 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T02:31:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/bindley-capital-vende-acciones-de-guardian-pharmacy-por-953-millones-de-dolares-93CH-3973278",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV",
+        "JNJ",
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Cardinal Equity Fund vende acciones de Guardian Pharmacy por 638.384 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T02:31:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/cardinal-equity-fund-vende-acciones-de-guardian-pharmacy-por-638384-dolares-93CH-3973277",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV",
+        "JNJ",
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Director científico de Korro Bio vende 16.698 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T02:31:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-cientifico-de-korro-bio-vende-16698-dolares-en-acciones-93CH-3973276",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "El CFO del grupo Exzeo compra 139.678 dólares en acciones ordinarias",
+      "title": "Inversor farmacéutico vende 2,84 millones de dólares en acciones de Guardian Pharmacy",
       "source": "Investing.com ES",
-      "published": "2026-12-23T02:21:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-del-grupo-exzeo-compra-139678-dolares-en-acciones-ordinarias-93CH-3973270",
+      "published": "2026-12-23T02:31:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/inversor-farmaceutico-vende-284-millones-de-dolares-en-acciones-de-guardian-pharmacy-93CH-3973275",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director ejecutivo de Guidewire Software vende acciones por 161.903 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T02:21:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-guidewire-software-vende-acciones-por-161903-dolares-93CH-3973271",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El presidente de Exzeo Group compra 174.389 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T02:21:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-presidente-de-exzeo-group-compra-174389-dolares-en-acciones-93CH-3973269",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de Frequency Electronics vende acciones por 156.361 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T02:21:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-frequency-electronics-vende-acciones-por-156361-dolares-93CH-3973267",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director legal de Axon vende 457.650 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T02:21:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-legal-de-axon-vende-457650-dolares-en-acciones-93CH-3973268",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de Frequency Electronics vende acciones por 2,41 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T02:21:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-frequency-electronics-vende-acciones-por-241-millones-de-dolares-93CH-3973266",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Baker Bros. adquiere acciones de Kodiak Sciences por 163,8 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T02:21:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/baker-bros-adquiere-acciones-de-kodiak-sciences-por-1638-millones-de-dolares-93CH-3973264",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Ejecutivo de Frequency Electronics vende acciones por 671.412 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T02:21:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-frequency-electronics-vende-acciones-por-671412-dolares-93CH-3973263",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
+      "matched_tickers": [
+        "XLV",
+        "JNJ",
+        "SAN.PA"
+      ],
       "summary": ""
     },
     {
