@@ -1,13 +1,40 @@
 {
-  "last_updated": "2026-12-23T10:41:18Z",
-  "overall_sentiment": 0.057,
+  "last_updated": "2026-12-23T10:51:30Z",
+  "overall_sentiment": 0.11,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "¿Por qué cae hoy la acción de KB Home?",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T10:51:30Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-kb-home-93CH-3973422",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las bolsas europeas suben por quinta sesión consecutiva impulsadas por el petróleo",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T10:51:30Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-bolsas-europeas-suben-por-quinta-sesion-consecutiva-impulsadas-por-el-petroleo-3973421",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLE",
+        "USO",
+        "XOM",
+        "CVX",
+        "TTE.PA",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
       "title": "¿Quieres terminar 2026 batiendo al mercado? Mira esta estrategia",
       "source": "Investing.com ES",
-      "published": "2026-12-23T10:41:18Z",
+      "published": "2026-12-23T10:51:30Z",
       "link": "https://es.investing.com/news/stock-market-news/quieres-terminar-2026-batiendo-al-mercado-mira-esta-estrategia-3973419",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +44,7 @@
     {
       "title": "La libra cede terreno mientras el dólar se fortalece antes de los datos de inflación de EE.UU.",
       "source": "Investing.com ES",
-      "published": "2026-12-23T10:41:18Z",
+      "published": "2026-12-23T10:51:30Z",
       "link": "https://es.investing.com/news/forex-news/la-libra-cede-terreno-mientras-el-dolar-se-fortalece-antes-de-los-datos-de-inflacion-de-eeuu-3973417",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -27,7 +54,7 @@
     {
       "title": "Jefferies ve ganadores en el sector belleza impulsado por la IA",
       "source": "Investing.com ES",
-      "published": "2026-12-23T10:41:18Z",
+      "published": "2026-12-23T10:51:30Z",
       "link": "https://es.investing.com/news/stock-market-news/jefferies-ve-ganadores-en-el-sector-belleza-impulsado-por-la-ia-3973414",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +64,7 @@
     {
       "title": "¿Por qué cae hoy la acción de Harbour Energy?",
       "source": "Investing.com ES",
-      "published": "2026-12-23T10:41:18Z",
+      "published": "2026-12-23T10:51:30Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-harbour-energy-93CH-3973408",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -47,7 +74,7 @@
     {
       "title": "¿Por qué suben hoy las acciones de Freenet?",
       "source": "Investing.com ES",
-      "published": "2026-12-23T10:41:18Z",
+      "published": "2026-12-23T10:51:30Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-suben-hoy-las-acciones-de-freenet-93CH-3973407",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -57,7 +84,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Prosus?",
       "source": "Investing.com ES",
-      "published": "2026-12-23T10:41:18Z",
+      "published": "2026-12-23T10:51:30Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-prosus-93CH-3973404",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -67,7 +94,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Alstom?",
       "source": "Investing.com ES",
-      "published": "2026-12-23T10:41:18Z",
+      "published": "2026-12-23T10:51:30Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-alstom-93CH-3973400",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -77,7 +104,7 @@
     {
       "title": "Trump sobre los controles de exportación de chips; datos del PCE en camino",
       "source": "Investing.com ES",
-      "published": "2026-12-23T10:41:18Z",
+      "published": "2026-12-23T10:51:30Z",
       "link": "https://es.investing.com/news/economy-news/trump-sobre-los-controles-de-exportacion-de-chips-se-esperan-datos-del-pce-3973403",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -90,31 +117,33 @@
       "summary": ""
     },
     {
-      "title": "Calificación de Hub Group rebajada por Raymond James por incertidumbre contable",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T10:41:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/calificacion-de-hub-group-rebajada-por-raymond-james-por-incertidumbre-contable-93CH-3973397",
+      "title": "AI Caution Churns Asian Stock Markets",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T10:38:18Z",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/ai-caution-churns-asian-stock-103818842.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "ADA-EUR"
+        "SPY",
+        "DIA",
+        "XLK",
+        "PLTR"
       ],
-      "summary": ""
+      "summary": "Asian stock markets churned Wednesday on overnight Wall Street cues, and after S&P Global Ratings do"
     },
     {
-      "title": "China estudia prohibir exportaciones de tierras raras en represalia por ley de chips de EE.UU.",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T10:41:18Z",
-      "link": "https://es.investing.com/news/economy-news/china-estudia-prohibir-exportaciones-de-tierras-raras-en-represalia-por-ley-de-chips-de-eeuu-3973399",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "The Stock Market Just Flashed a Rare Signal You Probably Missed. History Says a Big Move Is Coming in 2027.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T10:32:01Z",
+      "link": "https://www.fool.com/investing/2026/12/23/stock-market-flashed-rare-signal-big-move-coming-2027/?.tsrc=rss",
+      "sentiment_score": 0.333,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "SMH",
-        "QCOM",
-        "INTC",
-        "TSM"
+        "XLK",
+        "AMZN",
+        "PLTR"
       ],
-      "summary": ""
+      "summary": "Historical precedent and strong corporate earnings suggest the stock market is primed for substantial gains in 2027."
     },
     {
       "title": "If You Only Make 1 Investing Move in 2027, History Says It Should Be This",
@@ -167,6 +196,23 @@
         "SOL-EUR"
       ],
       "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”"
+    },
+    {
+      "title": "Three Semis Drive “About 40% of Earnings Growth Next Year,” per Bryn Talkington. Micron, Nvidia and Broadcom Can’t Slip",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T10:10:21Z",
+      "link": "https://www.tikr.com/blog/three-semis-drive-about-40-of-earnings-growth-next-year-per-bryn-talkington-micron-nvidia-and-broadcom-cant-slip?ref=yahoofinance&tlnk=yf-261223-pg692282&.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLK",
+        "NVDA",
+        "AVGO",
+        "PLTR"
+      ],
+      "summary": "Key TakeawaysBryn Talkington said on CNBC’s Closing Bell that Micron, Nvidia and Broadcom account for about 40% of the S&P 500’s expected earnings growth next year. Her own breakdown adds up to nearly half of the 16%..."
     },
     {
       "title": "California Voters Made Its 12.3% Top Rate Permanent. A 64-Year-Old Moving to Reno With $2 Million of Apple Stock Sells the Week After the Move, Not the Week Before",
@@ -232,20 +278,6 @@
       "summary": "A wild stat courtesy of Goldman Sachs: The S&P 500 would be trading at 3,290 — 55% below current levels — if the returns from Federal Reserve interest-rate decision days, and the trading day before, were removed."
     },
     {
-      "title": "If the Stock Market Crashes in 2027, You Can Rely on This Proven Advice From the Late Warren Buffett",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23T09:35:02Z",
-      "link": "https://www.fool.com/investing/2026/12/23/if-stock-market-crashes-2027-you-rely-proven-advice-late-warren-buffett/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "DIA",
-        "BRK-B",
-        "LLY"
-      ],
-      "summary": "Warren Buffett successfully weathered many stock market downturns over his 60-year career at Berkshire Hathaway."
-    },
-    {
       "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
       "source": "Yahoo Finance",
       "published": "2026-12-23T09:30:00Z",
@@ -303,32 +335,6 @@
         "TSM"
       ],
       "summary": "Las empresas de chips de memoria, las refinerías estadounidenses y Moderna despuntaron, mientras que el sector europeo del lujo y los fabricantes de automóviles fueron los grandes perjudicados. Leer"
-    },
-    {
-      "title": "Nvidia’s Jensen Huang Just Pledged to Do This in the New Year. Here’s What It Could Mean for the Stock Price.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23T09:10:02Z",
-      "link": "https://www.fool.com/investing/2026/12/23/nvidia-s-jensen-huang-just-pledged-to-do-this-in-the-new-year-here-s-what-it-could-mean-for-the-stock-price/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Nvidia stock has dropped more than 20% in just a few weeks."
-    },
-    {
-      "title": "Most Asian markets advance as Trump weighs chip bill veto",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23T08:28:19Z",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-split-trump-weighs-030149937.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "ETH-EUR"
-      ],
-      "summary": "Asian stock markets mostly rose Wednesday as investors weighed US legislation to curb chip exports, with Donald Trump saying he was still deciding whether to veto its measures.But tech firms in Tokyo and Taipei weighe..."
     },
     {
       "title": "Las divisas latinoamericanas con mejores perspectivas para 2027",
