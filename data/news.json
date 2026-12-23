@@ -1,13 +1,68 @@
 {
-  "last_updated": "2026-12-23T00:41:37Z",
-  "overall_sentiment": 0.057,
-  "overall_sentiment_label": "Neutral",
+  "last_updated": "2026-12-23T00:51:38Z",
+  "overall_sentiment": 0.171,
+  "overall_sentiment_label": "Positivo",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Lightspeed vende acciones de Netskope por 247.000 dólares tras distribuciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T00:51:38Z",
+      "link": "https://es.investing.com/news/insider-trading-news/lightspeed-vende-acciones-de-netskope-por-247000-dolares-tras-distribuciones-93CH-3973218",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Lightspeed vende acciones de Netskope por 247.411 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T00:51:38Z",
+      "link": "https://es.investing.com/news/insider-trading-news/lightspeed-vende-acciones-de-netskope-por-247411-dolares-93CH-3973217",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Entidad de Lightspeed vende acciones de Navan por 100.943 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T00:51:38Z",
+      "link": "https://es.investing.com/news/insider-trading-news/entidad-de-lightspeed-vende-acciones-de-navan-por-100943-dolares-93CH-3973216",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El vicepresidente ejecutivo de Cerence, Nils Schanz, vende 269.415 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T00:51:38Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-vicepresidente-ejecutivo-de-cerence-nils-schanz-vende-269415-dolares-en-acciones-93CH-3973215",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Los futuros de las acciones de EE.UU. se estabilizan tras las caídas por restricciones a chips de IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T00:51:38Z",
+      "link": "https://es.investing.com/news/stock-market-news/los-futuros-de-las-acciones-de-eeuu-se-estabilizan-tras-las-caidas-por-restricciones-a-chips-de-ia-3973213",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SMH",
+        "QCOM",
+        "INTC",
+        "TSM"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Gran accionista de Vital Farms vende 446.865 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-23T00:41:37Z",
+      "published": "2026-12-23T00:51:38Z",
       "link": "https://es.investing.com/news/insider-trading-news/gran-accionista-de-vital-farms-vende-446865-dolares-en-acciones-93CH-3973212",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +72,7 @@
     {
       "title": "El director de Samsara, Marc Andreessen, vende acciones por 38,89 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-23T00:41:37Z",
+      "published": "2026-12-23T00:51:38Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-de-samsara-marc-andreessen-vende-acciones-por-3889-millones-de-dolares-93CH-3973211",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +82,7 @@
     {
       "title": "Entidad de Lightspeed vende 100.943 dólares en acciones de Navan",
       "source": "Investing.com ES",
-      "published": "2026-12-23T00:41:37Z",
+      "published": "2026-12-23T00:51:38Z",
       "link": "https://es.investing.com/news/insider-trading-news/entidad-de-lightspeed-vende-100943-dolares-en-acciones-de-navan-93CH-3973210",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +92,7 @@
     {
       "title": "Directivo de American Shared Hospital Services compra acciones por 39.882 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-23T00:41:37Z",
+      "published": "2026-12-23T00:51:38Z",
       "link": "https://es.investing.com/news/insider-trading-news/directivo-de-american-shared-hospital-services-compra-acciones-por-39882-dolares-93CH-3973209",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,7 +102,7 @@
     {
       "title": "El director financiero de Smart Sand vende 192.256 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-23T00:41:37Z",
+      "published": "2026-12-23T00:51:38Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-financiero-de-smart-sand-vende-192256-dolares-en-acciones-93CH-3973208",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -55,60 +110,143 @@
       "summary": ""
     },
     {
-      "title": "Directivo de Arcus Biosciences vende 105.847 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T00:41:37Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-arcus-biosciences-vende-105847-dolares-en-acciones-93CH-3973207",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "Marvell (MRVL) Could Soar in 2027 as AI Giants Ramp Up Spending on Custom Chips",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T00:44:49Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/marvell-mrvl-could-soar-2027-004449239.html?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
+      ],
+      "summary": "We just published our list of the 10 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound, and Marvell Technology, Inc. (NASDAQ:MRVL) ranked 6th on this list. Investors’ views on AI expenditure ar..."
     },
     {
-      "title": "Boxlight aprueba un contrasplit 1 por 12 para cumplir con Nasdaq",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T00:41:37Z",
-      "link": "https://es.investing.com/news/company-news/boxlight-aprueba-un-contrasplit-1-por-12-para-cumplir-con-nasdaq-93CH-3973206",
+      "title": "Synopsys (SNPS) Could Be a Big AI Winner in 2027 as Michael Burry Bets on Nvidia’s Rebound",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T00:43:38Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/synopsys-snps-could-big-ai-004338577.html?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "We just published our list of the 10 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound, and Synopsys, Inc. (NASDAQ:SNPS) ranked 8th on this list. Investors’ views on AI expenditure are changing..."
+    },
+    {
+      "title": "KLA Corp. (KLAC): Why This AI Chip Winner Could Keep Soaring in 2027 as Michael Burry Bets on Nvidia",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T00:41:29Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/kla-corp-klac-why-ai-004129733.html?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "SMH",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "We just published our list of the 10 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound, and KLA Corporation (NASDAQ:KLAC) ranked 9th on this list. Investors’ views on AI expenditure are changin..."
+    },
+    {
+      "title": "Michael Burry Is Betting on Nvidia’s Rebound. Is Astera Labs (ALAB) the Next AI Stock to Watch?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T00:40:09Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/michael-burry-betting-nvidia-rebound-004009015.html?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "We just published our list of the 10 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound, and Astera Labs, Inc. (NASDAQ:ALAB) ranked 10th on this list. Investors’ views on AI expenditure are chan..."
+    },
+    {
+      "title": "5 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T00:39:37Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-ai-stocks-buy-003937841.html?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Investors’ views on AI expenditure are changing. And one of the key bears has also changed his position. After sounding warnings for some time about an ‘accounting time-bomb’ relating to AI hardware, ‘The Big Short’ i..."
+    },
+    {
+      "title": "Apple Is on Track to Be the Best \"Magnificent Seven\" Stock of 2026. History Says What the Year's Leader Usually Does Next.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T00:36:01Z",
+      "link": "https://www.fool.com/investing/2026/12/22/apple-is-on-track-to-be-the-best-magnificent-seven-stock-of-2026-history-says-what-the-year-s-leader-usually-does-next/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "QQQ"
+        "AAPL",
+        "LLY"
       ],
-      "summary": ""
+      "summary": "The last time the iPhone maker finished first, it dropped to last the next year -- and its stock still soared."
     },
     {
-      "title": "¿Por qué sube hoy la acción de Coles?",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T00:41:37Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-coles-93CH-3973205",
+      "title": "Apple vs. Broadcom: Which Stock Is a Better Buy for 2027?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T00:36:01Z",
+      "link": "https://www.fool.com/coverage/better-buy/2026/12/22/apple-vs-broadcom-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de CTT Pharmaceutical compra 212 dólares en acciones de la empresa",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T00:41:37Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-ctt-pharmaceutical-compra-212-dolares-en-acciones-de-la-empresa-93CH-3973204",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
       "matched_tickers": [
-        "XLV",
-        "JNJ",
-        "SAN.PA"
+        "AAPL",
+        "AVGO"
       ],
-      "summary": ""
+      "summary": "Apple generated about $136.1 billion in free cash flow in its latest fiscal year, while Broadcom's revenue grew roughly 66.7%."
     },
     {
-      "title": "El director de Domino’s Pizza, Andrew Balson, vende 3,66 millones de dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T00:41:37Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-dominos-pizza-andrew-balson-vende-366-millones-de-dolares-en-acciones-93CH-3973203",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data — NVDA, SPCX, BAC, INFQ, COHR In Focus",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T00:30:20Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-on-chip-export-jitters-while-futures-gain-ahead-of-pce-data-nvda-spcx-bac-infq-cohr-in-focus/cNdKPEBRaIi?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "QQQ",
+        "DIA",
+        "XLK",
+        "NVDA",
+        "PLTR",
+        "BAC"
+      ],
+      "summary": "S&P downgraded Nvidia’s credit rating to AA-, and cautioned that additional rating cuts may follow over the next two years."
+    },
+    {
+      "title": "Illinois doctor, 44, decapitated after his Tesla on Autopilot didn’t stop for a semi truck, family’s lawsuit alleges",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T00:30:00Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/illinois-doctor-44-decapitated-tesla-003000568.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "AMZN",
+        "TSLA",
+        "PLTR"
+      ],
+      "summary": "The case puts renewed scrutiny on Tesla's safety claims and raises questions about what happens when passengers put their trust in driverless technology."
     },
     {
       "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
@@ -151,21 +289,6 @@
       "summary": "“We’re both married, and over the decades we’ve raised children.”"
     },
     {
-      "title": "Coherent Stock Is Down 12.6% Has The Bull Case Changed?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23T00:13:37Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/coherent-stock-down-12-6-001337209.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "DIA",
-        "XLK",
-        "PLTR",
-        "CAT"
-      ],
-      "summary": "Coherent reported first quarter fiscal 2027 revenue of US$2,370.3m, with Datacenter & Communications contributing 82% of sales and strong demand from AI infrastructure customers supporting the optical networking busin..."
-    },
-    {
       "title": "Cardinal Health (CAH) Overtook Nvidia in November. What Changed?",
       "source": "Yahoo Finance",
       "published": "2026-12-23T00:13:28Z",
@@ -197,21 +320,6 @@
       "summary": "Apple (AAPL) is back in the spotlight after a strong 2026, with investors zeroing in on how its AI infused hardware launches, services push and disciplined spending tie into today’s premium share price. Recent headlin..."
     },
     {
-      "title": "Even If We Exclude Its Dividends, Valero Energy (VLO) Still Beats Nvidia’s 5-Year Total Return",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23T00:13:09Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/even-exclude-dividends-valero-energy-001309169.html?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Valero Energy Corporation (NYSE:VLO) ranks tenth on our list of 10 non-tech stocks that beat the leading AI chipmaker over five years. An investor who put $10,000 into Valero at the end of November 2021 saw more than..."
-    },
-    {
       "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
       "source": "MarketWatch",
       "published": "2026-12-23T00:10:00Z",
@@ -234,64 +342,6 @@
       "summary": "“Her employer does not offer any retirement plan.”"
     },
     {
-      "title": "Why Sandisk Stock Plunged Today",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23T00:00:05Z",
-      "link": "https://www.fool.com/investing/2026/12/22/why-sandisk-stock-plunged-today/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "DIA",
-        "XLK",
-        "SMH",
-        "PLTR"
-      ],
-      "summary": "A move by Congress to tighten export controls sent a broad cross-section of AI chip stocks down."
-    },
-    {
-      "title": "Opinion: Nvidia’s Estimates Are “Likely Too High on End-Demand,” per Dan Niles. Here’s the Downside Scenario",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T23:56:26Z",
-      "link": "https://www.tikr.com/blog/opinion-nvidias-estimates-are-likely-too-high-on-end-demand-per-dan-niles-heres-the-downside-scenario?ref=yahoofinance&tlnk=yf-261222-v87r3mwh&.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "DIA",
-        "NVDA",
-        "AVGO"
-      ],
-      "summary": "Key TakeawaysTech investor Dan Niles argues that Nvidia (NVDA) faces overly optimistic earnings expectations amid tighter export restrictions, potential data center delays, and growing competition. Broadcom (AVGO) gre..."
-    },
-    {
-      "title": "Musk: “The Limiting Factor for AI Deployment Is Fundamentally Electrical Power.” That’s Good News for Tesla Energy",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T23:50:16Z",
-      "link": "https://www.tikr.com/blog/musk-the-limiting-factor-for-ai-deployment-is-fundamentally-electrical-power-thats-good-news-for-tesla-energy?ref=yahoofinance&tlnk=yf-261222-9m7q33hm&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "PLTR",
-        "LLY"
-      ],
-      "summary": "Key TakeawaysAt Davos in January, Elon Musk said electrical power is the limiting factor for AI deployment, and Tesla just built its 30,000th Megapack 2 XL. If Musk is right, Tesla’s energy storage business sells into..."
-    },
-    {
-      "title": "Trump signals skepticism on chip export bill in WSJ interview",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T23:31:42Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SMH",
-        "AVGO",
-        "TXN"
-      ],
-      "summary": "Investing.com -- President Donald Trump signaled reservations Tuesday over sweeping semiconductor export restrictions passed unanimously by Congress, warning the legislation could inflict substantial damage on the dom..."
-    },
-    {
       "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
       "source": "MarketWatch",
       "published": "2026-12-22T22:45:00Z",
@@ -304,52 +354,6 @@
         "PLTR"
       ],
       "summary": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say."
-    },
-    {
-      "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T22:40:02Z",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Lawmakers tightened AI chip export controls while S&P Global cut the rating, leaving investors weighing China exposure, today, Dec. 22, 2026."
-    },
-    {
-      "title": "Update: US Equity Indexes Fall as Semiconductor Manufacturers Slide After House Passes Chips Export Control Legislation",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T22:36:24Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-semiconductor-223624112.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SMH",
-        "AVGO",
-        "QCOM",
-        "INTC",
-        "TXN",
-        "TSM"
-      ],
-      "summary": "(Updates with index/price moves, macroeconomic data, and company/geopolitical news from the first pa"
-    },
-    {
-      "title": "Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits",
-      "source": "Yahoo Finance",
-      "published": "2026-12-22T22:28:02Z",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "PLTR"
-      ],
-      "summary": "Shares slid with AI and chip names on lighter-than-usual volume, today, Dec. 22, 2026."
     },
     {
       "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
