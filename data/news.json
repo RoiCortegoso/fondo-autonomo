@@ -1,13 +1,48 @@
 {
-  "last_updated": "2026-12-23T11:01:16Z",
-  "overall_sentiment": 0.095,
+  "last_updated": "2026-12-23T11:11:15Z",
+  "overall_sentiment": 0.081,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "La inflación de Bélgica sube al 5,15% en diciembre de 2026",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T11:11:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/la-inflacion-de-belgica-sube-al-515-en-diciembre-de-2026-93CH-3973428",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Raymond James ve mejora en precios de aerolíneas europeas y apuesta por esta acción",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T11:11:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/raymond-james-ve-mejora-en-precios-de-aerolineas-europeas-y-prefiere-ryanair-3973424",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Trump dice que la ley de chips probablemente causará una guerra comercial",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T11:11:15Z",
+      "link": "https://es.investing.com/news/economy-news/trump-dice-que-la-ley-de-chips-probablemente-causara-una-guerra-comercial-3973427",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SMH",
+        "QCOM",
+        "INTC",
+        "TSM"
+      ],
+      "summary": ""
+    },
+    {
       "title": "¿Por qué cae hoy la acción de KB Home?",
       "source": "Investing.com ES",
-      "published": "2026-12-23T11:01:16Z",
+      "published": "2026-12-23T11:11:15Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-kb-home-93CH-3973422",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -17,7 +52,7 @@
     {
       "title": "Las bolsas europeas suben por quinta sesión consecutiva impulsadas por el petróleo",
       "source": "Investing.com ES",
-      "published": "2026-12-23T11:01:16Z",
+      "published": "2026-12-23T11:11:15Z",
       "link": "https://es.investing.com/news/stock-market-news/las-bolsas-europeas-suben-por-quinta-sesion-consecutiva-impulsadas-por-el-petroleo-3973421",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -34,7 +69,7 @@
     {
       "title": "¿Quieres terminar 2026 batiendo al mercado? Mira esta estrategia",
       "source": "Investing.com ES",
-      "published": "2026-12-23T11:01:16Z",
+      "published": "2026-12-23T11:11:15Z",
       "link": "https://es.investing.com/news/stock-market-news/quieres-terminar-2026-batiendo-al-mercado-mira-esta-estrategia-3973419",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -44,7 +79,7 @@
     {
       "title": "La libra cede terreno mientras el dólar se fortalece antes de los datos de inflación de EE.UU.",
       "source": "Investing.com ES",
-      "published": "2026-12-23T11:01:16Z",
+      "published": "2026-12-23T11:11:15Z",
       "link": "https://es.investing.com/news/forex-news/la-libra-cede-terreno-mientras-el-dolar-se-fortalece-antes-de-los-datos-de-inflacion-de-eeuu-3973417",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -54,7 +89,7 @@
     {
       "title": "Jefferies ve ganadores en el sector belleza impulsado por la IA",
       "source": "Investing.com ES",
-      "published": "2026-12-23T11:01:16Z",
+      "published": "2026-12-23T11:11:15Z",
       "link": "https://es.investing.com/news/stock-market-news/jefferies-ve-ganadores-en-el-sector-belleza-impulsado-por-la-ia-3973414",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -64,7 +99,7 @@
     {
       "title": "¿Por qué cae hoy la acción de Harbour Energy?",
       "source": "Investing.com ES",
-      "published": "2026-12-23T11:01:16Z",
+      "published": "2026-12-23T11:11:15Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-harbour-energy-93CH-3973408",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -74,46 +109,11 @@
     {
       "title": "¿Por qué suben hoy las acciones de Freenet?",
       "source": "Investing.com ES",
-      "published": "2026-12-23T11:01:16Z",
+      "published": "2026-12-23T11:11:15Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-suben-hoy-las-acciones-de-freenet-93CH-3973407",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Prosus?",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T11:01:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-prosus-93CH-3973404",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Alstom?",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T11:01:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-alstom-93CH-3973400",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Trump sobre los controles de exportación de chips; datos del PCE en camino",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T11:01:16Z",
-      "link": "https://es.investing.com/news/economy-news/trump-sobre-los-controles-de-exportacion-de-chips-se-esperan-datos-del-pce-3973403",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SMH",
-        "QCOM",
-        "INTC",
-        "TSM"
-      ],
       "summary": ""
     },
     {
