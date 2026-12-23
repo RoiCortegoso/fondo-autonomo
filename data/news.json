@@ -1,108 +1,110 @@
 {
-  "last_updated": "2026-12-23T16:01:19Z",
-  "overall_sentiment": 0.043,
+  "last_updated": "2026-12-23T16:11:19Z",
+  "overall_sentiment": 0.071,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "La acción de Liberty Live Holdings Inc Serie C alcanza máximos históricos a 116,14 USD",
+      "title": "¿Por qué las acciones de Walt Disney escalan a un máximo de 52 semanas?",
       "source": "Investing.com ES",
-      "published": "2026-12-23T16:01:19Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-liberty-live-holdings-inc-serie-c-alcanza-maximos-historicos-a-11614-usd-93CH-3973781",
+      "published": "2026-12-23T16:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-walt-disney-escalan-a-un-maximo-de-52-semanas-93CH-3973798",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIS"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de Netflix?",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T16:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-netflix-93CH-3973797",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
-      "matched_tickers": [],
+      "matched_tickers": [
+        "NFLX"
+      ],
       "summary": ""
     },
     {
-      "title": "Directivo de Progressive Steven Broz vende 277.780 dólares en acciones",
+      "title": "¿Por qué las acciones de Space Exploration Technologies se disparan hoy?",
       "source": "Investing.com ES",
-      "published": "2026-12-23T16:01:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-progressive-steven-broz-vende-277780-dolares-en-acciones-93CH-3973777",
+      "published": "2026-12-23T16:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-space-exploration-technologies-se-disparan-hoy-93CH-3973792",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "USAR sube con fuerza mientras China estudia prohibir exportaciones de tierras raras",
+      "title": "Las acciones de VPG caen tras nombrar a Benjamin Phillips nuevo CFO",
       "source": "Investing.com ES",
-      "published": "2026-12-23T16:01:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/usar-sube-con-fuerza-mientras-china-estudia-prohibir-exportaciones-de-tierras-raras-3973778",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Stifel recorta el precio objetivo de SharkNinja a 265 dólares por revisión de la FDA",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T16:01:19Z",
-      "link": "https://es.investing.com/news/analyst-ratings/stifel-recorta-el-precio-objetivo-de-sharkninja-a-265-dolares-por-revision-de-la-fda-93CH-3973775",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Stifel eleva el precio objetivo de SpaceX a 225 dólares tras el hito del vuelo 16 de Starship",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T16:01:19Z",
-      "link": "https://es.investing.com/news/analyst-ratings/stifel-eleva-el-precio-objetivo-de-spacex-a-225-dolares-tras-el-hito-del-vuelo-16-de-starship-93CH-3973774",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Dollar General se incorpora a las mejores selecciones de Stifel por su perfil defensivo",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T16:01:19Z",
-      "link": "https://es.investing.com/news/analyst-ratings/dollar-general-se-incorpora-a-las-mejores-selecciones-de-stifel-por-su-perfil-defensivo-93CH-3973772",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "RBC mantiene el precio objetivo de Paychex en 130 dólares por la fortaleza del PEO y la IA",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T16:01:19Z",
-      "link": "https://es.investing.com/news/analyst-ratings/rbc-mantiene-el-precio-objetivo-de-paychex-en-130-dolares-por-la-fortaleza-del-peo-y-la-ia-93CH-3973771",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de UiPath alcanza su mínimos de 52 semanas a 8,84 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T16:01:19Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-uipath-alcanza-su-minimos-de-52-semanas-a-884-dolares-93CH-3973766",
+      "published": "2026-12-23T16:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-vpg-caen-tras-nombrar-a-benjamin-phillips-nuevo-cfo-3973791",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Piper Sandler reitera su calificación de SharkNinja en medio de revisión de la FDA",
+      "title": "¿Por qué las acciones de Anthropic se disparan hoy?",
       "source": "Investing.com ES",
-      "published": "2026-12-23T16:01:19Z",
-      "link": "https://es.investing.com/news/analyst-ratings/piper-sandler-reitera-su-calificacion-de-sharkninja-en-medio-de-revision-de-la-fda-93CH-3973763",
+      "published": "2026-12-23T16:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-anthropic-se-disparan-hoy-93CH-3973789",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "VNQ"
-      ],
+      "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "RBC Capital recorta el precio objetivo de KB Home a 44 dólares",
+      "title": "Las fusiones y adquisiciones mundiales caen en 2026, pero GlobalData prevé una recuperación",
       "source": "Investing.com ES",
-      "published": "2026-12-23T16:01:19Z",
-      "link": "https://es.investing.com/news/analyst-ratings/rbc-capital-recorta-el-precio-objetivo-de-kb-home-a-44-dolares-93CH-3973762",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-23T16:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-fusiones-y-adquisiciones-mundiales-caen-en-2026-pero-globaldata-preve-una-recuperacion-3973790",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Duos Technologies suben tras acuerdo de 127 millones de dólares con Axe Compute",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T16:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-duos-technologies-suben-tras-acuerdo-de-127-millones-de-dolares-con-axe-compute-3973787",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Vera Therapeutics suben tras la revisión prioritaria de la FDA para Trutakna",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T16:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-vera-therapeutics-suben-tras-la-revision-prioritaria-de-la-fda-para-trutakna-3973785",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Exclusiva: El director ejecutivo de Nayax sobre crecimiento y el camino hacia 1.000 millones de dólares en ingresos",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T16:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/exclusiva-el-director-ejecutivo-de-nayax-sobre-crecimiento-y-el-camino-hacia-1000-millones-de-dolares-en-ingresos-3973784",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Liberty Live Holdings Inc Serie C alcanza máximos históricos a 116,14 USD",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T16:11:19Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-liberty-live-holdings-inc-serie-c-alcanza-maximos-historicos-a-11614-usd-93CH-3973781",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
