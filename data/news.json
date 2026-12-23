@@ -1,64 +1,102 @@
 {
-  "last_updated": "2026-12-23T01:21:20Z",
-  "overall_sentiment": 0.2,
+  "last_updated": "2026-12-23T01:31:12Z",
+  "overall_sentiment": 0.214,
   "overall_sentiment_label": "Positivo",
   "sources_checked": 4,
   "items": [
     {
-      "title": "El CFO de Kodiak Sciences vende 12,6 millones de dólares en acciones",
+      "title": "Directivo de Relay Therapeutics vende 375.425 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-23T01:21:20Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-kodiak-sciences-vende-126-millones-de-dolares-en-acciones-93CH-3973224",
+      "published": "2026-12-23T01:31:12Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-relay-therapeutics-vende-375425-dolares-en-acciones-93CH-3973237",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Directora de Golub Capital BDC compra acciones por 171.000 dólares",
+      "title": "Owl Creek compra 1,74 millones de dólares en acciones de Pyxus International",
       "source": "Investing.com ES",
-      "published": "2026-12-23T01:21:20Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directora-de-golub-capital-bdc-compra-acciones-por-171000-dolares-93CH-3973223",
+      "published": "2026-12-23T01:31:12Z",
+      "link": "https://es.investing.com/news/insider-trading-news/owl-creek-compra-174-millones-de-dolares-en-acciones-de-pyxus-international-93CH-3973236",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "El presidente ejecutivo de Anterix, Thomas Kuhn, vende 550.000 dólares en acciones",
+      "title": "Directivo de United Natural Foods vende acciones por 1,18 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-23T01:21:20Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-presidente-ejecutivo-de-anterix-thomas-kuhn-vende-550000-dolares-en-acciones-93CH-3973222",
+      "published": "2026-12-23T01:31:12Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-united-natural-foods-vende-acciones-por-118-millones-de-dolares-93CH-3973235",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "El director ejecutivo de Kodiak Sciences vende 50,4 millones de dólares en acciones",
+      "title": "Director ejecutivo de Pro-Dex vende 257.052 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-23T01:21:20Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-kodiak-sciences-vende-504-millones-de-dolares-en-acciones-93CH-3973221",
+      "published": "2026-12-23T01:31:12Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-prodex-vende-257052-dolares-en-acciones-93CH-3973234",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Saba Capital vende 281.587 dólares en acciones de PIMCO Dynamic Income",
+      "title": "El presidente de FitLife Brands vende 150.592 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-23T01:21:20Z",
-      "link": "https://es.investing.com/news/insider-trading-news/saba-capital-vende-281587-dolares-en-acciones-de-pimco-dynamic-income-93CH-3973220",
+      "published": "2026-12-23T01:31:12Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-presidente-de-fitlife-brands-vende-150592-dolares-en-acciones-93CH-3973233",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Nextech3D.ai completa la adquisición de ARway Corporation",
+      "title": "ARK de Cathie Wood compra Archer Aviation y reduce Palantir",
       "source": "Investing.com ES",
-      "published": "2026-12-23T01:21:20Z",
-      "link": "https://es.investing.com/news/company-news/nextech3dai-completa-la-adquisicion-de-arway-corporation-93CH-3973219",
+      "published": "2026-12-23T01:31:12Z",
+      "link": "https://es.investing.com/news/company-news/ark-de-cathie-wood-compra-archer-aviation-y-reduce-palantir-93CH-3973232",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "PLTR",
+        "CAT",
+        "BA",
+        "GE",
+        "AIR.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Saba Capital vende 285.292 dólares en acciones de BlackRock ESG",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T01:31:12Z",
+      "link": "https://es.investing.com/news/insider-trading-news/saba-capital-vende-285292-dolares-en-acciones-de-blackrock-esg-93CH-3973231",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Bitcoin supera los 49.000 dólares tras investigación de Anthropic sobre amenazas cuánticas",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T01:31:12Z",
+      "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-supera-los-49000-dolares-tras-investigacion-de-anthropic-sobre-amenazas-cuanticas-3973228",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "BTC-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El director ejecutivo de Wayfair, Niraj Shah, vende acciones por 3,9 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T01:31:12Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-wayfair-niraj-shah-vende-acciones-por-39-millones-de-dolares-93CH-3973227",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
@@ -68,40 +106,10 @@
       "summary": ""
     },
     {
-      "title": "Lightspeed vende acciones de Netskope por 247.000 dólares tras distribuciones",
+      "title": "El consejero general de Oklo vende acciones por valor de 2.002 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-23T01:21:20Z",
-      "link": "https://es.investing.com/news/insider-trading-news/lightspeed-vende-acciones-de-netskope-por-247000-dolares-tras-distribuciones-93CH-3973218",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Lightspeed vende acciones de Netskope por 247.411 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T01:21:20Z",
-      "link": "https://es.investing.com/news/insider-trading-news/lightspeed-vende-acciones-de-netskope-por-247411-dolares-93CH-3973217",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Entidad de Lightspeed vende acciones de Navan por 100.943 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T01:21:20Z",
-      "link": "https://es.investing.com/news/insider-trading-news/entidad-de-lightspeed-vende-acciones-de-navan-por-100943-dolares-93CH-3973216",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El vicepresidente ejecutivo de Cerence, Nils Schanz, vende 269.415 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T01:21:20Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-vicepresidente-ejecutivo-de-cerence-nils-schanz-vende-269415-dolares-en-acciones-93CH-3973215",
+      "published": "2026-12-23T01:31:12Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-consejero-general-de-oklo-vende-acciones-por-valor-de-2002-dolares-93CH-3973226",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
@@ -194,6 +202,19 @@
         "ADA-EUR"
       ],
       "summary": "Las nuevas restricciones de EEUU al comercio de chips avanzados con China amenazan hasta el 30% de las ventas de cotizadas europeas. Leer"
+    },
+    {
+      "title": "Why FMC Stock Flopped Today",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T01:03:21Z",
+      "link": "https://www.fool.com/investing/2026/12/22/why-fmc-stock-flopped-today/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "V",
+        "MA"
+      ],
+      "summary": "The company has put its dividend payments on pause."
     },
     {
       "title": "Is it fair to ask a family member for a loan right before Christmas?",
@@ -402,22 +423,6 @@
         "PLTR"
       ],
       "summary": "Cardinal Health, Inc. (NYSE:CAH) holds seventh place on our list of 10 non-tech stocks that beat the leading AI chipmaker over five years. An investor who put $10,000 into the AI chipmaker at the end of November 2021..."
-    },
-    {
-      "title": "Is Apple (AAPL) Fully Valued As AI Devices And Services Lift Sentiment?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23T00:13:12Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-fully-valued-ai-001312696.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "AAPL",
-        "PLTR",
-        "BAC",
-        "LLY"
-      ],
-      "summary": "Apple (AAPL) is back in the spotlight after a strong 2026, with investors zeroing in on how its AI infused hardware launches, services push and disciplined spending tie into today’s premium share price. Recent headlin..."
     },
     {
       "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
