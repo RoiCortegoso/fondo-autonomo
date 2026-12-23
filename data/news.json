@@ -1,13 +1,47 @@
 {
-  "last_updated": "2026-12-23T20:41:23Z",
-  "overall_sentiment": 0.005,
+  "last_updated": "2026-12-23T20:51:16Z",
+  "overall_sentiment": 0.033,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Silver Pegasus convierte acciones del patrocinador y aplaza junta",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T20:51:16Z",
+      "link": "https://es.investing.com/news/sec-filings/silver-pegasus-convierte-acciones-del-patrocinador-y-aplaza-junta-93CH-3973908",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SLV"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de NVIDIA?",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T20:51:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-nvidia-93CH-3973907",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué las acciones de CoreWeave suben hoy?",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T20:51:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-coreweave-suben-hoy-93CH-3973906",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Tesla entrega el primer Cybercab a un comprador privado",
       "source": "Investing.com ES",
-      "published": "2026-12-23T20:41:23Z",
+      "published": "2026-12-23T20:51:16Z",
       "link": "https://es.investing.com/news/stock-market-news/tesla-entrega-el-primer-cybercab-a-un-comprador-privado-3973904",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -20,7 +54,7 @@
     {
       "title": "La acción de Westlake toca mínimos de 52 semanas en 55,4 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-23T20:41:23Z",
+      "published": "2026-12-23T20:51:16Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-westlake-toca-minimos-de-52-semanas-en-554-dolares-93CH-3973903",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -30,7 +64,7 @@
     {
       "title": "La acción de Commvault Systems alcanza un máximo de 52 semanas en 184,07 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-23T20:41:23Z",
+      "published": "2026-12-23T20:51:16Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-commvault-systems-alcanza-un-maximo-de-52-semanas-en-18407-dolares-93CH-3973902",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -40,7 +74,7 @@
     {
       "title": "HII despliega un sistema robótico de granallado con IA en Ingalls Shipbuilding",
       "source": "Investing.com ES",
-      "published": "2026-12-23T20:41:23Z",
+      "published": "2026-12-23T20:51:16Z",
       "link": "https://es.investing.com/news/company-news/hii-despliega-un-sistema-robotico-de-granallado-con-ia-en-ingalls-shipbuilding-93CH-3973901",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -50,7 +84,7 @@
     {
       "title": "Dominari Holdings recibe aviso de Nasdaq por incumplimiento del precio mínimo",
       "source": "Investing.com ES",
-      "published": "2026-12-23T20:41:23Z",
+      "published": "2026-12-23T20:51:16Z",
       "link": "https://es.investing.com/news/sec-filings/dominari-holdings-recibe-aviso-de-nasdaq-por-incumplimiento-del-precio-minimo-93CH-3973900",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -62,7 +96,7 @@
     {
       "title": "Anteris Technologies Global amplía acuerdo de suministro con Harvey Industries",
       "source": "Investing.com ES",
-      "published": "2026-12-23T20:41:23Z",
+      "published": "2026-12-23T20:51:16Z",
       "link": "https://es.investing.com/news/sec-filings/anteris-technologies-global-amplia-acuerdo-de-suministro-con-harvey-industries-93CH-3973899",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -72,7 +106,7 @@
     {
       "title": "La acción de Merchants Bancorp ADR toca mínimos de 52 semanas en 20,29 USD",
       "source": "Investing.com ES",
-      "published": "2026-12-23T20:41:23Z",
+      "published": "2026-12-23T20:51:16Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-merchants-bancorp-adr-toca-minimos-de-52-semanas-en-2029-usd-93CH-3973898",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -80,36 +114,64 @@
       "summary": ""
     },
     {
-      "title": "Brand Engagement Network presenta plan de cumplimiento a Nasdaq por emisión de acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T20:41:23Z",
-      "link": "https://es.investing.com/news/sec-filings/brand-engagement-network-presenta-plan-de-cumplimiento-a-nasdaq-por-emision-de-acciones-93CH-3973897",
+      "title": "Why MP Materials Stock Popped on Wednesday",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T20:37:44Z",
+      "link": "https://www.fool.com/investing/2026/12/23/why-mp-materials-stock-popped-on-wednesday/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "QQQ"
+        "XLK",
+        "SMH",
+        "PLTR"
       ],
-      "summary": ""
+      "summary": "Congress bans AI chip sales to China. Will China ban rare-earth sales to the U.S. in response?"
     },
     {
-      "title": "La acción de Osi Systems toca mínimos de 52 semanas en 184,31 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T20:41:23Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-osi-systems-toca-minimos-de-52-semanas-en-18431-dolares-93CH-3973896",
+      "title": "If a Recession Hits in 2027, Here's How Long It Could Take for the Markets to Recover",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T20:35:02Z",
+      "link": "https://www.fool.com/investing/2026/12/23/if-a-recession-hits-in-2027-here-s-how-long-it-could-take-for-the-markets-to-recover/?.tsrc=rss",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "SPY"
+      ],
+      "summary": "Even though recessions since the 1980s have been unpredictable in their duration, the S&P 500 has recovered from each one."
     },
     {
-      "title": "La acción de EFS alcanza su mínimos de 52 semanas en 13,85 USD",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T20:41:23Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-efs-alcanza-su-minimos-de-52-semanas-en-1385-usd-93CH-3973894",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
+      "title": "Prediction: This Is What a $1,000 Investment in Micron Stock Will Be Worth by 2028",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T20:35:02Z",
+      "link": "https://www.fool.com/investing/2026/12/23/prediction-this-is-what-a-usd1-000-investment-in-micron-stock-will-be-worth-by-2028/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "LLY"
+      ],
+      "summary": "Micron stock can surge impressively over the next couple of years even if it trades at a really cheap valuation."
+    },
+    {
+      "title": "Chip Stocks Have Swung 5% or More in a Day 33 Times in 2026. In 2008, It Happened 23 Times",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T20:32:22Z",
+      "link": "https://247wallst.com/investing/2026/12/23/chip-stocks-have-swung-5-or-more-in-a-day-33-times-in-2026-in-2008-it-happened-23-times/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [],
-      "summary": ""
+      "summary": "Chip stocks are moving harder than they did during the financial crisis, yet the index is still up for the year. Why does that comparison flatter 2026, and what could undo December's rebound?"
+    },
+    {
+      "title": "Leaving Nvidia? What To Decide About Your Company Stock",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T20:30:03Z",
+      "link": "https://www.trefis.com/stock/nvda/articles/638157/leaving-nvidia-what-to-decide-about-your-company-stock/2026-12-23?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "If you are leaving Nvidia after many years, your paycheck stops on your last day, but your shares stay. From then on, the stock is money you live on. That brings three decisions, in order: the shares you own, the awar..."
     },
     {
       "title": "Trump Questions the Chip Bill, but Nvidia's $130 Billion Forecast Already Excludes China",
@@ -153,21 +215,6 @@
         "PLTR"
       ],
       "summary": "S&P Sees Strong Nvidia Business but Growing Leadership Risks"
-    },
-    {
-      "title": "CoreWeave Soars 7% as Altimeter’s Brad Gerstner Buys Back In: “Too Cheap to Ignore”",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23T20:09:31Z",
-      "link": "https://www.tikr.com/blog/coreweave-soars-7-as-altimeters-brad-gerstner-buys-back-in-too-cheap-to-ignore?ref=yahoofinance&tlnk=yf-261223-w6hjmffw&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR",
-        "BAC"
-      ],
-      "summary": "Key TakeawaysCoreWeave rose 7% after Altimeter Capital’s Brad Gerstner said he’s buying it and Nvidia again because the selloff made both “too cheap to ignore. ”Applied Digital, which leases CoreWeave a North Dakota c..."
     },
     {
       "title": "Mizuho Picks AMD Stock Over Nvidia, but Shares Trade 41% Above GF Value",
@@ -223,23 +270,6 @@
       "summary": "Booming AI demand may not shield every chipmaker equally."
     },
     {
-      "title": "Super Micro Computer Has Surged 29% in a Week, Including 5% Today. What Will It Take to Get SMCI Stock Back to $43?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23T19:57:13Z",
-      "link": "https://247wallst.com/investing/2026/12/23/super-micro-computer-has-surged-29-in-a-week-including-5-today-what-will-it-take-to-get-smci-stock-back-to-43/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLK",
-        "PLTR",
-        "BAC",
-        "ETH-EUR"
-      ],
-      "summary": "Super Micro looks absurdly cheap on paper, yet Wall Street mostly shrugs. Thin margins, one dominant customer, and lingering governance questions may explain why, and the next earnings report could decide whether the..."
-    },
-    {
       "title": "Meta headlines Citi’s list of top tech picks for 2027 — alongside these under-the-radar stocks",
       "source": "MarketWatch",
       "published": "2026-12-23T19:51:00Z",
@@ -253,16 +283,6 @@
         "ADA-EUR"
       ],
       "summary": "Carvana, Airbnb and a little-known manufacturing marketplace are among favored internet picks."
-    },
-    {
-      "title": "Is A 60/40 Portfolio Still Right For Retirees?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23T19:50:07Z",
-      "link": "https://www.trefis.com/stock/aor/articles/638137/is-a-60-40-portfolio-still-right-for-retirees/2026-12-23?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "If you are close to retiring or already retired, with a few million dollars saved, you have likely heard the old rule for splitting it. It says to keep about 60% in stocks to grow and 40% in bonds to hold steady. In 2..."
     },
     {
       "title": "Jensen Huang Will Start 2027 Back in Charge of Nvidia. Here's the 1 Industrial Stock I'd Buy Before the Year Begins.",
@@ -281,31 +301,6 @@
         "SIE.DE"
       ],
       "summary": "An AI infrastructure supplier's falling valuation may be overshadowing its expanding business opportunity."
-    },
-    {
-      "title": "Better AI Stock: Nvidia vs. Anthropic",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23T19:45:02Z",
-      "link": "https://www.fool.com/investing/2026/12/23/better-ai-stock-nvidia-vs-anthropic/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR",
-        "ETH-EUR"
-      ],
-      "summary": "Should you invest in the out-of-favor AI bellwether or the hot newcomer?"
-    },
-    {
-      "title": "Should You Buy IonQ Stock Before 2027?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23T19:40:02Z",
-      "link": "https://www.fool.com/investing/2026/12/23/should-you-buy-ionq-stock-before-2027/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": "IonQ's new system could drive the stock to new heights."
     },
     {
       "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
