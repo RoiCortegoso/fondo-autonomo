@@ -1,13 +1,53 @@
 {
-  "last_updated": "2026-12-23T07:01:39Z",
-  "overall_sentiment": 0.143,
-  "overall_sentiment_label": "Neutral",
+  "last_updated": "2026-12-23T07:11:12Z",
+  "overall_sentiment": 0.186,
+  "overall_sentiment_label": "Positivo",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Stephens sube Trex a Sobreponderar por la fuerte demanda de tarimas",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T07:11:12Z",
+      "link": "https://es.investing.com/news/analyst-ratings/stephens-sube-trex-a-sobreponderar-por-la-fuerte-demanda-de-tarimas-93CH-3973351",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "UBS rebaja Intertek a Neutral por el avance de la adquisición de EQT",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T07:11:12Z",
+      "link": "https://es.investing.com/news/analyst-ratings/ubs-rebaja-intertek-a-neutral-por-el-avance-de-la-adquisicion-de-eqt-93CH-3973348",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Bravida gana un contrato de 1.800 millones de SEK con atNorth para un centro de datos en Suecia",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T07:11:12Z",
+      "link": "https://es.investing.com/news/stock-market-news/bravida-gana-un-contrato-de-1800-millones-de-sek-con-atnorth-para-un-centro-de-datos-en-suecia-93CH-3973347",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Perpetual enfrenta acción judicial de KKR por acuerdo cancelado de 2.180 millones de dólares australianos",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T07:11:12Z",
+      "link": "https://es.investing.com/news/forex-news/perpetual-enfrenta-accion-judicial-de-kkr-por-acuerdo-cancelado-de-2180-millones-de-dolares-australianos-3973327",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "La bolsa hoy: IBEX 35, Euro Dólar, PCE, IA y liquidez navideña",
       "source": "Investing.com ES",
-      "published": "2026-12-23T07:01:39Z",
+      "published": "2026-12-23T07:11:12Z",
       "link": "https://es.investing.com/news/stock-market-news/la-bolsa-hoy-ibex-35-euro-dolar-pce-ia-y-liquidez-navidena-3973325",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -25,7 +65,7 @@
     {
       "title": "Tencent y Alibaba suben por un posible acuerdo de chips de IA de Intel por 22.000 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-23T07:01:39Z",
+      "published": "2026-12-23T07:11:12Z",
       "link": "https://es.investing.com/news/stock-market-news/tencent-y-alibaba-suben-tras-informes-de-acuerdo-de-chips-ia-de-intel-por-22000-millones-de-dolares-3973323",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -41,7 +81,7 @@
     {
       "title": "Baird inicia cobertura de Avalyn Pharma con Mejor Rendimiento y objetivo de 75 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-23T07:01:39Z",
+      "published": "2026-12-23T07:11:12Z",
       "link": "https://es.investing.com/news/analyst-ratings/baird-inicia-cobertura-de-avalyn-pharma-con-mejor-rendimiento-y-objetivo-de-75-dolares-93CH-3973321",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -57,7 +97,7 @@
     {
       "title": "La brecha de precios inmobiliarios regionales en el Reino Unido, la más estrecha desde 2011",
       "source": "Investing.com ES",
-      "published": "2026-12-23T07:01:39Z",
+      "published": "2026-12-23T07:11:12Z",
       "link": "https://es.investing.com/news/economic-indicators/la-brecha-de-precios-inmobiliarios-regionales-en-el-reino-unido-la-mas-estrecha-desde-2011-93CH-3973315",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -69,7 +109,7 @@
     {
       "title": "Startups europeas de robótica apuestan por experiencia industrial para competir con EE.UU. y China",
       "source": "Investing.com ES",
-      "published": "2026-12-23T07:01:39Z",
+      "published": "2026-12-23T07:11:12Z",
       "link": "https://es.investing.com/news/economy-news/startups-europeas-de-robotica-apuestan-por-experiencia-industrial-para-competir-con-eeuu-y-china-93CH-3973313",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -81,7 +121,7 @@
     {
       "title": "Toyota apunta a producir 10 millones de vehículos en 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-23T07:01:39Z",
+      "published": "2026-12-23T07:11:12Z",
       "link": "https://es.investing.com/news/stock-market-news/toyota-apunta-a-producir-10-millones-de-vehiculos-en-2027-3973311",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -91,46 +131,20 @@
       "summary": ""
     },
     {
-      "title": "La inflación de Singapur sube más de lo esperado por los precios del transporte",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T07:01:39Z",
-      "link": "https://es.investing.com/news/economic-indicators/la-inflacion-de-singapur-sube-mas-de-lo-esperado-por-los-precios-del-transporte-3973308",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de tierras raras en Asia suben ante el temor a represalias de China",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T07:01:39Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-tierras-raras-en-asia-suben-ante-el-temor-a-represalias-de-china-3973306",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Japón presenta un presupuesto récord de 151,7 billones de yenes para 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T07:01:39Z",
-      "link": "https://es.investing.com/news/economy-news/japon-presenta-un-presupuesto-record-de-1517-billones-de-yenes-para-2027-3973303",
-      "sentiment_score": 0.5,
+      "title": "Tencent, Alibaba gain on reports of potential $22 bln Intel AI chip deal",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T07:02:22Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/tencent-alibaba-gain-reports-potential-070222975.html?.tsrc=rss",
+      "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
       "matched_tickers": [
-        "EWJ"
+        "XLK",
+        "SMH",
+        "INTC",
+        "PLTR",
+        "BABA"
       ],
-      "summary": ""
-    },
-    {
-      "title": "+189% en 3 meses, +114% en 5: Las acciones que nuestra IA vendió con ganancias en 2026",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T07:01:39Z",
-      "link": "https://es.investing.com/news/stock-market-news/189-en-3-meses-114-en-5-las-acciones-que-nuestra-ia-vendio-con-ganancias-en-2026-3973302",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "Investing.com -- Tencent shares jumped 4.4% and Alibaba gained 2.6% in Hong Kong on Wednesday morning after Reuters reported they are among Chinese customers that have committed to buy more than 2 million of Intel’s n..."
     },
     {
       "title": "Dan Ives Says Jensen Huang Has The ‘Wrong View’ On Nvidia Succession — Warns Battle Will Spill Into 2027",
@@ -270,21 +284,6 @@
         "BTC-EUR"
       ],
       "summary": "Forcing a post-quantum overhaul on Bitcoin right now would spike fees and strain the network. Smarter wallet defenses are already available, cutting risk with fewer downsides."
-    },
-    {
-      "title": "3 Chip Stocks With Lower China Revenue Exposure After New US Export Rules",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23T02:09:27Z",
-      "link": "https://finance.yahoo.com/technology/articles/3-chip-stocks-lower-china-020927735.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SMH",
-        "NVDA",
-        "AVGO",
-        "TXN"
-      ],
-      "summary": "Washington just fired a warning shot at Nvidia and its peers, and the Export Controls Modernization Act is already reshaping how investors think about semiconductor manufacturers and equipment suppliers with China exp..."
     },
     {
       "title": "From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas",
