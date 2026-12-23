@@ -1,13 +1,93 @@
 {
-  "last_updated": "2026-12-23T15:01:24Z",
-  "overall_sentiment": -0.114,
+  "last_updated": "2026-12-23T15:11:18Z",
+  "overall_sentiment": -0.071,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "La fuerza aérea de Finlandia derriba un dron sospechoso en su espacio aéreo",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T15:11:18Z",
+      "link": "https://es.investing.com/news/world-news/la-fuerza-aerea-de-finlandia-derriba-un-dron-sospechoso-en-su-espacio-aereo-93CH-3973744",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Atlanta Braves Holdings alcanzan máximos históricos a 59,13 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T15:11:18Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-atlanta-braves-holdings-alcanzan-maximos-historicos-a-5913-dolares-93CH-3973743",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Calificación de Anthropic reiterada por StoneX por investigación en IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T15:11:18Z",
+      "link": "https://es.investing.com/news/analyst-ratings/calificacion-de-anthropic-reiterada-por-stonex-por-investigacion-en-ia-93CH-3973742",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "KB Home mantiene calificación de retención por StoneX ante débil demanda",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T15:11:18Z",
+      "link": "https://es.investing.com/news/analyst-ratings/kb-home-mantiene-calificacion-de-retencion-por-stonex-ante-debil-demanda-93CH-3973741",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Crane Co alcanza máximos históricos en 231,17 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T15:11:18Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-crane-co-alcanza-maximos-historicos-en-23117-dolares-93CH-3973739",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Schwab prefiere Bitcoin y Ethereum frente a XRP Ledger y Avalanche de cara a 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T15:11:18Z",
+      "link": "https://es.investing.com/news/cryptocurrency-news/schwab-prefiere-bitcoin-y-ethereum-frente-a-xrp-ledger-y-avalanche-de-cara-a-2027-3973738",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "BTC-EUR",
+        "ETH-EUR",
+        "XRP-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "StoneX reitera su recomendación de compra en DraftKings con catalizador del Tribunal Supremo en 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-23T15:11:18Z",
+      "link": "https://es.investing.com/news/analyst-ratings/stonex-reitera-su-recomendacion-de-compra-en-draftkings-con-catalizador-del-tribunal-supremo-en-2027-93CH-3973733",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ",
+        "CAT"
+      ],
+      "summary": ""
+    },
+    {
       "title": "¿Por qué sube hoy la acción de Ondas?",
       "source": "Investing.com ES",
-      "published": "2026-12-23T15:01:24Z",
+      "published": "2026-12-23T15:11:18Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-ondas-93CH-3973731",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -17,7 +97,7 @@
     {
       "title": "Las acciones de Atlanta Braves Holdings alcanzan máximos históricos en 62,96 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-23T15:01:24Z",
+      "published": "2026-12-23T15:11:18Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-atlanta-braves-holdings-alcanzan-maximos-historicos-en-6296-dolares-93CH-3973730",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -27,92 +107,11 @@
     {
       "title": "La acción de Lazard toca mínimos de 52 semanas en 33,27 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-23T15:01:24Z",
+      "published": "2026-12-23T15:11:18Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-lazard-toca-minimos-de-52-semanas-en-3327-dolares-93CH-3973728",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Disney alcanza un máximo de 52 semanas en 134,39 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T15:01:24Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-disney-alcanza-un-maximo-de-52-semanas-en-13439-dolares-93CH-3973726",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "DIS"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Arcus Biosciences alcanzan mínimos de 52 semanas en 15,26 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T15:01:24Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-arcus-biosciences-alcanzan-minimos-de-52-semanas-en-1526-dolares-93CH-3973725",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Roboai suben tras primer contrato internacional de automoción",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T15:01:24Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-roboai-suben-tras-primer-contrato-internacional-de-automocion-3973727",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "AMZN",
-        "PLTR",
-        "BMW.DE",
-        "MBG.DE",
-        "VOW3.DE"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "La acción de BlackRock MuniHoldings CA Q alcanza su un mínimo anual en 9,28 USD",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T15:01:24Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-blackrock-muniholdings-ca-q-alcanza-su-un-minimo-anual-en-928-usd-93CH-3973724",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Hub Group alcanza un mínimos de 52 semanas en 16,53 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T15:01:24Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-hub-group-alcanza-un-minimos-de-52-semanas-en-1653-dolares-93CH-3973720",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de MediciNova caen un 70% tras el fracaso de su fármaco para la ELA",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T15:01:24Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-medicinova-caen-un-70-tras-el-fracaso-de-su-farmaco-para-la-ela-3973719",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Filial británica de Cosmos Health obtiene rol de revendedor en Amazon",
-      "source": "Investing.com ES",
-      "published": "2026-12-23T15:01:24Z",
-      "link": "https://es.investing.com/news/company-news/filial-britanica-de-cosmos-health-obtiene-rol-de-revendedor-en-amazon-93CH-3973716",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "AMZN"
-      ],
       "summary": ""
     },
     {
