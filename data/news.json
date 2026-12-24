@@ -1,13 +1,25 @@
 {
-  "last_updated": "2026-12-24T05:41:20Z",
-  "overall_sentiment": 0.105,
-  "overall_sentiment_label": "Neutral",
+  "last_updated": "2026-12-24T05:51:21Z",
+  "overall_sentiment": 0.162,
+  "overall_sentiment_label": "Positivo",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Las ventas globales de Toyota caen por décimo mes consecutivo por China",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T05:51:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-ventas-globales-de-toyota-caen-por-decimo-mes-consecutivo-por-china-3974153",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "TM"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Las acciones de Nissan suben un 13% por posible fusión con Honda y acuerdo con Toyota",
       "source": "Investing.com ES",
-      "published": "2026-12-24T05:41:20Z",
+      "published": "2026-12-24T05:51:21Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-nissan-suben-un-13-por-posible-fusion-con-honda-y-acuerdo-con-toyota-3974150",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -19,7 +31,7 @@
     {
       "title": "Divisas asiáticas suben y el dólar retrocede tras datos de inflación de EE.UU.; won y yuan lideran alzas",
       "source": "Investing.com ES",
-      "published": "2026-12-24T05:41:20Z",
+      "published": "2026-12-24T05:51:21Z",
       "link": "https://es.investing.com/news/forex-news/divisas-asiaticas-suben-y-el-dolar-retrocede-tras-datos-de-inflacion-de-eeuu-won-y-yuan-lideran-alzas-3974148",
       "sentiment_score": -0.333,
       "sentiment_label": "Negativo",
@@ -31,7 +43,7 @@
     {
       "title": "Sam Altman pide un regulador de IA en EE.UU. y dice que OpenAI ha ralentizado el desarrollo de modelos",
       "source": "Investing.com ES",
-      "published": "2026-12-24T05:41:20Z",
+      "published": "2026-12-24T05:51:21Z",
       "link": "https://es.investing.com/news/stock-market-news/sam-altman-pide-un-regulador-de-ia-en-eeuu-y-dice-que-openai-ha-ralentizado-el-desarrollo-de-modelos-3974146",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -45,7 +57,7 @@
     {
       "title": "¿Por qué las acciones de Fortescue se disparan hoy?",
       "source": "Investing.com ES",
-      "published": "2026-12-24T05:41:20Z",
+      "published": "2026-12-24T05:51:21Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-fortescue-se-disparan-hoy-93CH-3974143",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -55,7 +67,7 @@
     {
       "title": "OpenAI reanudará el uso experimental de IA con restricciones más estrictas",
       "source": "Investing.com ES",
-      "published": "2026-12-24T05:41:20Z",
+      "published": "2026-12-24T05:51:21Z",
       "link": "https://es.investing.com/news/stock-market-news/openai-reanudara-el-uso-experimental-de-ia-con-restricciones-mas-estrictas-3974142",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -69,7 +81,7 @@
     {
       "title": "Los precios del oro, mixtos ante datos de gasto en EE.UU. y perspectivas de la Fed",
       "source": "Investing.com ES",
-      "published": "2026-12-24T05:41:20Z",
+      "published": "2026-12-24T05:51:21Z",
       "link": "https://es.investing.com/news/commodities-news/los-precios-del-oro-mixtos-ante-datos-de-gasto-en-eeuu-y-perspectivas-de-la-fed-3974139",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -82,7 +94,7 @@
     {
       "title": "Las bolsas asiáticas suben gracias a la prórroga de la tregua comercial entre EE.UU. y China",
       "source": "Investing.com ES",
-      "published": "2026-12-24T05:41:20Z",
+      "published": "2026-12-24T05:51:21Z",
       "link": "https://es.investing.com/news/stock-market-news/las-bolsas-asiaticas-suben-gracias-a-la-prorroga-de-la-tregua-comercial-entre-eeuu-y-china-3974137",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -92,7 +104,7 @@
     {
       "title": "Director ejecutivo de Dianthus Therapeutics vende acciones por 20,26 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-24T05:41:20Z",
+      "published": "2026-12-24T05:51:21Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-dianthus-therapeutics-vende-acciones-por-2026-millones-de-dolares-93CH-3974135",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -102,7 +114,7 @@
     {
       "title": "Jonathan M. Rothberg vende acciones de Butterfly Network por 2.005.143 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-24T05:41:20Z",
+      "published": "2026-12-24T05:51:21Z",
       "link": "https://es.investing.com/news/insider-trading-news/jonathan-m-rothberg-vende-acciones-de-butterfly-network-por-2005143-dolares-93CH-3974134",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -110,14 +122,30 @@
       "summary": ""
     },
     {
-      "title": "Director ejecutivo de NightFood Holdings compra acciones preferentes por 10 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T05:41:20Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-nightfood-holdings-compra-acciones-preferentes-por-10-dolares-93CH-3974133",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "The S&P 500 Growth Index Just Changed Its Rules. Here's What That Means for Millions of Investors.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T05:37:48Z",
+      "link": "https://www.fool.com/investing/2026/12/24/sp-500-growth-index-changed-its-rules-heres-what-means-for-millions-of-investors/?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY"
+      ],
+      "summary": "The rules that pick the stocks in your growth fund are not necessarily the ones that built its track record. That matters when you compare funds."
+    },
+    {
+      "title": "AAPL Stock Heads For 4th Year Of Gains: Yorkville Ives Calls Apple A ‘Toll Collector’ On The ‘AI Highway’, Sees 17% Upside",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T05:22:47Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/aapl-stock-fourth-year--gains-yorkville-ives-bulis-apple-siri-ai-iphone/cNdkS59Ra70?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "AAPL",
+        "PLTR"
+      ],
+      "summary": "AI monetization, strong iPhone demand and U.S. manufacturing investments support Apple’s growth."
     },
     {
       "title": "Nvidia Could Be The Mag 9's Best-Performing Stock In H1 2027 — Gene Munster Sees Revenue Growth Beating 75%",
@@ -264,18 +292,6 @@
       "summary": "Piper Sandler’s Chief Market Technician Craig Johnson cited a heavy concentration in technology, the recent rout in the semiconductor sector, slower earnings growth, and further rate hikes from the Federal Reserve as..."
     },
     {
-      "title": "Why Seabridge Gold Was a Golden Stock on Wednesday",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T01:05:57Z",
-      "link": "https://www.fool.com/investing/2026/12/23/why-seabridge-gold-was-a-golden-stock-on-wednesday/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "GLD"
-      ],
-      "summary": "The company reported notable progress on the regulatory front for a major play in British Columbia."
-    },
-    {
       "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
       "source": "MarketWatch",
       "published": "2026-12-24T00:45:00Z",
@@ -328,20 +344,6 @@
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": "Enagás vivió el pasado lunes uno de los momentos más estresantes del año en Bolsa. Leer"
-    },
-    {
-      "title": "Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T00:31:33Z",
-      "link": "https://beincrypto.com/nvidia-stock-taiwan-market-sell-off-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Taiwan faces its worst December in 26 years as US chip restrictions threaten Nvidia. Is another sell-off coming, or is this a buying opportunity?"
     },
     {
       "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
