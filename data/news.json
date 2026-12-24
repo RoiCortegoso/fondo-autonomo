@@ -1,13 +1,60 @@
 {
-  "last_updated": "2026-12-24T08:01:28Z",
-  "overall_sentiment": 0.09,
+  "last_updated": "2026-12-24T08:11:14Z",
+  "overall_sentiment": 0.086,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "¿Por qué cae hoy la acción de JS Link?",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T08:11:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-js-link-93CH-3974188",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "LINK-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué se dispara hoy la acción de Nissan Motor?",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T08:11:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-nissan-motor-93CH-3974187",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Honda Motor?",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T08:11:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-honda-motor-93CH-3974186",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de Japan Tobacco?",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T08:11:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-japan-tobacco-93CH-3974185",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "EWJ",
+        "BAC",
+        "SONY",
+        "TM"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Las acciones de tierras raras en Asia caen tras la tregua comercial entre EE.UU. y China",
       "source": "Investing.com ES",
-      "published": "2026-12-24T08:01:28Z",
+      "published": "2026-12-24T08:11:14Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-tierras-raras-caen-tras-la-extension-de-la-tregua-comercial-entre-eeuu-y-china-3974171",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -17,7 +64,7 @@
     {
       "title": "UBS ve un potencial alcista medio del 38% en 33 valores europeos de transición energética",
       "source": "Investing.com ES",
-      "published": "2026-12-24T08:01:28Z",
+      "published": "2026-12-24T08:11:14Z",
       "link": "https://es.investing.com/news/stock-market-news/ubs-ve-un-potencial-alcista-medio-del-38-en-33-valores-europeos-de-transicion-energetica-3974163",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -27,7 +74,7 @@
     {
       "title": "Bitcoin se mantiene cerca de los 47.600 dólares mientras la seguridad cuántica llega a los bancos",
       "source": "Investing.com ES",
-      "published": "2026-12-24T08:01:28Z",
+      "published": "2026-12-24T08:11:14Z",
       "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-mantiene-cerca-de-los-47600-dolares-mientras-la-seguridad-cuantica-llega-a-los-bancos-3974160",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,7 +86,7 @@
     {
       "title": "UBS selecciona las mejores acciones farmacéuticas y biotecnológicas para 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-24T08:01:28Z",
+      "published": "2026-12-24T08:11:14Z",
       "link": "https://es.investing.com/news/stock-market-news/ubs-selecciona-las-mejores-acciones-farmaceuticas-y-biotecnologicas-para-2027-3974157",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -51,7 +98,7 @@
     {
       "title": "Las ventas globales de Toyota caen por décimo mes consecutivo por China",
       "source": "Investing.com ES",
-      "published": "2026-12-24T08:01:28Z",
+      "published": "2026-12-24T08:11:14Z",
       "link": "https://es.investing.com/news/stock-market-news/las-ventas-globales-de-toyota-caen-por-decimo-mes-consecutivo-por-china-3974153",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -63,7 +110,7 @@
     {
       "title": "Las acciones de Nissan suben un 13% por posible fusión con Honda y acuerdo con Toyota",
       "source": "Investing.com ES",
-      "published": "2026-12-24T08:01:28Z",
+      "published": "2026-12-24T08:11:14Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-nissan-suben-un-13-por-posible-fusion-con-honda-y-acuerdo-con-toyota-3974150",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -73,54 +120,14 @@
       "summary": ""
     },
     {
-      "title": "Divisas asiáticas suben y el dólar retrocede tras datos de inflación de EE.UU.; won y yuan lideran alzas",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T08:01:28Z",
-      "link": "https://es.investing.com/news/forex-news/divisas-asiaticas-suben-y-el-dolar-retrocede-tras-datos-de-inflacion-de-eeuu-won-y-yuan-lideran-alzas-3974148",
-      "sentiment_score": -0.333,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "V"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Sam Altman pide un regulador de IA en EE.UU. y dice que OpenAI ha ralentizado el desarrollo de modelos",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T08:01:28Z",
-      "link": "https://es.investing.com/news/stock-market-news/sam-altman-pide-un-regulador-de-ia-en-eeuu-y-dice-que-openai-ha-ralentizado-el-desarrollo-de-modelos-3974146",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "PLTR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué las acciones de Fortescue se disparan hoy?",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T08:01:28Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-fortescue-se-disparan-hoy-93CH-3974143",
+      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+      "source": "MarketWatch",
+      "published": "2026-12-24T08:03:00Z",
+      "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "OpenAI reanudará el uso experimental de IA con restricciones más estrictas",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T08:01:28Z",
-      "link": "https://es.investing.com/news/stock-market-news/openai-reanudara-el-uso-experimental-de-ia-con-restricciones-mas-estrictas-3974142",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "PLTR"
-      ],
-      "summary": ""
+      "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports."
     },
     {
       "title": "‘Blackwell Will Be Obsolete In 15 Minutes, We Have Others Coming Along,’ Trump Says Amid Export Curbs Push — Beth Kindig Warns Of 2027 Supply Squeeze",
@@ -384,16 +391,6 @@
         "HD"
       ],
       "summary": "A five-year farm bill signed into law by President Donald Trump looks likely to help grocery chains and other food retailers, as it delays a plan to push more of the Supplemental Nutrition Assistance Program’s costs o..."
-    },
-    {
-      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-      "source": "MarketWatch",
-      "published": "2026-12-23T22:03:00Z",
-      "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports."
     },
     {
       "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
