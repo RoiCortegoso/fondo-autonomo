@@ -1,13 +1,49 @@
 {
-  "last_updated": "2026-12-24T02:21:20Z",
-  "overall_sentiment": 0.1,
+  "last_updated": "2026-12-24T02:31:21Z",
+  "overall_sentiment": 0.086,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "El director ejecutivo de eBay, Jamie Iannone, vende acciones por 2,69 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T02:31:21Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-ebay-jamie-iannone-vende-acciones-por-269-millones-de-dolares-93CH-3974132",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El petróleo mantiene pérdidas mientras los traders sopesan riesgos en Oriente Próximo",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T02:31:21Z",
+      "link": "https://es.investing.com/news/commodities-news/el-petroleo-mantiene-perdidas-mientras-los-traders-sopesan-riesgos-en-oriente-proximo-3974130",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLE",
+        "USO",
+        "XOM",
+        "CVX",
+        "TTE.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Directiva de Rimini Street Nancy Lyskawa vende 74.143 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T02:31:21Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directiva-de-rimini-street-nancy-lyskawa-vende-74143-dolares-en-acciones-93CH-3974129",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Directora de Dell Lynn Vojvodich Radakovich vende 684.730 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-24T02:21:20Z",
+      "published": "2026-12-24T02:31:21Z",
       "link": "https://es.investing.com/news/insider-trading-news/directora-de-dell-lynn-vojvodich-radakovich-vende-684730-dolares-en-acciones-93CH-3974128",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -19,7 +55,7 @@
     {
       "title": "El director comercial de Beta Bionics vende acciones por 30.279 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-24T02:21:20Z",
+      "published": "2026-12-24T02:31:21Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-comercial-de-beta-bionics-vende-acciones-por-30279-dolares-93CH-3974127",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -29,7 +65,7 @@
     {
       "title": "Directora de Axogen vende acciones por 1,42 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-24T02:21:20Z",
+      "published": "2026-12-24T02:31:21Z",
       "link": "https://es.investing.com/news/insider-trading-news/directora-de-axogen-vende-acciones-por-142-millones-de-dolares-93CH-3974126",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,7 +75,7 @@
     {
       "title": "Director de Lamar Advertising vende 455.700 dólares en acciones ordinarias",
       "source": "Investing.com ES",
-      "published": "2026-12-24T02:21:20Z",
+      "published": "2026-12-24T02:31:21Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-lamar-advertising-vende-455700-dolares-en-acciones-ordinarias-93CH-3974125",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -49,7 +85,7 @@
     {
       "title": "Director de Frequency Electronics vende 952.333 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-24T02:21:20Z",
+      "published": "2026-12-24T02:31:21Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-frequency-electronics-vende-952333-dolares-en-acciones-93CH-3974124",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -59,7 +95,7 @@
     {
       "title": "Eric L. Oliver compra 231.525 dólares en unidades del San Juan Basin Royalty Trust",
       "source": "Investing.com ES",
-      "published": "2026-12-24T02:21:20Z",
+      "published": "2026-12-24T02:31:21Z",
       "link": "https://es.investing.com/news/insider-trading-news/eric-l-oliver-compra-231525-dolares-en-unidades-del-san-juan-basin-royalty-trust-93CH-3974123",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -69,7 +105,7 @@
     {
       "title": "Japón planea más que duplicar la emisión de bonos minoristas en 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-24T02:21:20Z",
+      "published": "2026-12-24T02:31:21Z",
       "link": "https://es.investing.com/news/economy-news/japon-planea-mas-que-duplicar-la-emision-de-bonos-minoristas-en-2027-3974121",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -80,34 +116,22 @@
       "summary": ""
     },
     {
-      "title": "Presidente de NexPoint Residential Trust vende acciones por 270.089 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T02:21:20Z",
-      "link": "https://es.investing.com/news/insider-trading-news/presidente-de-nexpoint-residential-trust-vende-acciones-por-270089-dolares-93CH-3974120",
+      "title": "S&P 500 Could Fall To 6,800 In 2027 As Tech Stocks Lose Their Grip, Says Piper Sandler’s Craig Johnson — What NVDA, CSCO Reveal On Next Market Rotation",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T02:11:11Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/2027-market-call-sp500-6800-piper-sandler-craig-johnson-nvda-csco/cNdkgb2Ra7I?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Eric L. Oliver compra 130.000 dólares en Cross Timbers Royalty Trust",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T02:21:20Z",
-      "link": "https://es.investing.com/news/insider-trading-news/eric-l-oliver-compra-130000-dolares-en-cross-timbers-royalty-trust-93CH-3974119",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El consejero general de Sprinklr, Jacob Scott, vende 4.027 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T02:21:20Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-consejero-general-de-sprinklr-jacob-scott-vende-4027-dolares-en-acciones-93CH-3974118",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "SPY",
+        "XLK",
+        "SMH",
+        "NVDA",
+        "AVGO",
+        "TXN",
+        "PLTR"
+      ],
+      "summary": "Piper Sandler’s Chief Market Technician Craig Johnson cited a heavy concentration in technology, the recent rout in the semiconductor sector, slower earnings growth, and further rate hikes from the Federal Reserve as..."
     },
     {
       "title": "Why Seabridge Gold Was a Golden Stock on Wednesday",
@@ -328,20 +352,6 @@
         "PLTR"
       ],
       "summary": "We just published our list of the 10 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound, and Coherent Corp. (NYSE:COHR) ranked 7th on this list. Investors’ views on AI expenditure are changing...."
-    },
-    {
-      "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23T23:10:10Z",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "On Dec. 23, 2026, Nvidia shares climbed as easing export-ban worries and fresh AI-chip demand headlines lifted the stock."
     },
     {
       "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
