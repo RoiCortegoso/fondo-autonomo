@@ -1,13 +1,23 @@
 {
-  "last_updated": "2026-12-24T18:01:21Z",
-  "overall_sentiment": 0.157,
-  "overall_sentiment_label": "Positivo",
+  "last_updated": "2026-12-24T18:11:21Z",
+  "overall_sentiment": 0.114,
+  "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Las acciones de Liberty Live Holdings alcanzan máximos históricos a 114,25 USD",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T18:11:21Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-liberty-live-holdings-alcanzan-maximos-historicos-a-11425-usd-93CH-3974453",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Ford revierte su advertencia y alerta de fugas de escape al conducir",
       "source": "Investing.com ES",
-      "published": "2026-12-24T18:01:21Z",
+      "published": "2026-12-24T18:11:21Z",
       "link": "https://es.investing.com/news/stock-market-news/ford-revierte-su-advertencia-y-alerta-de-fugas-de-escape-al-conducir-3974450",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -17,7 +27,7 @@
     {
       "title": "Orange y Morrison firman acuerdos definitivos para su ’joint venture’ de centros de datos en Francia",
       "source": "Investing.com ES",
-      "published": "2026-12-24T18:01:21Z",
+      "published": "2026-12-24T18:11:21Z",
       "link": "https://es.investing.com/news/stock-market-news/orange-y-morrison-firman-acuerdos-definitivos-para-su-joint-venture-de-centros-de-datos-en-francia-3974449",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -29,7 +39,7 @@
     {
       "title": "UnitedHealthcare y Jefferson Health alcanzan un nuevo acuerdo de red",
       "source": "Investing.com ES",
-      "published": "2026-12-24T18:01:21Z",
+      "published": "2026-12-24T18:11:21Z",
       "link": "https://es.investing.com/news/company-news/unitedhealthcare-y-jefferson-health-alcanzan-un-nuevo-acuerdo-de-red-93CH-3974447",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -42,7 +52,7 @@
     {
       "title": "La acción de Thermo Fisher Scientific alcanza máximos históricos en 727,58 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-24T18:01:21Z",
+      "published": "2026-12-24T18:11:21Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-thermo-fisher-scientific-alcanza-maximos-historicos-en-72758-dolares-93CH-3974445",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -52,7 +62,7 @@
     {
       "title": "La acción de ADT alcanza un máximo de 52 semanas en 10,00 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-24T18:01:21Z",
+      "published": "2026-12-24T18:11:21Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-adt-alcanza-un-maximo-de-52-semanas-en-1000-dolares-93CH-3974444",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -62,7 +72,7 @@
     {
       "title": "¿Por qué sube hoy la acción de MARA Holdings?",
       "source": "Investing.com ES",
-      "published": "2026-12-24T18:01:21Z",
+      "published": "2026-12-24T18:11:21Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-mara-holdings-93CH-3974442",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -72,7 +82,7 @@
     {
       "title": "¿Por qué sube hoy la acción de CoreWeave?",
       "source": "Investing.com ES",
-      "published": "2026-12-24T18:01:21Z",
+      "published": "2026-12-24T18:11:21Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-coreweave-93CH-3974441",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -82,7 +92,7 @@
     {
       "title": "¿Por qué se dispara hoy la acción de Resources Connection?",
       "source": "Investing.com ES",
-      "published": "2026-12-24T18:01:21Z",
+      "published": "2026-12-24T18:11:21Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-resources-connection-93CH-3974440",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -92,7 +102,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Relmada Therapeutics?",
       "source": "Investing.com ES",
-      "published": "2026-12-24T18:01:21Z",
+      "published": "2026-12-24T18:11:21Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-relmada-therapeutics-93CH-3974439",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -102,17 +112,63 @@
       "summary": ""
     },
     {
-      "title": "¿Por qué sube hoy la acción de Energy Fuels?",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T18:01:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-energy-fuels-93CH-3974438",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
+      "source": "MarketWatch",
+      "published": "2026-12-24T18:08:00Z",
+      "link": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "Here’s Nvidia’s stock action over the past two years, charted alongside key events."
     },
     {
-      "title": "Mortgage rates inch higher, offering no help for home buyers limping into 2027",
+      "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+      "source": "MarketWatch",
+      "published": "2026-12-24T18:00:00Z",
+      "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "PLTR",
+        "ETH-EUR"
+      ],
+      "summary": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”"
+    },
+    {
+      "title": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
+      "source": "MarketWatch",
+      "published": "2026-12-24T17:59:00Z",
+      "link": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "COST",
+        "HD",
+        "SOL-EUR"
+      ],
+      "summary": "The U.S. retail price for diesel dips amid increases for gasoline and diesel stockpiles."
+    },
+    {
+      "title": "‘We Could See Deal Talks Resume After the New Year,’ Says The Future Fund’s Gary Black of a SpaceX Merger. Tesla Is Up 9% in a Week",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T17:55:46Z",
+      "link": "https://247wallst.com/investing/2026/12/24/we-could-see-deal-talks-resume-after-the-new-year-says-the-future-funds-gary-black-of-a-spacex-merger-tesla-is-up-9-in-a-week/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "TSLA"
+      ],
+      "summary": "Speculation that Tesla (NASDAQ:TSLA) could restart merger talks with its sister rocket company is lifting the stock into the holiday. Tesla stock is up 9% over the past week to $394.87. The shares are up 0.2% in after..."
+    },
+    {
+      "title": "Mortgage rates inch higher above 7%, offering no help for home buyers limping into 2027",
       "source": "MarketWatch",
       "published": "2026-12-24T17:53:00Z",
       "link": "https://www.marketwatch.com/story/mortgage-rates-inch-higher-offering-no-help-for-home-buyers-limping-into-2027-736a25ec?mod=mw_rss_topstories",
@@ -279,34 +335,6 @@
       "summary": "Tesla rose 0.35% Thursday as a federal safety review of the two-seat vehicle continued."
     },
     {
-      "title": "Exchange-Traded Funds Higher as US Equities Rise Ahead of Holiday Weekend",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T17:12:08Z",
-      "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-higher-us-171208951.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "IWM",
-        "CAT"
-      ],
-      "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV rose. Actively traded I"
-    },
-    {
-      "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-      "source": "MarketWatch",
-      "published": "2026-12-24T16:55:00Z",
-      "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "PLTR",
-        "ETH-EUR"
-      ],
-      "summary": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”"
-    },
-    {
       "title": "Is it fair to ask a family member for a loan right before Christmas?",
       "source": "MarketWatch",
       "published": "2026-12-24T16:46:00Z",
@@ -379,26 +407,6 @@
         "WMT"
       ],
       "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy."
-    },
-    {
-      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-      "source": "MarketWatch",
-      "published": "2026-12-24T15:50:00Z",
-      "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”"
-    },
-    {
-      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-      "source": "MarketWatch",
-      "published": "2026-12-24T15:45:00Z",
-      "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it."
     },
     {
       "title": "El consejo de Imperial Brands, dispuesto a recomendar la última oferta de Altria y Japan Tobacco",
