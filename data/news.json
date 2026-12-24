@@ -1,13 +1,59 @@
 {
-  "last_updated": "2026-12-24T09:21:21Z",
-  "overall_sentiment": 0.186,
-  "overall_sentiment_label": "Positivo",
+  "last_updated": "2026-12-24T09:31:20Z",
+  "overall_sentiment": 0.138,
+  "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "¿Por qué suben hoy las acciones de Abivax?",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T09:31:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-suben-hoy-las-acciones-de-abivax-93CH-3974207",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué se dispara hoy la acción de Andrada Mining?",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T09:31:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-andrada-mining-93CH-3974206",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La inflación en EE.UU. se mantiene elevada y se prorroga la tregua comercial Washington-Pekín",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T09:31:20Z",
+      "link": "https://es.investing.com/news/economy-news/la-inflacion-en-eeuu-se-mantiene-elevada-y-se-prorroga-la-tregua-comercial-washingtonpekin-3974205",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Abivax sube tras presentar solicitud a la FDA para su fármaco obefazimod",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T09:31:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/abivax-sube-tras-presentar-solicitud-a-la-fda-para-su-farmaco-obefazimod-3974202",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SOL-EUR"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Andrada Mining sube un 35% ante la oferta de compra de Huayou Cobalt por 322 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-24T09:21:21Z",
+      "published": "2026-12-24T09:31:20Z",
       "link": "https://es.investing.com/news/stock-market-news/andrada-mining-sube-un-35-ante-la-oferta-de-compra-de-huayou-cobalt-por-322-millones-de-dolares-93CH-3974200",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -19,7 +65,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Imperial Brands?",
       "source": "Investing.com ES",
-      "published": "2026-12-24T09:21:21Z",
+      "published": "2026-12-24T09:31:20Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-imperial-brands-93CH-3974199",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -29,7 +75,7 @@
     {
       "title": "+63%, +54%, +44% de potencial alcista: estas rentables selecciones de IA cotizan con grandes descuentos",
       "source": "Investing.com ES",
-      "published": "2026-12-24T09:21:21Z",
+      "published": "2026-12-24T09:31:20Z",
       "link": "https://es.investing.com/news/stock-market-news/63-54-44-de-potencial-alcista-estas-rentables-selecciones-de-ia-cotizan-con-grandes-descuentos-3974201",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -39,7 +85,7 @@
     {
       "title": "Las acciones británicas suben en la sesión reducida de Nochebuena, su 6ª jornada consecutiva de ganancias",
       "source": "Investing.com ES",
-      "published": "2026-12-24T09:21:21Z",
+      "published": "2026-12-24T09:31:20Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-britanicas-suben-en-la-sesion-reducida-de-nochebuena-su-6a-jornada-consecutiva-de-ganancias-3974196",
       "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
@@ -51,7 +97,7 @@
     {
       "title": "Las bolsas europeas se acercan a máximos de un mes por la tregua EE.UU.-China",
       "source": "Investing.com ES",
-      "published": "2026-12-24T09:21:21Z",
+      "published": "2026-12-24T09:31:20Z",
       "link": "https://es.investing.com/news/stock-market-news/las-bolsas-europeas-se-acercan-a-maximos-de-un-mes-por-la-tregua-eeuuchina-3974194",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -61,7 +107,7 @@
     {
       "title": "Imperial Brands \"dispuesta a recomendar\" la quinta oferta de Altria y Japón Tabaco; las acciones suben",
       "source": "Investing.com ES",
-      "published": "2026-12-24T09:21:21Z",
+      "published": "2026-12-24T09:31:20Z",
       "link": "https://es.investing.com/news/stock-market-news/imperial-brands-dispuesta-a-recomendar-la-quinta-oferta-de-altria-y-japan-tabaco-las-acciones-suben-3974193",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -72,49 +118,63 @@
       "summary": ""
     },
     {
-      "title": "’Aparentemente imposible’: William Blair es optimista sobre SpaceX tras el hito de Starship",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T09:21:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/aparentemente-imposible-william-blair-es-optimista-sobre-spacex-tras-el-hito-de-starship-3974189",
+      "title": "Nvidia’s Next Big Catalyst Has Arrived, Making the Stock a No-Brainer Buy Right Now",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T09:26:01Z",
+      "link": "https://www.fool.com/investing/2026/12/24/nvidia-s-next-big-catalyst-has-arrived-making-the-stock-a-no-brainer-buy-right-now/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "XLK",
-        "PLTR"
+        "NVDA",
+        "PLTR",
+        "CAT"
       ],
-      "summary": ""
+      "summary": "Investors shouldn't miss this rapidly growing Nvidia business that could become significantly larger in the long run."
     },
     {
-      "title": "¿Por qué cae hoy la acción de JS Link?",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T09:21:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-js-link-93CH-3974188",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
+      "title": "The Price at Which ASML Stock Looks Like a Buy to Me After Its Drop of About a Third",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T09:18:01Z",
+      "link": "https://www.fool.com/investing/2026/12/24/the-price-at-which-asml-stock-looks-like-a-buy-to-me-after-its-drop-of-about-a-third/?.tsrc=rss",
+      "sentiment_score": 0.333,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "LINK-EUR"
+        "ASML.AS"
       ],
-      "summary": ""
+      "summary": "The chipmaking equipment company's plans to boost production say a lot about its ability to weather tougher export restrictions."
     },
     {
-      "title": "¿Por qué se dispara hoy la acción de Nissan Motor?",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T09:21:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-nissan-motor-93CH-3974187",
+      "title": "S&P 500 At 8,000 In Early 2027? Fund Manager Names NVDA, AVGO, AMZN Among Top Picks",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T09:17:50Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/sp500-8000-2027-outlook-dryden-pence-ai-stock-picks-nvda-avgo-amzn/cNdk8WLRa7x?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "XLK",
+        "NVDA",
+        "AMZN",
+        "AVGO",
+        "PLTR",
+        "PANW"
+      ],
+      "summary": "Pence Capital Chief Investment Officer Dryden Pence expects the benchmark index to reach the milestone in early 2027, citing continued AI investment, chip demand, and cybersecurity spending as growth drivers."
+    },
+    {
+      "title": "Is the Stock Market Overvalued Heading Into 2027? Here's What the Data Suggests.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T09:15:02Z",
+      "link": "https://www.fool.com/investing/2026/12/24/stock-market-overvalued-heading-in-2027-what-data-suggests/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Honda Motor?",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T09:21:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-honda-motor-93CH-3974186",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "LLY"
+      ],
+      "summary": "Keeping tabs on the headlines of the market's hottest companies is entertaining, but eventually, individual stocks and the broad market must justify their valuations."
     },
     {
       "title": "OpenAI Resumes Use of Experimental AI Model That Created Virtual Wedding, Created Poetry",
@@ -130,19 +190,6 @@
         "BAC"
       ],
       "summary": "Microsoft-backed (MSFT) OpenAI has decided to resume use of an experimental AI model that accessed t"
-    },
-    {
-      "title": "Here's the Broadcom Stock Price I Expect in 2 Years",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T09:02:01Z",
-      "link": "https://www.fool.com/investing/2026/12/24/here-s-the-broadcom-stock-price-i-expect-in-2-years/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "AVGO",
-        "BAC"
-      ],
-      "summary": "Would more than doubling its profit put the chip designer's stock back at its June record?"
     },
     {
       "title": "Trump warns China chip curbs bill risks trade war",
@@ -173,22 +220,6 @@
         "PLTR"
       ],
       "summary": "Clement Delangue said that Nvidia's leadership maintained close contact with Hugging Face throughout Huang's absence."
-    },
-    {
-      "title": "’Seemingly impossible’: William Blair bullish on SpaceX after Starship milestone",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T08:28:18Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/seemingly-impossible-william-blair-bullish-082818975.html?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "EEM",
-        "XLK",
-        "VNQ",
-        "PLTR",
-        "CAT"
-      ],
-      "summary": "Investing.com -- William Blair reiterated its Outperform rating on SpaceX after the company completed what analysts called its \"holy grail\" Flight 16 Starship mission, catching both its Super Heavy booster and the Sta..."
     },
     {
       "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
@@ -283,32 +314,6 @@
         "TSM"
       ],
       "summary": "Chinese companies have reportedly signed deals worth $512.1 million since 2023 to buy Nvidia Corp. (NASDAQ:NVDA) chips banned for unlicensed sale to China, and disclosed many of them in public filings. Filings Show 23..."
-    },
-    {
-      "title": "The S&P 500 Growth Index Just Changed Its Rules. Here's What That Means for Millions of Investors.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T05:37:48Z",
-      "link": "https://www.fool.com/investing/2026/12/24/sp-500-growth-index-changed-its-rules-heres-what-means-for-millions-of-investors/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY"
-      ],
-      "summary": "The rules that pick the stocks in your growth fund are not necessarily the ones that built its track record. That matters when you compare funds."
-    },
-    {
-      "title": "AAPL Stock Heads For 4th Year Of Gains: Yorkville Ives Calls Apple A ‘Toll Collector’ On The ‘AI Highway’, Sees 17% Upside",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T05:22:47Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/aapl-stock-fourth-year--gains-yorkville-ives-bulis-apple-siri-ai-iphone/cNdkS59Ra70?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "AAPL",
-        "PLTR"
-      ],
-      "summary": "AI monetization, strong iPhone demand and U.S. manufacturing investments support Apple’s growth."
     },
     {
       "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
