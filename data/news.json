@@ -1,13 +1,26 @@
 {
-  "last_updated": "2026-12-24T10:41:20Z",
-  "overall_sentiment": 0.086,
+  "last_updated": "2026-12-24T10:51:14Z",
+  "overall_sentiment": 0.071,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "El BCE probablemente pausará las subidas de tipos en su próxima reunión",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T10:51:14Z",
+      "link": "https://es.investing.com/news/economy-news/el-bce-probablemente-pausara-las-subidas-de-tipos-en-su-proxima-reunion-3974224",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SAN.MC",
+        "BBVA.MC"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Las acciones de Alstom suben tras contrato de 107 millones de euros en Brasil",
       "source": "Investing.com ES",
-      "published": "2026-12-24T10:41:20Z",
+      "published": "2026-12-24T10:51:14Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-alstom-suben-tras-contrato-de-107-millones-de-euros-en-brasil-93CH-3974219",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -17,7 +30,7 @@
     {
       "title": "Dynamite Blockchain adquiere una participación del 10% en firma de centros de datos con IA",
       "source": "Investing.com ES",
-      "published": "2026-12-24T10:41:20Z",
+      "published": "2026-12-24T10:51:14Z",
       "link": "https://es.investing.com/news/company-news/dynamite-blockchain-adquiere-una-participacion-del-10-en-firma-de-centros-de-datos-con-ia-93CH-3974218",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -30,7 +43,7 @@
     {
       "title": "El gas europeo cae a mínimos de 4 meses tras las declaraciones de Trump sobre Irán",
       "source": "Investing.com ES",
-      "published": "2026-12-24T10:41:20Z",
+      "published": "2026-12-24T10:51:14Z",
       "link": "https://es.investing.com/news/commodities-news/el-gas-europeo-cae-a-minimos-de-4-meses-tras-las-declaraciones-de-trump-sobre-iran-3974208",
       "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
@@ -40,7 +53,7 @@
     {
       "title": "¿Por qué suben hoy las acciones de Abivax?",
       "source": "Investing.com ES",
-      "published": "2026-12-24T10:41:20Z",
+      "published": "2026-12-24T10:51:14Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-suben-hoy-las-acciones-de-abivax-93CH-3974207",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -50,7 +63,7 @@
     {
       "title": "¿Por qué se dispara hoy la acción de Andrada Mining?",
       "source": "Investing.com ES",
-      "published": "2026-12-24T10:41:20Z",
+      "published": "2026-12-24T10:51:14Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-andrada-mining-93CH-3974206",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -62,7 +75,7 @@
     {
       "title": "La inflación en EE.UU. se mantiene elevada y se prorroga la tregua comercial Washington-Pekín",
       "source": "Investing.com ES",
-      "published": "2026-12-24T10:41:20Z",
+      "published": "2026-12-24T10:51:14Z",
       "link": "https://es.investing.com/news/economy-news/la-inflacion-en-eeuu-se-mantiene-elevada-y-se-prorroga-la-tregua-comercial-washingtonpekin-3974205",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -74,7 +87,7 @@
     {
       "title": "Abivax sube tras presentar solicitud a la FDA para su fármaco obefazimod",
       "source": "Investing.com ES",
-      "published": "2026-12-24T10:41:20Z",
+      "published": "2026-12-24T10:51:14Z",
       "link": "https://es.investing.com/news/stock-market-news/abivax-sube-tras-presentar-solicitud-a-la-fda-para-su-farmaco-obefazimod-3974202",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -86,7 +99,7 @@
     {
       "title": "Andrada Mining sube un 35% ante la oferta de compra de Huayou Cobalt por 322 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-24T10:41:20Z",
+      "published": "2026-12-24T10:51:14Z",
       "link": "https://es.investing.com/news/stock-market-news/andrada-mining-sube-un-35-ante-la-oferta-de-compra-de-huayou-cobalt-por-322-millones-de-dolares-93CH-3974200",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -98,18 +111,8 @@
     {
       "title": "¿Por qué sube hoy la acción de Imperial Brands?",
       "source": "Investing.com ES",
-      "published": "2026-12-24T10:41:20Z",
+      "published": "2026-12-24T10:51:14Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-imperial-brands-93CH-3974199",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "+63%, +54%, +44% de potencial alcista: estas rentables selecciones de IA cotizan con grandes descuentos",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T10:41:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/63-54-44-de-potencial-alcista-estas-rentables-selecciones-de-ia-cotizan-con-grandes-descuentos-3974201",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
