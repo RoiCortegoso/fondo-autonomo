@@ -1,13 +1,26 @@
 {
-  "last_updated": "2026-12-24T19:31:16Z",
-  "overall_sentiment": 0.029,
+  "last_updated": "2026-12-24T19:41:25Z",
+  "overall_sentiment": 0.043,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Gold Strike Resources cierra una colocación privada de 1,5 millones de dólares canadienses",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T19:41:25Z",
+      "link": "https://es.investing.com/news/company-news/gold-strike-resources-cierra-una-colocacion-privada-de-15-millones-de-dolares-canadienses-93CH-3974464",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GLD",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Sable Offshore recauda 101,9 millones de dólares en colocación privada con prima",
       "source": "Investing.com ES",
-      "published": "2026-12-24T19:31:16Z",
+      "published": "2026-12-24T19:41:25Z",
       "link": "https://es.investing.com/news/company-news/sable-offshore-recauda-1019-millones-de-dolares-en-colocacion-privada-con-prima-93CH-3974461",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -19,7 +32,7 @@
     {
       "title": "Canstar Resources cierra colocación privada de acciones por C$523.625",
       "source": "Investing.com ES",
-      "published": "2026-12-24T19:31:16Z",
+      "published": "2026-12-24T19:41:25Z",
       "link": "https://es.investing.com/news/company-news/canstar-resources-cierra-colocacion-privada-de-acciones-por-c523625-93CH-3974460",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -31,7 +44,7 @@
     {
       "title": "Fusión de Centerspace con IRT prevista para el 4 de enero; dividendo declarado",
       "source": "Investing.com ES",
-      "published": "2026-12-24T19:31:16Z",
+      "published": "2026-12-24T19:41:25Z",
       "link": "https://es.investing.com/news/company-news/fusion-de-centerspace-con-irt-prevista-para-el-4-de-enero-dividendo-declarado-93CH-3974456",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -41,7 +54,7 @@
     {
       "title": "S&P 500 y acciones de chips caen tras anuncio de Trump sobre ley de exportación",
       "source": "Investing.com ES",
-      "published": "2026-12-24T19:31:16Z",
+      "published": "2026-12-24T19:41:25Z",
       "link": "https://es.investing.com/news/stock-market-news/sp-500-y-acciones-de-chips-caen-tras-anuncio-de-trump-sobre-ley-de-exportacion-3974454",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -57,7 +70,7 @@
     {
       "title": "Las acciones de Liberty Live Holdings alcanzan máximos históricos a 114,25 USD",
       "source": "Investing.com ES",
-      "published": "2026-12-24T19:31:16Z",
+      "published": "2026-12-24T19:41:25Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-liberty-live-holdings-alcanzan-maximos-historicos-a-11425-usd-93CH-3974453",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -67,7 +80,7 @@
     {
       "title": "Ford revierte su advertencia y alerta de fugas de escape al conducir",
       "source": "Investing.com ES",
-      "published": "2026-12-24T19:31:16Z",
+      "published": "2026-12-24T19:41:25Z",
       "link": "https://es.investing.com/news/stock-market-news/ford-revierte-su-advertencia-y-alerta-de-fugas-de-escape-al-conducir-3974450",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -77,7 +90,7 @@
     {
       "title": "Orange y Morrison firman acuerdos definitivos para su ’joint venture’ de centros de datos en Francia",
       "source": "Investing.com ES",
-      "published": "2026-12-24T19:31:16Z",
+      "published": "2026-12-24T19:41:25Z",
       "link": "https://es.investing.com/news/stock-market-news/orange-y-morrison-firman-acuerdos-definitivos-para-su-joint-venture-de-centros-de-datos-en-francia-3974449",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -89,7 +102,7 @@
     {
       "title": "UnitedHealthcare y Jefferson Health alcanzan un nuevo acuerdo de red",
       "source": "Investing.com ES",
-      "published": "2026-12-24T19:31:16Z",
+      "published": "2026-12-24T19:41:25Z",
       "link": "https://es.investing.com/news/company-news/unitedhealthcare-y-jefferson-health-alcanzan-un-nuevo-acuerdo-de-red-93CH-3974447",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -102,7 +115,7 @@
     {
       "title": "La acción de Thermo Fisher Scientific alcanza máximos históricos en 727,58 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-24T19:31:16Z",
+      "published": "2026-12-24T19:41:25Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-thermo-fisher-scientific-alcanza-maximos-historicos-en-72758-dolares-93CH-3974445",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -110,14 +123,41 @@
       "summary": ""
     },
     {
-      "title": "La acción de ADT alcanza un máximo de 52 semanas en 10,00 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T19:31:16Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-adt-alcanza-un-maximo-de-52-semanas-en-1000-dolares-93CH-3974444",
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "source": "MarketWatch",
+      "published": "2026-12-24T19:30:00Z",
+      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "ALV.DE"
+      ],
+      "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”"
+    },
+    {
+      "title": "Should You Buy Main Street Capital Stock Nearly 14% Below Its Record High After Its Latest Dividend Raise?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T19:20:03Z",
+      "link": "https://www.fool.com/investing/2026/12/24/should-you-buy-main-street-capital-stock-nearly-14-below-its-record-high-after-its-latest-dividend-raise/?.tsrc=rss",
+      "sentiment_score": 0.667,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "Despite its latest dividend increase and recent share price decline, Main Street Capital may not be an attractive bargain."
+    },
+    {
+      "title": "Tigress Cuts Nvidia Stock Target to $360, Still 152% Above the Price",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T19:18:20Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tigress-cuts-nvidia-stock-target-191820214.html?.tsrc=rss",
+      "sentiment_score": 0.333,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "Nvidia rose 1.31% Thursday as Tigress Financial kept its Strong Buy rating despite trimming the target from $425."
     },
     {
       "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
@@ -157,6 +197,28 @@
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”"
+    },
+    {
+      "title": "Nvidia Reportedly Gave SpaceX Bigger Rebates in Some Quarters Than All Other Customers Combined. So What’s Left for Nvidia’s Margins?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T18:50:55Z",
+      "link": "https://www.tikr.com/blog/nvidia-reportedly-gave-spacex-bigger-rebates-in-some-quarters-than-all-other-customers-combined-so-whats-left-for-nvidias-margins?ref=yahoofinance&tlnk=yf-261224-fc69w7w4&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "Key TakeawaysNvidia (NVDA) reportedly gave SpaceX (SPCX) larger rebates in some recent quarters than all its other customers combined. SpaceX is reportedly on track to purchase approximately $250 billion of Nvidia chi..."
+    },
+    {
+      "title": "5 Reasons Why Energy Transfer Is My Favorite High-Yield Dividend Stock for 2027",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T18:50:02Z",
+      "link": "https://www.fool.com/investing/2026/12/24/5-reasons-why-energy-transfer-is-my-favorite-high-yield-dividend-stock-for-2027/?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": "Energy Transfer combines a high yield with strong growth."
     },
     {
       "title": "Investors shouldn't obsess over CEOs. Look at Nvidia and American Express.",
@@ -292,35 +354,6 @@
       "summary": "Most of the news surrounding Nvidia in recent months has been headline-driven and focused on the scandal the company has been embroiled in."
     },
     {
-      "title": "Santa Claus Is Finally Giving Wall Street Something to Cheer About",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T18:11:50Z",
-      "link": "https://app.moby.co/home/news/news-santa-claus-is-finally-giving-wall-street-something-to-cheer-about?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLK",
-        "PLTR",
-        "LLY",
-        "ETH-EUR"
-      ],
-      "summary": "Santa’s seasonal stock-market rally is finally off to a good start, but high rates and AI jitters are still hanging over Wall Street."
-    },
-    {
-      "title": "Better Neocloud Stock for 2027: Nebius vs. CoreWeave",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T18:10:01Z",
-      "link": "https://www.fool.com/investing/2026/12/24/better-neocloud-stock-for-2027-nebius-vs-coreweave/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ORCL"
-      ],
-      "summary": "Neoclouds are growing quickly, but there are questions if they're viable businesses."
-    },
-    {
       "title": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
       "source": "MarketWatch",
       "published": "2026-12-24T18:08:00Z",
@@ -331,31 +364,6 @@
         "NVDA"
       ],
       "summary": "Here’s Nvidia’s stock action over the past two years, charted alongside key events."
-    },
-    {
-      "title": "Forget Nvidia: Super Micro Has More Riding on SpaceX’s $250 Billion Chip Plan",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T18:06:23Z",
-      "link": "https://www.tikr.com/blog/forget-nvidia-super-micro-has-more-riding-on-spacexs-250-billion-chip-plan?ref=yahoofinance&tlnk=yf-261224-qjj4cm72&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Key TakeawaysOne unnamed customer took 44% of Super Micro’s $19. 9 billion of sales in the quarter ended Sept."
-    },
-    {
-      "title": "Organigram Gets the Green Light to Buy Aurora Cannabis",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T18:02:15Z",
-      "link": "https://app.moby.co/home/news/news-organigram-gets-the-green-light-to-buy-aurora-cannabis?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Organigram secured overwhelming shareholder support for its Aurora takeover, but Curaleaf’s hostile bid remains on the table."
     },
     {
       "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
@@ -411,19 +419,6 @@
         "ETH-EUR"
       ],
       "summary": "“I participate in a 12-step program and enabling is something we don’t do.”"
-    },
-    {
-      "title": "Cyberattacks are driving the next big AI trade",
-      "source": "MarketWatch",
-      "published": "2026-12-24T16:45:00Z",
-      "link": "https://www.marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Also in Weekend Reads: How AI affects mortgage borrowers, stocks with heavy insider buying, a present to brighten your child’s financial future and the Moneyist’s year-end roundup."
     },
     {
       "title": "El consejo de Imperial Brands, dispuesto a recomendar la última oferta de Altria y Japan Tobacco",
