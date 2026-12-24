@@ -1,13 +1,77 @@
 {
-  "last_updated": "2026-12-24T13:21:20Z",
+  "last_updated": "2026-12-24T13:31:18Z",
   "overall_sentiment": 0.052,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Los rendimientos de EE.UU. se mantienen por encima del 5% tras marcar máximos de dos semanas",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T13:31:18Z",
+      "link": "https://es.investing.com/news/forex-news/los-rendimientos-de-eeuu-se-mantienen-por-encima-del-5-tras-marcar-maximos-de-dos-semanas-3974306",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las mejores opciones de alimentos envasados según BMO",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T13:31:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-mejores-opciones-de-alimentos-envasados-segun-bmo-3974305",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Conagra venderá su negocio canadiense de tomate a Highbury Canco",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T13:31:18Z",
+      "link": "https://es.investing.com/news/company-news/conagra-vendera-su-negocio-canadiense-de-tomate-a-highbury-canco-93CH-3974303",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Quantum X Labs amplía su programa de giroscopios con nuevo diseño óptico",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T13:31:18Z",
+      "link": "https://es.investing.com/news/company-news/quantum-x-labs-amplia-su-programa-de-giroscopios-con-nuevo-diseno-optico-93CH-3974293",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Yum! Brands refinancia un préstamo de 484 millones de dólares y amplía su línea de crédito a 2.000 millones",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T13:31:18Z",
+      "link": "https://es.investing.com/news/company-news/yum-brands-refinancia-un-prestamo-de-484-millones-de-dolares-y-amplia-su-linea-de-credito-a-2000-millones-93CH-3974292",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "China Pharma desconoce la razón de la inusual actividad en su acción",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T13:31:18Z",
+      "link": "https://es.investing.com/news/company-news/china-pharma-desconoce-la-razon-de-la-inusual-actividad-en-su-accion-93CH-3974291",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV",
+        "JNJ",
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Un tribunal holandés ordena a Meta detener la venta de sus gafas inteligentes; la empresa recurrirá la decisión",
       "source": "Investing.com ES",
-      "published": "2026-12-24T13:21:20Z",
+      "published": "2026-12-24T13:31:18Z",
       "link": "https://es.investing.com/news/stock-market-news/un-tribunal-holandes-ordena-a-meta-detener-la-venta-de-sus-gafas-inteligentes-la-empresa-recurrira-la-decision-3974288",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -20,7 +84,7 @@
     {
       "title": "Leerink reitera su calificación sobre Disc Medicine tras la resubmisión del NDA de bitopertin",
       "source": "Investing.com ES",
-      "published": "2026-12-24T13:21:20Z",
+      "published": "2026-12-24T13:31:18Z",
       "link": "https://es.investing.com/news/analyst-ratings/leerink-reitera-su-calificacion-sobre-disc-medicine-tras-la-resubmision-del-nda-de-bitopertin-93CH-3974284",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -32,7 +96,7 @@
     {
       "title": "Leerink mantiene el precio objetivo de Abivax en 148 dólares tras el NDA",
       "source": "Investing.com ES",
-      "published": "2026-12-24T13:21:20Z",
+      "published": "2026-12-24T13:31:18Z",
       "link": "https://es.investing.com/news/analyst-ratings/leerink-mantiene-el-precio-objetivo-de-abivax-en-148-dolares-tras-el-nda-93CH-3974283",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -42,7 +106,7 @@
     {
       "title": "Michael Burry apuesta por la constructora británica Barratt Redrow",
       "source": "Investing.com ES",
-      "published": "2026-12-24T13:21:20Z",
+      "published": "2026-12-24T13:31:18Z",
       "link": "https://es.investing.com/news/stock-market-news/michael-burry-apuesta-por-la-constructora-britanica-barratt-redrow-3974282",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -50,67 +114,39 @@
       "summary": ""
     },
     {
-      "title": "Canaccord mantiene el precio objetivo de Compass Pathways en 20 dólares tras aceptación de la FDA",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T13:21:20Z",
-      "link": "https://es.investing.com/news/analyst-ratings/canaccord-mantiene-el-precio-objetivo-de-compass-pathways-en-20-dolares-tras-aceptacion-de-la-fda-93CH-3974274",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Roth/MKM eleva el precio objetivo de New Era Energy a 21 dólares por acuerdo de arrendamiento de IA",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T13:21:20Z",
-      "link": "https://es.investing.com/news/analyst-ratings/rothmkm-eleva-el-precio-objetivo-de-new-era-energy-a-21-dolares-por-acuerdo-de-arrendamiento-de-ia-93CH-3974273",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Legacy Gold cierra el segundo tramo de su colocación privada por 440.000 C$",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T13:21:20Z",
-      "link": "https://es.investing.com/news/company-news/legacy-gold-cierra-el-segundo-tramo-de-su-colocacion-privada-por-440000-c-93CH-3974271",
+      "title": "Exchange-Traded Funds, Equity Futures Edge Higher Pre-Bell Thursday Amid Holiday-Shortened Week",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T13:26:45Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-132645997.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "GLD",
-        "ADA-EUR"
+        "SPY"
       ],
-      "summary": ""
+      "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was up 0.3% and the actively trad"
     },
     {
-      "title": "Alliance Global Partners eleva el precio objetivo de New Era Energy a 16 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T13:21:20Z",
-      "link": "https://es.investing.com/news/analyst-ratings/alliance-global-partners-eleva-el-precio-objetivo-de-new-era-energy-a-16-dolares-93CH-3974270",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Acciones de tierras raras caen por tregua comercial entre EE.UU. y China",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T13:21:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/acciones-de-tierras-raras-caen-por-tregua-comercial-entre-eeuu-y-china-3974266",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Los futuros de las acciones de Canadá suben en Nochebuena",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T13:21:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/los-futuros-de-las-acciones-de-canada-suben-en-nochebuena-3974285",
-      "sentiment_score": 0.5,
+      "title": "Colgate-Palmolive Hit a 52-Week High in November. Is It Still a Buy?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T13:20:02Z",
+      "link": "https://www.fool.com/investing/2026/12/24/colgate-palmolive-hit-52-week-high-november-is-it-still-buy/?.tsrc=rss",
+      "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
-      "summary": ""
+      "summary": "Things are going well for Colgate-Palmolive, but the Dividend King might not warrant your investment dollars right now."
+    },
+    {
+      "title": "Tesla Delivers Two Cybercabs, but Did Elon Musk Keep His $30,000 Promise?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T13:17:03Z",
+      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64428018/tesla-cybercab-polymarket-dispute?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "TSLA"
+      ],
+      "summary": "Elon Musk appears to have kept his $30,000 Cybercab promise with eight days and $10 to spare. In February, an X user asked Musk if Tesla (NASDAQ:TSLA) would sell a Cybercab to a customer for $30,000 or less before 202..."
     },
     {
       "title": "Is it fair to ask a family member for a loan right before Christmas?",
@@ -149,6 +185,32 @@
       "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”"
     },
     {
+      "title": "A $90 Billion Computing Bill Could Push OpenAI Into Its IPO",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T13:13:18Z",
+      "link": "https://247wallst.com/investing/2026/12/24/a-90-billion-computing-bill-could-push-openai-into-its-ipo/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "ORCL",
+        "PLTR",
+        "ETH-EUR"
+      ],
+      "summary": "OpenAI holds a mountain of cash, yet its biggest supplier is watching a stalled revenue line and a looming deadline. Oracle shareholders may soon learn whether the debt-fueled bet pays off, and which rival looks safer."
+    },
+    {
+      "title": "Can Ford Stock Reach an 8% Profit Margin by 2029?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T13:05:02Z",
+      "link": "https://www.fool.com/investing/2026/12/24/can-ford-stock-reach-an-8-profit-margin-by-2029/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": "Stopping the losses in one division could fix most of this automaker’s profitability problem, but that might not reward shareholders."
+    },
+    {
       "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
       "source": "MarketWatch",
       "published": "2026-12-24T13:05:00Z",
@@ -162,6 +224,35 @@
         "PLTR"
       ],
       "summary": "As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”"
+    },
+    {
+      "title": "China Curbs Are “Economically Irrelevant for Nvidia at Worst,” per Gavin Baker. It Will Sell Every Rubin It Can Make",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T13:01:09Z",
+      "link": "https://www.tikr.com/blog/china-curbs-are-economically-irrelevant-for-nvidia-at-worst-per-gavin-baker-it-will-sell-every-rubin-it-can-make?ref=yahoofinance&tlnk=yf-261224-4543jp4j&.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "NVDA",
+        "LLY"
+      ],
+      "summary": "Key TakeawaysTrump warned that the chip-export bill on his desk could send chip stocks sharply lower, and Jefferies puts up to $44 billion of Nvidia’s data center revenue at risk next year. Gavin Baker calls the curbs..."
+    },
+    {
+      "title": "CoreWeave Has a SpaceX Problem: Same 1.7 GW Today, $250 Billion of Nvidia Chips Reportedly Coming",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T13:00:47Z",
+      "link": "https://www.tikr.com/blog/coreweave-has-a-spacex-problem-same-1-7-gw-today-250-billion-of-nvidia-chips-reportedly-coming?ref=yahoofinance&tlnk=yf-261224-xjgxv3jf&.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "TSM"
+      ],
+      "summary": "Key TakeawaysSpaceX is reportedly on track to buy about $250 billion of Nvidia chips next year. That’s a problem for CoreWeave: SpaceX rents out GPUs from the same 1."
     },
     {
       "title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
@@ -197,7 +288,7 @@
       "summary": "Nvidia used to be one of Cramer’s top tech stocks. Now it’s in the penalty box. See what Cramer has to say about how CEO Jensen Huang’s scandals turned him into an Nvidia seller."
     },
     {
-      "title": "How Nvidia tumbled from its perch as America’s most valuable company — in one chart",
+      "title": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
       "source": "MarketWatch",
       "published": "2026-12-24T12:55:00Z",
       "link": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
@@ -207,20 +298,6 @@
         "NVDA"
       ],
       "summary": "Here’s Nvidia’s stock action over the past two years, charted alongside key events."
-    },
-    {
-      "title": "Jim Cramer vs. Wall Street: 5 Stocks They Disagree On",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T12:54:10Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-vs-wall-street-125410113.html?.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "INTC"
-      ],
-      "summary": "The recent sell-off in the US stock market has exposed differences in how investors view corporate earnings, artificial intelligence spending, and stock valuations heading into 2027. While some see the decline as an o..."
     },
     {
       "title": "Brad Gerstner Is Buying Nvidia and CoreWeave: “Too Cheap to Ignore”",
@@ -288,68 +365,6 @@
       "summary": "Ethereum is evolving, but there is no guarantee it will lead to significant upside."
     },
     {
-      "title": "Anthropic Adds Trump’s “Super Intelligence” to Its IPO Filing After an SEC Letter",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T12:32:42Z",
-      "link": "https://247wallst.com/investing/2026/12/24/anthropic-adds-trumps-super-intelligence-to-its-ipo-filing-after-an-sec-letter/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "INTC",
-        "ETH-EUR"
-      ],
-      "summary": "Anthropic swapped a single phrase in its prospectus without a fight, but SEC staff asked for something far more consequential in the same letter. Shareholders may care more about that second request than the buzzword."
-    },
-    {
-      "title": "Stifel Raises SpaceX Stock Target to $225 After Starship Success",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T12:20:57Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stifel-raises-spacex-stock-target-122057560.html?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "A major rocket recovery milestone strengthens the company's growth outlook."
-    },
-    {
-      "title": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T12:20:02Z",
-      "link": "https://www.fool.com/investing/2026/12/24/heres-the-price-at-which-nvidia-stock-becomes-a-screaming-buy-for-2027/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "The scandal is loud, but the business keeps humming."
-    },
-    {
-      "title": "Here's What a $5,000 Investment in SpaceX Could Be Worth by 2030",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T12:20:02Z",
-      "link": "https://www.fool.com/investing/2026/12/24/here-s-what-a-usd5-000-investment-in-spacex-could-be-worth-by-2030/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TSLA"
-      ],
-      "summary": "Elon Musk's bold prediction is table stakes for a successful investment."
-    },
-    {
-      "title": "Nike Is the Dow's Biggest Loser of 2026. Is It a Buy Before 2027?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T12:20:02Z",
-      "link": "https://www.fool.com/investing/2026/12/24/nike-is-the-dows-biggest-loser-of-2026-is-it-a-buy-before-2027/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "DIA"
-      ],
-      "summary": "The stock has lost more than half of its value this year."
-    },
-    {
       "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
       "source": "MarketWatch",
       "published": "2026-12-24T12:15:00Z",
@@ -360,20 +375,6 @@
         "CAT"
       ],
       "summary": "“Her employer does not offer any retirement plan.”"
-    },
-    {
-      "title": "CoreWeave Cratered 50% in 6 Months: This Citizens Analyst Predicts 220% Gains From Here",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T12:07:02Z",
-      "link": "https://247wallst.com/investing/2026/12/24/coreweave-cratered-50-in-6-months-this-citizens-analyst-predicts-220-gains-from-here/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "BAC"
-      ],
-      "summary": "Record demand and a $132.5 billion backlog could not stop CoreWeave's slide as debt fears took over. One analyst sees a rebound far above the Street, but his call hinges on a financing question the market has not answ..."
     },
     {
       "title": "The Santa Claus rally starts today. Can it snap a historic S&P 500 holiday losing streak?",
