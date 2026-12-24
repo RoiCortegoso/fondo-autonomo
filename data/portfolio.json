@@ -13,9 +13,9 @@
   "winning_trades": 0,
   "losing_trades": 2,
   "eur_usd_rate": 1.0689,
-  "last_updated": "2026-12-24T04:01:14Z",
+  "last_updated": "2026-12-24T04:11:18Z",
   "last_run_status": "OK",
-  "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.06).",
+  "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.07).",
   "positions": [
     {
       "ticker": "IBE.MC",
@@ -49,7 +49,7 @@
       "unrealized_pnl_pct": -0.37,
       "weight_pct": 18.32,
       "opened_at": "2026-12-04T17:26:44Z",
-      "last_signal_score": 0.291
+      "last_signal_score": 0.292
     },
     {
       "ticker": "V",
@@ -66,7 +66,7 @@
       "unrealized_pnl_pct": 3.49,
       "weight_pct": 26.3,
       "opened_at": "2026-12-04T17:38:46Z",
-      "last_signal_score": 0.296
+      "last_signal_score": 0.298
     },
     {
       "ticker": "MA",
@@ -83,7 +83,7 @@
       "unrealized_pnl_pct": 2.29,
       "weight_pct": 14.18,
       "opened_at": "2026-12-04T17:56:05Z",
-      "last_signal_score": 0.4
+      "last_signal_score": 0.403
     },
     {
       "ticker": "TEF.MC",
@@ -100,7 +100,7 @@
       "unrealized_pnl_pct": 5.57,
       "weight_pct": 18.46,
       "opened_at": "2026-12-15T08:31:13Z",
-      "last_signal_score": 0.464
+      "last_signal_score": 0.465
     }
   ],
   "market_snapshot": [
@@ -112,8 +112,8 @@
       "change_1d_pct": 2.05,
       "rsi_14": 61.66,
       "momentum_5d": 10.89,
-      "sentiment": 0.057,
-      "score": 0.611,
+      "sentiment": 0.071,
+      "score": 0.614,
       "above_sma20": true
     },
     {
@@ -124,8 +124,8 @@
       "change_1d_pct": 1.88,
       "rsi_14": 54.65,
       "momentum_5d": 5.86,
-      "sentiment": 0.057,
-      "score": 0.607,
+      "sentiment": 0.071,
+      "score": 0.61,
       "above_sma20": true
     },
     {
@@ -136,8 +136,8 @@
       "change_1d_pct": 2.87,
       "rsi_14": 58.05,
       "momentum_5d": 5.58,
-      "sentiment": 0.057,
-      "score": 0.597,
+      "sentiment": 0.071,
+      "score": 0.6,
       "above_sma20": true
     },
     {
@@ -148,8 +148,8 @@
       "change_1d_pct": -0.25,
       "rsi_14": 56.12,
       "momentum_5d": 4.76,
-      "sentiment": 0.057,
-      "score": 0.57,
+      "sentiment": 0.071,
+      "score": 0.573,
       "above_sma20": true
     },
     {
@@ -160,8 +160,8 @@
       "change_1d_pct": 4.46,
       "rsi_14": 59.09,
       "momentum_5d": 3.98,
-      "sentiment": 0.057,
-      "score": 0.544,
+      "sentiment": 0.071,
+      "score": 0.547,
       "above_sma20": true
     },
     {
@@ -172,8 +172,8 @@
       "change_1d_pct": 2.21,
       "rsi_14": 60.17,
       "momentum_5d": 3.99,
-      "sentiment": 0.057,
-      "score": 0.544,
+      "sentiment": 0.071,
+      "score": 0.547,
       "above_sma20": true
     },
     {
@@ -184,8 +184,8 @@
       "change_1d_pct": -0.14,
       "rsi_14": 68.46,
       "momentum_5d": 16.18,
-      "sentiment": 0.117,
-      "score": 0.511,
+      "sentiment": 0.112,
+      "score": 0.51,
       "above_sma20": true
     },
     {
@@ -196,8 +196,8 @@
       "change_1d_pct": 1.03,
       "rsi_14": 55.5,
       "momentum_5d": 6.0,
-      "sentiment": 0.389,
-      "score": 0.503,
+      "sentiment": 0.393,
+      "score": 0.504,
       "above_sma20": true
     },
     {
@@ -208,8 +208,8 @@
       "change_1d_pct": 0.88,
       "rsi_14": 67.8,
       "momentum_5d": 10.82,
-      "sentiment": 0.057,
-      "score": 0.499,
+      "sentiment": 0.071,
+      "score": 0.502,
       "above_sma20": true
     },
     {
@@ -220,8 +220,8 @@
       "change_1d_pct": 2.52,
       "rsi_14": 62.28,
       "momentum_5d": 8.71,
-      "sentiment": 0.057,
-      "score": 0.499,
+      "sentiment": 0.071,
+      "score": 0.502,
       "above_sma20": true
     },
     {
@@ -232,8 +232,8 @@
       "change_1d_pct": 0.41,
       "rsi_14": 71.16,
       "momentum_5d": 12.66,
-      "sentiment": 0.057,
-      "score": 0.499,
+      "sentiment": 0.071,
+      "score": 0.502,
       "above_sma20": true
     },
     {
@@ -244,8 +244,8 @@
       "change_1d_pct": 2.35,
       "rsi_14": 70.7,
       "momentum_5d": 7.14,
-      "sentiment": 0.057,
-      "score": 0.499,
+      "sentiment": 0.071,
+      "score": 0.502,
       "above_sma20": true
     },
     {
@@ -256,8 +256,8 @@
       "change_1d_pct": 2.3,
       "rsi_14": 58.82,
       "momentum_5d": 2.64,
-      "sentiment": 0.057,
-      "score": 0.499,
+      "sentiment": 0.071,
+      "score": 0.502,
       "above_sma20": true
     },
     {
@@ -268,8 +268,8 @@
       "change_1d_pct": 2.71,
       "rsi_14": 69.49,
       "momentum_5d": 5.83,
-      "sentiment": 0.057,
-      "score": 0.493,
+      "sentiment": 0.071,
+      "score": 0.496,
       "above_sma20": true
     },
     {
@@ -280,8 +280,8 @@
       "change_1d_pct": 0.24,
       "rsi_14": 63.18,
       "momentum_5d": 9.27,
-      "sentiment": 0.014,
-      "score": 0.49,
+      "sentiment": 0.018,
+      "score": 0.491,
       "above_sma20": true
     },
     {
@@ -292,8 +292,8 @@
       "change_1d_pct": 2.46,
       "rsi_14": 66.81,
       "momentum_5d": 10.69,
-      "sentiment": 0.014,
-      "score": 0.49,
+      "sentiment": 0.018,
+      "score": 0.491,
       "above_sma20": true
     },
     {
@@ -304,8 +304,8 @@
       "change_1d_pct": 0.47,
       "rsi_14": 60.53,
       "momentum_5d": 2.24,
-      "sentiment": 0.057,
-      "score": 0.486,
+      "sentiment": 0.071,
+      "score": 0.489,
       "above_sma20": true
     },
     {
@@ -316,8 +316,8 @@
       "change_1d_pct": 1.5,
       "rsi_14": 63.1,
       "momentum_5d": 5.12,
-      "sentiment": 0.057,
-      "score": 0.47,
+      "sentiment": 0.071,
+      "score": 0.472,
       "above_sma20": true
     },
     {
@@ -328,8 +328,8 @@
       "change_1d_pct": 4.19,
       "rsi_14": 70.7,
       "momentum_5d": 5.21,
-      "sentiment": 0.014,
-      "score": 0.464,
+      "sentiment": 0.018,
+      "score": 0.465,
       "above_sma20": true
     },
     {
@@ -340,8 +340,8 @@
       "change_1d_pct": 4.5,
       "rsi_14": 67.47,
       "momentum_5d": 4.36,
-      "sentiment": 0.057,
-      "score": 0.444,
+      "sentiment": 0.071,
+      "score": 0.447,
       "above_sma20": true
     },
     {
@@ -352,8 +352,8 @@
       "change_1d_pct": 4.57,
       "rsi_14": 60.79,
       "momentum_5d": 6.75,
-      "sentiment": 0.057,
-      "score": 0.436,
+      "sentiment": 0.071,
+      "score": 0.439,
       "above_sma20": true
     },
     {
@@ -364,8 +364,8 @@
       "change_1d_pct": 0.15,
       "rsi_14": 53.76,
       "momentum_5d": 7.31,
-      "sentiment": 0.057,
-      "score": 0.436,
+      "sentiment": 0.071,
+      "score": 0.439,
       "above_sma20": true
     },
     {
@@ -376,8 +376,8 @@
       "change_1d_pct": 0.36,
       "rsi_14": 55.37,
       "momentum_5d": 8.25,
-      "sentiment": 0.014,
-      "score": 0.428,
+      "sentiment": 0.018,
+      "score": 0.429,
       "above_sma20": true
     },
     {
@@ -388,8 +388,8 @@
       "change_1d_pct": 0.46,
       "rsi_14": 53.71,
       "momentum_5d": 7.3,
-      "sentiment": 0.014,
-      "score": 0.428,
+      "sentiment": 0.018,
+      "score": 0.429,
       "above_sma20": true
     },
     {
@@ -400,8 +400,8 @@
       "change_1d_pct": 0.63,
       "rsi_14": 60.63,
       "momentum_5d": 4.9,
-      "sentiment": 0.057,
-      "score": 0.4,
+      "sentiment": 0.071,
+      "score": 0.403,
       "above_sma20": true
     },
     {
@@ -412,8 +412,8 @@
       "change_1d_pct": 3.18,
       "rsi_14": 60.29,
       "momentum_5d": 4.2,
-      "sentiment": 0.057,
-      "score": 0.376,
+      "sentiment": 0.071,
+      "score": 0.379,
       "above_sma20": true
     },
     {
@@ -424,8 +424,8 @@
       "change_1d_pct": 1.48,
       "rsi_14": 52.48,
       "momentum_5d": 6.22,
-      "sentiment": 0.057,
-      "score": 0.366,
+      "sentiment": 0.071,
+      "score": 0.369,
       "above_sma20": true
     },
     {
@@ -436,8 +436,8 @@
       "change_1d_pct": -2.56,
       "rsi_14": 49.94,
       "momentum_5d": 5.41,
-      "sentiment": 0.057,
-      "score": 0.347,
+      "sentiment": 0.071,
+      "score": 0.35,
       "above_sma20": true
     },
     {
@@ -448,8 +448,8 @@
       "change_1d_pct": 2.34,
       "rsi_14": 57.77,
       "momentum_5d": 3.25,
-      "sentiment": 0.057,
-      "score": 0.345,
+      "sentiment": 0.071,
+      "score": 0.348,
       "above_sma20": true
     },
     {
@@ -460,8 +460,8 @@
       "change_1d_pct": 1.41,
       "rsi_14": 62.43,
       "momentum_5d": 1.39,
-      "sentiment": 0.057,
-      "score": 0.345,
+      "sentiment": 0.071,
+      "score": 0.348,
       "above_sma20": true
     },
     {
@@ -472,8 +472,8 @@
       "change_1d_pct": 2.51,
       "rsi_14": 64.97,
       "momentum_5d": 1.65,
-      "sentiment": 0.014,
-      "score": 0.345,
+      "sentiment": 0.018,
+      "score": 0.346,
       "above_sma20": true
     },
     {
@@ -484,8 +484,8 @@
       "change_1d_pct": 1.45,
       "rsi_14": 59.0,
       "momentum_5d": 3.14,
-      "sentiment": 0.014,
-      "score": 0.332,
+      "sentiment": 0.018,
+      "score": 0.333,
       "above_sma20": true
     },
     {
@@ -496,8 +496,8 @@
       "change_1d_pct": 3.27,
       "rsi_14": 66.08,
       "momentum_5d": 7.2,
-      "sentiment": 0.057,
-      "score": 0.324,
+      "sentiment": 0.071,
+      "score": 0.327,
       "above_sma20": true
     },
     {
@@ -508,8 +508,8 @@
       "change_1d_pct": 0.67,
       "rsi_14": 64.52,
       "momentum_5d": 9.88,
-      "sentiment": 0.057,
-      "score": 0.324,
+      "sentiment": 0.071,
+      "score": 0.327,
       "above_sma20": true
     },
     {
@@ -520,8 +520,8 @@
       "change_1d_pct": 0.24,
       "rsi_14": 53.86,
       "momentum_5d": 2.53,
-      "sentiment": 0.057,
-      "score": 0.321,
+      "sentiment": 0.071,
+      "score": 0.324,
       "above_sma20": true
     },
     {
@@ -532,8 +532,8 @@
       "change_1d_pct": 0.42,
       "rsi_14": 62.7,
       "momentum_5d": 5.15,
-      "sentiment": 0.057,
-      "score": 0.296,
+      "sentiment": 0.071,
+      "score": 0.298,
       "above_sma20": true
     },
     {
@@ -544,8 +544,8 @@
       "change_1d_pct": 0.85,
       "rsi_14": 56.77,
       "momentum_5d": 1.89,
-      "sentiment": 0.014,
-      "score": 0.291,
+      "sentiment": 0.018,
+      "score": 0.292,
       "above_sma20": true
     },
     {
@@ -556,8 +556,8 @@
       "change_1d_pct": 0.69,
       "rsi_14": 60.18,
       "momentum_5d": 1.37,
-      "sentiment": 0.057,
-      "score": 0.282,
+      "sentiment": 0.071,
+      "score": 0.285,
       "above_sma20": true
     },
     {
@@ -568,8 +568,20 @@
       "change_1d_pct": 0.27,
       "rsi_14": 62.92,
       "momentum_5d": 4.94,
-      "sentiment": 0.014,
-      "score": 0.28,
+      "sentiment": 0.018,
+      "score": 0.281,
+      "above_sma20": true
+    },
+    {
+      "ticker": "ADA-EUR",
+      "name": "Cardano (EUR)",
+      "category": "Cripto",
+      "price_eur": 0.12,
+      "change_1d_pct": -2.02,
+      "rsi_14": 44.8,
+      "momentum_5d": -2.86,
+      "sentiment": 0.768,
+      "score": 0.276,
       "above_sma20": true
     },
     {
@@ -580,8 +592,8 @@
       "change_1d_pct": 0.93,
       "rsi_14": 46.9,
       "momentum_5d": 6.99,
-      "sentiment": 0.389,
-      "score": 0.258,
+      "sentiment": 0.393,
+      "score": 0.259,
       "above_sma20": true
     },
     {
@@ -592,20 +604,20 @@
       "change_1d_pct": 1.98,
       "rsi_14": 52.96,
       "momentum_5d": 7.54,
-      "sentiment": 0.389,
-      "score": 0.258,
+      "sentiment": 0.393,
+      "score": 0.259,
       "above_sma20": true
     },
     {
       "ticker": "ETH-EUR",
       "name": "Ethereum (EUR)",
       "category": "Cripto",
-      "price_eur": 1429.96,
-      "change_1d_pct": -0.94,
-      "rsi_14": 49.63,
-      "momentum_5d": 0.76,
-      "sentiment": 0.389,
-      "score": 0.258,
+      "price_eur": 1429.22,
+      "change_1d_pct": -1.0,
+      "rsi_14": 49.57,
+      "momentum_5d": 0.71,
+      "sentiment": 0.393,
+      "score": 0.257,
       "above_sma20": true
     },
     {
@@ -616,8 +628,8 @@
       "change_1d_pct": 0.95,
       "rsi_14": 64.18,
       "momentum_5d": 3.1,
-      "sentiment": 0.057,
-      "score": 0.227,
+      "sentiment": 0.071,
+      "score": 0.23,
       "above_sma20": true
     },
     {
@@ -628,32 +640,8 @@
       "change_1d_pct": 0.93,
       "rsi_14": 52.94,
       "momentum_5d": 6.38,
-      "sentiment": 0.117,
-      "score": 0.203,
-      "above_sma20": true
-    },
-    {
-      "ticker": "ADA-EUR",
-      "name": "Cardano (EUR)",
-      "category": "Cripto",
-      "price_eur": 0.12,
-      "change_1d_pct": -1.94,
-      "rsi_14": 44.9,
-      "momentum_5d": -2.78,
-      "sentiment": 0.389,
-      "score": 0.203,
-      "above_sma20": true
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corp.",
-      "category": "Tech EEUU",
-      "price_eur": 130.55,
-      "change_1d_pct": 3.42,
-      "rsi_14": 45.97,
-      "momentum_5d": 13.19,
-      "sentiment": 0.061,
-      "score": 0.192,
+      "sentiment": 0.112,
+      "score": 0.202,
       "above_sma20": true
     },
     {
@@ -664,8 +652,8 @@
       "change_1d_pct": -0.39,
       "rsi_14": 53.2,
       "momentum_5d": 8.57,
-      "sentiment": 0.057,
-      "score": 0.191,
+      "sentiment": 0.071,
+      "score": 0.194,
       "above_sma20": true
     },
     {
@@ -676,8 +664,20 @@
       "change_1d_pct": 0.72,
       "rsi_14": 54.2,
       "momentum_5d": 7.15,
-      "sentiment": 0.057,
-      "score": 0.191,
+      "sentiment": 0.071,
+      "score": 0.194,
+      "above_sma20": true
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp.",
+      "category": "Tech EEUU",
+      "price_eur": 130.55,
+      "change_1d_pct": 3.42,
+      "rsi_14": 45.97,
+      "momentum_5d": 13.19,
+      "sentiment": 0.065,
+      "score": 0.193,
       "above_sma20": true
     },
     {
@@ -688,8 +688,8 @@
       "change_1d_pct": 3.11,
       "rsi_14": 69.15,
       "momentum_5d": 1.97,
-      "sentiment": 0.057,
-      "score": 0.19,
+      "sentiment": 0.071,
+      "score": 0.192,
       "above_sma20": true
     },
     {
@@ -700,7 +700,7 @@
       "change_1d_pct": 1.75,
       "rsi_14": 63.53,
       "momentum_5d": 2.23,
-      "sentiment": 0.014,
+      "sentiment": 0.018,
       "score": 0.19,
       "above_sma20": true
     },
@@ -712,8 +712,8 @@
       "change_1d_pct": 0.52,
       "rsi_14": 47.29,
       "momentum_5d": 9.24,
-      "sentiment": 0.014,
-      "score": 0.183,
+      "sentiment": 0.018,
+      "score": 0.184,
       "above_sma20": true
     },
     {
@@ -724,8 +724,8 @@
       "change_1d_pct": 0.58,
       "rsi_14": 51.89,
       "momentum_5d": 4.92,
-      "sentiment": 0.057,
-      "score": 0.155,
+      "sentiment": 0.071,
+      "score": 0.158,
       "above_sma20": true
     },
     {
@@ -736,8 +736,20 @@
       "change_1d_pct": 1.96,
       "rsi_14": 51.23,
       "momentum_5d": 4.89,
-      "sentiment": 0.057,
-      "score": 0.154,
+      "sentiment": 0.071,
+      "score": 0.157,
+      "above_sma20": true
+    },
+    {
+      "ticker": "BTC-EUR",
+      "name": "Bitcoin (EUR)",
+      "category": "Cripto",
+      "price_eur": 44077.7,
+      "change_1d_pct": -1.69,
+      "rsi_14": 42.84,
+      "momentum_5d": 2.94,
+      "sentiment": 0.071,
+      "score": 0.155,
       "above_sma20": true
     },
     {
@@ -748,20 +760,8 @@
       "change_1d_pct": 0.79,
       "rsi_14": 55.17,
       "momentum_5d": 5.85,
-      "sentiment": -0.111,
-      "score": 0.153,
-      "above_sma20": true
-    },
-    {
-      "ticker": "BTC-EUR",
-      "name": "Bitcoin (EUR)",
-      "category": "Cripto",
-      "price_eur": 44086.3,
-      "change_1d_pct": -1.67,
-      "rsi_14": 42.86,
-      "momentum_5d": 2.96,
-      "sentiment": 0.057,
-      "score": 0.153,
+      "sentiment": -0.107,
+      "score": 0.154,
       "above_sma20": true
     },
     {
@@ -772,8 +772,8 @@
       "change_1d_pct": 0.75,
       "rsi_14": 51.43,
       "momentum_5d": 4.71,
-      "sentiment": 0.057,
-      "score": 0.148,
+      "sentiment": 0.071,
+      "score": 0.151,
       "above_sma20": true
     },
     {
@@ -784,7 +784,19 @@
       "change_1d_pct": -0.06,
       "rsi_14": 52.17,
       "momentum_5d": 4.67,
-      "sentiment": 0.057,
+      "sentiment": 0.071,
+      "score": 0.15,
+      "above_sma20": true
+    },
+    {
+      "ticker": "SIE.DE",
+      "name": "Siemens AG",
+      "category": "Europa",
+      "price_eur": 263.55,
+      "change_1d_pct": 2.17,
+      "rsi_14": 52.51,
+      "momentum_5d": 4.58,
+      "sentiment": 0.071,
       "score": 0.147,
       "above_sma20": true
     },
@@ -796,20 +808,8 @@
       "change_1d_pct": 1.83,
       "rsi_14": 49.09,
       "momentum_5d": 4.89,
-      "sentiment": 0.014,
-      "score": 0.146,
-      "above_sma20": true
-    },
-    {
-      "ticker": "SIE.DE",
-      "name": "Siemens AG",
-      "category": "Europa",
-      "price_eur": 263.55,
-      "change_1d_pct": 2.17,
-      "rsi_14": 52.51,
-      "momentum_5d": 4.58,
-      "sentiment": 0.057,
-      "score": 0.144,
+      "sentiment": 0.018,
+      "score": 0.147,
       "above_sma20": true
     },
     {
@@ -820,8 +820,8 @@
       "change_1d_pct": 0.86,
       "rsi_14": 48.07,
       "momentum_5d": 4.8,
-      "sentiment": 0.014,
-      "score": 0.143,
+      "sentiment": 0.018,
+      "score": 0.144,
       "above_sma20": true
     },
     {
@@ -832,8 +832,8 @@
       "change_1d_pct": 0.29,
       "rsi_14": 47.46,
       "momentum_5d": 4.4,
-      "sentiment": 0.057,
-      "score": 0.138,
+      "sentiment": 0.071,
+      "score": 0.141,
       "above_sma20": true
     },
     {
@@ -844,8 +844,8 @@
       "change_1d_pct": -0.1,
       "rsi_14": 49.66,
       "momentum_5d": 3.27,
-      "sentiment": 0.389,
-      "score": 0.132,
+      "sentiment": 0.393,
+      "score": 0.133,
       "above_sma20": false
     },
     {
@@ -856,32 +856,20 @@
       "change_1d_pct": -1.66,
       "rsi_14": 47.85,
       "momentum_5d": -1.25,
-      "sentiment": 0.057,
-      "score": 0.125,
+      "sentiment": 0.071,
+      "score": 0.128,
       "above_sma20": true
     },
     {
       "ticker": "SOL-EUR",
       "name": "Solana (EUR)",
       "category": "Cripto",
-      "price_eur": 55.24,
-      "change_1d_pct": -2.13,
-      "rsi_14": 44.49,
-      "momentum_5d": 2.2,
-      "sentiment": 0.014,
+      "price_eur": 55.23,
+      "change_1d_pct": -2.15,
+      "rsi_14": 44.47,
+      "momentum_5d": 2.18,
+      "sentiment": 0.018,
       "score": 0.119,
-      "above_sma20": true
-    },
-    {
-      "ticker": "SMH",
-      "name": "VanEck Semiconductor ETF",
-      "category": "ETF Sectorial",
-      "price_eur": 419.38,
-      "change_1d_pct": 1.0,
-      "rsi_14": 48.92,
-      "momentum_5d": 3.97,
-      "sentiment": 0.014,
-      "score": 0.115,
       "above_sma20": true
     },
     {
@@ -892,8 +880,20 @@
       "change_1d_pct": 0.79,
       "rsi_14": 50.21,
       "momentum_5d": 3.72,
-      "sentiment": 0.057,
-      "score": 0.115,
+      "sentiment": 0.071,
+      "score": 0.118,
+      "above_sma20": true
+    },
+    {
+      "ticker": "SMH",
+      "name": "VanEck Semiconductor ETF",
+      "category": "ETF Sectorial",
+      "price_eur": 419.38,
+      "change_1d_pct": 1.0,
+      "rsi_14": 48.92,
+      "momentum_5d": 3.97,
+      "sentiment": 0.018,
+      "score": 0.116,
       "above_sma20": true
     },
     {
@@ -904,8 +904,8 @@
       "change_1d_pct": 0.26,
       "rsi_14": 52.8,
       "momentum_5d": 8.45,
-      "sentiment": -0.361,
-      "score": 0.108,
+      "sentiment": -0.357,
+      "score": 0.109,
       "above_sma20": true
     },
     {
@@ -916,8 +916,8 @@
       "change_1d_pct": 0.45,
       "rsi_14": 50.76,
       "momentum_5d": 8.5,
-      "sentiment": -0.361,
-      "score": 0.108,
+      "sentiment": -0.357,
+      "score": 0.109,
       "above_sma20": true
     },
     {
@@ -928,8 +928,8 @@
       "change_1d_pct": 0.15,
       "rsi_14": 52.18,
       "momentum_5d": 8.19,
-      "sentiment": -0.361,
-      "score": 0.108,
+      "sentiment": -0.357,
+      "score": 0.109,
       "above_sma20": true
     },
     {
@@ -940,8 +940,8 @@
       "change_1d_pct": 1.39,
       "rsi_14": 52.27,
       "momentum_5d": 6.93,
-      "sentiment": -0.361,
-      "score": 0.108,
+      "sentiment": -0.357,
+      "score": 0.109,
       "above_sma20": true
     },
     {
@@ -952,20 +952,8 @@
       "change_1d_pct": -0.23,
       "rsi_14": 48.85,
       "momentum_5d": 3.34,
-      "sentiment": 0.057,
-      "score": 0.103,
-      "above_sma20": true
-    },
-    {
-      "ticker": "XRP-EUR",
-      "name": "XRP (EUR)",
-      "category": "Cripto",
-      "price_eur": 0.73,
-      "change_1d_pct": 0.18,
-      "rsi_14": 43.48,
-      "momentum_5d": 1.13,
-      "sentiment": 0.057,
-      "score": 0.092,
+      "sentiment": 0.071,
+      "score": 0.106,
       "above_sma20": true
     },
     {
@@ -976,7 +964,19 @@
       "change_1d_pct": 0.5,
       "rsi_14": 47.52,
       "momentum_5d": 2.85,
-      "sentiment": 0.057,
+      "sentiment": 0.071,
+      "score": 0.089,
+      "above_sma20": true
+    },
+    {
+      "ticker": "XRP-EUR",
+      "name": "XRP (EUR)",
+      "category": "Cripto",
+      "price_eur": 0.73,
+      "change_1d_pct": -0.07,
+      "rsi_14": 43.09,
+      "momentum_5d": 0.87,
+      "sentiment": 0.071,
       "score": 0.086,
       "above_sma20": true
     },
@@ -988,8 +988,8 @@
       "change_1d_pct": 0.67,
       "rsi_14": 53.63,
       "momentum_5d": -1.6,
-      "sentiment": 0.057,
-      "score": 0.078,
+      "sentiment": 0.071,
+      "score": 0.081,
       "above_sma20": false
     },
     {
@@ -1000,8 +1000,8 @@
       "change_1d_pct": -3.97,
       "rsi_14": 47.77,
       "momentum_5d": 3.47,
-      "sentiment": -0.361,
-      "score": 0.023,
+      "sentiment": -0.357,
+      "score": 0.024,
       "above_sma20": true
     },
     {
@@ -1012,8 +1012,8 @@
       "change_1d_pct": 1.21,
       "rsi_14": 41.95,
       "momentum_5d": 6.14,
-      "sentiment": 0.014,
-      "score": -0.035,
+      "sentiment": 0.018,
+      "score": -0.034,
       "above_sma20": false
     },
     {
@@ -1024,8 +1024,8 @@
       "change_1d_pct": -0.55,
       "rsi_14": 31.8,
       "momentum_5d": 1.15,
-      "sentiment": 0.057,
-      "score": -0.088,
+      "sentiment": 0.071,
+      "score": -0.085,
       "above_sma20": false
     },
     {
@@ -1036,8 +1036,8 @@
       "change_1d_pct": 0.24,
       "rsi_14": 47.49,
       "momentum_5d": 7.23,
-      "sentiment": 0.057,
-      "score": -0.089,
+      "sentiment": 0.071,
+      "score": -0.086,
       "above_sma20": false
     },
     {
@@ -1048,8 +1048,8 @@
       "change_1d_pct": 0.49,
       "rsi_14": 45.93,
       "momentum_5d": 5.82,
-      "sentiment": 0.057,
-      "score": -0.095,
+      "sentiment": 0.071,
+      "score": -0.092,
       "above_sma20": false
     },
     {
@@ -1060,8 +1060,8 @@
       "change_1d_pct": 0.78,
       "rsi_14": 42.76,
       "momentum_5d": 3.0,
-      "sentiment": 0.057,
-      "score": -0.126,
+      "sentiment": 0.071,
+      "score": -0.123,
       "above_sma20": false
     },
     {
@@ -1072,8 +1072,8 @@
       "change_1d_pct": 0.26,
       "rsi_14": 49.86,
       "momentum_5d": 4.85,
-      "sentiment": 0.057,
-      "score": -0.127,
+      "sentiment": 0.071,
+      "score": -0.124,
       "above_sma20": false
     },
     {
@@ -1084,8 +1084,8 @@
       "change_1d_pct": 0.41,
       "rsi_14": 42.98,
       "momentum_5d": 0.99,
-      "sentiment": 0.389,
-      "score": -0.127,
+      "sentiment": 0.393,
+      "score": -0.126,
       "above_sma20": false
     },
     {
@@ -1096,8 +1096,8 @@
       "change_1d_pct": 0.93,
       "rsi_14": 43.96,
       "momentum_5d": 2.75,
-      "sentiment": 0.057,
-      "score": -0.134,
+      "sentiment": 0.071,
+      "score": -0.132,
       "above_sma20": false
     },
     {
@@ -1108,8 +1108,8 @@
       "change_1d_pct": 0.84,
       "rsi_14": 43.52,
       "momentum_5d": 2.4,
-      "sentiment": 0.057,
-      "score": -0.146,
+      "sentiment": 0.071,
+      "score": -0.143,
       "above_sma20": false
     },
     {
@@ -1120,7 +1120,7 @@
       "change_1d_pct": 1.46,
       "rsi_14": 41.73,
       "momentum_5d": 2.47,
-      "sentiment": 0.014,
+      "sentiment": 0.018,
       "score": -0.152,
       "above_sma20": false
     },
@@ -1132,7 +1132,7 @@
       "change_1d_pct": 0.85,
       "rsi_14": 43.32,
       "momentum_5d": 0.13,
-      "sentiment": 0.389,
+      "sentiment": 0.393,
       "score": -0.155,
       "above_sma20": false
     },
@@ -1144,8 +1144,8 @@
       "change_1d_pct": -0.6,
       "rsi_14": 38.68,
       "momentum_5d": 1.67,
-      "sentiment": 0.057,
-      "score": -0.17,
+      "sentiment": 0.071,
+      "score": -0.168,
       "above_sma20": false
     },
     {
@@ -1156,8 +1156,8 @@
       "change_1d_pct": 0.0,
       "rsi_14": 45.03,
       "momentum_5d": -1.76,
-      "sentiment": 0.057,
-      "score": -0.172,
+      "sentiment": 0.071,
+      "score": -0.169,
       "above_sma20": false
     },
     {
@@ -1168,8 +1168,8 @@
       "change_1d_pct": -0.46,
       "rsi_14": 22.54,
       "momentum_5d": -1.5,
-      "sentiment": 0.057,
-      "score": -0.176,
+      "sentiment": 0.071,
+      "score": -0.173,
       "above_sma20": false
     },
     {
@@ -1180,8 +1180,8 @@
       "change_1d_pct": 0.37,
       "rsi_14": 48.5,
       "momentum_5d": 3.32,
-      "sentiment": 0.057,
-      "score": -0.178,
+      "sentiment": 0.071,
+      "score": -0.175,
       "above_sma20": false
     },
     {
@@ -1192,8 +1192,8 @@
       "change_1d_pct": 0.55,
       "rsi_14": 48.72,
       "momentum_5d": 3.29,
-      "sentiment": 0.057,
-      "score": -0.179,
+      "sentiment": 0.071,
+      "score": -0.176,
       "above_sma20": false
     },
     {
@@ -1204,8 +1204,8 @@
       "change_1d_pct": 0.78,
       "rsi_14": 40.68,
       "momentum_5d": 1.15,
-      "sentiment": 0.057,
-      "score": -0.188,
+      "sentiment": 0.071,
+      "score": -0.185,
       "above_sma20": false
     },
     {
@@ -1216,8 +1216,8 @@
       "change_1d_pct": 0.83,
       "rsi_14": 50.42,
       "momentum_5d": 2.5,
-      "sentiment": 0.057,
-      "score": -0.205,
+      "sentiment": 0.071,
+      "score": -0.202,
       "above_sma20": false
     },
     {
@@ -1228,8 +1228,8 @@
       "change_1d_pct": 0.68,
       "rsi_14": 41.72,
       "momentum_5d": 0.51,
-      "sentiment": 0.057,
-      "score": -0.209,
+      "sentiment": 0.071,
+      "score": -0.206,
       "above_sma20": false
     },
     {
@@ -1240,8 +1240,8 @@
       "change_1d_pct": 0.44,
       "rsi_14": 47.27,
       "momentum_5d": 1.95,
-      "sentiment": 0.057,
-      "score": -0.224,
+      "sentiment": 0.071,
+      "score": -0.221,
       "above_sma20": false
     },
     {
@@ -1252,8 +1252,8 @@
       "change_1d_pct": 0.67,
       "rsi_14": 36.47,
       "momentum_5d": -0.38,
-      "sentiment": 0.057,
-      "score": -0.239,
+      "sentiment": 0.071,
+      "score": -0.236,
       "above_sma20": false
     },
     {
@@ -1264,8 +1264,8 @@
       "change_1d_pct": 1.03,
       "rsi_14": 45.38,
       "momentum_5d": -1.11,
-      "sentiment": 0.389,
-      "score": -0.259,
+      "sentiment": 0.393,
+      "score": -0.258,
       "above_sma20": false
     },
     {
@@ -1276,8 +1276,8 @@
       "change_1d_pct": 0.47,
       "rsi_14": 46.28,
       "momentum_5d": 0.62,
-      "sentiment": 0.057,
-      "score": -0.268,
+      "sentiment": 0.071,
+      "score": -0.265,
       "above_sma20": false
     },
     {
@@ -1288,8 +1288,8 @@
       "change_1d_pct": 0.88,
       "rsi_14": 39.35,
       "momentum_5d": -1.31,
-      "sentiment": 0.057,
-      "score": -0.27,
+      "sentiment": 0.071,
+      "score": -0.267,
       "above_sma20": false
     },
     {
@@ -1300,8 +1300,8 @@
       "change_1d_pct": 0.29,
       "rsi_14": 40.8,
       "momentum_5d": -1.33,
-      "sentiment": 0.014,
-      "score": -0.279,
+      "sentiment": 0.018,
+      "score": -0.278,
       "above_sma20": false
     }
   ]
