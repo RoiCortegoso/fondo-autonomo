@@ -1,13 +1,85 @@
 {
-  "last_updated": "2026-12-24T17:21:21Z",
-  "overall_sentiment": 0.086,
+  "last_updated": "2026-12-24T17:31:15Z",
+  "overall_sentiment": 0.129,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "¿Por qué sube hoy la acción de MARA Holdings?",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T17:31:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-mara-holdings-93CH-3974442",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de CoreWeave?",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T17:31:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-coreweave-93CH-3974441",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué se dispara hoy la acción de Resources Connection?",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T17:31:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-resources-connection-93CH-3974440",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de Relmada Therapeutics?",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T17:31:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-relmada-therapeutics-93CH-3974439",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de Energy Fuels?",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T17:31:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-energy-fuels-93CH-3974438",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué caen hoy las acciones de WhiteFiber?",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T17:31:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-whitefiber-93CH-3974437",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Apollo negocia vender 300 millones de dólares en deuda de traspasos futbolísticos a Pimco",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T17:31:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/apollo-negocia-vender-300-millones-de-dolares-en-deuda-de-traspasos-futbolisticos-a-pimco-3974435",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Las acciones de Anthropic superan los 2 billones de dólares gracias a sus agentes de IA",
       "source": "Investing.com ES",
-      "published": "2026-12-24T17:21:21Z",
+      "published": "2026-12-24T17:31:15Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-anthropic-superan-los-2-billones-de-dolares-gracias-a-sus-agentes-de-ia-3974432",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +89,7 @@
     {
       "title": "Mizuho reitera su mejor idea en el sector del ocio con esta acción",
       "source": "Investing.com ES",
-      "published": "2026-12-24T17:21:21Z",
+      "published": "2026-12-24T17:31:15Z",
       "link": "https://es.investing.com/news/stock-market-news/mizuho-reitera-su-mejor-idea-en-el-sector-del-ocio-con-esta-accion-3974431",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -29,7 +101,7 @@
     {
       "title": "Dólar canadiense estable en Nochebuena por preocupaciones de crecimiento y fortaleza del dólar estadounidense",
       "source": "Investing.com ES",
-      "published": "2026-12-24T17:21:21Z",
+      "published": "2026-12-24T17:31:15Z",
       "link": "https://es.investing.com/news/forex-news/dolar-canadiense-estable-en-nochebuena-por-preocupaciones-de-crecimiento-y-fortaleza-del-dolar-estadounidense-3974429",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -37,76 +109,31 @@
       "summary": ""
     },
     {
-      "title": "Acciones de WhiteFiber caen un 10% tras advertencia sobre servicios en la nube",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T17:21:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/acciones-de-whitefiber-caen-un-10-tras-advertencia-sobre-servicios-en-la-nube-3974427",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El déficit presupuestario de Canadá se reduce en los primeros siete meses de 2026/27",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T17:21:21Z",
-      "link": "https://es.investing.com/news/economy-news/el-deficit-presupuestario-de-canada-se-reduce-en-los-primeros-siete-meses-de-202627-3974424",
+      "title": "Yorkville Ives Keeps $400 Apple Stock Target, Sees $75 a Share in AI",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T17:28:07Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/yorkville-ives-keeps-400-apple-172807310.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "AMZN"
+        "XLK",
+        "AAPL",
+        "PLTR"
       ],
-      "summary": ""
+      "summary": "Apple rose 0.57% Thursday, leaving the target about 16% above the current price."
     },
     {
-      "title": "FullBeauty reafirma su oferta de compra de 20 millones de dólares por DXLG antes de la votación del 29 de diciembre",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T17:21:21Z",
-      "link": "https://es.investing.com/news/company-news/fullbeauty-reafirma-su-oferta-de-compra-de-20-millones-de-dolares-por-dxlg-antes-de-la-votacion-del-29-de-diciembre-93CH-3974422",
+      "title": "Tesla Sells First Cybercab to a Private Buyer at $29,990 Plus Monthly Fee",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T17:27:55Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-sells-first-cybercab-private-172755759.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Haemonetics alcanza un máximo de 52 semanas en 135,63 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T17:21:21Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-haemonetics-alcanza-un-maximo-de-52-semanas-en-13563-dolares-93CH-3974419",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de TKO alcanza máximos históricos en 226,96 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T17:21:21Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-tko-alcanza-maximos-historicos-en-22696-dolares-93CH-3974418",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de American Tower Corp alcanzan un máximo de 52 semanas en 202,60 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T17:21:21Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-american-tower-corp-alcanzan-un-maximo-de-52-semanas-en-20260-dolares-93CH-3974417",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Targa Resources alcanza máximos históricos en 316,88 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T17:21:21Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-targa-resources-alcanza-maximos-historicos-en-31688-dolares-93CH-3974416",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "SPY",
+        "TSLA"
+      ],
+      "summary": "Tesla rose 0.35% Thursday as a federal safety review of the two-seat vehicle continued."
     },
     {
       "title": "Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip?",
@@ -155,6 +182,19 @@
       "summary": "Russia’s largest bank, Sberbank, has started offering Bitcoin (CRYPTO: $BTC) and Ether (CRYPTO: $ETH) trading..."
     },
     {
+      "title": "How 2026 Became the Year of AI Discomfort",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T17:01:00Z",
+      "link": "https://finance.yahoo.com/video/2026-became-ai-discomfort-170100629.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "For some, 2026 marked AI’s turn from delight to disdain. Host Bob McMillan is joined by WSJ reporter Angel Au-Yeung and deputy tech editor Sam Schechner to unpack the year’s biggest tech moments, including Anthropic’s..."
+    },
+    {
       "title": "Value ETF IUSV Nearly Tripled $100,000 In 10 Years",
       "source": "Yahoo Finance",
       "published": "2026-12-24T17:00:06Z",
@@ -187,16 +227,6 @@
       "summary": "Singapore will charge cloud firm Megaspeed over criminal proceeds in a probe into a $2.5B scheme to smuggle Nvidia AI chips to China."
     },
     {
-      "title": "When Do I Have to Start Taking IRA Withdrawals?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T16:55:24Z",
-      "link": "https://www.trefis.com/stock/spy/articles/638383/when-do-i-have-to-start-taking-ira-withdrawals/2026-12-24?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "If you're in your late fifties to early seventies and much of your savings sits in a traditional IRA, the tax rules will one day make you take some out each year. That day is close for some of you and years off for ot..."
-    },
-    {
       "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
       "source": "MarketWatch",
       "published": "2026-12-24T16:55:00Z",
@@ -225,16 +255,6 @@
         "LINK-EUR"
       ],
       "summary": "All three major US stock indexes rose in late-morning trading Thursday ahead of the long holiday wee"
-    },
-    {
-      "title": "Super Micro Rises 1%, Dell Up 2% as U.S. and China Extend Trade Truce Six Months",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T16:50:31Z",
-      "link": "https://www.tikr.com/blog/super-micro-rises-1-dell-up-2-as-u-s-and-china-extend-trade-truce-six-months?ref=yahoofinance&tlnk=yf-261224-v8r64qr7&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "Key TakeawaysSuper Micro rose 1% today, with Dell and Hewlett Packard Enterprise, after the U. S."
     },
     {
       "title": "OpenAI's Latest Experiment Takes a Surprising Turn",
@@ -305,18 +325,6 @@
         "TSM"
       ],
       "summary": "One customer may account for a third of NVIDIA's 2027 sales, yet SpaceX burns cash, leans on an Apollo lease, and nobody has confirmed a single purchase order. Who is really funding this AI buildout, and can it last?"
-    },
-    {
-      "title": "A Bitcoin Pioneer Just Made a 5-Word Prediction About Satoshi Nakamoto's Estimated $50 Billion Fortune. Should Investors Worry?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T16:42:02Z",
-      "link": "https://www.fool.com/investing/2026/12/24/a-bitcoin-pioneer-just-made-a-5-word-prediction-about-satoshi-nakamoto-s-estimated-usd50-billion-fortune-should-investors-worry/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "BTC-EUR"
-      ],
-      "summary": "If the coins that Satoshi is rumored to own are moved soon, it might make Bitcoin's recent volatility look serene in comparison."
     },
     {
       "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
