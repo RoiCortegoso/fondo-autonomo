@@ -1,13 +1,104 @@
 {
-  "last_updated": "2026-12-24T14:01:18Z",
-  "overall_sentiment": 0.109,
+  "last_updated": "2026-12-24T14:11:17Z",
+  "overall_sentiment": 0.051,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "¿Por qué se dispara hoy la acción de XPLR Infrastructure?",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T14:11:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-xplr-infrastructure-93CH-3974341",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "CAT"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "BMO Capital reitera su calificación Mejor Rendimiento en Morningstar tras actualización de PitchBook",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T14:11:17Z",
+      "link": "https://es.investing.com/news/analyst-ratings/bmo-capital-reitera-su-calificacion-mejor-rendimiento-en-morningstar-tras-actualizacion-de-pitchbook-93CH-3974339",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El Ministerio del Interior de Francia sufre un ciberataque en su sistema de telefonía móvil",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T14:11:17Z",
+      "link": "https://es.investing.com/news/world-news/el-ministerio-del-interior-de-francia-sufre-un-ciberataque-en-su-sistema-de-telefonia-movil-3974337",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El rally de Bitcoin impulsa las acciones de Coinbase, Strategy y Robinhood",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T14:11:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/el-rally-de-bitcoin-impulsa-las-acciones-de-coinbase-strategy-y-robinhood-3974335",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "LLY",
+        "BTC-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Software de facturación VeriFactu: ROKSOM simplifica la adaptación de las pymes a la normativa",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T14:11:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/software-de-facturacion-verifactu-roksom-simplifica-la-adaptacion-de-las-pymes-a-la-normativa-3974332",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Jorge García, el emprendedor que llevó una empresa eléctrica de Toledo a los grandes platós de televisión",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T14:11:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/jorge-garcia-el-emprendedor-que-llevo-una-empresa-electrica-de-toledo-a-los-grandes-platos-de-television-3974331",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Estudios e Inversiones Dos: 70 años creando valor desde la sostenibilidad y la visión a largo plazo",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T14:11:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/estudios-e-inversiones-dos-70-anos-creando-valor-desde-la-sostenibilidad-y-la-vision-a-largo-plazo-3974330",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de XPLR Infrastructure se disparan tras acuerdo de adquisición de Ares a 11 dólares por unidad",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T14:11:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-xplr-infrastructure-se-disparan-tras-acuerdo-de-adquisicion-de-ares-a-11-dolares-por-unidad-3974334",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "CAT"
+      ],
+      "summary": ""
+    },
+    {
       "title": "El trigo de Euronext sube levemente tras la prórroga rusa de la exención arancelaria",
       "source": "Investing.com ES",
-      "published": "2026-12-24T14:01:18Z",
+      "published": "2026-12-24T14:11:17Z",
       "link": "https://es.investing.com/news/commodities-news/el-trigo-de-euronext-sube-levemente-tras-la-prorroga-rusa-de-la-exencion-arancelaria-93CH-3974329",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -17,7 +108,7 @@
     {
       "title": "Un tribunal holandés prohíbe la venta de las gafas inteligentes de Meta en Holanda",
       "source": "Investing.com ES",
-      "published": "2026-12-24T14:01:18Z",
+      "published": "2026-12-24T14:11:17Z",
       "link": "https://es.investing.com/news/stock-market-news/un-tribunal-holandes-prohibe-la-venta-de-las-gafas-inteligentes-de-meta-en-holanda-3974327",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -28,106 +119,80 @@
       "summary": ""
     },
     {
-      "title": "El RBI vende 23.800 millones de dólares netos en el mercado de divisas en octubre",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T14:01:18Z",
-      "link": "https://es.investing.com/news/forex-news/el-rbi-vende-23800-millones-de-dolares-netos-en-el-mercado-de-divisas-en-octubre-93CH-3974324",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "V"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "El antiguo cliente de Nvidia, Megaspeed, será imputado en Singapur",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T14:01:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/el-antiguo-cliente-de-nvidia-megaspeed-sera-imputado-en-singapur-3974325",
+      "title": "Nvidia's biggest fans keep buying the dip as the pros turn to Micron",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T14:10:00Z",
+      "link": "https://finance.yahoo.com/markets/article/nvidias-biggest-fans-keep-buying-the-dip-as-the-pros-turn-to-micron-141000669.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "NVDA"
       ],
-      "summary": ""
+      "summary": "The obsession with Nvidia's stock continues on for some."
     },
     {
-      "title": "Evercore ISI mantiene su calificación In Line en Ingram Micro con objetivo de 30 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T14:01:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/evercore-isi-mantiene-su-calificacion-in-line-en-ingram-micro-con-objetivo-de-30-dolares-93CH-3974309",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Los rendimientos de EE.UU. se mantienen por encima del 5% tras marcar máximos de dos semanas",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T14:01:18Z",
-      "link": "https://es.investing.com/news/forex-news/los-rendimientos-de-eeuu-se-mantienen-por-encima-del-5-tras-marcar-maximos-de-dos-semanas-3974306",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las mejores opciones de alimentos envasados según BMO",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T14:01:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-mejores-opciones-de-alimentos-envasados-segun-bmo-3974305",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Conagra venderá su negocio canadiense de tomate a Highbury Canco",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T14:01:18Z",
-      "link": "https://es.investing.com/news/company-news/conagra-vendera-su-negocio-canadiense-de-tomate-a-highbury-canco-93CH-3974303",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Quantum X Labs amplía su programa de giroscopios con nuevo diseño óptico",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T14:01:18Z",
-      "link": "https://es.investing.com/news/company-news/quantum-x-labs-amplia-su-programa-de-giroscopios-con-nuevo-diseno-optico-93CH-3974293",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Yum! Brands refinancia un préstamo de 484 millones de dólares y amplía su línea de crédito a 2.000 millones",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T14:01:18Z",
-      "link": "https://es.investing.com/news/company-news/yum-brands-refinancia-un-prestamo-de-484-millones-de-dolares-y-amplia-su-linea-de-credito-a-2000-millones-93CH-3974292",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "SK Hynix commits $10B in 2027 to chip and AI ventures fund",
+      "title": "Former Nvidia customer Megaspeed to be charged in Singapore",
       "source": "Yahoo Finance",
-      "published": "2026-12-24T13:57:39Z",
-      "link": "https://finance.yahoo.com/video/sk-hynix-commits-10b-in-2027-to-chip-and-ai-ventures-fund-135739862.html?.tsrc=rss",
+      "published": "2026-12-24T14:03:10Z",
+      "link": "https://finance.yahoo.com/technology/articles/former-nvidia-customer-megaspeed-charged-140310928.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SMH",
+        "NVDA",
+        "ORCL",
+        "QCOM",
+        "INTC",
+        "TSM"
+      ],
+      "summary": "Investing.com -- Megaspeed International, the cloud computing company at the center of allegations that Nvidia chips were diverted to China, is due to be charged in a Singapore court on Monday."
+    },
+    {
+      "title": "Chipmaker NXP landed Austin’s biggest office lease of 2026",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T14:00:00Z",
+      "link": "https://finance.yahoo.com/real-estate/articles/chipmaker-nxp-landed-austin-biggest-140000815.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SMH",
+        "TSLA",
+        "AVGO",
+        "TXN"
+      ],
+      "summary": "(Illustrations by The Real Deal)Austin’s 10 biggest office leases of the year represent some of the region’s biggest economic drivers: chipmakers and Elon Musk’s companies. At the top of the list was NXP Semiconductor..."
+    },
+    {
+      "title": "SpaceX’s Moat Is “100x the Nvidia Moat,” per Sequoia’s Shaun Maguire. Yet SpaceX Reportedly Is Nvidia’s Biggest Buyer",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T13:57:01Z",
+      "link": "https://www.tikr.com/blog/spacexs-moat-is-100x-the-nvidia-moat-per-sequoias-shaun-maguire-yet-spacex-reportedly-is-nvidias-biggest-buyer?ref=yahoofinance&tlnk=yf-261224-6j5r659c&.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "XLK",
         "SMH",
+        "NVDA",
         "QCOM",
         "INTC",
         "PLTR",
-        "LLY",
         "TSM"
       ],
-      "summary": "SK Hynix (SKHY) is reportedly committing $10 billion in 2027 to an externally managed fund that will invest in chips and other AI ventures. Barron's associate editor Al Root joins \"The 8:30\" to discuss where the money..."
+      "summary": "Key TakeawaysSpaceX (SPCX) is reportedly on track to purchase approximately $250 billion of Nvidia (NVDA) chips in 2027. Nvidia’s gross margin has remained above 70% for three consecutive fiscal years, compared with S..."
+    },
+    {
+      "title": "AI Infrastructure Sell-Off: The 3 Best Chip Stocks to Buy With $15,000 for 2027",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T13:49:02Z",
+      "link": "https://www.fool.com/investing/2026/12/24/ai-infrastructure-sell-off-the-3-best-chip-stocks-to-buy-with-usd15-000-for-2027/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "CAT"
+      ],
+      "summary": "It's not too late."
     },
     {
       "title": "Nvidia Has a Stronger Profit Shield Against a Brutal Slump",
@@ -226,29 +291,6 @@
       "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was up 0.3% and the actively trad"
     },
     {
-      "title": "Colgate-Palmolive Hit a 52-Week High in November. Is It Still a Buy?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T13:20:02Z",
-      "link": "https://www.fool.com/investing/2026/12/24/colgate-palmolive-hit-52-week-high-november-is-it-still-buy/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": "Things are going well for Colgate-Palmolive, but the Dividend King might not warrant your investment dollars right now."
-    },
-    {
-      "title": "Tesla Delivers Two Cybercabs, but Did Elon Musk Keep His $30,000 Promise?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T13:17:03Z",
-      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64428018/tesla-cybercab-polymarket-dispute?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "TSLA"
-      ],
-      "summary": "Elon Musk appears to have kept his $30,000 Cybercab promise with eight days and $10 to spare. In February, an X user asked Musk if Tesla (NASDAQ:TSLA) would sell a Cybercab to a customer for $30,000 or less before 202..."
-    },
-    {
       "title": "Is it fair to ask a family member for a loan right before Christmas?",
       "source": "MarketWatch",
       "published": "2026-12-24T13:15:00Z",
@@ -283,37 +325,6 @@
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”"
-    },
-    {
-      "title": "A $90 Billion Computing Bill Could Push OpenAI Into Its IPO",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T13:13:18Z",
-      "link": "https://247wallst.com/investing/2026/12/24/a-90-billion-computing-bill-could-push-openai-into-its-ipo/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "ORCL",
-        "PLTR",
-        "ETH-EUR"
-      ],
-      "summary": "OpenAI holds a mountain of cash, yet its biggest supplier is watching a stalled revenue line and a looming deadline. Oracle shareholders may soon learn whether the debt-fueled bet pays off, and which rival looks safer."
-    },
-    {
-      "title": "“Just Two Stocks,” Micron and Nvidia, Drive About Half of Expected S&P Earnings Growth, Sonders Says. Index Funds Ride Them",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T13:06:33Z",
-      "link": "https://www.tikr.com/blog/just-two-stocks-micron-and-nvidia-drive-about-half-of-expected-sp-earnings-growth-sonders-says-index-funds-ride-them?ref=yahoofinance&tlnk=yf-261224-79vmrg7c&.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysLiz Ann Sonders said 80% of the S&P 500’s expected 16% earnings growth in 2027 comes from tech, and 60% of that from Micron and Nvidia alone. That’s about half of the index’s growth."
     },
     {
       "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
