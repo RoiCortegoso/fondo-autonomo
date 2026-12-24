@@ -1,13 +1,35 @@
 {
-  "last_updated": "2026-12-24T16:23:15Z",
-  "overall_sentiment": 0.09,
+  "last_updated": "2026-12-24T16:31:16Z",
+  "overall_sentiment": 0.143,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Acciones de WhiteFiber caen un 10% tras advertencia sobre servicios en la nube",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T16:31:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/acciones-de-whitefiber-caen-un-10-tras-advertencia-sobre-servicios-en-la-nube-3974427",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El déficit presupuestario de Canadá se reduce en los primeros siete meses de 2026/27",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T16:31:16Z",
+      "link": "https://es.investing.com/news/economy-news/el-deficit-presupuestario-de-canada-se-reduce-en-los-primeros-siete-meses-de-202627-3974424",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "AMZN"
+      ],
+      "summary": ""
+    },
+    {
       "title": "FullBeauty reafirma su oferta de compra de 20 millones de dólares por DXLG antes de la votación del 29 de diciembre",
       "source": "Investing.com ES",
-      "published": "2026-12-24T16:23:15Z",
+      "published": "2026-12-24T16:31:16Z",
       "link": "https://es.investing.com/news/company-news/fullbeauty-reafirma-su-oferta-de-compra-de-20-millones-de-dolares-por-dxlg-antes-de-la-votacion-del-29-de-diciembre-93CH-3974422",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +39,7 @@
     {
       "title": "La acción de Haemonetics alcanza un máximo de 52 semanas en 135,63 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-24T16:23:15Z",
+      "published": "2026-12-24T16:31:16Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-haemonetics-alcanza-un-maximo-de-52-semanas-en-13563-dolares-93CH-3974419",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +49,7 @@
     {
       "title": "La acción de TKO alcanza máximos históricos en 226,96 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-24T16:23:15Z",
+      "published": "2026-12-24T16:31:16Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-tko-alcanza-maximos-historicos-en-22696-dolares-93CH-3974418",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -37,7 +59,7 @@
     {
       "title": "Las acciones de American Tower Corp alcanzan un máximo de 52 semanas en 202,60 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-24T16:23:15Z",
+      "published": "2026-12-24T16:31:16Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-american-tower-corp-alcanzan-un-maximo-de-52-semanas-en-20260-dolares-93CH-3974417",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,7 +69,7 @@
     {
       "title": "La acción de Targa Resources alcanza máximos históricos en 316,88 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-24T16:23:15Z",
+      "published": "2026-12-24T16:31:16Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-targa-resources-alcanza-maximos-historicos-en-31688-dolares-93CH-3974416",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -57,7 +79,7 @@
     {
       "title": "Las acciones de Live Nation Entertainment alcanzan máximos históricos a 197,77 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-24T16:23:15Z",
+      "published": "2026-12-24T16:31:16Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-live-nation-entertainment-alcanzan-maximos-historicos-a-19777-dolares-93CH-3974413",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -70,7 +92,7 @@
     {
       "title": "Las acciones de ZIM alcanzan máximos de 52 semanas en 33,75 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-24T16:23:15Z",
+      "published": "2026-12-24T16:31:16Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-zim-alcanzan-maximos-de-52-semanas-en-3375-dolares-93CH-3974391",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -80,7 +102,7 @@
     {
       "title": "Las acciones de Accelerant Holdings alcanzan un máximo de 52 semanas en 20,06 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-24T16:23:15Z",
+      "published": "2026-12-24T16:31:16Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-accelerant-holdings-alcanzan-un-maximo-de-52-semanas-en-2006-dolares-93CH-3974390",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -88,26 +110,20 @@
       "summary": ""
     },
     {
-      "title": "¿Por qué se dispara hoy la acción de Agility Robotics?",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T16:23:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-agility-robotics-93CH-3974389",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué caen hoy las acciones de Critical Metals?",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T16:23:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-critical-metals-93CH-3974388",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
+      "title": "Not Nvidia. Not Broadcom. Here’s My Top AI Chip Stock to Buy Ahead of 2027",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T16:20:02Z",
+      "link": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-here-s-my-top-ai-chip-stock-to-buy-ahead-of-2027/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "META"
+        "XLK",
+        "SMH",
+        "NVDA",
+        "AVGO",
+        "PLTR"
       ],
-      "summary": ""
+      "summary": "Micron’s valuation makes the stock look like a steal right now."
     },
     {
       "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
@@ -120,6 +136,64 @@
         "CAT"
       ],
       "summary": "“Her employer does not offer any retirement plan.”"
+    },
+    {
+      "title": "NVIDIA Corporation (NVDA): Underweight Position Weighed on Relative Returns",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T16:10:48Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-corporation-nvda-underweight-position-161048403.html?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "John Hancock Investment Management’s Q3 2026 investor letter for the “John Hancock Fundamental Large Cap Core Fund” highlights a 2.30% gain in the S&P 500 Index, driven by strong corporate earnings and enthusiasm for..."
+    },
+    {
+      "title": "Will Stocks Start 2027 Strong? Here's What 25 Years of S&P 500 History Suggests",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T16:09:02Z",
+      "link": "https://www.fool.com/investing/2026/12/24/will-stocks-start-2027-strong-what-25-years-sp-500-history-suggests/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY"
+      ],
+      "summary": "The S&P 500 tends to perform better in some months than others, but its long-term performance tells a more important story."
+    },
+    {
+      "title": "Microsoft Corp. (MSFT) Outperforms as AI Investments Translate into Accelerating Revenue Growth",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T16:08:10Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-corp-msft-outperforms-ai-160810385.html?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "XLK",
+        "MSFT",
+        "PLTR"
+      ],
+      "summary": "John Hancock Investment Management’s Q3 2026 investor letter for the “John Hancock Fundamental Large Cap Core Fund” highlights a 2.30% gain in the S&P 500 Index, driven by strong corporate earnings and enthusiasm for..."
+    },
+    {
+      "title": "This Magnificent Seven Stock Could Surprise Wall Street in 2027",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T16:04:49Z",
+      "link": "https://247wallst.com/investing/2026/12/24/this-magnificent-seven-stock-could-surprise-wall-street-in-2027/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLK",
+        "MSFT",
+        "PLTR"
+      ],
+      "summary": "Microsoft can't build AI capacity fast enough to meet demand, yet its stock is sliding as investors fixate on a $170 billion spending bill. What would it take for the shares to rebound in 2027, and has the company pul..."
     },
     {
       "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
@@ -166,6 +240,37 @@
         "WMT"
       ],
       "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy."
+    },
+    {
+      "title": "Michael Burry Ditched His Nvidia Calls and Bought Broadcom",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T15:53:41Z",
+      "link": "https://247wallst.com/investing/2026/12/24/michael-burry-ditched-his-nvidia-calls-and-bought-broadcom/?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "AVGO",
+        "PLTR",
+        "ETH-EUR"
+      ],
+      "summary": "Michael Burry says the AI bubble has already popped, yet he just put real money behind one chip giant. His own warning about the company, and one risky customer, could decide whether the bet works."
+    },
+    {
+      "title": "AMD CEO Lisa Su Sold 40,000 Shares at About $411 This Month. Now the Stock Trades Near $490 and Is Up 129% This Year",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T15:51:04Z",
+      "link": "https://247wallst.com/investing/2026/12/24/amd-ceo-lisa-su-sold-40000-shares-at-about-411-this-month-now-the-stock-trades-near-490-and-is-up-129-this-year/?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "AMD",
+        "PLTR",
+        "SOL-EUR"
+      ],
+      "summary": "AMD's CEO cashed out part of her stake just before the shares kept climbing, and the chipmaker says demand outruns supply. Does the insider sale signal caution, or does the real risk lurk elsewhere in the AI trade?"
     },
     {
       "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
@@ -245,71 +350,6 @@
       "summary": "For decades, the paycheck got you out of bed. Now, you need a new reason."
     },
     {
-      "title": "Brad Gerstner Says Nvidia and CoreWeave Got ‘Too Cheap to Ignore.’ What if AI Chip Rents Keep Falling?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T15:27:11Z",
-      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64431941/gerstner-nvidia-coreweave-chip-rents?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "DIA",
-        "XLK",
-        "SMH",
-        "NVDA",
-        "PLTR",
-        "BAC"
-      ],
-      "summary": "Brad Gerstner said his firm bought more Nvidia (NASDAQ:NVDA) and CoreWeave (NASDAQ:CRWV) shares because both stocks got \"too cheap to ignore.\" \"Nvidia was down 50%. CoreWeave was down 75%. So that got us back in the m..."
-    },
-    {
-      "title": "I Own Nvidia and Alphabet. Here's What It Would Take for Me to Buy Microsoft Stock in 2027.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T15:24:02Z",
-      "link": "https://www.fool.com/investing/2026/12/24/i-own-nvidia-and-alphabet-here-s-what-it-would-take-for-me-to-buy-microsoft-stock-in-2027/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "NVDA",
-        "GOOGL",
-        "PLTR"
-      ],
-      "summary": "Microsoft is one of the most compelling long-term AI investment opportunities, but I'm waiting for the right price."
-    },
-    {
-      "title": "SpaceX Stock (SPCX): Could It Be the Next Nvidia? A Top Sequoia Investor Thinks So.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T15:24:02Z",
-      "link": "https://www.fool.com/investing/2026/12/24/spacex-stock-spcx-could-it-be-the-next-nvidia-a-top-sequoia-investor-thinks-so/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR",
-        "BAC"
-      ],
-      "summary": "One early backer’s math makes this rocket-and-AI stock look cheap, but only if an unprecedented growth curve shows up."
-    },
-    {
-      "title": "Sam Altman Wants a Federal Agency to Cap How Smart AI Can Get",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T15:23:52Z",
-      "link": "https://247wallst.com/investing/2026/12/24/sam-altman-wants-a-federal-agency-to-cap-how-smart-ai-can-get/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "XLK",
-        "MSFT",
-        "ORCL",
-        "PLTR"
-      ],
-      "summary": "Sam Altman now says a federal agency should limit how smart AI can get, a sharp turn from his earlier stances. Microsoft earns billions from OpenAI, but Oracle and SoftBank may have even more riding on the outcome."
-    },
-    {
       "title": "This retirement tax move spiked 25% over the past year — but millions still risk missing the Dec. 31 deadline",
       "source": "MarketWatch",
       "published": "2026-12-24T15:22:00Z",
@@ -331,49 +371,6 @@
         "PLTR"
       ],
       "summary": "Some software engineers dread babysitting AI agents all day. Others like the challenge of delving deeper into product design."
-    },
-    {
-      "title": "Now, right after the downgrade, is not the time to buy Nvidia",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T15:17:00Z",
-      "link": "https://www.thestreet.com/economy/caution-buying-nvidia-after-downgrade?.tsrc=rss",
-      "sentiment_score": -0.333,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "DIA",
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "The stock slides again after Standard & Poor’s issues a downgrade."
-    },
-    {
-      "title": "Robinhood chief executive lands potential $17 billion pay package",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T15:16:00Z",
-      "link": "https://www.proactiveinvestors.com/companies/news/1104087/robinhood-chief-executive-lands-potential-17-billion-pay-package-1104087.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "TSLA",
-        "LLY",
-        "LINK-EUR"
-      ],
-      "summary": "Robinhood Markets Inc (NASDAQ:HOOD), the online investment platform, has awarded chief executive Vlad Tenev a performance-linked pay package potentially worth $17.3 billion, echoing Tesla’s compensation structure for..."
-    },
-    {
-      "title": "Tesla's Cybercab turns a $29,990 car into recurring revenue",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T15:13:57Z",
-      "link": "https://finance.yahoo.com/video/teslas-cybercab-turns-a-29990-car-into-recurring-revenue-151357054.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "DIA",
-        "TSLA"
-      ],
-      "summary": "Yahoo Finance Executive Editor Brian Sozzi runs down Tesla's (TSLA) move to turn self-driving into a recurring-revenue business, while cautioning about early limits and regulatory scrutiny, after the company delivered..."
     },
     {
       "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
