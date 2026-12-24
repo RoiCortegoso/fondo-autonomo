@@ -1,13 +1,39 @@
 {
-  "last_updated": "2026-12-24T18:21:21Z",
-  "overall_sentiment": 0.129,
+  "last_updated": "2026-12-24T18:31:17Z",
+  "overall_sentiment": 0.114,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Fusión de Centerspace con IRT prevista para el 4 de enero; dividendo declarado",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T18:31:17Z",
+      "link": "https://es.investing.com/news/company-news/fusion-de-centerspace-con-irt-prevista-para-el-4-de-enero-dividendo-declarado-93CH-3974456",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "S&P 500 y acciones de chips caen tras anuncio de Trump sobre ley de exportación",
+      "source": "Investing.com ES",
+      "published": "2026-12-24T18:31:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/sp-500-y-acciones-de-chips-caen-tras-anuncio-de-trump-sobre-ley-de-exportacion-3974454",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "SMH",
+        "QCOM",
+        "INTC",
+        "TSM"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Las acciones de Liberty Live Holdings alcanzan máximos históricos a 114,25 USD",
       "source": "Investing.com ES",
-      "published": "2026-12-24T18:21:21Z",
+      "published": "2026-12-24T18:31:17Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-liberty-live-holdings-alcanzan-maximos-historicos-a-11425-usd-93CH-3974453",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -17,7 +43,7 @@
     {
       "title": "Ford revierte su advertencia y alerta de fugas de escape al conducir",
       "source": "Investing.com ES",
-      "published": "2026-12-24T18:21:21Z",
+      "published": "2026-12-24T18:31:17Z",
       "link": "https://es.investing.com/news/stock-market-news/ford-revierte-su-advertencia-y-alerta-de-fugas-de-escape-al-conducir-3974450",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -27,7 +53,7 @@
     {
       "title": "Orange y Morrison firman acuerdos definitivos para su ’joint venture’ de centros de datos en Francia",
       "source": "Investing.com ES",
-      "published": "2026-12-24T18:21:21Z",
+      "published": "2026-12-24T18:31:17Z",
       "link": "https://es.investing.com/news/stock-market-news/orange-y-morrison-firman-acuerdos-definitivos-para-su-joint-venture-de-centros-de-datos-en-francia-3974449",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,7 +65,7 @@
     {
       "title": "UnitedHealthcare y Jefferson Health alcanzan un nuevo acuerdo de red",
       "source": "Investing.com ES",
-      "published": "2026-12-24T18:21:21Z",
+      "published": "2026-12-24T18:31:17Z",
       "link": "https://es.investing.com/news/company-news/unitedhealthcare-y-jefferson-health-alcanzan-un-nuevo-acuerdo-de-red-93CH-3974447",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -52,7 +78,7 @@
     {
       "title": "La acción de Thermo Fisher Scientific alcanza máximos históricos en 727,58 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-24T18:21:21Z",
+      "published": "2026-12-24T18:31:17Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-thermo-fisher-scientific-alcanza-maximos-historicos-en-72758-dolares-93CH-3974445",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -62,7 +88,7 @@
     {
       "title": "La acción de ADT alcanza un máximo de 52 semanas en 10,00 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-24T18:21:21Z",
+      "published": "2026-12-24T18:31:17Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-adt-alcanza-un-maximo-de-52-semanas-en-1000-dolares-93CH-3974444",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -72,7 +98,7 @@
     {
       "title": "¿Por qué sube hoy la acción de MARA Holdings?",
       "source": "Investing.com ES",
-      "published": "2026-12-24T18:21:21Z",
+      "published": "2026-12-24T18:31:17Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-mara-holdings-93CH-3974442",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -82,7 +108,7 @@
     {
       "title": "¿Por qué sube hoy la acción de CoreWeave?",
       "source": "Investing.com ES",
-      "published": "2026-12-24T18:21:21Z",
+      "published": "2026-12-24T18:31:17Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-coreweave-93CH-3974441",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -90,26 +116,77 @@
       "summary": ""
     },
     {
-      "title": "¿Por qué se dispara hoy la acción de Resources Connection?",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T18:21:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-resources-connection-93CH-3974440",
+      "title": "Apple reclaims title as most valuable company, re-approaches $5T",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T18:24:43Z",
+      "link": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "XLK",
+        "AAPL",
+        "PLTR",
+        "BAC"
+      ],
+      "summary": "Apple (AAPL) is back at the top as the most valuable company in the world, as its market cap nears $5 trillion. Yahoo Finance Executive Editor Brian Sozzi assesses the tech giant's latest stock moves and performance."
     },
     {
-      "title": "¿Por qué sube hoy la acción de Relmada Therapeutics?",
-      "source": "Investing.com ES",
-      "published": "2026-12-24T18:21:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-relmada-therapeutics-93CH-3974439",
-      "sentiment_score": 0.5,
+      "title": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
+      "source": "MarketWatch",
+      "published": "2026-12-24T18:24:00Z",
+      "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "Worried about awkward silence? Make small talk with the best of MarketWatch."
+    },
+    {
+      "title": "Nvidia May Have a Big Problem (And No It Has Nothing to Do With the Jensen Huang Scandal or Violating Export Controls)",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T18:20:02Z",
+      "link": "https://www.fool.com/investing/2026/12/24/nvidia-may-have-a-big-problem-and-no-it-has-nothing-to-do-with-the-jensen-huang-scandal-or-violating-export-controls/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLE",
+        "NVDA",
+        "XOM",
+        "CVX",
+        "TTE.PA"
+      ],
+      "summary": "Most of the news surrounding Nvidia in recent months has been headline-driven and focused on the scandal the company has been embroiled in."
+    },
+    {
+      "title": "Santa Claus Is Finally Giving Wall Street Something to Cheer About",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T18:11:50Z",
+      "link": "https://app.moby.co/home/news/news-santa-claus-is-finally-giving-wall-street-something-to-cheer-about?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
       "matched_tickers": [
-        "ADA-EUR"
+        "SPY",
+        "DIA",
+        "XLK",
+        "PLTR",
+        "LLY",
+        "ETH-EUR"
       ],
-      "summary": ""
+      "summary": "Santa’s seasonal stock-market rally is finally off to a good start, but high rates and AI jitters are still hanging over Wall Street."
+    },
+    {
+      "title": "Better Neocloud Stock for 2027: Nebius vs. CoreWeave",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T18:10:01Z",
+      "link": "https://www.fool.com/investing/2026/12/24/better-neocloud-stock-for-2027-nebius-vs-coreweave/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ORCL"
+      ],
+      "summary": "Neoclouds are growing quickly, but there are questions if they're viable businesses."
     },
     {
       "title": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
@@ -259,24 +336,6 @@
       "summary": "Tesla's latest breakthrough could reshape its long-term revenue model."
     },
     {
-      "title": "Dan Ives' Bold Google Stock Forecast Hinges on Two Bets",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T17:38:28Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/dan-ives-bold-google-stock-173828266.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "GOOGL",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": "Google's custom AI chips are becoming a business themselves."
-    },
-    {
       "title": "Nvidia Stock Climbs as Chipmaker Scores Crucial Court Victory",
       "source": "Yahoo Finance",
       "published": "2026-12-24T17:37:51Z",
@@ -289,47 +348,6 @@
         "PLTR"
       ],
       "summary": "Delaware Ruling Gives Nvidia Powerful Edge Against Investor"
-    },
-    {
-      "title": "Marvell's $6.1 Billion Data Center Business Fuels AI Growth",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T17:37:27Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/marvells-6-1-billion-data-173727448.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "CAT"
-      ],
-      "summary": "The chipmaker is becoming increasingly reliant on AI infrastructure demand."
-    },
-    {
-      "title": "Yorkville Ives Keeps $400 Apple Stock Target, Sees $75 a Share in AI",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T17:28:07Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/yorkville-ives-keeps-400-apple-172807310.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "AAPL",
-        "PLTR"
-      ],
-      "summary": "Apple rose 0.57% Thursday, leaving the target about 16% above the current price."
-    },
-    {
-      "title": "Tesla Sells First Cybercab to a Private Buyer at $29,990 Plus Monthly Fee",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T17:27:55Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-sells-first-cybercab-private-172755759.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "TSLA"
-      ],
-      "summary": "Tesla rose 0.35% Thursday as a federal safety review of the two-seat vehicle continued."
     },
     {
       "title": "Is it fair to ask a family member for a loan right before Christmas?",
@@ -392,18 +410,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution."
-    },
-    {
-      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-      "source": "MarketWatch",
-      "published": "2026-12-24T16:00:00Z",
-      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "WMT"
-      ],
-      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy."
     },
     {
       "title": "El consejo de Imperial Brands, dispuesto a recomendar la última oferta de Altria y Japan Tobacco",
