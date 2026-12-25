@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 2,
   "eur_usd_rate": 1.0716,
-  "last_updated": "2026-12-25T17:11:24Z",
+  "last_updated": "2026-12-25T17:21:25Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7, EEUU. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.14).",
   "positions": [
@@ -348,10 +348,10 @@
       "ticker": "BTC-EUR",
       "name": "Bitcoin (EUR)",
       "category": "Cripto",
-      "price_eur": 46324.7,
-      "change_1d_pct": 0.87,
-      "rsi_14": 49.59,
-      "momentum_5d": 6.61,
+      "price_eur": 46316.0,
+      "change_1d_pct": 0.85,
+      "rsi_14": 49.56,
+      "momentum_5d": 6.59,
       "sentiment": 0.411,
       "score": 0.437,
       "above_sma20": true
@@ -541,11 +541,11 @@
       "name": "XRP (EUR)",
       "category": "Cripto",
       "price_eur": 0.76,
-      "change_1d_pct": 0.22,
-      "rsi_14": 50.14,
-      "momentum_5d": 4.39,
+      "change_1d_pct": -0.05,
+      "rsi_14": 49.74,
+      "momentum_5d": 4.11,
       "sentiment": 0.143,
-      "score": 0.33,
+      "score": 0.321,
       "above_sma20": true
     },
     {
@@ -657,18 +657,6 @@
       "above_sma20": true
     },
     {
-      "ticker": "SOL-EUR",
-      "name": "Solana (EUR)",
-      "category": "Cripto",
-      "price_eur": 57.04,
-      "change_1d_pct": -0.27,
-      "rsi_14": 48.81,
-      "momentum_5d": 2.49,
-      "sentiment": 0.036,
-      "score": 0.245,
-      "above_sma20": true
-    },
-    {
       "ticker": "BRK-B",
       "name": "Berkshire Hathaway",
       "category": "EEUU Blue Chip",
@@ -681,15 +669,15 @@
       "above_sma20": true
     },
     {
-      "ticker": "ETH-EUR",
-      "name": "Ethereum (EUR)",
+      "ticker": "SOL-EUR",
+      "name": "Solana (EUR)",
       "category": "Cripto",
-      "price_eur": 1473.13,
-      "change_1d_pct": 1.14,
-      "rsi_14": 53.66,
-      "momentum_5d": 2.15,
+      "price_eur": 56.94,
+      "change_1d_pct": -0.45,
+      "rsi_14": 48.58,
+      "momentum_5d": 2.31,
       "sentiment": 0.036,
-      "score": 0.234,
+      "score": 0.239,
       "above_sma20": true
     },
     {
@@ -713,6 +701,18 @@
       "rsi_14": 63.36,
       "momentum_5d": 2.67,
       "sentiment": 0.143,
+      "score": 0.23,
+      "above_sma20": true
+    },
+    {
+      "ticker": "ETH-EUR",
+      "name": "Ethereum (EUR)",
+      "category": "Cripto",
+      "price_eur": 1471.48,
+      "change_1d_pct": 1.02,
+      "rsi_14": 53.51,
+      "momentum_5d": 2.04,
+      "sentiment": 0.036,
       "score": 0.23,
       "above_sma20": true
     },
@@ -813,18 +813,6 @@
       "above_sma20": true
     },
     {
-      "ticker": "LINK-EUR",
-      "name": "Chainlink (EUR)",
-      "category": "Cripto",
-      "price_eur": 7.34,
-      "change_1d_pct": -1.02,
-      "rsi_14": 49.68,
-      "momentum_5d": -0.28,
-      "sentiment": 0.143,
-      "score": 0.174,
-      "above_sma20": true
-    },
-    {
       "ticker": "TTE.PA",
       "name": "TotalEnergies SE",
       "category": "Europa",
@@ -834,6 +822,18 @@
       "momentum_5d": 4.75,
       "sentiment": 0.143,
       "score": 0.167,
+      "above_sma20": true
+    },
+    {
+      "ticker": "LINK-EUR",
+      "name": "Chainlink (EUR)",
+      "category": "Cripto",
+      "price_eur": 7.31,
+      "change_1d_pct": -1.36,
+      "rsi_14": 49.21,
+      "momentum_5d": -0.62,
+      "sentiment": 0.143,
+      "score": 0.163,
       "above_sma20": true
     },
     {
@@ -913,11 +913,11 @@
       "name": "Cardano (EUR)",
       "category": "Cripto",
       "price_eur": 0.12,
-      "change_1d_pct": -0.97,
-      "rsi_14": 47.38,
-      "momentum_5d": -2.19,
+      "change_1d_pct": -1.12,
+      "rsi_14": 47.18,
+      "momentum_5d": -2.34,
       "sentiment": 0.036,
-      "score": 0.089,
+      "score": 0.084,
       "above_sma20": true
     },
     {
