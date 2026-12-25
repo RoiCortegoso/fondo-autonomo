@@ -1,13 +1,26 @@
 {
-  "last_updated": "2026-12-25T05:51:31Z",
-  "overall_sentiment": 0.0,
+  "last_updated": "2026-12-25T06:01:20Z",
+  "overall_sentiment": 0.029,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Las acciones de Japón Tobacco suben tras el respaldo de Imperial Brands a la oferta conjunta con Altria",
+      "source": "Investing.com ES",
+      "published": "2026-12-25T06:01:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-japon-tobacco-suben-tras-el-respaldo-de-imperial-brands-a-la-oferta-conjunta-con-altria-3974488",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "EWJ",
+        "BAC"
+      ],
+      "summary": ""
+    },
+    {
       "title": "¿Por qué sube hoy la acción de Japan Tobacco?",
       "source": "Investing.com ES",
-      "published": "2026-12-25T05:51:31Z",
+      "published": "2026-12-25T06:01:20Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-japan-tobacco-93CH-3974485",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -20,9 +33,19 @@
       "summary": ""
     },
     {
+      "title": "¿Por qué las acciones de Toyo Engineering se disparan hoy?",
+      "source": "Investing.com ES",
+      "published": "2026-12-25T06:01:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-toyo-engineering-se-disparan-hoy-93CH-3974487",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Las acciones de tierras raras chinas suben ante el riesgo de represalias por las restricciones de chips de EE.UU.",
       "source": "Investing.com ES",
-      "published": "2026-12-25T05:51:31Z",
+      "published": "2026-12-25T06:01:20Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-tierras-raras-chinas-suben-ante-el-riesgo-de-represalias-por-las-restricciones-de-chips-de-eeuu-3974484",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +60,7 @@
     {
       "title": "Softbank paraliza los planes de OPV de su centro de datos de IA",
       "source": "Investing.com ES",
-      "published": "2026-12-25T05:51:31Z",
+      "published": "2026-12-25T06:01:20Z",
       "link": "https://es.investing.com/news/stock-market-news/softbank-paraliza-los-planes-de-opv-de-su-centro-de-datos-de-ia-3974481",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,7 +70,7 @@
     {
       "title": "El Nikkei cae por las pérdidas en semiconductores; China retrocede",
       "source": "Investing.com ES",
-      "published": "2026-12-25T05:51:31Z",
+      "published": "2026-12-25T06:01:20Z",
       "link": "https://es.investing.com/news/stock-market-news/el-nikkei-cae-por-las-perdidas-en-semiconductores-china-retrocede-3974478",
       "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
@@ -63,7 +86,7 @@
     {
       "title": "La inflación del IPC de Tokio alcanza su nivel más alto en 18 meses en diciembre",
       "source": "Investing.com ES",
-      "published": "2026-12-25T05:51:31Z",
+      "published": "2026-12-25T06:01:20Z",
       "link": "https://es.investing.com/news/economic-indicators/la-inflacion-del-ipc-de-tokio-alcanza-su-nivel-mas-alto-en-18-meses-en-diciembre-3974473",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -73,7 +96,7 @@
     {
       "title": "Citi eleva el precio objetivo de Celsius a 48 dólares y ve recuperación de marca",
       "source": "Investing.com ES",
-      "published": "2026-12-25T05:51:31Z",
+      "published": "2026-12-25T06:01:20Z",
       "link": "https://es.investing.com/news/stock-market-news/citi-eleva-el-precio-objetivo-de-celsius-a-48-dolares-y-ve-recuperacion-de-marca-3974471",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -83,7 +106,7 @@
     {
       "title": "Western Gold cierra primer tramo y recauda 1,56 millones de CAD",
       "source": "Investing.com ES",
-      "published": "2026-12-25T05:51:31Z",
+      "published": "2026-12-25T06:01:20Z",
       "link": "https://es.investing.com/news/company-news/western-gold-cierra-primer-tramo-y-recauda-156-millones-de-cad-93CH-3974469",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -96,36 +119,12 @@
     {
       "title": "Gold Strike Resources cierra una colocación privada de 1,5 millones de dólares canadienses",
       "source": "Investing.com ES",
-      "published": "2026-12-25T05:51:31Z",
+      "published": "2026-12-25T06:01:20Z",
       "link": "https://es.investing.com/news/company-news/gold-strike-resources-cierra-una-colocacion-privada-de-15-millones-de-dolares-canadienses-93CH-3974464",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "GLD",
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Sable Offshore recauda 101,9 millones de dólares en colocación privada con prima",
-      "source": "Investing.com ES",
-      "published": "2026-12-25T05:51:31Z",
-      "link": "https://es.investing.com/news/company-news/sable-offshore-recauda-1019-millones-de-dolares-en-colocacion-privada-con-prima-93CH-3974461",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Canstar Resources cierra colocación privada de acciones por C$523.625",
-      "source": "Investing.com ES",
-      "published": "2026-12-25T05:51:31Z",
-      "link": "https://es.investing.com/news/company-news/canstar-resources-cierra-colocacion-privada-de-acciones-por-c523625-93CH-3974460",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
         "ADA-EUR"
       ],
       "summary": ""
@@ -148,6 +147,19 @@
         "LINK-EUR"
       ],
       "summary": "Some Wall Street analysts view the recent crypto sell-off as a buying opportunity."
+    },
+    {
+      "title": "Trump Moves to Curb White-Collar Job Offshoring, Puts Kroger, Microsoft Under Scrutiny",
+      "source": "Yahoo Finance",
+      "published": "2026-12-25T04:42:40Z",
+      "link": "https://finance.yahoo.com/economy/policy/articles/trump-moves-curb-white-collar-044240702.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "MSFT"
+      ],
+      "summary": "President Donald Trump signed a presidential memorandum on Thursday directing his administration to identify measures that could discourage or prohibit white-collar job offshoring by federal contractors and subcontrac..."
     },
     {
       "title": "Softbank puts AI data center IPO plans on hold amid funding questions- Bloomberg",
@@ -292,21 +304,6 @@
         "UBER"
       ],
       "summary": "Quick Read Tesla plans to hire thousands of additional workers at its Giga Berlin factory as it expands production capacity for its Cybercab robotaxi, according to plant manager André Thierig. The company expects cons..."
-    },
-    {
-      "title": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T23:27:17Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-calls-chip-selloff-overdone-relative-to-ai-buildout-strength-says-hyperscaler-capex-is-the-next-catalyst/cNdlBc2RaJM?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "CAT",
-        "SOL-EUR"
-      ],
-      "summary": "“I think chip stocks are way oversold relative to our view of where fundamentals and the AI buildout is going to be,” Ives said in an appearance on CNBC."
     },
     {
       "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
