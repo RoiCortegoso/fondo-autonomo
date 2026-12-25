@@ -1,13 +1,28 @@
 {
-  "last_updated": "2026-12-25T08:51:20Z",
-  "overall_sentiment": 0.086,
+  "last_updated": "2026-12-25T09:01:29Z",
+  "overall_sentiment": 0.1,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "China advierte de \"contramedidas\" ante las nuevas normas de exportación de chips de EE.UU.",
+      "source": "Investing.com ES",
+      "published": "2026-12-25T09:01:29Z",
+      "link": "https://es.investing.com/news/economy-news/china-advierte-de-contramedidas-ante-las-nuevas-normas-de-exportacion-de-chips-de-eeuu-3974497",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SMH",
+        "QCOM",
+        "INTC",
+        "TSM"
+      ],
+      "summary": ""
+    },
+    {
       "title": "El yuan chino se debilita ante el temor a una guerra comercial por los chips",
       "source": "Investing.com ES",
-      "published": "2026-12-25T08:51:20Z",
+      "published": "2026-12-25T09:01:29Z",
       "link": "https://es.investing.com/news/forex-news/el-yuan-chino-se-debilita-ante-el-temor-a-una-guerra-comercial-por-los-chips-3974495",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -22,7 +37,7 @@
     {
       "title": "Bitcoin se acerca a los 50.000 dólares mientras el cripto extiende el rebote navideño",
       "source": "Investing.com ES",
-      "published": "2026-12-25T08:51:20Z",
+      "published": "2026-12-25T09:01:29Z",
       "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-acerca-a-los-50000-dolares-mientras-el-cripto-extiende-el-rebote-navideno-3974493",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -34,7 +49,7 @@
     {
       "title": "China planea aumentar el gasto fiscal en 2027 para impulsar el crecimiento",
       "source": "Investing.com ES",
-      "published": "2026-12-25T08:51:20Z",
+      "published": "2026-12-25T09:01:29Z",
       "link": "https://es.investing.com/news/stock-market-news/china-planea-aumentar-el-gasto-fiscal-en-2027-para-impulsar-el-crecimiento-93CH-3974490",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -44,7 +59,7 @@
     {
       "title": "Las acciones de Japón Tobacco suben tras el respaldo de Imperial Brands a la oferta conjunta con Altria",
       "source": "Investing.com ES",
-      "published": "2026-12-25T08:51:20Z",
+      "published": "2026-12-25T09:01:29Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-japon-tobacco-suben-tras-el-respaldo-de-imperial-brands-a-la-oferta-conjunta-con-altria-3974488",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -57,7 +72,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Japan Tobacco?",
       "source": "Investing.com ES",
-      "published": "2026-12-25T08:51:20Z",
+      "published": "2026-12-25T09:01:29Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-japan-tobacco-93CH-3974485",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -72,7 +87,7 @@
     {
       "title": "¿Por qué las acciones de Toyo Engineering se disparan hoy?",
       "source": "Investing.com ES",
-      "published": "2026-12-25T08:51:20Z",
+      "published": "2026-12-25T09:01:29Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-toyo-engineering-se-disparan-hoy-93CH-3974487",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -82,7 +97,7 @@
     {
       "title": "Las acciones de tierras raras chinas suben ante el riesgo de represalias por las restricciones de chips de EE.UU.",
       "source": "Investing.com ES",
-      "published": "2026-12-25T08:51:20Z",
+      "published": "2026-12-25T09:01:29Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-tierras-raras-chinas-suben-ante-el-riesgo-de-represalias-por-las-restricciones-de-chips-de-eeuu-3974484",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -97,7 +112,7 @@
     {
       "title": "Softbank paraliza los planes de OPV de su centro de datos de IA",
       "source": "Investing.com ES",
-      "published": "2026-12-25T08:51:20Z",
+      "published": "2026-12-25T09:01:29Z",
       "link": "https://es.investing.com/news/stock-market-news/softbank-paraliza-los-planes-de-opv-de-su-centro-de-datos-de-ia-3974481",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -107,7 +122,7 @@
     {
       "title": "El Nikkei cae por las pérdidas en semiconductores; China retrocede",
       "source": "Investing.com ES",
-      "published": "2026-12-25T08:51:20Z",
+      "published": "2026-12-25T09:01:29Z",
       "link": "https://es.investing.com/news/stock-market-news/el-nikkei-cae-por-las-perdidas-en-semiconductores-china-retrocede-3974478",
       "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
@@ -118,16 +133,6 @@
         "TXN",
         "ASML.AS"
       ],
-      "summary": ""
-    },
-    {
-      "title": "La inflación del IPC de Tokio alcanza su nivel más alto en 18 meses en diciembre",
-      "source": "Investing.com ES",
-      "published": "2026-12-25T08:51:20Z",
-      "link": "https://es.investing.com/news/economic-indicators/la-inflacion-del-ipc-de-tokio-alcanza-su-nivel-mas-alto-en-18-meses-en-diciembre-3974473",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
       "summary": ""
     },
     {
