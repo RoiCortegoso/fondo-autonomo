@@ -1,13 +1,26 @@
 {
-  "last_updated": "2026-12-25T16:51:24Z",
-  "overall_sentiment": 0.157,
-  "overall_sentiment_label": "Positivo",
+  "last_updated": "2026-12-25T17:01:16Z",
+  "overall_sentiment": 0.062,
+  "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Un proyectil impacta contra un petrolero frente a Al Jubail, Arabia Saudí",
+      "source": "Investing.com ES",
+      "published": "2026-12-25T17:01:16Z",
+      "link": "https://es.investing.com/news/economy-news/un-proyectil-impacta-contra-un-petrolero-frente-a-al-jubail-arabia-saudi-3974514",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Samolet de Rusia reestructura deuda de 2.270 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-25T16:51:24Z",
+      "published": "2026-12-25T17:01:16Z",
       "link": "https://es.investing.com/news/company-news/samolet-de-rusia-reestructura-deuda-de-2270-millones-de-dolares-3974507",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +30,7 @@
     {
       "title": "Fulgent Genetics subió un 64% tras ser identificada como infravalorada por InvestingPro",
       "source": "Investing.com ES",
-      "published": "2026-12-25T16:51:24Z",
+      "published": "2026-12-25T17:01:16Z",
       "link": "https://es.investing.com/news/investment-ideas/fulgent-genetics-subio-un-64-tras-ser-identificada-como-infravalorada-por-investingpro-93CH-3974505",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -29,7 +42,7 @@
     {
       "title": "El valor razonable de InvestingPro detectó la caída del 56% de TOP Financial un mes antes",
       "source": "Investing.com ES",
-      "published": "2026-12-25T16:51:24Z",
+      "published": "2026-12-25T17:01:16Z",
       "link": "https://es.investing.com/news/investment-ideas/el-valor-razonable-de-investingpro-detecto-la-caida-del-56-de-top-financial-un-mes-antes-93CH-3974504",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -39,7 +52,7 @@
     {
       "title": "Aduana de Corea del Sur detecta hackeo con IA que expuso datos personales",
       "source": "Investing.com ES",
-      "published": "2026-12-25T16:51:24Z",
+      "published": "2026-12-25T17:01:16Z",
       "link": "https://es.investing.com/news/economy-news/aduana-de-corea-del-sur-detecta-hackeo-con-ia-que-expuso-datos-personales-3974503",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -49,7 +62,7 @@
     {
       "title": "China advierte de \"contramedidas\" ante las nuevas normas de exportación de chips de EE.UU.",
       "source": "Investing.com ES",
-      "published": "2026-12-25T16:51:24Z",
+      "published": "2026-12-25T17:01:16Z",
       "link": "https://es.investing.com/news/economy-news/china-advierte-de-contramedidas-ante-las-nuevas-normas-de-exportacion-de-chips-de-eeuu-3974497",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -64,7 +77,7 @@
     {
       "title": "El yuan chino se debilita ante el temor a una guerra comercial por los chips",
       "source": "Investing.com ES",
-      "published": "2026-12-25T16:51:24Z",
+      "published": "2026-12-25T17:01:16Z",
       "link": "https://es.investing.com/news/forex-news/el-yuan-chino-se-debilita-ante-el-temor-a-una-guerra-comercial-por-los-chips-3974495",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -79,7 +92,7 @@
     {
       "title": "Bitcoin se acerca a los 50.000 dólares mientras el cripto extiende el rebote navideño",
       "source": "Investing.com ES",
-      "published": "2026-12-25T16:51:24Z",
+      "published": "2026-12-25T17:01:16Z",
       "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-acerca-a-los-50000-dolares-mientras-el-cripto-extiende-el-rebote-navideno-3974493",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -91,7 +104,7 @@
     {
       "title": "China planea aumentar el gasto fiscal en 2027 para impulsar el crecimiento",
       "source": "Investing.com ES",
-      "published": "2026-12-25T16:51:24Z",
+      "published": "2026-12-25T17:01:16Z",
       "link": "https://es.investing.com/news/stock-market-news/china-planea-aumentar-el-gasto-fiscal-en-2027-para-impulsar-el-crecimiento-93CH-3974490",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -101,7 +114,7 @@
     {
       "title": "Las acciones de Japón Tobacco suben tras el respaldo de Imperial Brands a la oferta conjunta con Altria",
       "source": "Investing.com ES",
-      "published": "2026-12-25T16:51:24Z",
+      "published": "2026-12-25T17:01:16Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-japon-tobacco-suben-tras-el-respaldo-de-imperial-brands-a-la-oferta-conjunta-con-altria-3974488",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -110,189 +123,6 @@
         "BAC"
       ],
       "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Japan Tobacco?",
-      "source": "Investing.com ES",
-      "published": "2026-12-25T16:51:24Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-japan-tobacco-93CH-3974485",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "EWJ",
-        "BAC",
-        "SONY",
-        "TM"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "5 Stocks That Historically Rally After Christmas",
-      "source": "Yahoo Finance",
-      "published": "2026-12-25T16:32:57Z",
-      "link": "https://beincrypto.com/5-stocks-post-christmas-rally-2027-outlook/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "LLY"
-      ],
-      "summary": "We analyzed 15 years of data across 434 S&P 500 stocks to identify five that often rally after Christmas and assess their chances heading into 2027."
-    },
-    {
-      "title": "Opinion: Cyber Names “Like Okta Are Going to Be on the Table.” Microsoft and Alphabet Have the Cash to Buy",
-      "source": "Yahoo Finance",
-      "published": "2026-12-25T16:07:57Z",
-      "link": "https://www.tikr.com/blog/okta-stock-takeover-microsoft-alphabet?ref=yahoofinance&tlnk=yf-261225-pq744m9h&.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "QQQ",
-        "MSFT",
-        "GOOGL"
-      ],
-      "summary": "Key TakeawaysInvestor Rick Heitzman expects hyperscalers to start buying smaller public security companies like Okta (OKTA:NASDAQ) in 2027. CrowdStrike has already agreed to buy a security company for about $43."
-    },
-    {
-      "title": "Satya Nadella: Cyber Defense Will Be “a Permanent Tax on the World.” Who Collects: Microsoft or Palo Alto?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-25T16:07:10Z",
-      "link": "https://www.tikr.com/blog/satya-nadella-cyber-tax-microsoft-vs-palo-alto?ref=yahoofinance&tlnk=yf-261225-h9353r85&.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "MSFT",
-        "PLTR",
-        "PANW"
-      ],
-      "summary": "Key TakeawaysMicrosoft (MSFT:NASDAQ) CEO Satya Nadella warned that AI is making cyber defense “a permanent tax on the world,” and cybersecurity stocks hit a record this week. Specialists like Palo Alto Networks (PANW:..."
-    },
-    {
-      "title": "‘We’re Essentially Going to Be Renting the Product,’ Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA",
-      "source": "Yahoo Finance",
-      "published": "2026-12-25T16:05:12Z",
-      "link": "https://247wallst.com/investing/2026/12/25/were-essentially-going-to-be-renting-the-product-says-jensen-huang-nvidia-is-up-15-in-a-week-heres-what-it-means-for-a-65-year-old-with-150000-in-nvda/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SMH",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "LLY",
-        "TSM"
-      ],
-      "summary": "Jensen Huang wants to stop selling chips and start leasing them, a move born from a smuggling scandal. For a retiree with a six-figure NVIDIA stake, the rally feels great, but the shift could rewrite how the company r..."
-    },
-    {
-      "title": "$10,000 in AMD Became $22,460 in 2026. The Same in Nvidia Is $7,600",
-      "source": "Yahoo Finance",
-      "published": "2026-12-25T15:57:38Z",
-      "link": "https://247wallst.com/investing/2026/12/25/10000-in-amd-became-22460-in-2026-the-same-in-nvidia-is-7600/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "AMD",
-        "PLTR",
-        "BAC",
-        "MELI"
-      ],
-      "summary": "AMD has crushed Nvidia this year, yet the business with faster growth, lower multiples and far more cash sits on the losing side. Stretch the timeline back a few years and the scoreboard flips, which raises a question..."
-    },
-    {
-      "title": "Sam Altman: OpenAI Has “Substantially Slowed” Its Capability Gains. That’s a Problem for Microsoft",
-      "source": "Yahoo Finance",
-      "published": "2026-12-25T15:50:30Z",
-      "link": "https://www.tikr.com/blog/openai-slowdown-microsoft-stock?ref=yahoofinance&tlnk=yf-261225-hc35wqcm&.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "XLK",
-        "MSFT",
-        "PLTR",
-        "LLY"
-      ],
-      "summary": "Key TakeawaysOpenAI CEO Sam Altman said OpenAI has “substantially slowed” its capability improvement to focus on safety, and he wants a federal agency to oversee frontier AI. That’s a problem for Microsoft (MSFT:NASDA..."
-    },
-    {
-      "title": "If a Bear Market Is Coming, History Says Investors Who Avoid This 1 Mistake Will Win Out",
-      "source": "Yahoo Finance",
-      "published": "2026-12-25T15:50:01Z",
-      "link": "https://www.fool.com/investing/2026/12/25/if-a-bear-market-is-coming-history-says-investors-who-avoid-this-1-mistake-will-win-out/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Bear markets are painful, and history is clear that the best thing to do is, well, nothing."
-    },
-    {
-      "title": "Should NuScale Investors Worry About a Reverse Split in 2027?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-25T15:50:01Z",
-      "link": "https://www.fool.com/investing/2026/12/25/should-nuscale-investors-worry-about-reverse-stock-split-2027/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "NuScale's shares may be further from the reverse-split danger zone than they look."
-    },
-    {
-      "title": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once",
-      "source": "Yahoo Finance",
-      "published": "2026-12-25T15:38:42Z",
-      "link": "https://247wallst.com/investing/2026/12/25/new-nancy-pelosi-a-congresswoman-just-disclosed-3013-stock-trades-at-once/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "LLY"
-      ],
-      "summary": "Headlines compare a Georgia congresswoman's massive stock disclosure to Nancy Pelosi's trading, but the paperwork tells a different story. Look closer at the dates, the accounts, and who actually manages them before y..."
-    },
-    {
-      "title": "Gold Is Heading for Its Worst Year Since 2013—2 Ways to Play It in 2027",
-      "source": "Yahoo Finance",
-      "published": "2026-12-25T15:20:00Z",
-      "link": "https://www.marketbeat.com/articles/gold-is-heading-for-its-worst-year-since-2013-2-ways-to-play-it-in-2027/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "GLD"
-      ],
-      "summary": "Gold is set for its worst year since 2018, down over 15% YTD amid Fed rate hikes and dollar strength, though geopolitical risk and central bank buying could support prices in 2027."
-    },
-    {
-      "title": "Azure Acceleration Strengthens Microsoft Corp.’s (MSFT) Performance",
-      "source": "Yahoo Finance",
-      "published": "2026-12-25T14:50:45Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/azure-acceleration-strengthens-microsoft-corp-145045677.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "MSFT"
-      ],
-      "summary": "Parnassus Investments, an investment management firm, released its third-quarter 2026 investor letter for the “Parnassus Core Equity Fund.” A copy of the letter can be downloaded here. During the quarter, the S&P 500..."
-    },
-    {
-      "title": "Invesco QQQ in 5 Years: What a $10,000 Stake Could Grow Into",
-      "source": "Yahoo Finance",
-      "published": "2026-12-25T14:36:02Z",
-      "link": "https://www.fool.com/investing/2026/12/25/invesco-qqq-in-5-years-what-a-usd10-000-stake-could-grow-into/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "QQQ"
-      ],
-      "summary": "How much investors make on the fund over the next five years may depend in part on how well chipmakers hold on to their extraordinary profits."
     },
     {
       "title": "Is it fair to ask a family member for a loan right before Christmas?",
@@ -459,6 +289,143 @@
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": "Enagás vivió el pasado lunes uno de los momentos más estresantes del año en Bolsa. Leer"
+    },
+    {
+      "title": "Su consumo compulsivo de contenidos es el arma secreta de las grandes tecnológicas para maximizar sus beneficios",
+      "source": "Expansión Mercados",
+      "published": "2026-12-23T17:55:52Z",
+      "link": "https://www.expansion.com/economia/financial-times/2026/12/23/consumo-compulsivo-contenidos-arma-secreta-grandes-tecnologicas-maximizar-beneficios.html",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "QQQ"
+      ],
+      "summary": "Las objeciones de Europa al ‘scroll infinito’ de TikTok apuntan a uno de los mecanismos más eficaces para mantener enganchados a los usuarios de las redes sociales. Leer"
+    },
+    {
+      "title": "El precio del Bitcoin hoy, 23 de diciembre: el Bitcoin desciende de los 48.000 dólares",
+      "source": "Expansión Mercados",
+      "published": "2026-12-23T10:53:31Z",
+      "link": "https://www.expansion.com/mercados/bitcoin/2026/12/23/precio-bitcoin-hoy-23-diciembre-bitcoin-desciende-48-000-dolares.html",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "BTC-EUR"
+      ],
+      "summary": "Desciende el precio del Bitcoin hoy, 23 de diciembre, y se queda en 47.380,91 dólares. Leer"
+    },
+    {
+      "title": "Ganadores y perdedores en el mercado bursátil de 2026",
+      "source": "Expansión Mercados",
+      "published": "2026-12-23T09:20:35Z",
+      "link": "https://www.expansion.com/economia/financial-times/2026/12/23/ganadores-perdedores-mercado-bursatil-2026.html",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SMH",
+        "QCOM",
+        "INTC",
+        "MC.PA",
+        "RMS.PA",
+        "TSM"
+      ],
+      "summary": "Las empresas de chips de memoria, las refinerías estadounidenses y Moderna despuntaron, mientras que el sector europeo del lujo y los fabricantes de automóviles fueron los grandes perjudicados. Leer"
+    },
+    {
+      "title": "Las divisas latinoamericanas con mejores perspectivas para 2027",
+      "source": "Expansión Mercados",
+      "published": "2026-12-23T01:17:48Z",
+      "link": "https://www.expansion.com/mercados/2026/12/23/divisas-latinoamericanas-mejores-perspectivas-2027.html",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "XLE",
+        "USO",
+        "V",
+        "XOM",
+        "CVX",
+        "CAT",
+        "TTE.PA"
+      ],
+      "summary": "Las subidas de tipos de la Fed han elevado este año la presión sobre las divisas latinoamericanas. De cara a 2027 las novedades sobre el petróleo, el cobre y la IA pueden ejercer de catalizadores alcistas. Leer"
+    },
+    {
+      "title": "La IA puede alterar hasta 200 puntos básicos los tipos de interés en 2027",
+      "source": "Expansión Mercados",
+      "published": "2026-12-23T01:11:08Z",
+      "link": "https://www.expansion.com/mercados/2026/12/23/ia-alterar-200-puntos-basicos-tipos-interes-2027.html",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "TLT",
+        "SOL-EUR",
+        "ADA-EUR"
+      ],
+      "summary": "Los inversores afrontan un 2027 repleto de incógnitas por la evolución de megaciclo inversor en IA, y no solo por su impacto sobre las empresas cotizadas en Bolsa. Deutsche Bank amplía su abanico de previsiones de tip..."
+    },
+    {
+      "title": "Cómo jugar en Bolsa en 2027 ante el giro político de Europa a la derecha",
+      "source": "Expansión Mercados",
+      "published": "2026-12-23T01:11:01Z",
+      "link": "https://www.expansion.com/mercados/2026/12/23/jugar-bolsa-2027-giro-politico-europa-derecha.html",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": "Uno de cada dos ciudadanos de la UE votará el próximo año. Leer"
+    },
+    {
+      "title": "Iberdrola: el ‘blue chip’ español que más brilla en Europa",
+      "source": "Expansión Mercados",
+      "published": "2026-12-23T01:10:54Z",
+      "link": "https://www.expansion.com/mercados/2026/12/23/iberdrola-blue-chip-espanol-brilla-europa.html",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "IBE.MC",
+        "SAN.MC",
+        "BBVA.MC"
+      ],
+      "summary": "Iberdrola sube el 28,46% este año, se coloca entre los diez valores que más avanzan en 2026 en el Euro Stoxx 50 y la banca de inversión dicta sentencia para el año que viene. Leer"
+    },
+    {
+      "title": "El Ibex encadena su tercera sesión al alza a la espera de los bancos centrales",
+      "source": "Expansión Mercados",
+      "published": "2026-10-27T21:03:08Z",
+      "link": "https://www.expansion.com/mercados/cronica-bolsa/2026/10/27/6ae04bd2e5fdea2c718b4596.html",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ITX.MC",
+        "IBE.MC",
+        "BBVA.MC",
+        "CABK.MC",
+        "AMS.MC",
+        "TEF.MC",
+        "FER.MC"
+      ],
+      "summary": "Las Bolsas europeas han cerrado con avances a la espera de la sucesión de reuniones de los bancos centrales y en medio de un continuo goteo de resultados empresariales. El Ibex ha sumado un 0,67%, impulsado por el ace..."
+    },
+    {
+      "title": "Solaria y Merlin aceleran en el Ibex con el nuevo decreto de centros de datos",
+      "source": "Expansión Mercados",
+      "published": "2026-10-27T12:26:41Z",
+      "link": "https://www.expansion.com/mercados/2026/10/27/6ae0794b468aeb796d8b459e.html",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ITX.MC",
+        "IBE.MC",
+        "BBVA.MC",
+        "CABK.MC",
+        "AMS.MC",
+        "TEF.MC",
+        "FER.MC",
+        "SOL-EUR"
+      ],
+      "summary": "La reformulación del decreto que ultima el Gobierno para regular los centros de datos en España resulta aún \"insuficiente\", a juicio de los analistas, pero incluye algunos ajustes \"positivos\" para las empresas con may..."
     }
   ]
 }
