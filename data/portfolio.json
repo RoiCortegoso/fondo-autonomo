@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 2,
   "eur_usd_rate": 1.0704,
-  "last_updated": "2026-12-25T22:01:17Z",
+  "last_updated": "2026-12-25T22:11:23Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.09).",
   "positions": [
@@ -336,10 +336,10 @@
       "ticker": "BTC-EUR",
       "name": "Bitcoin (EUR)",
       "category": "Cripto",
-      "price_eur": 46579.0,
-      "change_1d_pct": 1.42,
-      "rsi_14": 50.29,
-      "momentum_5d": 7.2,
+      "price_eur": 46827.2,
+      "change_1d_pct": 1.96,
+      "rsi_14": 50.96,
+      "momentum_5d": 7.77,
       "sentiment": 0.397,
       "score": 0.434,
       "above_sma20": true
@@ -492,12 +492,12 @@
       "ticker": "XRP-EUR",
       "name": "XRP (EUR)",
       "category": "Cripto",
-      "price_eur": 0.76,
-      "change_1d_pct": 0.83,
-      "rsi_14": 51.07,
-      "momentum_5d": 5.03,
+      "price_eur": 0.77,
+      "change_1d_pct": 1.37,
+      "rsi_14": 51.84,
+      "momentum_5d": 5.59,
       "sentiment": 0.086,
-      "score": 0.34,
+      "score": 0.359,
       "above_sma20": true
     },
     {
@@ -621,6 +621,18 @@
       "above_sma20": true
     },
     {
+      "ticker": "ETH-EUR",
+      "name": "Ethereum (EUR)",
+      "category": "Cripto",
+      "price_eur": 1495.87,
+      "change_1d_pct": 2.7,
+      "rsi_14": 55.6,
+      "momentum_5d": 3.73,
+      "sentiment": 0.021,
+      "score": 0.284,
+      "above_sma20": true
+    },
+    {
       "ticker": "SAN.PA",
       "name": "Sanofi S.A.",
       "category": "Europa",
@@ -633,27 +645,15 @@
       "above_sma20": true
     },
     {
-      "ticker": "ETH-EUR",
-      "name": "Ethereum (EUR)",
-      "category": "Cripto",
-      "price_eur": 1483.12,
-      "change_1d_pct": 1.82,
-      "rsi_14": 54.54,
-      "momentum_5d": 2.85,
-      "sentiment": 0.021,
-      "score": 0.254,
-      "above_sma20": true
-    },
-    {
       "ticker": "SOL-EUR",
       "name": "Solana (EUR)",
       "category": "Cripto",
-      "price_eur": 57.23,
-      "change_1d_pct": 0.06,
-      "rsi_14": 49.25,
-      "momentum_5d": 2.83,
+      "price_eur": 57.66,
+      "change_1d_pct": 0.81,
+      "rsi_14": 50.26,
+      "momentum_5d": 3.6,
       "sentiment": 0.021,
-      "score": 0.254,
+      "score": 0.279,
       "above_sma20": true
     },
     {
@@ -690,6 +690,18 @@
       "momentum_5d": 2.67,
       "sentiment": 0.086,
       "score": 0.219,
+      "above_sma20": true
+    },
+    {
+      "ticker": "LINK-EUR",
+      "name": "Chainlink (EUR)",
+      "category": "Cripto",
+      "price_eur": 7.44,
+      "change_1d_pct": 0.32,
+      "rsi_14": 51.61,
+      "momentum_5d": 1.08,
+      "sentiment": 0.086,
+      "score": 0.208,
       "above_sma20": true
     },
     {
@@ -801,18 +813,6 @@
       "above_sma20": true
     },
     {
-      "ticker": "LINK-EUR",
-      "name": "Chainlink (EUR)",
-      "category": "Cripto",
-      "price_eur": 7.37,
-      "change_1d_pct": -0.57,
-      "rsi_14": 50.32,
-      "momentum_5d": 0.18,
-      "sentiment": 0.086,
-      "score": 0.178,
-      "above_sma20": true
-    },
-    {
       "ticker": "AAPL",
       "name": "Apple Inc.",
       "category": "Tech EEUU",
@@ -909,6 +909,18 @@
       "above_sma20": true
     },
     {
+      "ticker": "ADA-EUR",
+      "name": "Cardano (EUR)",
+      "category": "Cripto",
+      "price_eur": 0.12,
+      "change_1d_pct": -0.41,
+      "rsi_14": 48.13,
+      "momentum_5d": -1.63,
+      "sentiment": 0.021,
+      "score": 0.105,
+      "above_sma20": true
+    },
+    {
       "ticker": "ASML.AS",
       "name": "ASML Holding",
       "category": "Europa",
@@ -918,18 +930,6 @@
       "momentum_5d": -2.09,
       "sentiment": 0.086,
       "score": 0.103,
-      "above_sma20": true
-    },
-    {
-      "ticker": "ADA-EUR",
-      "name": "Cardano (EUR)",
-      "category": "Cripto",
-      "price_eur": 0.12,
-      "change_1d_pct": -1.02,
-      "rsi_14": 47.31,
-      "momentum_5d": -2.24,
-      "sentiment": 0.021,
-      "score": 0.085,
       "above_sma20": true
     },
     {
