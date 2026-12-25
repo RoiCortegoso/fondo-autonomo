@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 2,
   "eur_usd_rate": 1.0716,
-  "last_updated": "2026-12-25T20:41:28Z",
+  "last_updated": "2026-12-25T20:51:33Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7, EEUU. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.14).",
   "positions": [
@@ -336,10 +336,10 @@
       "ticker": "BTC-EUR",
       "name": "Bitcoin (EUR)",
       "category": "Cripto",
-      "price_eur": 46231.6,
-      "change_1d_pct": 0.67,
-      "rsi_14": 49.33,
-      "momentum_5d": 6.4,
+      "price_eur": 46208.3,
+      "change_1d_pct": 0.61,
+      "rsi_14": 49.26,
+      "momentum_5d": 6.35,
       "sentiment": 0.411,
       "score": 0.437,
       "above_sma20": true
@@ -549,6 +549,18 @@
       "above_sma20": true
     },
     {
+      "ticker": "XRP-EUR",
+      "name": "XRP (EUR)",
+      "category": "Cripto",
+      "price_eur": 0.76,
+      "change_1d_pct": 0.28,
+      "rsi_14": 50.24,
+      "momentum_5d": 4.45,
+      "sentiment": 0.143,
+      "score": 0.332,
+      "above_sma20": true
+    },
+    {
       "ticker": "MELI",
       "name": "MercadoLibre Inc.",
       "category": "LatAm / Global",
@@ -557,18 +569,6 @@
       "rsi_14": 55.13,
       "momentum_5d": 5.82,
       "sentiment": 0.786,
-      "score": 0.331,
-      "above_sma20": true
-    },
-    {
-      "ticker": "XRP-EUR",
-      "name": "XRP (EUR)",
-      "category": "Cripto",
-      "price_eur": 0.76,
-      "change_1d_pct": 0.24,
-      "rsi_14": 50.18,
-      "momentum_5d": 4.41,
-      "sentiment": 0.143,
       "score": 0.331,
       "above_sma20": true
     },
@@ -648,24 +648,12 @@
       "ticker": "SOL-EUR",
       "name": "Solana (EUR)",
       "category": "Cripto",
-      "price_eur": 57.0,
-      "change_1d_pct": -0.34,
-      "rsi_14": 48.72,
-      "momentum_5d": 2.41,
+      "price_eur": 56.89,
+      "change_1d_pct": -0.53,
+      "rsi_14": 48.47,
+      "momentum_5d": 2.22,
       "sentiment": 0.036,
-      "score": 0.243,
-      "above_sma20": true
-    },
-    {
-      "ticker": "ETH-EUR",
-      "name": "Ethereum (EUR)",
-      "category": "Cripto",
-      "price_eur": 1474.74,
-      "change_1d_pct": 1.25,
-      "rsi_14": 53.81,
-      "momentum_5d": 2.27,
-      "sentiment": 0.036,
-      "score": 0.238,
+      "score": 0.236,
       "above_sma20": true
     },
     {
@@ -678,6 +666,18 @@
       "momentum_5d": 1.17,
       "sentiment": 0.206,
       "score": 0.235,
+      "above_sma20": true
+    },
+    {
+      "ticker": "ETH-EUR",
+      "name": "Ethereum (EUR)",
+      "category": "Cripto",
+      "price_eur": 1472.31,
+      "change_1d_pct": 1.08,
+      "rsi_14": 53.59,
+      "momentum_5d": 2.1,
+      "sentiment": 0.036,
+      "score": 0.232,
       "above_sma20": true
     },
     {
@@ -816,12 +816,12 @@
       "ticker": "LINK-EUR",
       "name": "Chainlink (EUR)",
       "category": "Cripto",
-      "price_eur": 7.34,
-      "change_1d_pct": -0.96,
-      "rsi_14": 49.76,
-      "momentum_5d": -0.22,
+      "price_eur": 7.33,
+      "change_1d_pct": -1.14,
+      "rsi_14": 49.51,
+      "momentum_5d": -0.4,
       "sentiment": 0.143,
-      "score": 0.176,
+      "score": 0.17,
       "above_sma20": true
     },
     {
@@ -933,18 +933,6 @@
       "above_sma20": true
     },
     {
-      "ticker": "ADA-EUR",
-      "name": "Cardano (EUR)",
-      "category": "Cripto",
-      "price_eur": 0.12,
-      "change_1d_pct": -1.37,
-      "rsi_14": 46.86,
-      "momentum_5d": -2.58,
-      "sentiment": 0.036,
-      "score": 0.076,
-      "above_sma20": true
-    },
-    {
       "ticker": "EWJ",
       "name": "MSCI Japan ETF",
       "category": "ETF Global",
@@ -967,6 +955,18 @@
       "sentiment": 0.036,
       "score": 0.073,
       "above_sma20": false
+    },
+    {
+      "ticker": "ADA-EUR",
+      "name": "Cardano (EUR)",
+      "category": "Cripto",
+      "price_eur": 0.12,
+      "change_1d_pct": -1.6,
+      "rsi_14": 46.56,
+      "momentum_5d": -2.82,
+      "sentiment": 0.036,
+      "score": 0.068,
+      "above_sma20": true
     },
     {
       "ticker": "SMH",
