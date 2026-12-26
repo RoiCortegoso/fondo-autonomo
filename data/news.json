@@ -1,13 +1,25 @@
 {
-  "last_updated": "2026-12-26T19:11:18Z",
-  "overall_sentiment": 0.129,
+  "last_updated": "2026-12-26T19:21:13Z",
+  "overall_sentiment": 0.114,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Rogers Communications de Canadá sufre un incidente de ciberseguridad",
+      "source": "Investing.com ES",
+      "published": "2026-12-26T19:21:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/rogers-communications-de-canada-sufre-un-incidente-de-ciberseguridad-3974555",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "CAT"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Petroleros rusos de GNL se apresuran a llegar a puertos de la UE antes del veto del 1 de enero",
       "source": "Investing.com ES",
-      "published": "2026-12-26T19:11:18Z",
+      "published": "2026-12-26T19:21:13Z",
       "link": "https://es.investing.com/news/commodities-news/petroleros-rusos-de-gnl-se-apresuran-a-llegar-a-puertos-de-la-ue-antes-del-veto-del-1-de-enero-3974554",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +29,7 @@
     {
       "title": "¿Es Wall Street demasiado optimista para 2027?",
       "source": "Investing.com ES",
-      "published": "2026-12-26T19:11:18Z",
+      "published": "2026-12-26T19:21:13Z",
       "link": "https://es.investing.com/news/economy-news/es-wall-street-demasiado-optimista-para-2027-3974552",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -30,7 +42,7 @@
     {
       "title": "Renault advierte a propietarios del Alpine A390 de no conducirlo",
       "source": "Investing.com ES",
-      "published": "2026-12-26T19:11:18Z",
+      "published": "2026-12-26T19:21:13Z",
       "link": "https://es.investing.com/news/stock-market-news/renault-advierte-a-propietarios-del-alpine-a390-de-no-conducirlo-3974549",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -40,7 +52,7 @@
     {
       "title": "B-Gaming sube un 42% tras la señal de Valor Justo de InvestingPro",
       "source": "Investing.com ES",
-      "published": "2026-12-26T19:11:18Z",
+      "published": "2026-12-26T19:21:13Z",
       "link": "https://es.investing.com/news/investment-ideas/bgaming-sube-un-42-tras-la-senal-de-valor-justo-de-investingpro-93CH-3974548",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -50,7 +62,7 @@
     {
       "title": "Pakistán cierra las operaciones de Al Jazeera por su cobertura del ataque a la mina de Barrick",
       "source": "Investing.com ES",
-      "published": "2026-12-26T19:11:18Z",
+      "published": "2026-12-26T19:21:13Z",
       "link": "https://es.investing.com/news/general-news/pakistan-cierra-las-operaciones-de-al-jazeera-por-su-cobertura-del-ataque-a-la-mina-de-barrick-3974546",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -60,7 +72,7 @@
     {
       "title": "Cómo el valor justo de InvestingPro anticipó el rally del 62% de GSL",
       "source": "Investing.com ES",
-      "published": "2026-12-26T19:11:18Z",
+      "published": "2026-12-26T19:21:13Z",
       "link": "https://es.investing.com/news/investment-ideas/como-el-valor-justo-de-investingpro-anticipo-el-rally-del-62-de-gsl-93CH-3974545",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -72,7 +84,7 @@
     {
       "title": "El valor justo de InvestingPro anticipó la caída del 43% de Ciena seis meses antes",
       "source": "Investing.com ES",
-      "published": "2026-12-26T19:11:18Z",
+      "published": "2026-12-26T19:21:13Z",
       "link": "https://es.investing.com/news/investment-ideas/el-valor-justo-de-investingpro-anticipo-la-caida-del-43-de-ciena-seis-meses-antes-93CH-3974544",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -82,7 +94,7 @@
     {
       "title": "Militares iraníes informan de cuatro petroleros en llamas tras chocar con minas cerca del Estrecho",
       "source": "Investing.com ES",
-      "published": "2026-12-26T19:11:18Z",
+      "published": "2026-12-26T19:21:13Z",
       "link": "https://es.investing.com/news/economy-news/iran-afirma-que-un-tercer-petrolero-arde-tras-impactar-una-mina-al-este-de-ormuz-3974542",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -92,7 +104,7 @@
     {
       "title": "Aerolíneas Japan Airlines y ANA cancelan 117 vuelos por nevada en Japón",
       "source": "Investing.com ES",
-      "published": "2026-12-26T19:11:18Z",
+      "published": "2026-12-26T19:21:13Z",
       "link": "https://es.investing.com/news/stock-market-news/aerolineas-japan-airlines-y-ana-cancelan-117-vuelos-por-nevada-en-japon-3974539",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -107,14 +119,29 @@
       "summary": ""
     },
     {
-      "title": "Etiopía rechaza acusaciones de ataques de las RSF desde su territorio",
-      "source": "Investing.com ES",
-      "published": "2026-12-26T19:11:18Z",
-      "link": "https://es.investing.com/news/economy-news/etiopia-rechaza-acusaciones-de-ataques-de-las-rsf-desde-su-territorio-3974537",
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "source": "MarketWatch",
+      "published": "2026-12-26T19:15:00Z",
+      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "AMS.MC"
+      ],
+      "summary": "“I cannot get my head around spending.”"
+    },
+    {
+      "title": "He Swears He’ll Never Give an AI Company a Dime. His $900,000 401(k) Just Bought One Without Asking Him, and the Wrong Way Out Comes With a $120,600 Tax Bill",
+      "source": "Yahoo Finance",
+      "published": "2026-12-26T19:03:41Z",
+      "link": "https://247wallst.com/personal-finance/2026/12/26/he-swears-hell-never-give-an-ai-company-a-dime-his-900000-401k-just-bought-one-without-asking-him/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "One rule guided his retirement investing, and an index fund broke it without a single click from him. Before he cashes out in protest, the tax and Medicare consequences of the obvious escape route deserve a hard look."
     },
     {
       "title": "Fondos de renta fija para ganar un extra sin asumir riesgo",
@@ -211,6 +238,18 @@
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": "“She makes $40,000 a year, and I make close to $150,000.”"
+    },
+    {
+      "title": "Tesla Got a Cybercab “Out to a Regular Person Before 2027,” and Bears Lost a Talking Point",
+      "source": "Yahoo Finance",
+      "published": "2026-12-26T18:06:48Z",
+      "link": "https://www.tikr.com/blog/tesla-got-a-cybercab-out-to-a-regular-person-before-2027-and-bears-lost-a-talking-point?ref=yahoofinance&tlnk=yf-261226-wpf4m6gv&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "TSLA"
+      ],
+      "summary": "Key TakeawaysTesla delivered its first Cybercab to an outside customer on Dec. 23, eight days ahead of its end-of-2026 target."
     },
     {
       "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
@@ -375,29 +414,6 @@
       "summary": "From an unexpected sports career to an indelible promise to employees, the billionaire chipmaker’s life is full of surprises."
     },
     {
-      "title": "The Calculator Company Is Beating Every Magnificent Seven Stock in 2026",
-      "source": "Yahoo Finance",
-      "published": "2026-12-26T16:27:35Z",
-      "link": "https://247wallst.com/investing/2026/12/26/the-calculator-company-is-beating-every-magnificent-seven-stock-in-2026/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "The chip maker you remember from math class is quietly outrunning the biggest names in tech, while an AI giant that doubled its sales has little to show for it. So why does one look pricey and the other look cheap?"
-    },
-    {
-      "title": "Meet President Donald Trump's 3 Largest Stock Holdings",
-      "source": "Yahoo Finance",
-      "published": "2026-12-26T16:26:02Z",
-      "link": "https://www.fool.com/investing/2026/12/26/meet-president-donald-trump-3-largest-stock-holdings/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "President Trump’s independent, third-party investment team has completed roughly 30,000 trades since January 2025."
-    },
-    {
       "title": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
       "source": "MarketWatch",
       "published": "2026-12-26T15:42:00Z",
@@ -406,16 +422,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it."
-    },
-    {
-      "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-      "source": "MarketWatch",
-      "published": "2026-12-26T15:10:00Z",
-      "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild."
     },
     {
       "title": "Fondos para ganar con el auge de los dividendos",
