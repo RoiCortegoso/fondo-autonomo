@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-28T15:31:14Z",
-  "overall_sentiment": -0.029,
+  "last_updated": "2026-12-28T15:41:20Z",
+  "overall_sentiment": 0.0,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
       "title": "¿Por qué sube hoy la acción de Lam Research?",
       "source": "Investing.com ES",
-      "published": "2026-12-28T15:31:14Z",
+      "published": "2026-12-28T15:41:20Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-lam-research-93CH-3974953",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -17,7 +17,7 @@
     {
       "title": "¿Por qué cae hoy la acción de SK Hynix?",
       "source": "Investing.com ES",
-      "published": "2026-12-28T15:31:14Z",
+      "published": "2026-12-28T15:41:20Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-sk-hynix-93CH-3974952",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -27,7 +27,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Photronics?",
       "source": "Investing.com ES",
-      "published": "2026-12-28T15:31:14Z",
+      "published": "2026-12-28T15:41:20Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-photronics-93CH-3974951",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -37,7 +37,7 @@
     {
       "title": "¿Por qué las acciones de Boot Barn están subiendo hoy?",
       "source": "Investing.com ES",
-      "published": "2026-12-28T15:31:14Z",
+      "published": "2026-12-28T15:41:20Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-boot-barn-estan-subiendo-hoy-93CH-3974950",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,7 +47,7 @@
     {
       "title": "¿Por qué las acciones de Dollar Tree se disparan hoy?",
       "source": "Investing.com ES",
-      "published": "2026-12-28T15:31:14Z",
+      "published": "2026-12-28T15:41:20Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-dollar-tree-se-disparan-hoy-93CH-3974949",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -57,7 +57,7 @@
     {
       "title": "¿Por qué se dispara hoy la acción de Kohl’s?",
       "source": "Investing.com ES",
-      "published": "2026-12-28T15:31:14Z",
+      "published": "2026-12-28T15:41:20Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-kohls-93CH-3974948",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -67,7 +67,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Texas Roadhouse?",
       "source": "Investing.com ES",
-      "published": "2026-12-28T15:31:14Z",
+      "published": "2026-12-28T15:41:20Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-texas-roadhouse-93CH-3974946",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -77,7 +77,7 @@
     {
       "title": "¿Por qué cae hoy la acción de Tesla?",
       "source": "Investing.com ES",
-      "published": "2026-12-28T15:31:14Z",
+      "published": "2026-12-28T15:41:20Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-tesla-93CH-3974945",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -89,7 +89,7 @@
     {
       "title": "¿Por qué cae hoy la acción de Shopify?",
       "source": "Investing.com ES",
-      "published": "2026-12-28T15:31:14Z",
+      "published": "2026-12-28T15:41:20Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-shopify-93CH-3974944",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -101,7 +101,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Critical Metals?",
       "source": "Investing.com ES",
-      "published": "2026-12-28T15:31:14Z",
+      "published": "2026-12-28T15:41:20Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-critical-metals-93CH-3974943",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -135,6 +135,23 @@
       "summary": "Chip stocks are falling Monday morning after the Export Controls bill is likely to take effect."
     },
     {
+      "title": "History Says the Market Could Face Turmoil in 2027. 2 Strategies Can Turn Adversity Into Opportunity.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28T15:20:02Z",
+      "link": "https://www.fool.com/investing/2026/12/28/history-says-the-market-could-face-turmoil-in-2027-2-strategies-that-can-turn-adversity-into-opportunity/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLE",
+        "XLK",
+        "PLTR",
+        "XOM",
+        "CVX",
+        "TTE.PA"
+      ],
+      "summary": "Not all is lost if the AI boom is interrupted."
+    },
+    {
       "title": "These are the surprising, affordable places with strong job markets that young families are moving to as living costs climb",
       "source": "MarketWatch",
       "published": "2026-12-28T15:15:00Z",
@@ -143,6 +160,25 @@
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": "Go West? Maybe. Go to a military town? Think about it."
+    },
+    {
+      "title": "US Stocks Fall In Morning Trade – NVDA, INTC, USAR, CRML Shares In Focus Amid Chip Export Control, Cuba Strike",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28T15:11:22Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/us-stocks-fall-in-morning-trade-nvda-intc-usar-crml-shares-in-focus-amid-chip-export-control-cuba-strike/cNdMYLERaa2?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "NVDA",
+        "AVGO",
+        "CRM",
+        "INTC",
+        "TXN",
+        "PLTR"
+      ],
+      "summary": "Semiconductor stocks came under pressure on Monday after President Donald Trump said he would allow the chip export control bill to become a law, while rare earth stocks extended gains amid concerns over Chinese retal..."
     },
     {
       "title": "Digital Infrastructure World and Open Compute Project Foundation Unite Industry Leaders to Advance Megawatt-Scale AI Infrastructure",
@@ -321,33 +357,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "“He has given them until March 2027 to move out.”"
-    },
-    {
-      "title": "Trump's Words About Taiwan Once Cost TSMC Stock 8% In A Day. Should You Sell It Now?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-28T14:40:06Z",
-      "link": "https://www.trefis.com/stock/tsm/articles/638896/trump-s-words-about-taiwan-once-cost-tsmc-stock-8-in-a-day-should-you-sell-it-now/2026-12-28?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "BAC",
-        "TSM"
-      ],
-      "summary": "President Trump wrote on Sunday that he will not sign a new limit on chip sales to China, but he will let it become law. The last time his words turned to Taiwan, in July 2024, TSMC fell 8.0% in a day and was back abo..."
-    },
-    {
-      "title": "Defense Stocks Move on Cuba Strike; Nvidia Falls on Chip Curb News | Stock Movers",
-      "source": "Yahoo Finance",
-      "published": "2026-12-28T14:32:18Z",
-      "link": "https://finance.yahoo.com/video/defense-stocks-move-cuba-strike-143218644.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "On this episode of Stock Movers: - Lockheed Martin (LMT) is higher this morning along with other defense stocks amid the US precision strike on Cuba. - Nvidia (NDVA) shares are falling after President Trump signaled t..."
     },
     {
       "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
