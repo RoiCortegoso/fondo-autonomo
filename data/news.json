@@ -1,13 +1,49 @@
 {
-  "last_updated": "2026-12-28T17:01:21Z",
-  "overall_sentiment": 0.048,
+  "last_updated": "2026-12-28T17:11:19Z",
+  "overall_sentiment": 0.014,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "¿Por qué cae hoy la acción de Qualcomm?",
+      "source": "Investing.com ES",
+      "published": "2026-12-28T17:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-qualcomm-93CH-3974995",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "QCOM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Abacus Global Management caen tras advertir sobre sus estados financieros",
+      "source": "Investing.com ES",
+      "published": "2026-12-28T17:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-abacus-global-management-caen-tras-advertir-sobre-sus-estados-financieros-3974993",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "BAC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Apuestas sospechosas sobre Cuba detectadas en Polymarket",
+      "source": "Investing.com ES",
+      "published": "2026-12-28T17:11:19Z",
+      "link": "https://es.investing.com/news/economy-news/apuestas-sospechosas-sobre-cuba-detectadas-en-polymarket-3974992",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Disney se vincula con DAZN mientras la plataforma explora su posible venta",
       "source": "Investing.com ES",
-      "published": "2026-12-28T17:01:21Z",
+      "published": "2026-12-28T17:11:19Z",
       "link": "https://es.investing.com/news/stock-market-news/disney-se-vincula-con-dazn-mientras-la-plataforma-explora-su-posible-venta-3974988",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -20,7 +56,7 @@
     {
       "title": "Trill AB compra acciones de DiaMedica Therapeutics por 12,5 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-28T17:01:21Z",
+      "published": "2026-12-28T17:11:19Z",
       "link": "https://es.investing.com/news/insider-trading-news/trill-ab-compra-acciones-de-diamedica-therapeutics-por-125-millones-de-dolares-93CH-3974987",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -30,7 +66,7 @@
     {
       "title": "¿Por qué las acciones de Alpha Tau Medical se disparan hoy?",
       "source": "Investing.com ES",
-      "published": "2026-12-28T17:01:21Z",
+      "published": "2026-12-28T17:11:19Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-alpha-tau-medical-se-disparan-hoy-93CH-3974985",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -40,7 +76,7 @@
     {
       "title": "¿Por qué cae hoy la acción de Abacus Global Management?",
       "source": "Investing.com ES",
-      "published": "2026-12-28T17:01:21Z",
+      "published": "2026-12-28T17:11:19Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-abacus-global-management-93CH-3974983",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -52,7 +88,7 @@
     {
       "title": "Alpha Tau Medical sube tras aprobación de Alpha DaRT para cáncer de páncreas en Israel",
       "source": "Investing.com ES",
-      "published": "2026-12-28T17:01:21Z",
+      "published": "2026-12-28T17:11:19Z",
       "link": "https://es.investing.com/news/stock-market-news/alpha-tau-medical-sube-tras-aprobacion-de-alpha-dart-para-cancer-de-pancreas-en-israel-3974984",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -64,7 +100,7 @@
     {
       "title": "¿Por qué se dispara hoy la acción de Conduent?",
       "source": "Investing.com ES",
-      "published": "2026-12-28T17:01:21Z",
+      "published": "2026-12-28T17:11:19Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-conduent-93CH-3974981",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -74,7 +110,7 @@
     {
       "title": "Ingles Markets declara dividendo trimestral para acciones clase A y B",
       "source": "Investing.com ES",
-      "published": "2026-12-28T17:01:21Z",
+      "published": "2026-12-28T17:11:19Z",
       "link": "https://es.investing.com/news/company-news/ingles-markets-declara-dividendo-trimestral-para-acciones-clase-a-y-b-93CH-3974980",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -82,38 +118,17 @@
       "summary": ""
     },
     {
-      "title": "Jefferies recorta el precio objetivo de Sable Offshore a 4 dólares desde 9 dólares por preocupaciones de financiación",
-      "source": "Investing.com ES",
-      "published": "2026-12-28T17:01:21Z",
-      "link": "https://es.investing.com/news/analyst-ratings/jefferies-recorta-el-precio-objetivo-de-sable-offshore-a-4-dolares-desde-9-dolares-por-preocupaciones-de-financiacion-93CH-3974979",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Freedom Broker eleva el precio objetivo de Coca-Cola a 97 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-28T17:01:21Z",
-      "link": "https://es.investing.com/news/analyst-ratings/freedom-broker-eleva-el-precio-objetivo-de-cocacola-a-97-dolares-93CH-3974973",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
+      "source": "MarketWatch",
+      "published": "2026-12-28T17:06:00Z",
+      "link": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
-        "KO"
+        "XLK",
+        "PLTR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Freedom Broker rebaja PepsiCo a Mantener por los vientos en contra de GLP-1",
-      "source": "Investing.com ES",
-      "published": "2026-12-28T17:01:21Z",
-      "link": "https://es.investing.com/news/analyst-ratings/freedom-broker-rebaja-pepsico-a-mantener-por-los-vientos-en-contra-de-glp1-93CH-3974972",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "PEP"
-      ],
-      "summary": ""
+      "summary": "The new names are honest. The trust fund is not: the “standard” benefit is scheduled to pay 78% in late 2032."
     },
     {
       "title": "The retirement cost families aren’t talking about",
@@ -129,6 +144,18 @@
       "summary": "The difference between healthcare and long-term care may not become clear until you’re living through it."
     },
     {
+      "title": "SpaceX Chip Buildout to Drive Nvidia's 2027 Upside, Wedbush Says",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28T16:53:24Z",
+      "link": "https://finance.yahoo.com/technology/articles/spacex-chip-buildout-drive-nvidia-165324525.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "SpaceX (SPCX) could deliver substantial 2027 upside for Nvidia (NVDA) with the rocket and satellite"
+    },
+    {
       "title": "El dólar roza máximos del año tras el ataque a Cuba",
       "source": "Expansión Mercados",
       "published": "2026-12-28T16:51:01Z",
@@ -139,6 +166,35 @@
         "V"
       ],
       "summary": "Los inversores se refugian en el ‘billete verde’, que ya se anota ganancias del 10% frente a la divisa de la eurozona. Los expertos esperan que el dólar mantenga la fortaleza frente al euro en las últimas sesiones del..."
+    },
+    {
+      "title": "Why XRP Is Falling Today",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28T16:43:01Z",
+      "link": "https://www.fool.com/investing/2026/12/28/why-xrp-is-falling-today/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIA",
+        "BAC",
+        "XRP-EUR"
+      ],
+      "summary": "With the latest round of pullbacks, XRP is down more than 55% in 2026."
+    },
+    {
+      "title": "Musk: Tesla’s FSD Is “Too Paranoid About Railway Crossings.” Robotaxi Bulls Should Want That Fix Fast",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28T16:41:27Z",
+      "link": "https://www.tikr.com/blog/musk-teslas-fsd-is-too-paranoid-about-railway-crossings-robotaxi-bulls-should-want-that-fix-fast?ref=yahoofinance&tlnk=yf-261228-5jq24x8f&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "TSLA",
+        "PLTR",
+        "UBER"
+      ],
+      "summary": "Key TakeawaysElon Musk said Tesla’s FSD v15. 2 is “too paranoid” at railroad crossings and that a fix is coming, after one owner’s car sat stuck at a crossing for over nine minutes."
     },
     {
       "title": "Ranking the Best Magnificent Seven Stocks for 2027",
@@ -182,15 +238,15 @@
       "source": "Yahoo Finance",
       "published": "2026-12-28T16:20:06Z",
       "link": "https://www.trefis.com/stock/nvda/articles/638053/nvidia-stock-is-down-24-sell-by-dec-31/2026-12-28?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [
         "DIA",
         "XLK",
         "NVDA",
         "PLTR"
       ],
-      "summary": "Nvidia stock is down 24% this year, so $100,000 put in just before the year began was worth about $76,350 on December 24. Selling by Thursday, December 31, could put off about $5,600 of tax on your other gains, while..."
+      "summary": "Say you put $100,000 into Nvidia stock at the end of last year. By December 24 it was worth about $76,050. Sell by Thursday, December 31, and that loss can cut the tax on your other gains for 2026."
     },
     {
       "title": "3 Things To Watch This Week: A $5,600 Nvidia Tax Break, Taiwan And The Fed",
@@ -266,41 +322,6 @@
       "summary": "Cerebras Systems is my pick to be the top-performing semiconductor stock in 2027."
     },
     {
-      "title": "Cathie Wood’s Flagship ARK Fund Sold About Half Its NVIDIA Stake in Two Weeks. The Stock Is Down 25% This Year as Chip Export Fears Mount",
-      "source": "Yahoo Finance",
-      "published": "2026-12-28T16:03:19Z",
-      "link": "https://247wallst.com/investing/2026/12/28/cathie-woods-flagship-ark-fund-sold-about-half-its-nvidia-stake-in-two-weeks-the-stock-is-down-25-this-year-as-chip-export-fears-mount/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "DIA",
-        "XLK",
-        "NVDA",
-        "PLTR",
-        "CAT",
-        "SOL-EUR"
-      ],
-      "summary": "Cathie Wood's team trimmed one of AI's biggest names while quietly buying its key manufacturer. With a new export law landing and rivals soaring, the real question is what ARK sees coming for NVIDIA's China business."
-    },
-    {
-      "title": "Singapore charges Megaspeed over Nvidia chips: Why this probe 'will continue to unravel' in Congress",
-      "source": "Yahoo Finance",
-      "published": "2026-12-28T16:01:57Z",
-      "link": "https://finance.yahoo.com/video/singapore-charges-megaspeed-over-nvidia-chips-why-this-probe-will-continue-to-unravel-in-congress-160157936.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": "Following Singapore's criminal charges against Megaspeed International over the alleged unlawful transfer of Nvidia (NVDA) H800 chips, an analyst explains why Congress is poised to launch deeper investigations and pus..."
-    },
-    {
       "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
       "source": "MarketWatch",
       "published": "2026-12-28T15:58:00Z",
@@ -309,21 +330,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild."
-    },
-    {
-      "title": "‘Believe the Exponential,’ Says Elon Musk as Longtime Bear Whitney Tilson Turns Bullish on Tesla. The Stock Just Fell 3% Anyway",
-      "source": "Yahoo Finance",
-      "published": "2026-12-28T15:57:19Z",
-      "link": "https://247wallst.com/investing/2026/12/28/believe-the-exponential-says-elon-musk-as-longtime-bear-whitney-tilson-turns-bullish-on-tesla-the-stock-just-fell-3-anyway/?.tsrc=rss",
-      "sentiment_score": -0.333,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "AAPL",
-        "TSLA"
-      ],
-      "summary": "After a decade of bearish calls, Whitney Tilson stepped into a Cybercab and walked out a believer, comparing it to the iPhone. Wall Street did not share the excitement, and some big money managers were quietly heading..."
     },
     {
       "title": "Markets face two new threats as a wild year draws to a close",
@@ -411,18 +417,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "“He has given them until March 2027 to move out.”"
-    },
-    {
-      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-      "source": "MarketWatch",
-      "published": "2026-12-28T14:32:00Z",
-      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "WMT"
-      ],
-      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy."
     },
     {
       "title": "Santander AM anuncia su entrada en el mercado de ETF",
