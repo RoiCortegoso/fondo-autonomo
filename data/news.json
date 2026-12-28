@@ -1,13 +1,39 @@
 {
-  "last_updated": "2026-12-28T20:41:13Z",
-  "overall_sentiment": 0.138,
+  "last_updated": "2026-12-28T20:51:18Z",
+  "overall_sentiment": 0.11,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "LataMed AI Corp. emite un pagaré Convertible de 235.000 dólares a CFI Capital",
+      "source": "Investing.com ES",
+      "published": "2026-12-28T20:51:18Z",
+      "link": "https://es.investing.com/news/sec-filings/latamed-ai-corp-emite-un-pagare-convertible-de-235000-dolares-a-cfi-capital-93CH-3975048",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "MELI"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Director de Darden Restaurants vende acciones por 216.511 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-28T20:51:18Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-darden-restaurants-vende-acciones-por-216511-dolares-93CH-3975047",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "MCD"
+      ],
+      "summary": ""
+    },
+    {
       "title": "EE.UU. ataca objetivos militares en La Habana; declaraciones de Jefferies",
       "source": "Investing.com ES",
-      "published": "2026-12-28T20:41:13Z",
+      "published": "2026-12-28T20:51:18Z",
       "link": "https://es.investing.com/news/stock-market-news/eeuu-ataca-objetivos-militares-en-la-habana-declaraciones-de-jefferies-93CH-3975046",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +43,7 @@
     {
       "title": "CN Healthy Food Tech Group acuerda vender su unidad de alimentos en China por 29,3 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-28T20:41:13Z",
+      "published": "2026-12-28T20:51:18Z",
       "link": "https://es.investing.com/news/sec-filings/cn-healthy-food-tech-group-acuerda-vender-su-unidad-de-alimentos-en-china-por-293-millones-de-dolares-93CH-3975043",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +53,7 @@
     {
       "title": "ChampionsGate Acquisition pospone su junta anual al 31 de diciembre para el recuento de votos",
       "source": "Investing.com ES",
-      "published": "2026-12-28T20:41:13Z",
+      "published": "2026-12-28T20:51:18Z",
       "link": "https://es.investing.com/news/sec-filings/championsgate-acquisition-pospone-su-junta-anual-al-31-de-diciembre-para-el-recuento-de-votos-93CH-3975042",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +63,7 @@
     {
       "title": "Harvard Ave Acquisition pospone su junta anual al 30 de diciembre",
       "source": "Investing.com ES",
-      "published": "2026-12-28T20:41:13Z",
+      "published": "2026-12-28T20:51:18Z",
       "link": "https://es.investing.com/news/sec-filings/harvard-ave-acquisition-pospone-su-junta-anual-al-30-de-diciembre-93CH-3975041",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,7 +73,7 @@
     {
       "title": "Acciones de Magazine Luiza suben por conversaciones con JD.com",
       "source": "Investing.com ES",
-      "published": "2026-12-28T20:41:13Z",
+      "published": "2026-12-28T20:51:18Z",
       "link": "https://es.investing.com/news/stock-market-news/acciones-de-magazine-luiza-suben-por-conversaciones-con-jdcom-3975039",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -57,7 +83,7 @@
     {
       "title": "Mercuria traerá las primeras importaciones de petróleo a Argentina desde 2018",
       "source": "Investing.com ES",
-      "published": "2026-12-28T20:41:13Z",
+      "published": "2026-12-28T20:51:18Z",
       "link": "https://es.investing.com/news/stock-market-news/mercuria-traera-las-primeras-importaciones-de-petroleo-a-argentina-desde-2018-93CH-3975038",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -74,7 +100,7 @@
     {
       "title": "Grupo PREIC analiza la evolución de la asesoría patrimonial tras dos décadas de trayectoria",
       "source": "Investing.com ES",
-      "published": "2026-12-28T20:41:13Z",
+      "published": "2026-12-28T20:51:18Z",
       "link": "https://es.investing.com/news/stock-market-news/grupo-preic-analiza-la-evolucion-de-la-asesoria-patrimonial-tras-dos-decadas-de-trayectoria-3975037",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -86,7 +112,7 @@
     {
       "title": "Las turbulencias del mercado por el ataque a Cuba podrían disiparse",
       "source": "Investing.com ES",
-      "published": "2026-12-28T20:41:13Z",
+      "published": "2026-12-28T20:51:18Z",
       "link": "https://es.investing.com/news/stock-market-news/las-turbulencias-del-mercado-por-el-ataque-a-cuba-podrian-disiparse-3975035",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -94,26 +120,21 @@
       "summary": ""
     },
     {
-      "title": "Directivo de Darden Restaurants vende acciones por 912.816 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-28T20:41:13Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-darden-restaurants-vende-acciones-por-912816-dolares-93CH-3975032",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "Semiconductor stocks just had their wildest year since the dot-com bust",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28T20:45:55Z",
+      "link": "https://finance.yahoo.com/markets/stocks/article/semiconductor-stocks-just-had-their-wildest-year-since-the-dot-com-bust-204555033.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
-        "MCD"
+        "SMH",
+        "AVGO",
+        "QCOM",
+        "INTC",
+        "TXN",
+        "TSM"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Marca personal rentable: qué cambia cuando el negocio mide clientes y margen",
-      "source": "Investing.com ES",
-      "published": "2026-12-28T20:41:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/marca-personal-rentable-que-cambia-cuando-el-negocio-mide-clientes-y-margen-3975030",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "Volatility has been the name of the game for chips stocks this year."
     },
     {
       "title": "Target Stock Is Beating Nvidia by 86% in 2026",
@@ -293,19 +314,6 @@
         "CAT"
       ],
       "summary": "Quick Read Tesla’s new 96-stall charging hub is fueling speculation that the company is preparing to scale its robotaxi fleet, with investors viewing the infrastructure buildout as a sign of growing ambitions for auto..."
-    },
-    {
-      "title": "Tesla (TSLA) Sentiment Weakens on Pricing Pressure and Chinese EV Rivalry",
-      "source": "Yahoo Finance",
-      "published": "2026-12-28T19:30:03Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-sentiment-weakens-pricing-193003989.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "DIA",
-        "TSLA"
-      ],
-      "summary": "Franklin Templeton, the investment management firm, released its Q3 2026 investor letter for “Franklin Growth Opportunities Fund”, an actively managed U.S. equity mutual fund. The letter can be downloaded here. U.S. e..."
     },
     {
       "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
