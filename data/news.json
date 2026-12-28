@@ -1,13 +1,112 @@
 {
-  "last_updated": "2026-12-28T15:41:20Z",
-  "overall_sentiment": 0.0,
+  "last_updated": "2026-12-28T15:51:18Z",
+  "overall_sentiment": -0.029,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Las acciones de Conduent se disparan tras acuerdo de financiación por 225 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-28T15:51:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-conduent-se-disparan-tras-acuerdo-de-financiacion-por-225-millones-de-dolares-3974968",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué está subiendo hoy la acción de ASML?",
+      "source": "Investing.com ES",
+      "published": "2026-12-28T15:51:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-esta-subiendo-hoy-la-accion-de-asml-93CH-3974965",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ASML.AS"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Alphabet?",
+      "source": "Investing.com ES",
+      "published": "2026-12-28T15:51:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-alphabet-93CH-3974964",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "GOOGL"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Cerebras Systems?",
+      "source": "Investing.com ES",
+      "published": "2026-12-28T15:51:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-cerebras-systems-93CH-3974962",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Coca-Cola Consolidated alcanza máximos históricos a 228,6 USD",
+      "source": "Investing.com ES",
+      "published": "2026-12-28T15:51:18Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-cocacola-consolidated-alcanza-maximos-historicos-a-2286-usd-93CH-3974961",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "KO",
+        "SOL-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "ANTA y Jaylen Brown forman una asociación global de ropa deportiva",
+      "source": "Investing.com ES",
+      "published": "2026-12-28T15:51:18Z",
+      "link": "https://es.investing.com/news/company-news/anta-y-jaylen-brown-forman-una-asociacion-global-de-ropa-deportiva-93CH-3974960",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Strategy pausa la compra de Bitcoin y recompra 243 millones de dólares en acciones preferentes",
+      "source": "Investing.com ES",
+      "published": "2026-12-28T15:51:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/strategy-pausa-la-compra-de-bitcoin-y-recompra-243-millones-de-dolares-en-acciones-preferentes-3974958",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "BTC-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Vital Farms cae un 71% en 2026: ¿su capitalización de 392 millones atraerá compradores?",
+      "source": "Investing.com ES",
+      "published": "2026-12-28T15:51:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/vital-farms-cae-un-71-en-2026-su-capitalizacion-de-392-millones-atraera-compradores-93CH-3974955",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué las acciones de New Fortress Energy se disparan hoy?",
+      "source": "Investing.com ES",
+      "published": "2026-12-28T15:51:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-new-fortress-energy-se-disparan-hoy-93CH-3974954",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "¿Por qué sube hoy la acción de Lam Research?",
       "source": "Investing.com ES",
-      "published": "2026-12-28T15:41:20Z",
+      "published": "2026-12-28T15:51:18Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-lam-research-93CH-3974953",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -15,100 +114,22 @@
       "summary": ""
     },
     {
-      "title": "¿Por qué cae hoy la acción de SK Hynix?",
-      "source": "Investing.com ES",
-      "published": "2026-12-28T15:41:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-sk-hynix-93CH-3974952",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Photronics?",
-      "source": "Investing.com ES",
-      "published": "2026-12-28T15:41:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-photronics-93CH-3974951",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué las acciones de Boot Barn están subiendo hoy?",
-      "source": "Investing.com ES",
-      "published": "2026-12-28T15:41:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-boot-barn-estan-subiendo-hoy-93CH-3974950",
+      "title": "Markets face two new threats as a wild year draws to a close",
+      "source": "MarketWatch",
+      "published": "2026-12-28T15:39:00Z",
+      "link": "https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué las acciones de Dollar Tree se disparan hoy?",
-      "source": "Investing.com ES",
-      "published": "2026-12-28T15:41:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-dollar-tree-se-disparan-hoy-93CH-3974949",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué se dispara hoy la acción de Kohl’s?",
-      "source": "Investing.com ES",
-      "published": "2026-12-28T15:41:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-kohls-93CH-3974948",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Texas Roadhouse?",
-      "source": "Investing.com ES",
-      "published": "2026-12-28T15:41:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-texas-roadhouse-93CH-3974946",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Tesla?",
-      "source": "Investing.com ES",
-      "published": "2026-12-28T15:41:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-tesla-93CH-3974945",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
       "matched_tickers": [
-        "TSLA"
+        "XLK",
+        "SMH",
+        "AMZN",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
       ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Shopify?",
-      "source": "Investing.com ES",
-      "published": "2026-12-28T15:41:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-shopify-93CH-3974944",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SHOP"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Critical Metals?",
-      "source": "Investing.com ES",
-      "published": "2026-12-28T15:41:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-critical-metals-93CH-3974943",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "META"
-      ],
-      "summary": ""
+      "summary": "New export controls on chips and a U.S. strike against Cuba rattled investors on Monday."
     },
     {
       "title": "This retirement tax move spiked 25% over the past year — but millions still risk missing the Dec. 31 deadline",
@@ -152,6 +173,18 @@
       "summary": "Not all is lost if the AI boom is interrupted."
     },
     {
+      "title": "How Much Nvidia Stock Is Too Much?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28T15:15:05Z",
+      "link": "https://www.trefis.com/stock/nvda/articles/638194/how-much-nvidia-stock-is-too-much-the-133-000-risk/2026-12-28?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "Say you have $1 million saved. You hold 20% of it in Nvidia stock. After its 2021 peak, Nvidia fell 66%. A repeat would cost you $133,000. With 5% in Nvidia, it would cost about $33,000."
+    },
+    {
       "title": "These are the surprising, affordable places with strong job markets that young families are moving to as living costs climb",
       "source": "MarketWatch",
       "published": "2026-12-28T15:15:00Z",
@@ -160,6 +193,34 @@
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": "Go West? Maybe. Go to a military town? Think about it."
+    },
+    {
+      "title": "Stock Of The Year: Apple",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28T15:13:28Z",
+      "link": "https://247wallst.com/investing/2026/12/28/stock-of-the-year-apple/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "AAPL",
+        "PLTR"
+      ],
+      "summary": "While rivals poured billions into AI data centers and watched their stocks wobble, one tech giant skipped the spending race and bet on a surprising partner. Its restraint is now winning over a nervous market."
+    },
+    {
+      "title": "These 2 ETFs Offer Very Different Ways to Play Nvidia in 2027",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28T15:13:13Z",
+      "link": "https://247wallst.com/investing/etf/2026/12/28/these-2-etfs-offer-very-different-ways-to-play-nvidia-in-2027/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "One fund doubles Nvidia's daily swings. The other pays weekly cash but caps the upside. For anyone near retirement, one of these paths hides a trapdoor, and last year's results showed which one hit harder than the mat..."
     },
     {
       "title": "US Stocks Fall In Morning Trade – NVDA, INTC, USAR, CRML Shares In Focus Amid Chip Export Control, Cuba Strike",
@@ -193,6 +254,24 @@
         "CAT"
       ],
       "summary": "Collaborative Programming to Feature Opening Convergence Keynote Panel, Open Systems for AI Mainstage Keynotes, and Dedicated Rack Track Focused on Designing the 1 MW AI RackSAN JOSE, CA / ACCESS Newswire / December 2..."
+    },
+    {
+      "title": "2027 expectations in markets, AI, and healthcare",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28T15:06:36Z",
+      "link": "https://finance.yahoo.com/video/2027-expectations-in-markets-ai-and-healthcare-150636042.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "XLV",
+        "GLD",
+        "PLTR",
+        "BAC",
+        "GS",
+        "UNH"
+      ],
+      "summary": "Yahoo Finance Executive Editor Brian Sozzi discusses Goldman Sachs's expectation that AI investment will rise another $500 billion in 2027, to an annualized $1.4 trillion by year-end, despite growing political backlas..."
     },
     {
       "title": "Elon Musk is getting the Nvidia treatment that most companies can only dream of",
@@ -288,67 +367,6 @@
       "summary": "Your neighbor bought Anthropic stock, and brings it up every time you meet. You retire in a few months. Now you want some too."
     },
     {
-      "title": "Hacks and outages push investors to price in companies’ tech dependence",
-      "source": "Yahoo Finance",
-      "published": "2026-12-28T14:50:39Z",
-      "link": "https://finance.yahoo.com/technology/articles/hacks-outages-push-investors-price-145039261.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "DIA"
-      ],
-      "summary": "Investing.com -- A run of cyberattacks and technology outages is pushing investors to ask the question of how long a company could keep operating if its systems went down."
-    },
-    {
-      "title": "‘A Weaker NVIDIA Is Good for Broadcom, and Makes Near-Term Hypergrowth More Likely,’ Says Michael Burry. Broadcom Has Soared 32% in a Month",
-      "source": "Yahoo Finance",
-      "published": "2026-12-28T14:48:51Z",
-      "link": "https://247wallst.com/investing/2026/12/28/a-weaker-nvidia-is-good-for-broadcom-and-makes-near-term-hypergrowth-more-likely-says-michael-burry-broadcom-has-soared-32-in-a-month/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "VNQ",
-        "NVDA",
-        "AVGO",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "HD",
-        "TSM"
-      ],
-      "summary": "The investor who bet against the housing market now sees opportunity in a rival's stumble. Michael Burry's new Broadcom thesis hinges on custom chips, but vendor financing and insider selling give the bears real ammun..."
-    },
-    {
-      "title": "Nvidia's $130 Billion Forecast Already Leaves Out Sales a New Chip Bill Covers",
-      "source": "Yahoo Finance",
-      "published": "2026-12-28T14:47:28Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidias-130-billion-forecast-already-144728366.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": "Shares fall 2.50% to $138.28 premarket as export rules for advanced AI chips near their January 1 effective date."
-    },
-    {
-      "title": "If Democrats Cut the Pentagon's Budget in 2027, These Are the 2 Defense Stocks I Think Hold Up Best",
-      "source": "Yahoo Finance",
-      "published": "2026-12-28T14:46:01Z",
-      "link": "https://www.fool.com/investing/2026/12/28/if-democrats-cut-the-pentagons-budget-in-2027-these-are-the-2-defense-stocks-i-think-hold-up-best/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "If Democrats prioritize shrinking defense budgets, these two stocks can weather the storm."
-    },
-    {
       "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
       "source": "MarketWatch",
       "published": "2026-12-28T14:45:00Z",
@@ -393,16 +411,6 @@
         "CAT"
       ],
       "summary": "“Her employer does not offer any retirement plan.”"
-    },
-    {
-      "title": "What student loan borrowers should be watching in 2027",
-      "source": "MarketWatch",
-      "published": "2026-12-28T13:30:00Z",
-      "link": "https://www.marketwatch.com/story/what-student-loan-borrowers-should-be-watching-in-2027-9d47f35c?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "Borrowers and students using loans for their studies saw major changes in 2026 and they’ll keep feeling the impacts next year, experts say."
     },
     {
       "title": "Santander AM anuncia su entrada en el mercado de ETF",
