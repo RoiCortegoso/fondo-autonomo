@@ -1,13 +1,38 @@
 {
-  "last_updated": "2026-12-28T09:21:24Z",
+  "last_updated": "2026-12-28T09:31:15Z",
   "overall_sentiment": 0.124,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Nerviosismo por la IA y Trump endurece restricciones de chips en China",
+      "source": "Investing.com ES",
+      "published": "2026-12-28T09:31:15Z",
+      "link": "https://es.investing.com/news/economy-news/nerviosismo-por-la-ia-y-trump-endurece-restricciones-de-chips-en-china-3974663",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SMH",
+        "QCOM",
+        "INTC",
+        "TSM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Prysmian comprará el negocio de fibra óptica de TKH Group por 225 millones de euros",
+      "source": "Investing.com ES",
+      "published": "2026-12-28T09:31:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/prysmian-comprara-el-negocio-de-fibra-optica-de-tkh-group-por-225-millones-de-euros-3974662",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Las bolsas europeas suben hacia máximos de un mes, resistiendo la caída tecnológica global",
       "source": "Investing.com ES",
-      "published": "2026-12-28T09:21:24Z",
+      "published": "2026-12-28T09:31:15Z",
       "link": "https://es.investing.com/news/stock-market-news/las-bolsas-europeas-suben-hacia-maximos-de-un-mes-resistiendo-la-caida-tecnologica-global-3974660",
       "sentiment_score": 0.333,
       "sentiment_label": "Positivo",
@@ -15,9 +40,9 @@
       "summary": ""
     },
     {
-      "title": "Trump afirma que EE.UU. lanza un ’ataque de precisión’ contra Cuba",
+      "title": "EE.UU. lanza un ’ataque de precisión’ contra Cuba, según Trump",
       "source": "Investing.com ES",
-      "published": "2026-12-28T09:21:24Z",
+      "published": "2026-12-28T09:31:15Z",
       "link": "https://es.investing.com/news/world-news/trump-anuncia-un-ataque-de-eeuu-contra-una-instalacion-militar-en-cuba-3974657",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +52,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Dolphin Drilling?",
       "source": "Investing.com ES",
-      "published": "2026-12-28T09:21:24Z",
+      "published": "2026-12-28T09:31:15Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-dolphin-drilling-93CH-3974655",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -37,7 +62,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Sam Chun Dang Pharm?",
       "source": "Investing.com ES",
-      "published": "2026-12-28T09:21:24Z",
+      "published": "2026-12-28T09:31:15Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-sam-chun-dang-pharm-93CH-3974654",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -47,7 +72,7 @@
     {
       "title": "¿Por qué la acción de Asaka Riken se dispara hoy?",
       "source": "Investing.com ES",
-      "published": "2026-12-28T09:21:24Z",
+      "published": "2026-12-28T09:31:15Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-la-accion-de-asaka-riken-se-dispara-hoy-93CH-3974653",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -57,7 +82,7 @@
     {
       "title": "¿Por qué se desploma hoy la acción de Cyient DLM?",
       "source": "Investing.com ES",
-      "published": "2026-12-28T09:21:24Z",
+      "published": "2026-12-28T09:31:15Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-cyient-dlm-93CH-3974652",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -67,7 +92,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Olectra Greentech?",
       "source": "Investing.com ES",
-      "published": "2026-12-28T09:21:24Z",
+      "published": "2026-12-28T09:31:15Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-olectra-greentech-93CH-3974651",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -77,32 +102,10 @@
     {
       "title": "¿Por qué cae hoy la acción de Samsung Electronics?",
       "source": "Investing.com ES",
-      "published": "2026-12-28T09:21:24Z",
+      "published": "2026-12-28T09:31:15Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-samsung-electronics-93CH-3974650",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El ministro de Educación de Japón dimite por un escándalo de financiación",
-      "source": "Investing.com ES",
-      "published": "2026-12-28T09:21:24Z",
-      "link": "https://es.investing.com/news/stock-market-news/el-ministro-de-educacion-de-japon-dimite-por-un-escandalo-de-financiacion-93CH-3974648",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "EWJ"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "CLSA sube la calificación de Chagee y eleva el precio objetivo a 16 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-28T09:21:24Z",
-      "link": "https://es.investing.com/news/analyst-ratings/clsa-sube-la-calificacion-de-chagee-y-eleva-el-precio-objetivo-a-16-dolares-93CH-3974645",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": ""
     },
@@ -136,6 +139,22 @@
         "CAT"
       ],
       "summary": "This biotech has key catalysts on the horizon."
+    },
+    {
+      "title": "Retail Therapy: Consumer ETFs Diverge As EVGO, GM And Albertsons Rally — ELF, HAS And SIG Drag",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28T09:12:20Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/retail-therapy-consumer-etf-diverge-evgo-gm-albertsons-rally-elf-has-sig-stocks-drag/cNdMiHGRa9S?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "LLY",
+        "COST",
+        "HD"
+      ],
+      "summary": "Consumer discretionary stocks outperformed staples during the holiday-shortened week."
     },
     {
       "title": "Broadcom Stock Is Headed for Another Winning Fourth Quarter. History Says What Tends to Happen After New Year's.",
@@ -259,18 +278,6 @@
         "PLTR"
       ],
       "summary": "South Korean stocks are poised to be the biggest winners among major global equity markets, with Taiwan coming in second."
-    },
-    {
-      "title": "Zacks Investment Ideas feature highlights: MP Materials, Delek US, General Motors and Apple",
-      "source": "Yahoo Finance",
-      "published": "2026-12-28T06:09:00Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-060900546.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "AAPL"
-      ],
-      "summary": "MP Materials, Delek US, General Motors and Apple have been highlighted in this Investment Ideas article."
     },
     {
       "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
