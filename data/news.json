@@ -1,13 +1,41 @@
 {
-  "last_updated": "2026-12-28T01:21:39Z",
-  "overall_sentiment": 0.114,
+  "last_updated": "2026-12-28T01:31:16Z",
+  "overall_sentiment": 0.071,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Incidente cibernético en Maybank Singapur provoca transferencias no autorizadas",
+      "source": "Investing.com ES",
+      "published": "2026-12-28T01:31:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/incidente-cibernetico-en-maybank-singapur-provoca-transferencias-no-autorizadas-3974603",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El petróleo cae por debajo de 90 dólares ante tensiones en Ormuz",
+      "source": "Investing.com ES",
+      "published": "2026-12-28T01:31:16Z",
+      "link": "https://es.investing.com/news/commodities-news/el-petroleo-cae-por-debajo-de-90-dolares-ante-tensiones-en-ormuz-3974601",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLE",
+        "USO",
+        "XOM",
+        "CVX",
+        "TTE.PA"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Producción industrial y ventas minoristas de Japón decepcionan en noviembre",
       "source": "Investing.com ES",
-      "published": "2026-12-28T01:21:39Z",
+      "published": "2026-12-28T01:31:16Z",
       "link": "https://es.investing.com/news/economic-indicators/produccion-industrial-y-ventas-minoristas-de-japon-decepcionan-en-noviembre-3974599",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -20,7 +48,7 @@
     {
       "title": "SMFG de Japón adquirirá Yes Bank de India en un acuerdo de 8.100 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-28T01:21:39Z",
+      "published": "2026-12-28T01:31:16Z",
       "link": "https://es.investing.com/news/stock-market-news/smfg-de-japon-adquirira-yes-bank-de-india-en-un-acuerdo-de-8100-millones-de-dolares-3974597",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -32,7 +60,7 @@
     {
       "title": "Los futuros de las acciones caen mientras Trump deja que la ley de chips de IA con China entre en vigor",
       "source": "Investing.com ES",
-      "published": "2026-12-28T01:21:39Z",
+      "published": "2026-12-28T01:31:16Z",
       "link": "https://es.investing.com/news/stock-market-news/los-futuros-de-las-acciones-caen-mientras-trump-deja-que-la-ley-de-chips-de-ia-con-china-entre-en-vigor-3974594",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -47,7 +75,7 @@
     {
       "title": "Google despliega salvaguardas en Gemini ante el temor al cifrado con IA",
       "source": "Investing.com ES",
-      "published": "2026-12-28T01:21:39Z",
+      "published": "2026-12-28T01:31:16Z",
       "link": "https://es.investing.com/news/stock-market-news/google-despliega-salvaguardas-en-gemini-ante-el-temor-al-cifrado-con-ia-3974591",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -59,7 +87,7 @@
     {
       "title": "Trump no firmará el proyecto de ley sobre chips para China, pero lo dejará entrar en vigor",
       "source": "Investing.com ES",
-      "published": "2026-12-28T01:21:39Z",
+      "published": "2026-12-28T01:31:16Z",
       "link": "https://es.investing.com/news/stock-market-news/trump-dice-que-no-firmara-el-proyecto-de-ley-sobre-chips-para-china-pero-lo-dejara-convertirse-en-ley-3974589",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -74,7 +102,7 @@
     {
       "title": "BofA identifica 5 oportunidades de mercado ante cambios demográficos en EE.UU.",
       "source": "Investing.com ES",
-      "published": "2026-12-28T01:21:39Z",
+      "published": "2026-12-28T01:31:16Z",
       "link": "https://es.investing.com/news/stock-market-news/bofa-identifica-5-oportunidades-de-mercado-ante-cambios-demograficos-en-eeuu-3974585",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -86,7 +114,7 @@
     {
       "title": "Por qué Piper Sandler cree que podría producirse una sorprendente recuperación inmobiliaria en 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-28T01:21:39Z",
+      "published": "2026-12-28T01:31:16Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-piper-sandler-cree-que-podria-producirse-una-sorprendente-recuperacion-inmobiliaria-en-2027-3974584",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -96,7 +124,7 @@
     {
       "title": "Bank of America elige las mejores acciones de Productos de primera necesidad de EE.UU. para 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-28T01:21:39Z",
+      "published": "2026-12-28T01:31:16Z",
       "link": "https://es.investing.com/news/stock-market-news/bank-of-america-elige-las-mejores-acciones-de-productos-de-primera-necesidad-de-eeuu-para-2027-3974582",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -107,26 +135,19 @@
       "summary": ""
     },
     {
-      "title": "Las 10 preguntas de Goldman para 2026: predicciones vs. realidad",
-      "source": "Investing.com ES",
-      "published": "2026-12-28T01:21:39Z",
-      "link": "https://es.investing.com/news/economy-news/las-10-preguntas-de-goldman-para-2026-predicciones-vs-realidad-3974580",
+      "title": "3 Chip Stocks Tied To Non China AI Demand After New US Export Curbs",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28T01:05:26Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/3-chip-stocks-tied-non-010526936.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "GLD"
+        "XLK",
+        "NVDA",
+        "PLTR",
+        "ASML.AS"
       ],
-      "summary": ""
-    },
-    {
-      "title": "La señal de Valor Justo de InvestingPro en EPC generó un 61% en 7 meses",
-      "source": "Investing.com ES",
-      "published": "2026-12-28T01:21:39Z",
-      "link": "https://es.investing.com/news/investment-ideas/la-senal-de-valor-justo-de-investingpro-en-epc-genero-un-61-en-7-meses-93CH-3974576",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "Washington just locked in tougher long term controls on advanced chip exports to China, and the shockwaves reach far beyond Nvidia or ASML. Supply chains are being redrawn, capital is shifting and some stocks tied to..."
     },
     {
       "title": "Cathie Wood trims top bet after $1.1 billion Musk surge",
@@ -393,23 +414,6 @@
         "LLY"
       ],
       "summary": "Investors who wait until the end of March to buy shares may be surprised by how much waiting has cost them in the past."
-    },
-    {
-      "title": "Johnson & Johnson Has Raised Its Dividend 64 Years in a Row. History Says Year 65 Arrives in 2027.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-27T22:05:01Z",
-      "link": "https://www.fool.com/investing/2026/12/27/johnson-johnson-has-raised-its-dividend-64-years-in-a-row-history-says-year-65-arrives-in-2027/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "DIA",
-        "XLK",
-        "XLV",
-        "PLTR",
-        "UNH",
-        "JNJ"
-      ],
-      "summary": "This healthcare stock’s impressive dividend growth streak isn’t slowing down anytime soon."
     },
     {
       "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
