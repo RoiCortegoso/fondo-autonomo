@@ -1,13 +1,26 @@
 {
-  "last_updated": "2026-12-28T02:01:20Z",
-  "overall_sentiment": 0.071,
+  "last_updated": "2026-12-28T02:11:22Z",
+  "overall_sentiment": 0.086,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "El precio del oro cae por las apuestas a subidas de tipos de la Fed y el dólar fuerte",
+      "source": "Investing.com ES",
+      "published": "2026-12-28T02:11:22Z",
+      "link": "https://es.investing.com/news/commodities-news/el-precio-del-oro-cae-por-las-apuestas-a-subidas-de-tipos-de-la-fed-y-el-dolar-fuerte-3974605",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "GLD"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Incidente cibernético en Maybank Singapur provoca transferencias no autorizadas",
       "source": "Investing.com ES",
-      "published": "2026-12-28T02:01:20Z",
+      "published": "2026-12-28T02:11:22Z",
       "link": "https://es.investing.com/news/stock-market-news/incidente-cibernetico-en-maybank-singapur-provoca-transferencias-no-autorizadas-3974603",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -19,7 +32,7 @@
     {
       "title": "El petróleo cae por debajo de 90 dólares ante tensiones en Ormuz",
       "source": "Investing.com ES",
-      "published": "2026-12-28T02:01:20Z",
+      "published": "2026-12-28T02:11:22Z",
       "link": "https://es.investing.com/news/commodities-news/el-petroleo-cae-por-debajo-de-90-dolares-ante-tensiones-en-ormuz-3974601",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -35,7 +48,7 @@
     {
       "title": "Producción industrial y ventas minoristas de Japón decepcionan en noviembre",
       "source": "Investing.com ES",
-      "published": "2026-12-28T02:01:20Z",
+      "published": "2026-12-28T02:11:22Z",
       "link": "https://es.investing.com/news/economic-indicators/produccion-industrial-y-ventas-minoristas-de-japon-decepcionan-en-noviembre-3974599",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -48,7 +61,7 @@
     {
       "title": "SMFG de Japón adquirirá Yes Bank de India en un acuerdo de 8.100 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-28T02:01:20Z",
+      "published": "2026-12-28T02:11:22Z",
       "link": "https://es.investing.com/news/stock-market-news/smfg-de-japon-adquirira-yes-bank-de-india-en-un-acuerdo-de-8100-millones-de-dolares-3974597",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -60,7 +73,7 @@
     {
       "title": "Los futuros de las acciones caen mientras Trump deja que la ley de chips de IA con China entre en vigor",
       "source": "Investing.com ES",
-      "published": "2026-12-28T02:01:20Z",
+      "published": "2026-12-28T02:11:22Z",
       "link": "https://es.investing.com/news/stock-market-news/los-futuros-de-las-acciones-caen-mientras-trump-deja-que-la-ley-de-chips-de-ia-con-china-entre-en-vigor-3974594",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -75,7 +88,7 @@
     {
       "title": "Google despliega salvaguardas en Gemini ante el temor al cifrado con IA",
       "source": "Investing.com ES",
-      "published": "2026-12-28T02:01:20Z",
+      "published": "2026-12-28T02:11:22Z",
       "link": "https://es.investing.com/news/stock-market-news/google-despliega-salvaguardas-en-gemini-ante-el-temor-al-cifrado-con-ia-3974591",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -87,7 +100,7 @@
     {
       "title": "Trump no firmará el proyecto de ley sobre chips para China, pero lo dejará entrar en vigor",
       "source": "Investing.com ES",
-      "published": "2026-12-28T02:01:20Z",
+      "published": "2026-12-28T02:11:22Z",
       "link": "https://es.investing.com/news/stock-market-news/trump-dice-que-no-firmara-el-proyecto-de-ley-sobre-chips-para-china-pero-lo-dejara-convertirse-en-ley-3974589",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -102,7 +115,7 @@
     {
       "title": "BofA identifica 5 oportunidades de mercado ante cambios demográficos en EE.UU.",
       "source": "Investing.com ES",
-      "published": "2026-12-28T02:01:20Z",
+      "published": "2026-12-28T02:11:22Z",
       "link": "https://es.investing.com/news/stock-market-news/bofa-identifica-5-oportunidades-de-mercado-ante-cambios-demograficos-en-eeuu-3974585",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -114,7 +127,7 @@
     {
       "title": "Por qué Piper Sandler cree que podría producirse una sorprendente recuperación inmobiliaria en 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-28T02:01:20Z",
+      "published": "2026-12-28T02:11:22Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-piper-sandler-cree-que-podria-producirse-una-sorprendente-recuperacion-inmobiliaria-en-2027-3974584",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -122,17 +135,20 @@
       "summary": ""
     },
     {
-      "title": "Bank of America elige las mejores acciones de Productos de primera necesidad de EE.UU. para 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-28T02:01:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/bank-of-america-elige-las-mejores-acciones-de-productos-de-primera-necesidad-de-eeuu-para-2027-3974582",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "Trump Says China Chip Bill Is ‘Bad And Dangerous’ But Will Let It Pass – NVDA, AMD, INTC Stocks Slip, While USAR, UUUU, MP Shares Gain",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28T01:52:20Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/trump-wont-sign-china-chip-export-bill-usar-mp-uuuu-nvda-intc-amd-stocks/cNdMdcIRaBM?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "AMZN",
-        "BAC"
+        "XLK",
+        "NVDA",
+        "AMD",
+        "INTC",
+        "PLTR"
       ],
-      "summary": ""
+      "summary": "In a post on Truth Social, U.S. President Donald Trump said he would not sign the Export Controls Modernization Act of 2026 “because it is not necessary,” and would cause serious damage to the country’s relationship w..."
     },
     {
       "title": "3 Chip Stocks Tied To Non China AI Demand After New US Export Curbs",
@@ -399,21 +415,6 @@
         "SOL-EUR"
       ],
       "summary": "Steve Ballmer paid a record $2 billion for the Clippers in 2014. The NBA just sold a Las Vegas team with no players for $10.5 billion. Here is what the same money did in Microsoft stock, and what a retiree can take fr..."
-    },
-    {
-      "title": "Tesla Stock Has Started 3 Years in a Row With a Double-Digit Drop. History Says How the Year Usually Ends.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-27T22:13:01Z",
-      "link": "https://www.fool.com/investing/2026/12/27/tesla-stock-has-started-3-years-in-a-row-with-a-double-digit-drop-history-says-how-the-year-usually-ends/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "PLTR",
-        "LLY"
-      ],
-      "summary": "Investors who wait until the end of March to buy shares may be surprised by how much waiting has cost them in the past."
     },
     {
       "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
