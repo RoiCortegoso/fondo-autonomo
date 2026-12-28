@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-28T17:11:19Z",
-  "overall_sentiment": 0.014,
+  "last_updated": "2026-12-28T17:21:23Z",
+  "overall_sentiment": -0.086,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
       "title": "¿Por qué cae hoy la acción de Qualcomm?",
       "source": "Investing.com ES",
-      "published": "2026-12-28T17:11:19Z",
+      "published": "2026-12-28T17:21:23Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-qualcomm-93CH-3974995",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -19,7 +19,7 @@
     {
       "title": "Las acciones de Abacus Global Management caen tras advertir sobre sus estados financieros",
       "source": "Investing.com ES",
-      "published": "2026-12-28T17:11:19Z",
+      "published": "2026-12-28T17:21:23Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-abacus-global-management-caen-tras-advertir-sobre-sus-estados-financieros-3974993",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -31,7 +31,7 @@
     {
       "title": "Apuestas sospechosas sobre Cuba detectadas en Polymarket",
       "source": "Investing.com ES",
-      "published": "2026-12-28T17:11:19Z",
+      "published": "2026-12-28T17:21:23Z",
       "link": "https://es.investing.com/news/economy-news/apuestas-sospechosas-sobre-cuba-detectadas-en-polymarket-3974992",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -43,7 +43,7 @@
     {
       "title": "Disney se vincula con DAZN mientras la plataforma explora su posible venta",
       "source": "Investing.com ES",
-      "published": "2026-12-28T17:11:19Z",
+      "published": "2026-12-28T17:21:23Z",
       "link": "https://es.investing.com/news/stock-market-news/disney-se-vincula-con-dazn-mientras-la-plataforma-explora-su-posible-venta-3974988",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -56,7 +56,7 @@
     {
       "title": "Trill AB compra acciones de DiaMedica Therapeutics por 12,5 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-28T17:11:19Z",
+      "published": "2026-12-28T17:21:23Z",
       "link": "https://es.investing.com/news/insider-trading-news/trill-ab-compra-acciones-de-diamedica-therapeutics-por-125-millones-de-dolares-93CH-3974987",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -66,7 +66,7 @@
     {
       "title": "¿Por qué las acciones de Alpha Tau Medical se disparan hoy?",
       "source": "Investing.com ES",
-      "published": "2026-12-28T17:11:19Z",
+      "published": "2026-12-28T17:21:23Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-alpha-tau-medical-se-disparan-hoy-93CH-3974985",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -76,7 +76,7 @@
     {
       "title": "¿Por qué cae hoy la acción de Abacus Global Management?",
       "source": "Investing.com ES",
-      "published": "2026-12-28T17:11:19Z",
+      "published": "2026-12-28T17:21:23Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-abacus-global-management-93CH-3974983",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -88,7 +88,7 @@
     {
       "title": "Alpha Tau Medical sube tras aprobación de Alpha DaRT para cáncer de páncreas en Israel",
       "source": "Investing.com ES",
-      "published": "2026-12-28T17:11:19Z",
+      "published": "2026-12-28T17:21:23Z",
       "link": "https://es.investing.com/news/stock-market-news/alpha-tau-medical-sube-tras-aprobacion-de-alpha-dart-para-cancer-de-pancreas-en-israel-3974984",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -100,7 +100,7 @@
     {
       "title": "¿Por qué se dispara hoy la acción de Conduent?",
       "source": "Investing.com ES",
-      "published": "2026-12-28T17:11:19Z",
+      "published": "2026-12-28T17:21:23Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-conduent-93CH-3974981",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -110,12 +110,29 @@
     {
       "title": "Ingles Markets declara dividendo trimestral para acciones clase A y B",
       "source": "Investing.com ES",
-      "published": "2026-12-28T17:11:19Z",
+      "published": "2026-12-28T17:21:23Z",
       "link": "https://es.investing.com/news/company-news/ingles-markets-declara-dividendo-trimestral-para-acciones-clase-a-y-b-93CH-3974980",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
+    },
+    {
+      "title": "Chip stocks are booming, but are they predictable?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28T17:08:20Z",
+      "link": "https://finance.yahoo.com/video/chip-stocks-are-booming-but-are-they-predictable-170820886.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIA",
+        "SMH",
+        "NVDA",
+        "AVGO",
+        "INTC",
+        "TXN"
+      ],
+      "summary": "Yahoo Finance Executive Editor Brian Sozzi recaps a wild year for chip stocks, pointing to movement from the Philadelphia Semiconductor Index (^SOX), Nvidia (NVDA) shares down, Intel (INTC) issuing a summer earnings w..."
     },
     {
       "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
@@ -129,6 +146,63 @@
         "PLTR"
       ],
       "summary": "The new names are honest. The trust fund is not: the “standard” benefit is scheduled to pay 78% in late 2032."
+    },
+    {
+      "title": "If the U.S. Enters a Recession in 2027, This Is My Top ETF Recommendation",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28T17:05:01Z",
+      "link": "https://www.fool.com/investing/2026/12/28/if-the-us-enters-a-recession-in-2027-this-is-my-top-etf-recommendation/?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": "Preparing for a recession without overhauling your portfolio."
+    },
+    {
+      "title": "Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly'",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28T16:58:21Z",
+      "link": "https://finance.yahoo.com/video/why-nvidia-intel-and-crypto-stocks-are-sliding-as-chip-standoff-gets-ugly-165821284.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA",
+        "INTC",
+        "BTC-EUR",
+        "ETH-EUR",
+        "SOL-EUR",
+        "XRP-EUR",
+        "ADA-EUR",
+        "LINK-EUR"
+      ],
+      "summary": "With tougher U.S. chip export restrictions to China set to take effect January 1, shares of Nvidia (NVDA), Intel (INTC), Strategy (MSTR), Coinbase (COIN), Robinhood (HOOD), Carnival (CCL), Royal Caribbean (RCL), and U..."
+    },
+    {
+      "title": "Nasdaq and S&P 500 Falls as Cuba Strike Sends Shockwaves Through Global Markets",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28T16:57:09Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-p-500-falls-cuba-165709158.html?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "AMD"
+      ],
+      "summary": "Nasdaq Leads Market Decline as Nvidia and AMD Lose Ground Amid Fresh Trade Tensions"
+    },
+    {
+      "title": "Stocks under pressure from strikes on Cuba, US chip export ban",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28T16:56:13Z",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "Stocks mostly retreated Monday after US President Donald Trump ordered airstrikes against Cuba, stoking geopolitical uncertainty hours after he said he would allow sweeping US limits on chip exports that could ratchet..."
     },
     {
       "title": "The retirement cost families aren’t talking about",
@@ -166,6 +240,21 @@
         "V"
       ],
       "summary": "Los inversores se refugian en el ‘billete verde’, que ya se anota ganancias del 10% frente a la divisa de la eurozona. Los expertos esperan que el dólar mantenga la fortaleza frente al euro en las últimas sesiones del..."
+    },
+    {
+      "title": "Warren Buffett's Playbook for Stock Market Crashes: How to Apply It to AI Stocks",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28T16:50:01Z",
+      "link": "https://www.fool.com/investing/2026/12/28/warren-buffetts-playbook-for-stock-market-crashes-how-to-apply-it-to-ai-stocks/?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "PLTR",
+        "BRK-B"
+      ],
+      "summary": "Buffett's investment mistakes may be just as valuable as his successes for investors navigating an AI stock sell-off."
     },
     {
       "title": "Why XRP Is Falling Today",
@@ -220,20 +309,6 @@
       "summary": "Own the S&P 500 only while Wall Street sleeps, and a hypothetical portfolio left the index in the dust last year. Then taxes, trading costs, and a rule about wash sales enter the picture, and the math gets ugly fast."
     },
     {
-      "title": "Put $1,000 Into Broadcom in 2016 and the Dividends Alone Now Pay You More Than $150 a Year",
-      "source": "Yahoo Finance",
-      "published": "2026-12-28T16:27:34Z",
-      "link": "https://247wallst.com/investing/2026/12/28/put-1000-into-broadcom-in-2016-and-the-dividends-alone-now-pay-you-more-than-150-a-year/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "AVGO",
-        "PLTR"
-      ],
-      "summary": "A chip merger in 2016 set up one of the strangest income stories in tech. Acquisitions and an AI boom reshaped Broadcom, yet today's buyers face a very different deal than the early holders who stuck around."
-    },
-    {
       "title": "Nvidia Stock Is Down 24%. Sell By Dec 31?",
       "source": "Yahoo Finance",
       "published": "2026-12-28T16:20:06Z",
@@ -247,79 +322,6 @@
         "PLTR"
       ],
       "summary": "Say you put $100,000 into Nvidia stock at the end of last year. By December 24 it was worth about $76,050. Sell by Thursday, December 31, and that loss can cut the tax on your other gains for 2026."
-    },
-    {
-      "title": "3 Things To Watch This Week: A $5,600 Nvidia Tax Break, Taiwan And The Fed",
-      "source": "Yahoo Finance",
-      "published": "2026-12-28T16:20:06Z",
-      "link": "https://www.trefis.com/stock/spy/articles/638899/3-things-to-watch-this-week-a-5-600-nvidia-tax-break-taiwan-and-the-fed/2026-12-28?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "This week brings a Taiwan scare on Monday, the Fed's meeting notes on Wednesday and the year's last tax deadline on Thursday. Past Taiwan scares passed and Fed notes rarely moved stocks much, so the tax date is the on..."
-    },
-    {
-      "title": "Why 2028 GOP hopefuls are 'going after Nvidia' over China chip sales",
-      "source": "Yahoo Finance",
-      "published": "2026-12-28T16:15:29Z",
-      "link": "https://finance.yahoo.com/video/why-2028-gop-hopefuls-are-going-after-nvidia-over-china-chip-sales-161529844.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "As bipartisan Senate scrutiny of Nvidia (NVDA) intensifies in the first 30 days of the 120th Congress, Henrietta Treyz, co-founder, managing partner, and director of economic policy at Veda Partners notes that 2028 Re..."
-    },
-    {
-      "title": "Forget Palantir and Nvidia: Comfort Systems Beat Every S&P 500 Stock Over 5 Years",
-      "source": "Yahoo Finance",
-      "published": "2026-12-28T16:12:02Z",
-      "link": "https://247wallst.com/investing/2026/12/28/forget-palantir-and-nvidia-comfort-systems-beat-every-sp-500-stock-over-5-years/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "XLK",
-        "NVDA",
-        "PLTR",
-        "BAC"
-      ],
-      "summary": "A contractor that installs cooling pipes and wiring for data centers just left the AI darlings behind, yet its shares sit far below their peak. Backlog keeps swelling while margins slip, and that tension shapes the ca..."
-    },
-    {
-      "title": "Musk: SpaceX Is Tuning the “Realism of Sims and Games.” He Agrees That Could Train Tesla’s Optimus",
-      "source": "Yahoo Finance",
-      "published": "2026-12-28T16:06:46Z",
-      "link": "https://www.tikr.com/blog/musk-spacex-is-tuning-the-realism-of-sims-and-games-he-agrees-that-could-train-teslas-optimus?ref=yahoofinance&tlnk=yf-261228-7crhx6cw&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysElon Musk said SpaceX’s AI team is focused on making its sims and games more realistic. He also agreed with a poster who said those games could train Tesla’s Optimus robot."
-    },
-    {
-      "title": "Prediction: This Will Be the Top-Performing AI Semiconductor Stock in 2027",
-      "source": "Yahoo Finance",
-      "published": "2026-12-28T16:05:02Z",
-      "link": "https://www.fool.com/investing/2026/12/28/prediction-this-will-be-the-top-performing-ai-semiconductor-stock-in-2027/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "AVGO",
-        "TXN",
-        "PLTR"
-      ],
-      "summary": "Cerebras Systems is my pick to be the top-performing semiconductor stock in 2027."
     },
     {
       "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
