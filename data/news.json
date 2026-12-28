@@ -1,121 +1,144 @@
 {
-  "last_updated": "2026-12-28T11:41:15Z",
-  "overall_sentiment": 0.086,
+  "last_updated": "2026-12-28T11:51:13Z",
+  "overall_sentiment": -0.029,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Adtran Holdings amplía el contrato de su CTO y actualiza su paquete retributivo",
+      "title": "Visa y Mastercard reportan las ventas festivas más fuertes en EE.UU. desde 2022",
       "source": "Investing.com ES",
-      "published": "2026-12-28T11:41:15Z",
-      "link": "https://es.investing.com/news/sec-filings/adtran-holdings-amplia-el-contrato-de-su-cto-y-actualiza-su-paquete-retributivo-93CH-3974715",
+      "published": "2026-12-28T11:51:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/visa-y-mastercard-reportan-las-ventas-festivas-mas-fuertes-en-eeuu-desde-2022-93CH-3974730",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
+      "matched_tickers": [
+        "V",
+        "MA"
+      ],
       "summary": ""
     },
     {
-      "title": "¿Por qué cae hoy la acción de Ericsson?",
+      "title": "Anglo American mantiene cerrada su mina de cobre Los Bronces en Chile",
       "source": "Investing.com ES",
-      "published": "2026-12-28T11:41:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-ericsson-93CH-3974714",
+      "published": "2026-12-28T11:51:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/anglo-american-mantiene-cerrada-su-mina-de-cobre-los-bronces-en-chile-3974729",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Royal Caribbean?",
+      "source": "Investing.com ES",
+      "published": "2026-12-28T11:51:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-royal-caribbean-93CH-3974727",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Los fondos de cobertura reducen exposición al mercado y compran acciones",
+      "title": "¿Por qué caen las acciones de Carnival hoy?",
       "source": "Investing.com ES",
-      "published": "2026-12-28T11:41:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/los-fondos-de-cobertura-reducen-exposicion-al-mercado-y-compran-acciones-93CH-3974713",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-28T11:51:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-las-acciones-de-carnival-hoy-93CH-3974726",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Los accionistas de Graf Global aprueban la extensión del plazo para la combinación de negocios",
+      "title": "¿Por qué cae hoy la acción de Norwegian Cruise Line?",
       "source": "Investing.com ES",
-      "published": "2026-12-28T11:41:15Z",
-      "link": "https://es.investing.com/news/sec-filings/los-accionistas-de-graf-global-aprueban-la-extension-del-plazo-para-la-combinacion-de-negocios-93CH-3974712",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-28T11:51:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-norwegian-cruise-line-93CH-3974725",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Los modelos de Valor Justo de InvestingPro detectan una ganancia del 64% en TaskUs",
+      "title": "¿Por qué cae hoy la acción de Delta Air Lines?",
       "source": "Investing.com ES",
-      "published": "2026-12-28T11:41:15Z",
-      "link": "https://es.investing.com/news/investment-ideas/los-modelos-de-valor-justo-de-investingpro-detectan-una-ganancia-del-64-en-taskus-93CH-3974711",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
+      "published": "2026-12-28T11:51:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-delta-air-lines-93CH-3974724",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
       "summary": ""
     },
     {
-      "title": "Calificación de DoubleDown Interactive rebajada por Texas Capital por oferta de compra",
+      "title": "¿Por qué caen hoy los ADR de Ryanair?",
       "source": "Investing.com ES",
-      "published": "2026-12-28T11:41:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/calificacion-de-doubledown-interactive-rebajada-por-texas-capital-por-oferta-de-compra-93CH-3974710",
+      "published": "2026-12-28T11:51:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-los-adr-de-ryanair-93CH-3974723",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de American Airlines?",
+      "source": "Investing.com ES",
+      "published": "2026-12-28T11:51:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-american-airlines-93CH-3974722",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Guggenheim reitera su calificación de compra en Vertex antes de un ensayo clave",
+      "source": "Investing.com ES",
+      "published": "2026-12-28T11:51:13Z",
+      "link": "https://es.investing.com/news/analyst-ratings/guggenheim-reitera-su-calificacion-de-compra-en-vertex-antes-de-un-ensayo-clave-93CH-3974721",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "DIA",
+        "VNQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de chips caen ante nuevas restricciones a exportaciones de EE.UU.",
+      "source": "Investing.com ES",
+      "published": "2026-12-28T11:51:13Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-chips-caen-ante-nuevas-restricciones-a-exportaciones-de-eeuu-3974720",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SMH",
+        "QCOM",
+        "INTC",
+        "TSM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Santander AM anuncia su entrada en el mercado de ETF",
+      "source": "Expansión Mercados",
+      "published": "2026-12-28T11:39:19Z",
+      "link": "https://www.expansion.com/mercados/fondos/2026/12/28/santander-am-anuncia-entrada-mercado-etf.html",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "TLT",
+        "AMZN",
+        "SAN.MC",
         "ADA-EUR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "IGC Pharma firma un acuerdo de servicios para una iniciativa de salud en Maryland",
-      "source": "Investing.com ES",
-      "published": "2026-12-28T11:41:15Z",
-      "link": "https://es.investing.com/news/sec-filings/igc-pharma-firma-un-acuerdo-de-servicios-para-una-iniciativa-de-salud-en-maryland-93CH-3974709",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLV",
-        "JNJ",
-        "SAN.PA"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Liberty Star Uranio & Metals firma un acuerdo de nota convertible por 124.627,80 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-28T11:41:15Z",
-      "link": "https://es.investing.com/news/sec-filings/liberty-star-uranio--metals-firma-un-acuerdo-de-nota-convertible-por-12462780-dolares-93CH-3974708",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "META"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "ECARX recibe aviso de Nasdaq por incumplimiento del precio un mínimo de cotización",
-      "source": "Investing.com ES",
-      "published": "2026-12-28T11:41:15Z",
-      "link": "https://es.investing.com/news/company-news/ecarx-recibe-aviso-de-nasdaq-por-incumplimiento-del-precio-un-minimo-de-cotizacion-93CH-3974706",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Marti supera sus objetivos de usuarios y conductores y fija nuevas metas para marzo de 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-28T11:41:15Z",
-      "link": "https://es.investing.com/news/company-news/marti-supera-sus-objetivos-de-usuarios-y-conductores-y-fija-nuevas-metas-para-marzo-de-2027-93CH-3974705",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "META"
-      ],
-      "summary": ""
+      "summary": "La gestora ha lanzado en Irlanda Santander ICAV y se han registrado los tres primeros vehículos referenciados a índices: uno de bonos soberanos europeos, otro de bonos corporativos europeos y otro referenciado a renta..."
     },
     {
       "title": "Valores disparados en Bolsa con Cuba en el radar",
@@ -443,18 +466,6 @@
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": "Este fin de semana, 2 y 3 de enero, EXPANSIÓN ofrece gratis la mejor información de la Bolsa ante el arranque del nuevo año. Leer"
-    },
-    {
-      "title": "Los mejores gestores de fondos españoles ganan hasta un 40%",
-      "source": "Expansión Mercados",
-      "published": "2026-12-27T23:00:08Z",
-      "link": "https://www.expansion.com/mercados/fondos/2026/12/27/mejores-gestores-fondos-espanoles-ganan-40.html",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "META"
-      ],
-      "summary": "Los mejores fondos consiguen ganancias de hasta el 41% gracias a estrategias de inversión muy dispares, desde la gestión cuantitativa hasta la apuesta por la Bolsa japonesa y los metales preciosos. Leer"
     }
   ]
 }
