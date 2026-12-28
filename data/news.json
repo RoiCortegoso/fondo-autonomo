@@ -1,13 +1,26 @@
 {
-  "last_updated": "2026-12-28T00:41:16Z",
-  "overall_sentiment": 0.071,
+  "last_updated": "2026-12-28T00:51:16Z",
+  "overall_sentiment": 0.086,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Producción industrial y ventas minoristas de Japón decepcionan en noviembre",
+      "source": "Investing.com ES",
+      "published": "2026-12-28T00:51:16Z",
+      "link": "https://es.investing.com/news/economic-indicators/produccion-industrial-y-ventas-minoristas-de-japon-decepcionan-en-noviembre-3974599",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "EWJ",
+        "SIE.DE"
+      ],
+      "summary": ""
+    },
+    {
       "title": "SMFG de Japón adquirirá Yes Bank de India en un acuerdo de 8.100 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-28T00:41:16Z",
+      "published": "2026-12-28T00:51:16Z",
       "link": "https://es.investing.com/news/stock-market-news/smfg-de-japon-adquirira-yes-bank-de-india-en-un-acuerdo-de-8100-millones-de-dolares-3974597",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -19,7 +32,7 @@
     {
       "title": "Los futuros de las acciones caen mientras Trump deja que la ley de chips de IA con China entre en vigor",
       "source": "Investing.com ES",
-      "published": "2026-12-28T00:41:16Z",
+      "published": "2026-12-28T00:51:16Z",
       "link": "https://es.investing.com/news/stock-market-news/los-futuros-de-las-acciones-caen-mientras-trump-deja-que-la-ley-de-chips-de-ia-con-china-entre-en-vigor-3974594",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -34,7 +47,7 @@
     {
       "title": "Google despliega salvaguardas en Gemini ante el temor al cifrado con IA",
       "source": "Investing.com ES",
-      "published": "2026-12-28T00:41:16Z",
+      "published": "2026-12-28T00:51:16Z",
       "link": "https://es.investing.com/news/stock-market-news/google-despliega-salvaguardas-en-gemini-ante-el-temor-al-cifrado-con-ia-3974591",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -46,7 +59,7 @@
     {
       "title": "Trump no firmará el proyecto de ley sobre chips para China, pero lo dejará entrar en vigor",
       "source": "Investing.com ES",
-      "published": "2026-12-28T00:41:16Z",
+      "published": "2026-12-28T00:51:16Z",
       "link": "https://es.investing.com/news/stock-market-news/trump-dice-que-no-firmara-el-proyecto-de-ley-sobre-chips-para-china-pero-lo-dejara-convertirse-en-ley-3974589",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -61,7 +74,7 @@
     {
       "title": "BofA identifica 5 oportunidades de mercado ante cambios demográficos en EE.UU.",
       "source": "Investing.com ES",
-      "published": "2026-12-28T00:41:16Z",
+      "published": "2026-12-28T00:51:16Z",
       "link": "https://es.investing.com/news/stock-market-news/bofa-identifica-5-oportunidades-de-mercado-ante-cambios-demograficos-en-eeuu-3974585",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -73,7 +86,7 @@
     {
       "title": "Por qué Piper Sandler cree que podría producirse una sorprendente recuperación inmobiliaria en 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-28T00:41:16Z",
+      "published": "2026-12-28T00:51:16Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-piper-sandler-cree-que-podria-producirse-una-sorprendente-recuperacion-inmobiliaria-en-2027-3974584",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -83,7 +96,7 @@
     {
       "title": "Bank of America elige las mejores acciones de Productos de primera necesidad de EE.UU. para 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-28T00:41:16Z",
+      "published": "2026-12-28T00:51:16Z",
       "link": "https://es.investing.com/news/stock-market-news/bank-of-america-elige-las-mejores-acciones-de-productos-de-primera-necesidad-de-eeuu-para-2027-3974582",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -96,7 +109,7 @@
     {
       "title": "Las 10 preguntas de Goldman para 2026: predicciones vs. realidad",
       "source": "Investing.com ES",
-      "published": "2026-12-28T00:41:16Z",
+      "published": "2026-12-28T00:51:16Z",
       "link": "https://es.investing.com/news/economy-news/las-10-preguntas-de-goldman-para-2026-predicciones-vs-realidad-3974580",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -108,24 +121,11 @@
     {
       "title": "La señal de Valor Justo de InvestingPro en EPC generó un 61% en 7 meses",
       "source": "Investing.com ES",
-      "published": "2026-12-28T00:41:16Z",
+      "published": "2026-12-28T00:51:16Z",
       "link": "https://es.investing.com/news/investment-ideas/la-senal-de-valor-justo-de-investingpro-en-epc-genero-un-61-en-7-meses-93CH-3974576",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "InvestingPro predijo la caída del 47% de KARD mientras Wall Street recomendaba comprar",
-      "source": "Investing.com ES",
-      "published": "2026-12-28T00:41:16Z",
-      "link": "https://es.investing.com/news/investment-ideas/investingpro-predijo-la-caida-del-47-de-kard-mientras-wall-street-recomendaba-comprar-93CH-3974575",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "DIA"
-      ],
       "summary": ""
     },
     {
@@ -154,6 +154,21 @@
         "MSFT"
       ],
       "summary": "On 27 December 2026, the Trump administration issued a memorandum targeting Microsoft (NasdaqGS:MSFT) and other major federal contractors over white-collar job offshoring. The White House ordered an economic review of..."
+    },
+    {
+      "title": "Is Nvidia (NVDA) $12.93 Billion AI Deal About To Redraw Open Source AI?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28T00:17:27Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-12-93-billion-001727836.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Nvidia (NasdaqGS:NVDA) agreed to acquire open source AI platform Hugging Face in a US$12.93b deal announced in late December 2026. Lawmakers in the US and Europe have already called for close antitrust and data access..."
     },
     {
       "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
@@ -396,21 +411,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it."
-    },
-    {
-      "title": "How a Chinese Attack on Taiwan Could Hit US Stocks as White House Sounds Alarm",
-      "source": "Yahoo Finance",
-      "published": "2026-12-27T21:45:00Z",
-      "link": "https://beincrypto.com/chinese-attack-taiwan-us-stocks/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "AAPL",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "A White House text calls a Chinese attack on Taiwan inevitable. Here is what is at stake for Nvidia, Apple and US stocks."
     },
     {
       "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
