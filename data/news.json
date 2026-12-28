@@ -1,13 +1,62 @@
 {
-  "last_updated": "2026-12-28T14:01:26Z",
-  "overall_sentiment": -0.052,
+  "last_updated": "2026-12-28T14:11:18Z",
+  "overall_sentiment": -0.043,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "William Blair mantiene su calificación de Moderna tras resultados del ensayo mRNA-3927",
+      "source": "Investing.com ES",
+      "published": "2026-12-28T14:11:18Z",
+      "link": "https://es.investing.com/news/analyst-ratings/william-blair-mantiene-su-calificacion-de-moderna-tras-resultados-del-ensayo-mrna3927-93CH-3974862",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Versant Media mantiene recomendación de compra y objetivo de 50 dólares por StoneX",
+      "source": "Investing.com ES",
+      "published": "2026-12-28T14:11:18Z",
+      "link": "https://es.investing.com/news/analyst-ratings/versant-media-mantiene-recomendacion-de-compra-y-objetivo-de-50-dolares-por-stonex-93CH-3974858",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "StoneX recorta el precio objetivo de Dave por oposición a su licencia bancaria",
+      "source": "Investing.com ES",
+      "published": "2026-12-28T14:11:18Z",
+      "link": "https://es.investing.com/news/analyst-ratings/stonex-recorta-el-precio-objetivo-de-dave-por-oposicion-a-su-licencia-bancaria-93CH-3974857",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SAN.MC",
+        "BBVA.MC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Virax Biolabs enfrenta amenaza de exclusión de Nasdaq tras consolidación de acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-28T14:11:18Z",
+      "link": "https://es.investing.com/news/company-news/virax-biolabs-enfrenta-amenaza-de-exclusion-de-nasdaq-tras-consolidacion-de-acciones-93CH-3974852",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "SOL-EUR"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Nomad Power Solutions anuncia acuerdo de consultoría y alianza estratégica",
       "source": "Investing.com ES",
-      "published": "2026-12-28T14:01:26Z",
+      "published": "2026-12-28T14:11:18Z",
       "link": "https://es.investing.com/news/sec-filings/nomad-power-solutions-anuncia-acuerdo-de-consultoria-y-alianza-estrategica-93CH-3974851",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -19,7 +68,7 @@
     {
       "title": "Bitmine alcanza el 5% del suministro de ETH con 10.100 millones en activos",
       "source": "Investing.com ES",
-      "published": "2026-12-28T14:01:26Z",
+      "published": "2026-12-28T14:11:18Z",
       "link": "https://es.investing.com/news/company-news/bitmine-alcanza-el-5-del-suministro-de-eth-con-10100-millones-en-activos-93CH-3974850",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -31,7 +80,7 @@
     {
       "title": "Quantum X Labs recibe aprobación de patente USPTO para corrección de errores cuánticos con IA",
       "source": "Investing.com ES",
-      "published": "2026-12-28T14:01:26Z",
+      "published": "2026-12-28T14:11:18Z",
       "link": "https://es.investing.com/news/company-news/quantum-x-labs-recibe-aprobacion-de-patente-uspto-para-correccion-de-errores-cuanticos-con-ia-93CH-3974849",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -43,7 +92,7 @@
     {
       "title": "LiveOne reprograma su conferencia de inversores y anuncia reducción de deuda de 11 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-28T14:01:26Z",
+      "published": "2026-12-28T14:11:18Z",
       "link": "https://es.investing.com/news/company-news/liveone-reprograma-su-conferencia-de-inversores-y-anuncia-reduccion-de-deuda-de-11-millones-de-dolares-93CH-3974848",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -53,7 +102,7 @@
     {
       "title": "Service Properties Trust reemplaza su línea de crédito por un nuevo acuerdo de 525 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-28T14:01:26Z",
+      "published": "2026-12-28T14:11:18Z",
       "link": "https://es.investing.com/news/sec-filings/service-properties-trust-reemplaza-su-linea-de-credito-por-un-nuevo-acuerdo-de-525-millones-de-dolares-93CH-3974845",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -65,7 +114,7 @@
     {
       "title": "La acción de SEALSQ cae tras plan de capital de 150 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-28T14:01:26Z",
+      "published": "2026-12-28T14:11:18Z",
       "link": "https://es.investing.com/news/stock-market-news/la-accion-de-sealsq-cae-tras-plan-de-capital-de-150-millones-de-dolares-3974846",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -73,48 +122,31 @@
       "summary": ""
     },
     {
-      "title": "Las acciones de Cadeler suben tras lograr contrato eólico de €200-300M",
-      "source": "Investing.com ES",
-      "published": "2026-12-28T14:01:26Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-cadeler-suben-tras-lograr-contrato-eolico-de-200300m-3974841",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Los accionistas de LightWave Acquisition religen directores y aprueban auditor en junta anual",
-      "source": "Investing.com ES",
-      "published": "2026-12-28T14:01:26Z",
-      "link": "https://es.investing.com/news/sec-filings/los-accionistas-de-lightwave-acquisition-religen-directores-y-aprueban-auditor-en-junta-anual-93CH-3974837",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Metlen venderá a PPC la plena propiedad de proyectos de almacenamiento de energía de 1.000 MW",
-      "source": "Investing.com ES",
-      "published": "2026-12-28T14:01:26Z",
-      "link": "https://es.investing.com/news/stock-market-news/metlen-vendera-a-ppc-la-plena-propiedad-de-proyectos-de-almacenamiento-de-energia-de-1000-mw-3974839",
+      "title": "Zettabyte Launches Self-Service AI Cloud for LLM Training and Inference",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28T14:00:00Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/zettabyte-launches-self-ai-cloud-140000702.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "ENEL.MI"
+        "XLK",
+        "NVDA",
+        "ORCL",
+        "PLTR"
       ],
-      "summary": ""
+      "summary": "Zettabyte, an AI computing company, today launched self-service access to the GPU-as-a-Service platform in its zSUITE product portfolio. Previously available to organizations under direct contracts, the platform now l..."
     },
     {
-      "title": "Las acciones de SL Science caen tras anuncio de consolidación 1 por 20",
-      "source": "Investing.com ES",
-      "published": "2026-12-28T14:01:26Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-sl-science-caen-tras-anuncio-de-consolidacion-1-por-20-93CH-3974835",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
+      "title": "Selling Old Apple Can Cost More Than It Protects",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28T13:50:05Z",
+      "link": "https://www.trefis.com/stock/aapl/articles/639037/selling-old-apple-can-cost-more-than-it-protects/2026-12-28?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
       "matched_tickers": [
-        "SOL-EUR"
+        "AAPL"
       ],
-      "summary": ""
+      "summary": "When you die, your stocks pass to your heirs, and that can look like simple paperwork. What matters is the tax. Under IRS rules, an heir's cost for inherited shares resets to their value on the day of death, so the ta..."
     },
     {
       "title": "The S&P 500 Just Flashed a Warning Sign Seen Only 8 Times Since 1950. Here's Where History Says the S&P 500 is Headed Next.",
@@ -127,6 +159,20 @@
         "SPY"
       ],
       "summary": "The S&P 500 recently experienced one of its most severe weekly sell-offs in 76 years."
+    },
+    {
+      "title": "Own Nvidia? Watch Export Probes, Not The Chip Law",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28T13:45:07Z",
+      "link": "https://www.trefis.com/stock/nvda/articles/638954/own-nvidia-watch-export-probes-not-the-chip-law/2026-12-28?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "If you own NVIDIA or have been waiting to buy it, the China chip law probably sounds like one more blow to a stock that has already struggled. President Trump said on Sunday, Dec 27, that he would not sign the bill bu..."
     },
     {
       "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
@@ -195,6 +241,19 @@
       "summary": "Borrowers and students using loans for their studies saw major changes in 2026 and they’ll keep feeling the impacts next year, experts say."
     },
     {
+      "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Monday as Trump Announces US Strike on Cuba",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28T13:23:42Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-132342864.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "DIA"
+      ],
+      "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was down 0.7%, and the actively t"
+    },
+    {
       "title": "Microsoft CEO Satya Nadella Wants an Emergency Brake on AI Agents",
       "source": "Yahoo Finance",
       "published": "2026-12-28T13:22:40Z",
@@ -261,66 +320,6 @@
         "WMT"
       ],
       "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy."
-    },
-    {
-      "title": "Microsoft CEO Satya Nadella just delivered a warning on the AI spending frenzy",
-      "source": "Yahoo Finance",
-      "published": "2026-12-28T13:10:36Z",
-      "link": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-just-delivered-a-warning-on-the-ai-spending-frenzy-131036392.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "PLTR"
-      ],
-      "summary": "Leave it to Satya Nadella to leave everyone thinking."
-    },
-    {
-      "title": "If You're Going to Buy Nvidia Stock Now, Here's How You Should Do It",
-      "source": "Yahoo Finance",
-      "published": "2026-12-28T13:05:01Z",
-      "link": "https://www.fool.com/investing/2026/12/28/if-you-re-going-to-buy-nvidia-stock-now-here-s-how-you-should-do-it/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "A commonly used approach to investing could be the best way to buy Nvidia stock right now."
-    },
-    {
-      "title": "NVIDIA Fell Nearly 24% in 2026 While Its Revenue Nearly Doubled. Is It the Bargain of 2027?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-28T13:04:14Z",
-      "link": "https://247wallst.com/investing/2026/12/28/nvidia-fell-nearly-24-in-2026-while-its-revenue-nearly-doubled-is-it-the-bargain-of-2027/?.tsrc=rss",
-      "sentiment_score": -0.333,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLK",
-        "NVDA",
-        "PLTR",
-        "BAC"
-      ],
-      "summary": "A CEO resignation, a credit downgrade, and export probes battered the stock even as sales doubled. Wall Street still sees a path back to its old highs, but it depends on a few things going right in 2027."
-    },
-    {
-      "title": "Nvidia’s Grip on AI Memory Is Set to Slip From 71% to 43%",
-      "source": "Yahoo Finance",
-      "published": "2026-12-28T13:03:04Z",
-      "link": "https://247wallst.com/investing/2026/12/28/nvidias-grip-on-ai-memory-is-set-to-slip-from-71-to-43/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "GOOGL",
-        "AMD",
-        "PLTR",
-        "LLY"
-      ],
-      "summary": "Rivals like Alphabet and AMD are crowding into the AI memory queue, yet Nvidia keeps signing record contracts and its stock trades like a company in decline. Does losing ground really hurt when every buyer pays more?"
     },
     {
       "title": "U.S. strikes Cuba. Why tech stocks were already falling.",
