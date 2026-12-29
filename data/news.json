@@ -1,13 +1,118 @@
 {
-  "last_updated": "2026-12-29T12:21:20Z",
-  "overall_sentiment": 0.129,
+  "last_updated": "2026-12-29T12:31:16Z",
+  "overall_sentiment": 0.114,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Poundstretcher solicita administración concursal y pone en riesgo 3.000 empleos",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T12:31:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/poundstretcher-solicita-administracion-concursal-y-pone-en-riesgo-3000-empleos-3975374",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SOL-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Mobix Labs prevé un aumento de ingresos del 10%-12% en el primer trimestre fiscal de 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T12:31:16Z",
+      "link": "https://es.investing.com/news/company-news/mobix-labs-preve-un-aumento-de-ingresos-del-1012-en-el-primer-trimestre-fiscal-de-2027-93CH-3975373",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "AMZN"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Liberty Global vende el 56,8% de Wyre a Ardian por 711 millones de euros",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T12:31:16Z",
+      "link": "https://es.investing.com/news/company-news/liberty-global-vende-el-568-de-wyre-a-ardian-por-711-millones-de-euros-93CH-3975372",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "BioHarvest supera los 100 millones de dólares en ventas de VINIA y firma su primer contrato CDMO",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T12:31:16Z",
+      "link": "https://es.investing.com/news/company-news/bioharvest-supera-los-100-millones-de-dolares-en-ventas-de-vinia-y-firma-su-primer-contrato-cdmo-93CH-3975371",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "AMZN"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "PyroGenesis vende su instalación de Montreal por 5,5 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T12:31:16Z",
+      "link": "https://es.investing.com/news/company-news/pyrogenesis-vende-su-instalacion-de-montreal-por-55-millones-de-dolares-93CH-3975370",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Vector Science presenta solicitud 510(k) ante la FDA para su catéter VectorMist",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T12:31:16Z",
+      "link": "https://es.investing.com/news/company-news/vector-science-presenta-solicitud-510k-ante-la-fda-para-su-cateter-vectormist-93CH-3975369",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "CAT",
+        "SOL-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Lesaka Technologies inicia recompra de acciones bajo programa de 15 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T12:31:16Z",
+      "link": "https://es.investing.com/news/company-news/lesaka-technologies-inicia-recompra-de-acciones-bajo-programa-de-15-millones-de-dolares-93CH-3975368",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "GCT Semiconductor firma una carta de intención con Munitus Edge para seguridad 5G",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T12:31:16Z",
+      "link": "https://es.investing.com/news/company-news/gct-semiconductor-firma-una-carta-de-intencion-con-munitus-edge-para-seguridad-5g-93CH-3975362",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SMH",
+        "AVGO",
+        "TXN"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Nvidia vs Anthropic: ¿Quién dominará la IA en 2027?",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T12:31:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/nvidia-vs-anthropic-quien-dominara-la-ia-en-2027-3975360",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": ""
+    },
+    {
       "title": "La NHTSA amplía la investigación sobre manillas de Tesla a 3,7 millones de vehículos",
       "source": "Investing.com ES",
-      "published": "2026-12-29T12:21:20Z",
+      "published": "2026-12-29T12:31:16Z",
       "link": "https://es.investing.com/news/stock-market-news/la-nhtsa-amplia-la-investigacion-sobre-manillas-de-tesla-a-37-millones-de-vehiculos-3975358",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,109 +122,110 @@
       "summary": ""
     },
     {
-      "title": "La debilidad reciente en materias primas es una oportunidad de compra: Wells Fargo",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T12:21:20Z",
-      "link": "https://es.investing.com/news/commodities-news/la-debilidad-reciente-en-materias-primas-es-una-oportunidad-de-compra-wells-fargo-3975359",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Cytosorbents suspende pagos de regalías a ROKK hasta 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T12:21:20Z",
-      "link": "https://es.investing.com/news/sec-filings/cytosorbents-suspende-pagos-de-regalias-a-rokk-hasta-2027-93CH-3975355",
+      "title": "US dramatically expands Tesla door handle investigation to include all five models",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T12:30:29Z",
+      "link": "https://finance.yahoo.com/markets/stocks/article/us-dramatically-expands-tesla-door-handle-investigation-to-include-all-five-models-123029006.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "V",
-        "MA"
+        "TSLA",
+        "LLY"
       ],
-      "summary": ""
+      "summary": "US safety regulators have dramatically expanded their investigation into Tesla (TSLA)'s electronic door handles to cover 3.7 million vehicles — more than 21 times the number initially under investigation,"
     },
     {
-      "title": "Los accionistas de Spark I Acquisition aprueban la fusión con ZincFive Technologies",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T12:21:20Z",
-      "link": "https://es.investing.com/news/sec-filings/los-accionistas-de-spark-i-acquisition-aprueban-la-fusion-con-zincfive-technologies-93CH-3975353",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Surf Air Mobility adquirirá Tuvoli por hasta 30,7 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T12:21:20Z",
-      "link": "https://es.investing.com/news/company-news/surf-air-mobility-adquirira-tuvoli-por-hasta-307-millones-de-dolares-93CH-3975352",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "Wall Street took the Cuba strikes in stride. What would it take for a market shock to tip the U.S. into recession?",
+      "source": "MarketWatch",
+      "published": "2026-12-29T12:28:00Z",
+      "link": "https://www.marketwatch.com/story/wall-street-took-the-cuba-strikes-in-stride-what-would-it-take-for-a-market-shock-to-tip-the-u-s-into-recession-1e13546a?mod=mw_rss_topstories",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
+        "SPY",
+        "DIA",
         "XLK",
-        "PLTR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Guggenheim reitera compra de Verastem por actualización del programa VS-7375",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T12:21:20Z",
-      "link": "https://es.investing.com/news/analyst-ratings/guggenheim-reitera-compra-de-verastem-por-actualizacion-del-programa-vs7375-93CH-3975350",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "VNQ"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "BTIG recorta el precio objetivo de Coinbase a 170 dólares por menor valoración",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T12:21:20Z",
-      "link": "https://es.investing.com/news/analyst-ratings/btig-recorta-el-precio-objetivo-de-coinbase-a-170-dolares-por-menor-valoracion-93CH-3975347",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Lunai Bioworks recibe aprobación preliminar para acuerdo en demanda derivada",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T12:21:20Z",
-      "link": "https://es.investing.com/news/sec-filings/lunai-bioworks-recibe-aprobacion-preliminar-para-acuerdo-en-demanda-derivada-93CH-3975346",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
+        "TLT",
+        "GOOGL",
         "PLTR",
-        "BAC",
-        "ADA-EUR"
+        "BAC"
       ],
-      "summary": ""
+      "summary": "With the 10-year Treasury yield above 5%, economist Mark Zandi puts a number on how much more the economy can take. Plus, how Google got Gemini back in the AI race."
     },
     {
-      "title": "News Corp actualiza su programa de recompra de acciones por 1.000 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T12:21:20Z",
-      "link": "https://es.investing.com/news/sec-filings/news-corp-actualiza-su-programa-de-recompra-de-acciones-por-1000-millones-de-dolares-93CH-3975345",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Por qué Wells Fargo dice que \"el rally de Santa Claus no es una bola de cristal\"",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T12:21:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-wells-fargo-dice-que-el-rally-de-santa-claus-no-es-una-bola-de-cristal-3975343",
+      "title": "Microsoft Fell By 10% In 3 Months: Wells Fargo Expects 60% Growth From Here",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T12:15:37Z",
+      "link": "https://247wallst.com/investing/2026/12/29/microsoft-fell-by-10-in-3-months-wells-fargo-expects-60-growth-from-here/?.tsrc=rss",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
-        "LLY"
+        "MSFT",
+        "GOOGL",
+        "AMZN",
+        "BAC"
       ],
-      "summary": ""
+      "summary": "Microsoft keeps beating earnings estimates, yet its stock keeps sliding while rivals Alphabet and Amazon climb. A record backlog backs the bulls, but one growing cost has investors wondering what the analysts might be..."
+    },
+    {
+      "title": "1 Unstoppable AI Stock That Could Soar by 59% in 2027, According to Wall Street",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T12:11:01Z",
+      "link": "https://www.fool.com/investing/2026/12/29/1-unstoppable-ai-stock-could-soar-59-in-2027-according-wall-street/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLK",
+        "INTC",
+        "PLTR",
+        "CAT",
+        "ADA-EUR"
+      ],
+      "summary": "This under-the-radar company finds itself at the center of the artificial intelligence infrastructure boom."
+    },
+    {
+      "title": "Update: Tesla Faces NHTSA Engineering Probe Over Door Handle Failures Affecting 3.7 Million Vehicles",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T12:09:03Z",
+      "link": "https://finance.yahoo.com/news/tesla-faces-nhtsa-engineering-probe-120903814.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "TSLA",
+        "PLTR"
+      ],
+      "summary": "(Updates with details on the five Tesla models covered and reported entrapments in the first and sec"
+    },
+    {
+      "title": "Trump's Chip Decision Exposes a Bigger Risk Than Nvidia",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T12:08:30Z",
+      "link": "https://finance.yahoo.com/technology/articles/trumps-chip-decision-exposes-bigger-120830091.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "Washington's latest restrictions threaten more than advanced chip sales."
+    },
+    {
+      "title": "Here’s What Happens to Meta and Amazon’s Earnings When Depreciation Catches Up With AI Capex",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T12:07:33Z",
+      "link": "https://www.tikr.com/blog/heres-what-happens-to-meta-and-amazons-earnings-when-depreciation-catches-up-with-ai-capex?ref=yahoofinance&tlnk=yf-261229-hxw5ww8q&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "AMZN",
+        "META",
+        "PLTR",
+        "CAT"
+      ],
+      "summary": "Key TakeawaysEconomist Ryan Cummings puts five hyperscalers at 92x forward earnings, up from 18x, once depreciation is reset to its long-run share of capex. Analysts expect Meta’s depreciation and amortization to more..."
     },
     {
       "title": "3 long-term tech stocks to buy and hold through AI uncertainty",
@@ -134,6 +240,29 @@
         "PLTR"
       ],
       "summary": "Investing.com -- A screen of US tech stocks with market caps above $100B, ROIC above 15%, five-year revenue CAGR above 10%, and debt/equity below 100% returned 17 matches. Three stand out for a 5+ year hold: Microsoft..."
+    },
+    {
+      "title": "The “Magnificent Seven” Could See Slower Earnings Growth Than the Rest of the Market in 2027. Here's the ETF to Buy.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T12:02:02Z",
+      "link": "https://www.fool.com/investing/2026/12/29/the-magnificent-seven-could-see-slower-earnings-growth-than-the-rest-of-the-market-in-2027-heres-the-etf-to-buy/?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": "Broader earnings growth should mean broader stock performance in 2027."
+    },
+    {
+      "title": "$100,000 In Nasdaq Fund QQQ: $50,000 Of It Copies Your S&P 500 Fund",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T12:00:56Z",
+      "link": "https://www.trefis.com/stock/qqq/articles/639503/100-000-in-nasdaq-fund-qqq-50-000-of-it-copies-your-s-p-500-fund/2026-12-29?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "QQQ"
+      ],
+      "summary": "Say you have $1 million in VOO. It is a fund of the S&P 500, about 500 of the biggest US companies. Now you put $100,000 into QQQ, a fund of about 100 big companies on the Nasdaq exchange. What did you just buy."
     },
     {
       "title": "The race to build self-improving AI has an unconventional contender",
@@ -175,20 +304,6 @@
       "summary": "Key TakeawaysMicrosoft (MSFT) and Kroger (KR) were named in a White House fact sheet accompanying President Trump’s December 24 memorandum on white-collar offshoring. Cognizant (CTSH) and Infosys (INFY) generated appr..."
     },
     {
-      "title": "How I'd Split $3,000 Between Amazon, Apple, and Coca-Cola",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T11:50:02Z",
-      "link": "https://www.fool.com/investing/2026/12/29/how-id-split-3000-between-amazon-apple-and-coca-cola/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "AAPL",
-        "AMZN",
-        "KO"
-      ],
-      "summary": "Not every stock in a portfolio has to do the same job."
-    },
-    {
       "title": "Deere Stock At $639: A New Trade Fight With China Could Hit It Hard",
       "source": "Yahoo Finance",
       "published": "2026-12-29T11:45:20Z",
@@ -200,34 +315,6 @@
         "PLTR"
       ],
       "summary": "For questions about this article or underlying research, email help@trefis.com."
-    },
-    {
-      "title": "Why Salesforce Stock's Worst May Not Be Over",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T11:45:20Z",
-      "link": "https://www.trefis.com/stock/crm/articles/639696/why-salesforce-stock-s-worst-may-not-be-over/2026-12-29?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "XLK",
-        "CRM",
-        "PLTR"
-      ],
-      "summary": "When a stock has already lost a lot, it's tempting to think the worst must be over. Salesforce stock has lost more than 40% over the past year, while the S&P 500 gained about 8%, so that slide came while the wider mar..."
-    },
-    {
-      "title": "Only 1 In 4 Adults Exercises Enough. Could AI Make Our Minds Lazy Too?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T11:40:24Z",
-      "link": "https://www.trefis.com/stock/spy/articles/638866/only-1-in-4-adults-exercises-enough-could-ai-make-our-minds-lazy-too/2026-12-29?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Machines took over the hard physical work, and many of us got out of shape. Today only about one adult in four exercises enough. Now AI is taking over some of our thinking. Could your mind go the same way."
     },
     {
       "title": "Amper sube en Bolsa al adjudicarse un contrato en Omán",
@@ -242,18 +329,6 @@
       "summary": "Las acciones de Amper se cuelan entre las más alcistas de la jornada en la Bolsa española, después de anunciar la adjudicación de un contrato para modernizar la red nacional de comunicaciones críticas de Omán. Leer"
     },
     {
-      "title": "Should You Buy Nvidia Stock Before Jan. 5?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T11:37:01Z",
-      "link": "https://www.fool.com/investing/2026/12/29/should-you-buy-nvidia-stock-before-jan-5/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Expectations are low, and that could work in investors’ favor."
-    },
-    {
       "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
       "source": "MarketWatch",
       "published": "2026-12-29T11:30:00Z",
@@ -262,22 +337,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "“He has given them until March 2027 to move out.”"
-    },
-    {
-      "title": "Chip Curbs “Will Trigger a Trade War,” per Brad Gerstner. Nvidia Loses Twice if He’s Right",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T11:20:26Z",
-      "link": "https://www.tikr.com/blog/chip-curbs-will-trigger-a-trade-war-per-brad-gerstner-nvidia-loses-twice-if-hes-right?ref=yahoofinance&tlnk=yf-261229-p8h7g9x6&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "AMD",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysNvidia (NVDA) faces tighter AI chip export restrictions, although its $130 billion quarterly revenue guidance already excludes Chinese data center compute sales. Advanced Micro Devices (AMD) grew its thir..."
     },
     {
       "title": "Euríbor hoy, 29 de diciembre | El euríbor diario sube al 3,380% y confirma la tendencia al alza del mes",
@@ -310,35 +369,6 @@
       "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”"
     },
     {
-      "title": "Funding Thinking Machines and SSI Is “Throwing Money at Hope and Prayers,” per Jason Lemkin. Anthropic Holders Own the Exception",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T11:10:17Z",
-      "link": "https://www.tikr.com/blog/funding-thinking-machines-and-ssi-is-throwing-money-at-hope-and-prayers-per-jason-lemkin-anthropic-holders-own-the-exception?ref=yahoofinance&tlnk=yf-261229-xch2w3q8&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "AMD",
-        "PLTR",
-        "BAC"
-      ],
-      "summary": "Key Takeaways:On 20VC’s 2027 predictions episode, SaaStr founder Jason Lemkin said Thinking Machines and SSI “have yet to prove any real value” and picked both to lose half their value. Nvidia backed both labs and AMD..."
-    },
-    {
-      "title": "The 3 Best Telecom Stocks to Buy for 2027, Whether You Want Income or Growth",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T11:07:01Z",
-      "link": "https://www.fool.com/investing/2026/12/29/the-3-best-telecom-stocks-to-buy-for-2027-whether-you-want-income-or-growth/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "TEF.MC",
-        "ETH-EUR"
-      ],
-      "summary": "The wireless carrier with the lowest dividend yield arguably has the most attractive stock."
-    },
-    {
       "title": "El precio del Bitcoin hoy, 29 de diciembre: el Bitcoin desciende hasta los 48.405,59 dólares",
       "source": "Expansión Mercados",
       "published": "2026-12-29T10:54:02Z",
@@ -349,21 +379,6 @@
         "BTC-EUR"
       ],
       "summary": "Desciende el precio del bitcoin hoy 29 de diciembre y se queda en 48.405,59 dólares. Leer"
-    },
-    {
-      "title": "Opinion: “The Easy Money in AI Has Been Made,” per Steve Eisman. Nvidia Holders Need a Second Act",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T10:51:13Z",
-      "link": "https://www.tikr.com/blog/opinion-the-easy-money-in-ai-has-been-made-per-steve-eisman-nvidia-holders-need-a-second-act?ref=yahoofinance&tlnk=yf-261229-v3rphwgq&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysNvidia (NVDA) faces slowing expected earnings growth as investor Steve Eisman warns that the first phase of the AI investment boom is over. One Big Tech customer expects quarterly capital expenditures to..."
     },
     {
       "title": "Taylor Swift’s former Beverly Hills estate, where she wrote ‘1989,’ sells for $6.9 million",
@@ -423,19 +438,6 @@
         "WMT"
       ],
       "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy."
-    },
-    {
-      "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
-      "source": "MarketWatch",
-      "published": "2026-12-29T00:50:00Z",
-      "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Worried about awkward silence? Make small talk with the best of MarketWatch."
     }
   ]
 }
