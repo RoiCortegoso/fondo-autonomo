@@ -1,13 +1,75 @@
 {
-  "last_updated": "2026-12-29T16:21:38Z",
-  "overall_sentiment": 0.0,
+  "last_updated": "2026-12-29T16:31:27Z",
+  "overall_sentiment": 0.057,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "¿Por qué sube hoy la acción de Rigetti Computing?",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T16:31:27Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-rigetti-computing-93CH-3975533",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de MiMedx?",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T16:31:27Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-mimedx-93CH-3975532",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Compra de insider impulsa las acciones de MiMedx un 3% tras cerrar la adquisición de Sanara",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T16:31:27Z",
+      "link": "https://es.investing.com/news/stock-market-news/compra-de-insider-impulsa-las-acciones-de-mimedx-un-3-tras-cerrar-la-adquisicion-de-sanara-3975530",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Onfolio recauda 555.000 dólares en el primer cierre de un pagaré convertible",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T16:31:27Z",
+      "link": "https://es.investing.com/news/company-news/onfolio-recauda-555000-dolares-en-el-primer-cierre-de-un-pagare-convertible-93CH-3975528",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "AMZN"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Acción de Brookfield Ppty Partners toca mínimos de 52 semanas en 11,99 USD",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T16:31:27Z",
+      "link": "https://es.investing.com/news/company-news/accion-de-brookfield-ppty-partners-toca-minimos-de-52-semanas-en-1199-usd-93CH-3975527",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de StubHub alcanzan mínimos de 52 semanas en 4,32 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T16:31:27Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-stubhub-alcanzan-minimos-de-52-semanas-en-432-dolares-93CH-3975526",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "La acción de Gen Digital alcanza su un máximo de 52 semanas en 33,08 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-29T16:21:38Z",
+      "published": "2026-12-29T16:31:27Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-gen-digital-alcanza-su-un-maximo-de-52-semanas-en-3308-dolares-93CH-3975525",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +79,7 @@
     {
       "title": "Piper Sandler mantiene su calificación neutral en Lululemon antes del plan trienal",
       "source": "Investing.com ES",
-      "published": "2026-12-29T16:21:38Z",
+      "published": "2026-12-29T16:31:27Z",
       "link": "https://es.investing.com/news/analyst-ratings/piper-sandler-mantiene-su-calificacion-neutral-en-lululemon-antes-del-plan-trienal-93CH-3975522",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +89,7 @@
     {
       "title": "Stifel reitera su valoración de Evolus tras la aprobación de Evolysse SCULPT",
       "source": "Investing.com ES",
-      "published": "2026-12-29T16:21:38Z",
+      "published": "2026-12-29T16:31:27Z",
       "link": "https://es.investing.com/news/analyst-ratings/stifel-reitera-su-valoracion-de-evolus-tras-la-aprobacion-de-evolysse-sculpt-93CH-3975521",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -40,7 +102,7 @@
     {
       "title": "TD Cowen recorta el precio objetivo de TechnipFMC a 84 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-29T16:21:38Z",
+      "published": "2026-12-29T16:31:27Z",
       "link": "https://es.investing.com/news/analyst-ratings/td-cowen-recorta-el-precio-objetivo-de-technipfmc-a-84-dolares-93CH-3975520",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -48,69 +110,57 @@
       "summary": ""
     },
     {
-      "title": "TD Cowen eleva el precio objetivo de Sanofi a 62 dólares por mejor perspectiva",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T16:21:38Z",
-      "link": "https://es.investing.com/news/analyst-ratings/td-cowen-eleva-el-precio-objetivo-de-sanofi-a-62-dolares-por-mejor-perspectiva-93CH-3975518",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SAN.PA"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Starbucks planea lanzar bocados de pizza y aperitivos para impulsar su negocio alimentario de 6.000 millones USD",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T16:21:38Z",
-      "link": "https://es.investing.com/news/stock-market-news/starbucks-planea-lanzar-bocados-de-pizza-y-aperitivos-para-impulsar-su-negocio-alimentario-de-6000-millones-usd-3975524",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "BTIG reitera su calificación de compra en Evolus tras la aprobación de Evolysse Sculpt por la FDA",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T16:21:38Z",
-      "link": "https://es.investing.com/news/analyst-ratings/btig-reitera-su-calificacion-de-compra-en-evolus-tras-la-aprobacion-de-evolysse-sculpt-por-la-fda-93CH-3975510",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "VNQ",
-        "BAC"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Navios Maritime Partners alcanzan un máximo de 52 semanas en 97,21 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T16:21:38Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-navios-maritime-partners-alcanzan-un-maximo-de-52-semanas-en-9721-dolares-93CH-3975507",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de QNB Randy S. Bimes compra 10.000 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T16:21:38Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-qnb-randy-s-bimes-compra-10000-dolares-en-acciones-93CH-3975506",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué suben hoy las acciones de Universal Technical Institute?",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T16:21:38Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-suben-hoy-las-acciones-de-universal-technical-institute-93CH-3975505",
+      "title": "Warren Buffett’s Favorite Consumer Stock Has 64 Straight Dividend Raises and Is Up 34% This Year. Here’s What a $10,000 Investment Could Generate in Passive Income Next Year.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T16:20:02Z",
+      "link": "https://www.fool.com/investing/2026/12/29/warren-buffetts-favorite-consumer-stock-has-64-straight-dividend-raises-and-is-up-34-this-year-heres-what-a-10000-investment-could-generate-in-passive-income-next-year/?.tsrc=rss",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "BRK-B"
+      ],
+      "summary": "This long-time Berkshire Hathaway holding deserves serious consideration."
+    },
+    {
+      "title": "Amazon Is the ‘Best Robotics Play in the Market’ — ‘Even Better Than Tesla,’ Says Joseph Carlson",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T16:16:56Z",
+      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64481148/joseph-carlson-amazon-tesla-robotics?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "QQQ",
+        "AMZN",
+        "TSLA"
+      ],
+      "summary": "Investor Joseph Carlson sees Amazon (NASDAQ:AMZN) as a better bet on robotics than Tesla (NASDAQ:TSLA). He thinks robots could help Amazon sell more without hiring at the same pace, lifting its profit margins. \"Amazon..."
+    },
+    {
+      "title": "Apple (AAPL) Surged Following Record June Quarter Revenue and iPhone Growth",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T16:16:21Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-surged-following-record-161621864.html?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "DIA",
+        "AAPL"
+      ],
+      "summary": "Calamos Investments, a diversified global asset management firm, released its third-quarter 2026 investor letter for “Calamos Growth Fund”. The letter can be downloaded here. For the quarter ending September 30, 2026,..."
+    },
+    {
+      "title": "S&P Global casts fresh doubt on Nvidia's financial outlook",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T16:15:38Z",
+      "link": "https://www.thestreet.com/investing/nvidia-sp-credit-rating-downgrade?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "Record revenue arrived with an unwelcome companion."
     },
     {
       "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
@@ -195,11 +245,21 @@
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
+        "NVDA"
       ],
-      "summary": "Congress unanimously passed the Export Controls Modernization Act of 2026, and President Donald Trump said he would allow the bill to become law without signing it. The new limits on Chinese access to advanced America..."
+      "summary": "A unanimous Congress just wrote China's chip ban into law, yet NVIDIA shares barely flinched. The real threat to the stock may be hiding in a Singapore courtroom, not in the new rules themselves."
+    },
+    {
+      "title": "Tesla Is Still “Insanely Expensive” at 182x 2027 Earnings, per Gary Black. So Why Are Bears Turning Bullish?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T15:50:55Z",
+      "link": "https://www.tikr.com/blog/tesla-is-still-insanely-expensive-at-182x-2027-earnings-per-gary-black-so-why-are-bears-turning-bullish?ref=yahoofinance&tlnk=yf-261229-r6jmc3mw&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "TSLA"
+      ],
+      "summary": "Key TakeawaysWhitney Tilson, a Tesla bear for more than a decade, recommended the stock after riding a Cybercab, and Tesla shares fell anyway. Gary Black of The Future Fund says Tesla is still far too expensive at 182..."
     },
     {
       "title": "Nvidia's Bigger Risk Is Your Holding Size, Not China",
@@ -237,20 +297,6 @@
       "summary": "You may enter the new investing year with a little regret."
     },
     {
-      "title": "Super Micro’s Sales Jumped 298%. Its Stock Is Still Down 13.7% in 2026",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T15:38:26Z",
-      "link": "https://www.tikr.com/blog/super-micros-sales-jumped-298-its-stock-is-still-down-13-7-in-2026?ref=yahoofinance&tlnk=yf-261229-frfhwq22&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "DIA",
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysSuper Micro Computer is down 13. 7% in 2026 while Dell Technologies gained 179."
-    },
-    {
       "title": "Is NVIDIA the Biggest Bargain in the Stock Market Right Now?",
       "source": "Yahoo Finance",
       "published": "2026-12-29T15:33:03Z",
@@ -264,67 +310,6 @@
         "PLTR"
       ],
       "summary": "Revenue doubled and earnings crushed estimates, yet NVIDIA shares keep sliding. A CEO exit, a credit downgrade, and export probes have spooked investors, but one number in our model suggests the market may be badly mi..."
-    },
-    {
-      "title": "Musk's Tesla and SpaceX see $1.2B paper loss on Bitcoin in 2026",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T15:30:00Z",
-      "link": "https://www.thestreet.com/crypto/markets/musks-billion-dollar-bitcoin-hit-how-much-spacex-and-tesla-lost-in-2026?.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "TSLA",
-        "BTC-EUR"
-      ],
-      "summary": "Bitcoin’s crash has cut nearly $1.2 billion from the value of Tesla and SpaceX’s combined 30,221 coins this year."
-    },
-    {
-      "title": "Jim Cramer: “Robots Use a Huge Amount of CPUs, Not GPUs.” Is AMD the Robotics Winner Instead of Nvidia?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T15:21:23Z",
-      "link": "https://www.tikr.com/blog/jim-cramer-robots-cpus-amd-vs-nvidia-stock?ref=yahoofinance&tlnk=yf-261229-j9c6g7v9&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "NVDA",
-        "AMD",
-        "PLTR",
-        "BAC"
-      ],
-      "summary": "Key TakeawaysJim Cramer said on CNBC on Dec. 22 that robots run on CPUs, and he backed AMD (AMD:NASDAQ) and Arm Holdings (ARM:NASDAQ) over Nvidia (NVDA:NASDAQ) on that view."
-    },
-    {
-      "title": "Satya Nadella Admits Wondering if AI “Will Actually Leave People Better Off.” Microsoft Holders Want Proof Its Capex Pays",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T15:21:18Z",
-      "link": "https://www.tikr.com/blog/satya-nadella-admits-wondering-if-ai-will-actually-leave-people-better-off-microsoft-holders-want-proof-its-capex-pays?ref=yahoofinance&tlnk=yf-261229-6m256v72&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "PLTR",
-        "LLY",
-        "ETH-EUR"
-      ],
-      "summary": "Key TakeawaysMicrosoft CEO Satya Nadella wrote that he sometimes wonders whether AI will leave people better off, even as Microsoft spends more than ever to build it. Microsoft’s capex nearly quintupled from fiscal 20..."
-    },
-    {
-      "title": "The Best AI Stock to Buy Right Now With $1,000 (Hint: It's Down More Than 40%)",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T15:20:02Z",
-      "link": "https://www.fool.com/investing/2026/12/29/the-best-ai-stock-to-buy-right-now-with-usd1-000-hint-it-s-down-more-than-40/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "DIA",
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Nvidia's growth will push it to new heights in 2027."
     },
     {
       "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
