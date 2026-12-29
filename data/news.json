@@ -1,13 +1,79 @@
 {
-  "last_updated": "2026-12-29T17:01:25Z",
-  "overall_sentiment": 0.129,
+  "last_updated": "2026-12-29T17:11:15Z",
+  "overall_sentiment": 0.086,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Las acciones de Moderna suben un 7% tras fallo judicial que evita pago de 1.300 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T17:11:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-moderna-suben-un-7-tras-fallo-judicial-que-evita-pago-de-1300-millones-de-dolares-3975556",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El Fondo de Petróleo de EE.UU. publica el estado de cuenta mensual de noviembre",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T17:11:15Z",
+      "link": "https://es.investing.com/news/sec-filings/el-fondo-de-petroleo-de-eeuu-publica-el-estado-de-cuenta-mensual-de-noviembre-93CH-3975554",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLE",
+        "USO",
+        "XOM",
+        "CVX",
+        "TTE.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "J&J avanza con un acuerdo de 5.500 millones de dólares por el talco",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T17:11:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/jj-avanza-con-un-acuerdo-de-5500-millones-de-dolares-por-el-talco-3975552",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Ejecutivo de New Jersey Resources vende acciones por 229.065 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T17:11:15Z",
+      "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-new-jersey-resources-vende-acciones-por-229065-dolares-93CH-3975551",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El tesorero de Byline Bancorp compra acciones por 112.395 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T17:11:15Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-tesorero-de-byline-bancorp-compra-acciones-por-112395-dolares-93CH-3975550",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de A10 Networks alcanza máximos históricos en 47,66 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T17:11:15Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-a10-networks-alcanza-maximos-historicos-en-4766-dolares-93CH-3975549",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "La acción de Rapport Therapeutics toca mínimos de 52 semanas en 21,89 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-29T17:01:25Z",
+      "published": "2026-12-29T17:11:15Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-rapport-therapeutics-toca-minimos-de-52-semanas-en-2189-dolares-93CH-3975548",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -17,7 +83,7 @@
     {
       "title": "¿Por qué caen hoy las acciones de Alphabet?",
       "source": "Investing.com ES",
-      "published": "2026-12-29T17:01:25Z",
+      "published": "2026-12-29T17:11:15Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-alphabet-93CH-3975547",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -29,7 +95,7 @@
     {
       "title": "¿Por qué se dispara hoy la acción de SES AI?",
       "source": "Investing.com ES",
-      "published": "2026-12-29T17:01:25Z",
+      "published": "2026-12-29T17:11:15Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-ses-ai-93CH-3975546",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -42,7 +108,7 @@
     {
       "title": "Musk, Amodei, Zuckerberg y otros testificarán ante el Congreso de EE.UU. sobre IA el 9 de febrero",
       "source": "Investing.com ES",
-      "published": "2026-12-29T17:01:25Z",
+      "published": "2026-12-29T17:11:15Z",
       "link": "https://es.investing.com/news/stock-market-news/musk-amodei-zuckerberg-y-otros-testificaran-ante-el-congreso-de-eeuu-sobre-ia-el-9-de-febrero-3975543",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -52,71 +118,14 @@
       "summary": ""
     },
     {
-      "title": "Las acciones de SES AI suben un 10% tras acuerdo de suministro de baterías para drones",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T17:01:25Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-ses-ai-suben-un-10-tras-acuerdo-de-suministro-de-baterias-para-drones-3975540",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Royalty Management sube un 4,9% tras reautorizar la recompra de acciones por 2 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T17:01:25Z",
-      "link": "https://es.investing.com/news/stock-market-news/royalty-management-sube-un-49-tras-reautorizar-la-recompra-de-acciones-por-2-millones-de-dolares-3975538",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Firefly Aerospace suben tras acuerdo del sistema Solux con Lunar Outpost",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T17:01:25Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-firefly-aerospace-suben-tras-acuerdo-del-sistema-solux-con-lunar-outpost-3975534",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "BA",
-        "AIR.PA",
-        "SOL-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Rigetti Computing?",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T17:01:25Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-rigetti-computing-93CH-3975533",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de MiMedx?",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T17:01:25Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-mimedx-93CH-3975532",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Compra de insider impulsa las acciones de MiMedx un 3% tras cerrar la adquisición de Sanara",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T17:01:25Z",
-      "link": "https://es.investing.com/news/stock-market-news/compra-de-insider-impulsa-las-acciones-de-mimedx-un-3-tras-cerrar-la-adquisicion-de-sanara-3975530",
+      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+      "source": "MarketWatch",
+      "published": "2026-12-29T17:04:00Z",
+      "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
-      "summary": ""
+      "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it."
     },
     {
       "title": "Prediction: Sandisk Stock Will Be Worth This Much by Year-end 2027.",
@@ -390,16 +399,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "The path starts with saving so much that it “hurts,” says one financial guru who retired at 34."
-    },
-    {
-      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-      "source": "MarketWatch",
-      "published": "2026-12-29T14:45:00Z",
-      "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”"
     },
     {
       "title": "Amper sube en Bolsa al adjudicarse un contrato en Omán",
