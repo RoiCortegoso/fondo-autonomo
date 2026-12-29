@@ -1,13 +1,69 @@
 {
-  "last_updated": "2026-12-29T17:31:20Z",
-  "overall_sentiment": 0.057,
+  "last_updated": "2026-12-29T17:41:19Z",
+  "overall_sentiment": 0.043,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "United States Commodity Index Funds Trust publica estados de cuenta de noviembre",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T17:41:19Z",
+      "link": "https://es.investing.com/news/sec-filings/united-states-commodity-index-funds-trust-publica-estados-de-cuenta-de-noviembre-93CH-3975576",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Vicepresidenta de Kroger reporta venta de acciones por 63.333 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T17:41:19Z",
+      "link": "https://es.investing.com/news/insider-trading-news/vicepresidenta-de-kroger-reporta-venta-de-acciones-por-63333-dolares-93CH-3975575",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director ejecutivo de Guidewire Software vende 157.632 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T17:41:19Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-guidewire-software-vende-157632-dolares-en-acciones-93CH-3975574",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Raymond James añade Crescent Energy a su lista de favoritos y elimina Devon",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T17:41:19Z",
+      "link": "https://es.investing.com/news/analyst-ratings/raymond-james-anade-crescent-energy-a-su-lista-de-favoritos-y-elimina-devon-93CH-3975573",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Fondo de petróleo Brent de EE.UU. publica estado de cuenta de noviembre",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T17:41:19Z",
+      "link": "https://es.investing.com/news/sec-filings/fondo-de-petroleo-brent-de-eeuu-publica-estado-de-cuenta-de-noviembre-93CH-3975572",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLE",
+        "USO",
+        "XOM",
+        "CVX",
+        "TTE.PA"
+      ],
+      "summary": ""
+    },
+    {
       "title": "¿Por qué se desploma hoy la acción de Arbutus Biopharma?",
       "source": "Investing.com ES",
-      "published": "2026-12-29T17:31:20Z",
+      "published": "2026-12-29T17:41:19Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-arbutus-biopharma-93CH-3975571",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -21,7 +77,7 @@
     {
       "title": "United States Gasoline Fund publica el estado de cuenta de noviembre",
       "source": "Investing.com ES",
-      "published": "2026-12-29T17:31:20Z",
+      "published": "2026-12-29T17:41:19Z",
       "link": "https://es.investing.com/news/sec-filings/united-states-gasoline-fund-publica-el-estado-de-cuenta-de-noviembre-93CH-3975570",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -33,7 +89,7 @@
     {
       "title": "United States 12 Month Oil Fund publica el estado de cuenta mensual de noviembre",
       "source": "Investing.com ES",
-      "published": "2026-12-29T17:31:20Z",
+      "published": "2026-12-29T17:41:19Z",
       "link": "https://es.investing.com/news/sec-filings/united-states-12-month-oil-fund-publica-el-estado-de-cuenta-mensual-de-noviembre-93CH-3975564",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -48,7 +104,7 @@
     {
       "title": "El Fondo de Gas Natural de EE.UU. publica el estado de cuenta de noviembre",
       "source": "Investing.com ES",
-      "published": "2026-12-29T17:31:20Z",
+      "published": "2026-12-29T17:41:19Z",
       "link": "https://es.investing.com/news/sec-filings/el-fondo-de-gas-natural-de-eeuu-publica-el-estado-de-cuenta-de-noviembre-93CH-3975560",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -58,7 +114,7 @@
     {
       "title": "Las acciones de Moderna suben un 7% tras fallo judicial que evita pago de 1.300 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-29T17:31:20Z",
+      "published": "2026-12-29T17:41:19Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-moderna-suben-un-7-tras-fallo-judicial-que-evita-pago-de-1300-millones-de-dolares-3975556",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -66,60 +122,26 @@
       "summary": ""
     },
     {
-      "title": "El Fondo de Petróleo de EE.UU. publica el estado de cuenta mensual de noviembre",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T17:31:20Z",
-      "link": "https://es.investing.com/news/sec-filings/el-fondo-de-petroleo-de-eeuu-publica-el-estado-de-cuenta-mensual-de-noviembre-93CH-3975554",
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "source": "MarketWatch",
+      "published": "2026-12-29T17:30:00Z",
+      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”"
+    },
+    {
+      "title": "Nvidia Bull vs. Bear: What Has to Go Right (or Wrong) for the Stock in 2027",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T17:27:01Z",
+      "link": "https://www.fool.com/investing/2026/12/29/nvidia-bull-vs-bear-what-has-to-go-right-or-wrong-for-the-stock-in-2027/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "XLE",
-        "USO",
-        "XOM",
-        "CVX",
-        "TTE.PA"
+        "NVDA"
       ],
-      "summary": ""
-    },
-    {
-      "title": "J&J avanza con un acuerdo de 5.500 millones de dólares por el talco",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T17:31:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/jj-avanza-con-un-acuerdo-de-5500-millones-de-dolares-por-el-talco-3975552",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Ejecutivo de New Jersey Resources vende acciones por 229.065 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T17:31:20Z",
-      "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-new-jersey-resources-vende-acciones-por-229065-dolares-93CH-3975551",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El tesorero de Byline Bancorp compra acciones por 112.395 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T17:31:20Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-tesorero-de-byline-bancorp-compra-acciones-por-112395-dolares-93CH-3975550",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de A10 Networks alcanza máximos históricos en 47,66 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T17:31:20Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-a10-networks-alcanza-maximos-historicos-en-4766-dolares-93CH-3975549",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "What lies ahead for the world's top data center chipmaker in the new year?"
     },
     {
       "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
@@ -135,6 +157,40 @@
       "summary": "Aptiv’s stock selloff this year just got it booted from the S&P 500 — it is going all the way down to the S&P SmallCap 600."
     },
     {
+      "title": "Salesforce Is Down Roughly 40% This Year but Has Raised Its Dividend Twice Since 2024",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T17:17:15Z",
+      "link": "https://247wallst.com/investing/2026/12/29/salesforce-is-down-roughly-40-this-year-but-has-raised-its-dividend-twice-since-2024/?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "DIA",
+        "XLK",
+        "CRM",
+        "PLTR",
+        "LLY",
+        "SAP.DE"
+      ],
+      "summary": "Salesforce's dividend is safe, growing, and covered many times over by cash flow. So why might retirees hunting for income still walk away disappointed, and where is all that spare cash really going?"
+    },
+    {
+      "title": "I’m 71 And, Buying Tesla Shares Because It Is A Car Company",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T17:15:49Z",
+      "link": "https://247wallst.com/investing/2026/12/29/im-71-and-buying-tesla-shares-because-it-is-a-car-company/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLK",
+        "TSLA",
+        "PLTR",
+        "ETH-EUR"
+      ],
+      "summary": "Wall Street bought the robot and AI dream, and Tesla shares lagged the market for five years. One investor says the real opportunity was parked in plain sight all along, and a looming trade barrier could decide whethe..."
+    },
+    {
       "title": "Cathie Wood's Futurist Expects Tesla-SpaceX Talks to Restart as Valuation Gap Hits $573B",
       "source": "Yahoo Finance",
       "published": "2026-12-29T17:14:31Z",
@@ -147,6 +203,22 @@
         "CAT"
       ],
       "summary": "In August, Cathie Wood‘s chief futurist, Brett Winton, expected Tesla (NASDAQ:TSLA) and SpaceX (NASDAQ:SPCX) to announce a merger by year-end. Now Winton expects talks to restart within three to six months, Stocktwits..."
+    },
+    {
+      "title": "Apple Wants CXMT Chips, and The Pentagon Just Took It Off the China Military List",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T17:13:44Z",
+      "link": "https://247wallst.com/investing/2026/12/29/apple-wants-cxmt-chips-and-the-pentagon-just-took-it-off-the-china-military-list/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SMH",
+        "AAPL",
+        "QCOM",
+        "INTC",
+        "TSM"
+      ],
+      "summary": "The Pentagon quietly dropped China's biggest memory maker from its military blacklist just as Apple scrambles for cheaper DRAM. Before anyone celebrates, several other roadblocks in Washington and inside CXMT's own fa..."
     },
     {
       "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
@@ -175,19 +247,6 @@
       "summary": "Azure just crossed $100 billion and Copilot has 30 million paid seats, yet Microsoft shares are slightly negative for the year. Wall Street sees a big rebound ahead, but a rich valuation and a $170 billion spending bi..."
     },
     {
-      "title": "Broadcom CEO Hock Tan Sold $17 Million of Stock Last Week. The Shares Have Surged 29% in a Month. Should Investors Worry?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T17:02:31Z",
-      "link": "https://247wallst.com/investing/2026/12/29/broadcom-ceo-hock-tan-sold-17-million-of-stock-last-week-the-shares-have-surged-29-in-a-month-should-investors-worry/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "AVGO",
-        "SOL-EUR"
-      ],
-      "summary": "Broadcom's CEO cashed out right as the stock caught fire, and he wasn't the only executive heading for the exits. Before you read anything into the timing, see what the bulls and bears each make of it."
-    },
-    {
       "title": "‘Everyone Has a Tax Loss,’ Says Jim Cramer of NVIDIA. The Stock Has Tumbled 24% This Year. Here’s What It Means for a 65-Year-Old With $200,000 in NVDA",
       "source": "Yahoo Finance",
       "published": "2026-12-29T17:02:29Z",
@@ -198,18 +257,6 @@
         "NVDA"
       ],
       "summary": "Revenue doubled, guidance keeps climbing, and still NVIDIA holders are staring at red ink while rival chip stocks soar. Two investors with the same 1,417 shares face opposite tax problems before December 31, and only..."
-    },
-    {
-      "title": "Prediction: Sandisk Stock Will Be Worth This Much by Year-end 2027.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T16:50:02Z",
-      "link": "https://www.fool.com/investing/2026/12/29/prediction-sandisk-stock-will-be-worth-this-much-by-year-end-2027/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "LLY"
-      ],
-      "summary": "Sandisk's exceptionally low valuation may not be as attractive as it appears."
     },
     {
       "title": "Here’s What Solidifies NVIDIA’s (NVDA) Position in AI Workloads",
@@ -227,19 +274,6 @@
         "SOL-EUR"
       ],
       "summary": "Nightview Capital, an investment management company, released its Q3 2026 investor letter for the Nightview Fund. The letter can be downloaded here. The firm compared the current artificial intelligence boom to Britai..."
-    },
-    {
-      "title": "Elliott Wanted to Break Up Phillips 66. The Stock Has More Than Doubled Since",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T16:42:27Z",
-      "link": "https://247wallst.com/investing/2026/12/29/elliott-wanted-to-break-up-phillips-66-the-stock-has-more-than-doubled-since/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "BAC",
-        "ETH-EUR"
-      ],
-      "summary": "Elliott's push to dismantle Phillips 66 fell short, yet the stock soared anyway. Record refining margins now fuel huge buybacks, but a single geopolitical development could erase the windfall and test whether the inte..."
     },
     {
       "title": "Autonomous Driving, Robotics, and Energy Storage Drive Tesla’s (TSLA) Physical AI Thesis",
@@ -305,19 +339,6 @@
         "LLY"
       ],
       "summary": "Key TakeawaysNvidia (NVDA) is acquiring Hugging Face for approximately $12. 9 billion, potentially strengthening its influence over the open-source AI ecosystem."
-    },
-    {
-      "title": "Merck's Cancer Drug Loses Its Patent In 2028. Sell?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T16:35:06Z",
-      "link": "https://www.trefis.com/stock/mrk/articles/638637/merck-s-cancer-drug-loses-its-patent-in-2028-sell/2026-12-29?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "If you own Merck, half of your company's sales come from one cancer drug. It is called Keytruda. Its main US patent ends in December 2028, and Merck says cheaper copies could start then."
     },
     {
       "title": "Should I start tax-loss harvesting and sell my mutual funds by Dec. 31? My financial adviser says yes.",
@@ -401,16 +422,6 @@
         "AMS.MC"
       ],
       "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop."
-    },
-    {
-      "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
-      "source": "MarketWatch",
-      "published": "2026-12-29T15:00:00Z",
-      "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "“He has given them until March 2027 to move out.”"
     },
     {
       "title": "Amper sube en Bolsa al adjudicarse un contrato en Omán",
