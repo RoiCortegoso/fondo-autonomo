@@ -1,13 +1,58 @@
 {
-  "last_updated": "2026-12-29T04:21:19Z",
+  "last_updated": "2026-12-29T04:31:21Z",
   "overall_sentiment": 0.029,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Wang Yi se opone a los ataques de EE.UU. contra Cuba y cita el derecho internacional",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T04:31:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/wang-yi-se-opone-a-los-ataques-de-eeuu-contra-cuba-y-cita-el-derecho-internacional-93CH-3975216",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El regulador británico advierte contra compartir contraseñas bancarias con agentes de IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T04:31:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/el-regulador-britanico-advierte-contra-compartir-contrasenas-bancarias-con-agentes-de-ia-93CH-3975215",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SAN.MC",
+        "BBVA.MC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Australia se opone a los ataques de EE.UU. contra Cuba y pide diálogo",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T04:31:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/australia-se-opone-a-los-ataques-de-eeuu-contra-cuba-y-pide-dialogo-93CH-3975214",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El yen se acerca al umbral de intervención mientras los ataques a Cuba impulsan al dólar",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T04:31:21Z",
+      "link": "https://es.investing.com/news/forex-news/el-yen-se-acerca-al-umbral-de-intervencion-mientras-los-ataques-a-cuba-impulsan-al-dolar-3975213",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "EWJ"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Las bolsas asiáticas rebotan mientras los inversores ignoran los ataques a Cuba y las restricciones a los chips",
       "source": "Investing.com ES",
-      "published": "2026-12-29T04:21:19Z",
+      "published": "2026-12-29T04:31:21Z",
       "link": "https://es.investing.com/news/stock-market-news/las-bolsas-asiaticas-rebotan-mientras-los-inversores-ignoran-los-ataques-a-cuba-y-las-restricciones-a-los-chips-3975211",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -22,7 +67,7 @@
     {
       "title": "La app china de IA Tipsy duplica su valoración a más de 1.000 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-29T04:21:19Z",
+      "published": "2026-12-29T04:31:21Z",
       "link": "https://es.investing.com/news/stock-market-news/la-app-china-de-ia-tipsy-duplica-su-valoracion-a-mas-de-1000-millones-de-dolares-3975208",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -32,7 +77,7 @@
     {
       "title": "El director de riesgos de Paysafe, Richard Swales, vende 47.000 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-29T04:21:19Z",
+      "published": "2026-12-29T04:31:21Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-de-riesgos-de-paysafe-richard-swales-vende-47000-dolares-en-acciones-93CH-3975206",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -42,7 +87,7 @@
     {
       "title": "¿Por qué caen hoy las acciones de China Vanke?",
       "source": "Investing.com ES",
-      "published": "2026-12-29T04:21:19Z",
+      "published": "2026-12-29T04:31:21Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-china-vanke-93CH-3975205",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -52,7 +97,7 @@
     {
       "title": "Glenbrook Capital compra 57.704 dólares en acciones de SenesTech",
       "source": "Investing.com ES",
-      "published": "2026-12-29T04:21:19Z",
+      "published": "2026-12-29T04:31:21Z",
       "link": "https://es.investing.com/news/insider-trading-news/glenbrook-capital-compra-57704-dolares-en-acciones-de-senestech-93CH-3975204",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -62,7 +107,7 @@
     {
       "title": "China Vanke planea reestructurar bonos domésticos por 1.900 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-29T04:21:19Z",
+      "published": "2026-12-29T04:31:21Z",
       "link": "https://es.investing.com/news/stock-market-news/china-vanke-planea-reestructurar-bonos-domesticos-por-1900-millones-de-dolares-3975203",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -72,50 +117,17 @@
       "summary": ""
     },
     {
-      "title": "El CFO de Ondas vende acciones comunes por 24.320 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T04:21:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-ondas-vende-acciones-comunes-por-24320-dolares-93CH-3975200",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director ejecutivo de Ceva, Amir Panush, vende 105.294 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T04:21:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-ceva-amir-panush-vende-105294-dolares-en-acciones-93CH-3975199",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Singapur acusa a Megaspeed por presunto contrabando de chips Nvidia",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T04:21:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/singapur-acusa-a-megaspeed-por-presunto-contrabando-de-chips-nvidia-3975201",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "source": "MarketWatch",
+      "published": "2026-12-29T04:25:00Z",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "SMH",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "TSM"
+        "XLK",
+        "PLTR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "El director ejecutivo de Navan vende acciones por 1,47 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T04:21:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-navan-vende-acciones-por-147-millones-de-dolares-93CH-3975197",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses."
     },
     {
       "title": "Chinese AI app Tipsy doubles valuation to over $1 billion, Bloomberg reports",
@@ -450,16 +462,6 @@
         "TSM"
       ],
       "summary": "Optical stocks are falling and rare earth stocks are rallying as Trump’s comments about the bill to restrict AI chip exports could spark retaliation from China."
-    },
-    {
-      "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-      "source": "MarketWatch",
-      "published": "2026-12-28T17:45:00Z",
-      "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution."
     },
     {
       "title": "El dólar roza máximos del año tras el ataque a Cuba",
