@@ -1,13 +1,75 @@
 {
-  "last_updated": "2026-12-29T00:01:19Z",
-  "overall_sentiment": 0.129,
+  "last_updated": "2026-12-29T00:11:18Z",
+  "overall_sentiment": 0.124,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "El director ejecutivo de Samsara, Sanjit Biswas, vende 12.200 millones de dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T00:11:18Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-samsara-sanjit-biswas-vende-12200-millones-de-dolares-en-acciones-93CH-3975159",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El director ejecutivo de 10x Genomics vende acciones por 1,74 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T00:11:18Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-10x-genomics-vende-acciones-por-174-millones-de-dolares-93CH-3975158",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Gran accionista de Kinetik Holdings vende acciones por 28,9 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T00:11:18Z",
+      "link": "https://es.investing.com/news/insider-trading-news/gran-accionista-de-kinetik-holdings-vende-acciones-por-289-millones-de-dolares-93CH-3975157",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El CFO de Intuit, Sandeep Aujla, vende 1,98 millones de dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T00:11:18Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-intuit-sandeep-aujla-vende-198-millones-de-dolares-en-acciones-93CH-3975156",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Directivo de 10x Genomics Benjamin Hindson vende 365.934 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T00:11:18Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-10x-genomics-benjamin-hindson-vende-365934-dolares-en-acciones-93CH-3975155",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director ejecutivo de Power REIT compra acciones preferentes por 6.912 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T00:11:18Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-power-reit-compra-acciones-preferentes-por-6912-dolares-93CH-3975154",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ"
+      ],
+      "summary": ""
+    },
+    {
       "title": "El CTO de Samsara, John Bicket, vende más de 12.000 millones de dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-29T00:01:19Z",
+      "published": "2026-12-29T00:11:18Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-cto-de-samsara-john-bicket-vende-mas-de-12000-millones-de-dolares-en-acciones-93CH-3975153",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +79,7 @@
     {
       "title": "Coliseum Capital compra acciones de Universal Technical Institute por 25,24 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-29T00:01:19Z",
+      "published": "2026-12-29T00:11:18Z",
       "link": "https://es.investing.com/news/insider-trading-news/coliseum-capital-compra-acciones-de-universal-technical-institute-por-2524-millones-de-dolares-93CH-3975152",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +89,7 @@
     {
       "title": "Director de Chiron Real Estate Philip L. Hawkins compra 113.962 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-29T00:01:19Z",
+      "published": "2026-12-29T00:11:18Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-chiron-real-estate-philip-l-hawkins-compra-113962-dolares-en-acciones-93CH-3975151",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,7 +101,7 @@
     {
       "title": "Vicepresidente de Arthur J. Gallagher vende 3,49 millones de dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-29T00:01:19Z",
+      "published": "2026-12-29T00:11:18Z",
       "link": "https://es.investing.com/news/insider-trading-news/vicepresidente-de-arthur-j-gallagher-vende-349-millones-de-dolares-en-acciones-93CH-3975150",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,64 +109,20 @@
       "summary": ""
     },
     {
-      "title": "El vicepresidente de ingeniería de Snowflake vende 1,6 millones en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T00:01:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-vicepresidente-de-ingenieria-de-snowflake-vende-16-millones-en-acciones-93CH-3975149",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director de Ingresos de Snowflake vende acciones por 4,92 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T00:01:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-ingresos-de-snowflake-vende-acciones-por-492-millones-de-dolares-93CH-3975147",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director de contabilidad de Snowflake vende acciones por 1,37 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T00:01:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-contabilidad-de-snowflake-vende-acciones-por-137-millones-de-dolares-93CH-3975148",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de Nano Nuclear Energy vende 11.829 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T00:01:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-nano-nuclear-energy-vende-11829-dolares-en-acciones-93CH-3975146",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Propietario del 10% de Vital Farms vende 25.704 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T00:01:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/propietario-del-10-de-vital-farms-vende-25704-dolares-en-acciones-93CH-3975145",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director ejecutivo de Reddit vende acciones por 1,96 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T00:01:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-reddit-vende-acciones-por-196-millones-de-dolares-93CH-3975144",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "Hive chairman says strong results get lost when Bitcoin and Nvidia fall",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T00:00:00Z",
+      "link": "https://www.thestreet.com/crypto/markets/hive-chairman-says-strong-results-get-lost-when-bitcoin-and-nvidia-fall?.tsrc=rss",
+      "sentiment_score": 0.333,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "ORCL",
+        "PLTR",
+        "BTC-EUR"
+      ],
+      "summary": "Hive’s Frank Holmes says Bitcoin and Nvidia moves can outweigh strong results, while its AI cloud business keeps growing."
     },
     {
       "title": "Would Warren Buffett Buy Nvidia Right Now?",
@@ -291,22 +309,6 @@
         "ADA-EUR"
       ],
       "summary": "We recently published the list, Forget NVIDIA: 10 Under-the-Radar AI Stocks, and Innodata ranked 7th. For the past two years, NVIDIA has been one of the most prominent ways for investors to gain exposure to artificial..."
-    },
-    {
-      "title": "Pagaya Technologies (PGY): AI Underwriting at 9.4x Earnings, With Fee Margins Under Pressure",
-      "source": "Yahoo Finance",
-      "published": "2026-12-28T22:10:53Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/pagaya-technologies-pgy-ai-underwriting-221053779.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "NVDA",
-        "PLTR",
-        "ADA-EUR"
-      ],
-      "summary": "We recently published the list, Forget NVIDIA: 10 Under-the-Radar AI Stocks, and Pagaya Technologies ranked 6th. For the past two years, NVIDIA has been one of the most prominent ways for investors to gain exposure to..."
     },
     {
       "title": "Los valores del Ibex que afrontan 2027 más presionados por los bajistas",
