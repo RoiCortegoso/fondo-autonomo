@@ -1,13 +1,65 @@
 {
-  "last_updated": "2026-12-29T19:01:43Z",
-  "overall_sentiment": 0.029,
+  "last_updated": "2026-12-29T19:11:23Z",
+  "overall_sentiment": 0.019,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Francia pierde su estatus libre de gripe aviar tras nuevo brote",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T19:11:23Z",
+      "link": "https://es.investing.com/news/world-news/francia-pierde-su-estatus-libre-de-gripe-aviar-tras-nuevo-brote-93CH-3975602",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El trigo de Euronext sube mientras el euro cae a mínimos de 21 meses",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T19:11:23Z",
+      "link": "https://es.investing.com/news/commodities-news/el-trigo-de-euronext-sube-mientras-el-euro-cae-a-minimos-de-21-meses-93CH-3975601",
+      "sentiment_score": -0.333,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El tesorero de Kroger informa venta de acciones por 63.333 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T19:11:23Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-tesorero-de-kroger-informa-venta-de-acciones-por-63333-dolares-93CH-3975600",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué las acciones de Cisco Systems suben a máximos históricos hoy?",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T19:11:23Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-cisco-systems-suben-a-maximos-historicos-hoy-93CH-3975599",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué caen hoy las acciones de Uber?",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T19:11:23Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-uber-93CH-3975598",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "UBER"
+      ],
+      "summary": ""
+    },
+    {
       "title": "¿Por qué sube hoy la acción de Under Armour?",
       "source": "Investing.com ES",
-      "published": "2026-12-29T19:01:43Z",
+      "published": "2026-12-29T19:11:23Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-under-armour-93CH-3975597",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -17,7 +69,7 @@
     {
       "title": "Ejecutivo de Darden Restaurants vende acciones por 8,26 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-29T19:01:43Z",
+      "published": "2026-12-29T19:11:23Z",
       "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-darden-restaurants-vende-acciones-por-826-millones-de-dolares-93CH-3975596",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -29,7 +81,7 @@
     {
       "title": "La acción de RH alcanza un mínimos de 52 semanas en 53,72 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-29T19:01:43Z",
+      "published": "2026-12-29T19:11:23Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-rh-alcanza-un-minimos-de-52-semanas-en-5372-dolares-93CH-3975595",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -39,7 +91,7 @@
     {
       "title": "Los márgenes de gasolina en el noroeste de Europa alcanzan máximos de dos semanas en 6,56 dólares/barril",
       "source": "Investing.com ES",
-      "published": "2026-12-29T19:01:43Z",
+      "published": "2026-12-29T19:11:23Z",
       "link": "https://es.investing.com/news/commodities-news/los-margenes-de-gasolina-en-el-noroeste-de-europa-alcanzan-maximos-de-dos-semanas-en-656-dolaresbarril-93CH-3975594",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -52,7 +104,7 @@
     {
       "title": "Datos Nielsen de Goldman Sachs muestran resultados mixtos en bebidas carbonatadas en Europa",
       "source": "Investing.com ES",
-      "published": "2026-12-29T19:01:43Z",
+      "published": "2026-12-29T19:11:23Z",
       "link": "https://es.investing.com/news/stock-market-news/datos-nielsen-de-goldman-sachs-muestran-resultados-mixtos-en-bebidas-carbonatadas-en-europa-93CH-3975592",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -61,58 +113,6 @@
         "GS",
         "ADA-EUR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Citi ve riesgo a la baja en los márgenes de combustible en Brasil",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T19:01:43Z",
-      "link": "https://es.investing.com/news/stock-market-news/citi-ve-riesgo-a-la-baja-en-los-margenes-de-combustible-en-brasil-93CH-3975590",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Ejecutiva de SEI Investments Sneha Shah vende 71.193 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T19:01:43Z",
-      "link": "https://es.investing.com/news/insider-trading-news/ejecutiva-de-sei-investments-sneha-shah-vende-71193-dolares-en-acciones-93CH-3975589",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Evolus suben tras la aprobación del relleno Evolysse Sculpt por la FDA",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T19:01:43Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-evolus-suben-tras-la-aprobacion-del-relleno-evolysse-sculpt-por-la-fda-93CH-3975588",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "BAC"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Jefferies recorta el precio objetivo de ABUS a 4,75 dólares tras fallo judicial",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T19:01:43Z",
-      "link": "https://es.investing.com/news/stock-market-news/jefferies-recorta-el-precio-objetivo-de-abus-a-475-dolares-tras-fallo-judicial-93CH-3975587",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Cboe Global Markets?",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T19:01:43Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-cboe-global-markets-93CH-3975586",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
       "summary": ""
     },
     {
