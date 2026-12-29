@@ -1,13 +1,65 @@
 {
-  "last_updated": "2026-12-29T18:31:14Z",
-  "overall_sentiment": 0.0,
+  "last_updated": "2026-12-29T18:41:16Z",
+  "overall_sentiment": 0.014,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Las acciones de Evolus suben tras la aprobación del relleno Evolysse Sculpt por la FDA",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T18:41:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-evolus-suben-tras-la-aprobacion-del-relleno-evolysse-sculpt-por-la-fda-93CH-3975588",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "BAC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Jefferies recorta el precio objetivo de ABUS a 4,75 dólares tras fallo judicial",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T18:41:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/jefferies-recorta-el-precio-objetivo-de-abus-a-475-dolares-tras-fallo-judicial-93CH-3975587",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de Cboe Global Markets?",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T18:41:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-cboe-global-markets-93CH-3975586",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Inuvo amplía las fechas de vencimiento de órdenes de inversores",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T18:41:16Z",
+      "link": "https://es.investing.com/news/sec-filings/inuvo-amplia-las-fechas-de-vencimiento-de-ordenes-de-inversores-93CH-3975585",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué caen hoy las acciones de Chime Financial?",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T18:41:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-chime-financial-93CH-3975584",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Las acciones de SpaceX suben tras solicitar a la FCC la red Lunarlink de 605 satélites",
       "source": "Investing.com ES",
-      "published": "2026-12-29T18:31:14Z",
+      "published": "2026-12-29T18:41:16Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-spacex-suben-tras-solicitar-a-la-fcc-la-red-lunarlink-de-605-satelites-3975582",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -20,7 +72,7 @@
     {
       "title": "Coloured Ties adquiere permisos de hidrógeno en Saskatchewan y nombra nuevo director",
       "source": "Investing.com ES",
-      "published": "2026-12-29T18:31:14Z",
+      "published": "2026-12-29T18:41:16Z",
       "link": "https://es.investing.com/news/company-news/coloured-ties-adquiere-permisos-de-hidrogeno-en-saskatchewan-y-nombra-nuevo-director-93CH-3975579",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -30,7 +82,7 @@
     {
       "title": "Italia retira su candidatura a centro de datos de IA de la UE",
       "source": "Investing.com ES",
-      "published": "2026-12-29T18:31:14Z",
+      "published": "2026-12-29T18:41:16Z",
       "link": "https://es.investing.com/news/world-news/italia-retira-su-candidatura-a-centro-de-datos-de-ia-de-la-ue-93CH-3975578",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -40,7 +92,7 @@
     {
       "title": "United States Commodity Index Funds Trust publica estados de cuenta de noviembre",
       "source": "Investing.com ES",
-      "published": "2026-12-29T18:31:14Z",
+      "published": "2026-12-29T18:41:16Z",
       "link": "https://es.investing.com/news/sec-filings/united-states-commodity-index-funds-trust-publica-estados-de-cuenta-de-noviembre-93CH-3975576",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -50,73 +102,11 @@
     {
       "title": "Vicepresidenta de Kroger reporta venta de acciones por 63.333 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-29T18:31:14Z",
+      "published": "2026-12-29T18:41:16Z",
       "link": "https://es.investing.com/news/insider-trading-news/vicepresidenta-de-kroger-reporta-venta-de-acciones-por-63333-dolares-93CH-3975575",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director ejecutivo de Guidewire Software vende 157.632 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T18:31:14Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-guidewire-software-vende-157632-dolares-en-acciones-93CH-3975574",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Raymond James añade Crescent Energy a su lista de favoritos y elimina Devon",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T18:31:14Z",
-      "link": "https://es.investing.com/news/analyst-ratings/raymond-james-anade-crescent-energy-a-su-lista-de-favoritos-y-elimina-devon-93CH-3975573",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Fondo de petróleo Brent de EE.UU. publica estado de cuenta de noviembre",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T18:31:14Z",
-      "link": "https://es.investing.com/news/sec-filings/fondo-de-petroleo-brent-de-eeuu-publica-estado-de-cuenta-de-noviembre-93CH-3975572",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLE",
-        "USO",
-        "XOM",
-        "CVX",
-        "TTE.PA"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué se desploma hoy la acción de Arbutus Biopharma?",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T18:31:14Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-arbutus-biopharma-93CH-3975571",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLV",
-        "JNJ",
-        "SAN.PA"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "United States Gasoline Fund publica el estado de cuenta de noviembre",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T18:31:14Z",
-      "link": "https://es.investing.com/news/sec-filings/united-states-gasoline-fund-publica-el-estado-de-cuenta-de-noviembre-93CH-3975570",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SOL-EUR"
-      ],
       "summary": ""
     },
     {
@@ -205,6 +195,20 @@
         "PLTR"
       ],
       "summary": "Three straight years of ugly first quarters have left Tesla shares stuck in a hole again, yet history shows the worst starts often precede the biggest rebounds. What would it take for the stock to claw its way to a pr..."
+    },
+    {
+      "title": "Cathie Wood and Jim Cramer Are Both Buying Anthropic. The Stock Has Soared 69% in a Month. Should You Follow Them In?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T17:52:53Z",
+      "link": "https://247wallst.com/investing/2026/12/29/cathie-wood-and-jim-cramer-are-both-buying-anthropic-the-stock-has-soared-69-in-a-month-should-you-follow-them-in/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "CAT"
+      ],
+      "summary": "Two of the market's best-known stock pickers just made quiet moves into the freshly public AI lab, yet both kept their bets small. What do they see, and what risks lurk in the lockup calendar and the first earnings re..."
     },
     {
       "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
@@ -325,23 +329,6 @@
         "DIA"
       ],
       "summary": "Aptiv’s stock selloff this year just got it booted from the S&P 500 — it is going all the way down to the S&P SmallCap 600."
-    },
-    {
-      "title": "I’m 71 And, Buying Tesla Shares Because It Is A Car Company",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T17:15:49Z",
-      "link": "https://247wallst.com/investing/2026/12/29/im-71-and-buying-tesla-shares-because-it-is-a-car-company/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLK",
-        "TSLA",
-        "PLTR",
-        "ETH-EUR"
-      ],
-      "summary": "Wall Street bought the robot and AI dream, and Tesla shares lagged the market for five years. One investor says the real opportunity was parked in plain sight all along, and a looming trade barrier could decide whethe..."
     },
     {
       "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
