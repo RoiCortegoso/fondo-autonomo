@@ -1,13 +1,82 @@
 {
-  "last_updated": "2026-12-29T13:41:25Z",
-  "overall_sentiment": 0.1,
+  "last_updated": "2026-12-29T13:51:20Z",
+  "overall_sentiment": 0.014,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "PetMeds cierra venta-arrendamiento por 30,75 millones de dólares y apunta a recortes de costes de 20 millones",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T13:51:20Z",
+      "link": "https://es.investing.com/news/company-news/petmeds-cierra-ventaarrendamiento-por-3075-millones-de-dolares-y-apunta-a-recortes-de-costes-de-20-millones-93CH-3975430",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Hoth Therapeutics presenta datos preclínicos de GDNF en enfermedad hepática",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T13:51:20Z",
+      "link": "https://es.investing.com/news/company-news/hoth-therapeutics-presenta-datos-preclinicos-de-gdnf-en-enfermedad-hepatica-93CH-3975429",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Teucrium Commodity Trust liquidará el ETF 7RCC de bitcoin al contado y créditos de carbono",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T13:51:20Z",
+      "link": "https://es.investing.com/news/sec-filings/teucrium-commodity-trust-liquidara-el-etf-7rcc-de-bitcoin-al-contado-y-creditos-de-carbono-93CH-3975427",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "BTC-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "SES AI firma una carta de intención para hasta 250.000 celdas de batería para drones",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T13:51:20Z",
+      "link": "https://es.investing.com/news/company-news/ses-ai-firma-una-carta-de-intencion-para-hasta-250000-celdas-de-bateria-para-drones-93CH-3975425",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Clearmind completa la dosificación del primer cohorte de pacientes con AUD",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T13:51:20Z",
+      "link": "https://es.investing.com/news/company-news/clearmind-completa-la-dosificacion-del-primer-cohorte-de-pacientes-con-aud-93CH-3975424",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "AMZN"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Fallece inesperadamente Adam Grogan, COO de Maple Leaf Foods",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T13:51:20Z",
+      "link": "https://es.investing.com/news/company-news/fallece-inesperadamente-adam-grogan-coo-de-maple-leaf-foods-93CH-3975423",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Burford Capital actualiza contratos ejecutivos y otorga RSU a largo plazo",
       "source": "Investing.com ES",
-      "published": "2026-12-29T13:41:25Z",
+      "published": "2026-12-29T13:51:20Z",
       "link": "https://es.investing.com/news/sec-filings/burford-capital-actualiza-contratos-ejecutivos-y-otorga-rsu-a-largo-plazo-93CH-3975421",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +86,7 @@
     {
       "title": "Accionistas de Air Industries Group eligen directores y aprueban auditor",
       "source": "Investing.com ES",
-      "published": "2026-12-29T13:41:25Z",
+      "published": "2026-12-29T13:51:20Z",
       "link": "https://es.investing.com/news/sec-filings/accionistas-de-air-industries-group-eligen-directores-y-aprueban-auditor-93CH-3975420",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -30,7 +99,7 @@
     {
       "title": "BOS presenta oferta para adquirir Dangot Computers por 1 NIS",
       "source": "Investing.com ES",
-      "published": "2026-12-29T13:41:25Z",
+      "published": "2026-12-29T13:51:20Z",
       "link": "https://es.investing.com/news/company-news/bos-presenta-oferta-para-adquirir-dangot-computers-por-1-nis-93CH-3975419",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -40,81 +109,11 @@
     {
       "title": "BGC Group reafirma sus previsiones de ingresos y beneficios para el Q4 de 2026",
       "source": "Investing.com ES",
-      "published": "2026-12-29T13:41:25Z",
+      "published": "2026-12-29T13:51:20Z",
       "link": "https://es.investing.com/news/company-news/bgc-group-reafirma-sus-previsiones-de-ingresos-y-beneficios-para-el-q4-de-2026-93CH-3975418",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Trulieve se asocia con Tikun Olam para vender tintura de CBD en Florida",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T13:41:25Z",
-      "link": "https://es.investing.com/news/company-news/trulieve-se-asocia-con-tikun-olam-para-vender-tintura-de-cbd-en-florida-93CH-3975417",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El Reino Unido dice que no puede apoyar los ataques militares de EE.UU. en Cuba",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T13:41:25Z",
-      "link": "https://es.investing.com/news/economy-news/el-reino-unido-dice-que-no-puede-apoyar-los-ataques-militares-de-eeuu-en-cuba-93CH-3975416",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Shift4 Payments respaldada por B.Riley por crecimiento en TFS, objetivo de 77 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T13:41:25Z",
-      "link": "https://es.investing.com/news/analyst-ratings/shift4-payments-respaldada-por-briley-por-crecimiento-en-tfs-objetivo-de-77-dolares-93CH-3975413",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "V",
-        "MA",
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "One and One Green Technologies prevé un aumento de ingresos del 12% en 2026",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T13:41:25Z",
-      "link": "https://es.investing.com/news/company-news/one-and-one-green-technologies-preve-un-aumento-de-ingresos-del-12-en-2026-93CH-3975412",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Firefly Aerospace gana contrato de sistema de visión Solux para rover lunar",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T13:41:25Z",
-      "link": "https://es.investing.com/news/company-news/firefly-aerospace-gana-contrato-de-sistema-de-vision-solux-para-rover-lunar-93CH-3975411",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "BA",
-        "AIR.PA",
-        "SOL-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "El director ejecutivo de Sagtec compra 3,85 millones de acciones por encima del mercado a 1,50 dólares cada una",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T13:41:25Z",
-      "link": "https://es.investing.com/news/company-news/el-director-ejecutivo-de-sagtec-compra-385-millones-de-acciones-por-encima-del-mercado-a-150-dolares-cada-una-93CH-3975410",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ADA-EUR"
-      ],
       "summary": ""
     },
     {
@@ -128,6 +127,36 @@
         "BAC"
       ],
       "summary": "U.S. worker engagement fell to 29% this year — the lowest it’s been since 2011."
+    },
+    {
+      "title": "Cathie Wood Bets $9 Million on Tech Stock as Nvidia Slumps",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T13:33:59Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-bets-9-million-133359295.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SMH",
+        "NVDA",
+        "AVGO",
+        "TXN",
+        "CAT"
+      ],
+      "summary": "Wood's latest semiconductor trade reveals an intriguing strategic shift."
+    },
+    {
+      "title": "Tesla faces possible US recall as door probe reaches five models",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T13:27:00Z",
+      "link": "https://www.proactiveinvestors.com/companies/news/1104122/tesla-faces-possible-us-recall-as-door-probe-reaches-five-models-1104122.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "TSLA",
+        "ETH-EUR"
+      ],
+      "summary": "US safety regulators have expanded their investigation into Tesla Inc (NASDAQ:TSLA) electronic door handles to cover all five models, bringing 3.7 million vehicles under scrutiny. Regulators are examining whether a lo..."
     },
     {
       "title": "I’m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?",
@@ -217,6 +246,18 @@
       "summary": "Tech CEOs spent much of 2026 explaining how artificial intelligence would cure diseases, eliminate jobs, and improve your human relationships. A few also had some explaining to do about their own relationships."
     },
     {
+      "title": "Jim Cramer: Nvidia Is the Rare Stock Where “Everyone Has a Tax Loss.” That Selling Ends December 31st",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T12:50:40Z",
+      "link": "https://www.tikr.com/blog/jim-cramer-nvidia-is-the-rare-stock-where-everyone-has-a-tax-loss-that-selling-ends-december-31st?ref=yahoofinance&tlnk=yf-261229-jj6rq9qc&.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "Key TakeawaysJim Cramer says Nvidia is a rare stock where everyone has a tax loss, and investors have until Dec. 31 to book losses for 2026."
+    },
+    {
       "title": "Apple Stock At $344: What If China Hits Back?",
       "source": "Yahoo Finance",
       "published": "2026-12-29T12:50:39Z",
@@ -264,7 +305,7 @@
         "TLT",
         "LINK-EUR"
       ],
-      "summary": "It’s been a difficult year for bond markets with surging demand from hyperscalers colliding with record government deficits and mounting inflationary pressures"
+      "summary": "It’s been a difficult year for bond markets with surging demand from hyperscalers colliding with record government deficits and mounting inflationary pressures."
     },
     {
       "title": "Nvidia Stock Could Hit $400 by 2028. Here's What Has to Happen.",
@@ -290,50 +331,6 @@
         "BAC"
       ],
       "summary": "What Nvidia has to get right in 2027 to win back investors, and more…"
-    },
-    {
-      "title": "NVIDIA Needs Renewed Data Center Growth Or Faster Chips",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T12:34:19Z",
-      "link": "https://finance.yahoo.com/video/nvidia-needs-renewed-data-center-123419320.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "TLT",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": "Equity Armor Investments CIO Brian Stutland sees an opportunity in AI software, though rising Treasury yields could threaten his outlook."
-    },
-    {
-      "title": "Jensen Huang’s Family Still Holds $115 Billion of Nvidia After a $126 Million Gift",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T12:32:35Z",
-      "link": "https://247wallst.com/investing/2026/12/29/jensen-huangs-family-still-holds-115-billion-of-nvidia-after-a-126-million-gift/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Jensen Huang just gave away shares worth more than most fortunes, yet the move barely registers next to what the stock's slide has cost his family. A closer look at the filing reveals where the real money went and wha..."
-    },
-    {
-      "title": "US dramatically expands Tesla door handle investigation to include all 5 models",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T12:30:29Z",
-      "link": "https://finance.yahoo.com/markets/stocks/article/us-dramatically-expands-tesla-door-handle-investigation-to-include-all-5-models-125118836.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TSLA",
-        "LLY"
-      ],
-      "summary": "US safety regulators have dramatically expanded their investigation into Tesla (TSLA)'s electronic door handles to cover 3.7 million vehicles — more than 21 times the number initially under investigation,"
     },
     {
       "title": "OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street",
