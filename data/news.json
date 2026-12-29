@@ -1,13 +1,63 @@
 {
-  "last_updated": "2026-12-29T09:21:18Z",
-  "overall_sentiment": 0.067,
+  "last_updated": "2026-12-29T09:31:20Z",
+  "overall_sentiment": 0.11,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Las acciones de Amper suben tras ganar Elinsa dos contratos con Navantia",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T09:31:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-amper-suben-tras-ganar-elinsa-dos-contratos-con-navantia-93CH-3975294",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Barratt suben tras conocerse la inversión de Michael Burry",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T09:31:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-barratt-suben-tras-conocerse-la-inversion-de-michael-burry-3975292",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué suben hoy las acciones de Entain?",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T09:31:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-suben-hoy-las-acciones-de-entain-93CH-3975291",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Tensiones con Cuba, subida del petróleo y apuestas sobre tipos de la Fed",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T09:31:20Z",
+      "link": "https://es.investing.com/news/economy-news/tensiones-con-cuba-subida-del-petroleo-y-apuestas-sobre-tipos-de-la-fed-3975288",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "XLE",
+        "USO",
+        "XOM",
+        "CVX",
+        "TTE.PA"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Nissan retira 196.617 vehículos por un error de software en la cámara trasera",
       "source": "Investing.com ES",
-      "published": "2026-12-29T09:21:18Z",
+      "published": "2026-12-29T09:31:20Z",
       "link": "https://es.investing.com/news/stock-market-news/nissan-retira-196617-vehiculos-por-un-error-de-software-en-la-camara-trasera-93CH-3975285",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +67,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Cadeler?",
       "source": "Investing.com ES",
-      "published": "2026-12-29T09:21:18Z",
+      "published": "2026-12-29T09:31:20Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-cadeler-93CH-3975284",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -27,7 +77,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Jubilee Metals?",
       "source": "Investing.com ES",
-      "published": "2026-12-29T09:21:18Z",
+      "published": "2026-12-29T09:31:20Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-jubilee-metals-93CH-3975283",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -39,7 +89,7 @@
     {
       "title": "¿Por qué sube hoy la acción de ACG Metals?",
       "source": "Investing.com ES",
-      "published": "2026-12-29T09:21:18Z",
+      "published": "2026-12-29T09:31:20Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-acg-metals-93CH-3975282",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -51,7 +101,7 @@
     {
       "title": "¿Por qué la acción de Getech se dispara hoy?",
       "source": "Investing.com ES",
-      "published": "2026-12-29T09:21:18Z",
+      "published": "2026-12-29T09:31:20Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-la-accion-de-getech-se-dispara-hoy-93CH-3975279",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -61,7 +111,7 @@
     {
       "title": "Italia multa a fabricantes de cables con 218 millones de euros por cartel",
       "source": "Investing.com ES",
-      "published": "2026-12-29T09:21:18Z",
+      "published": "2026-12-29T09:31:20Z",
       "link": "https://es.investing.com/news/stock-market-news/italia-multa-a-fabricantes-de-cables-con-218-millones-de-euros-por-cartel-3975280",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -69,60 +119,14 @@
       "summary": ""
     },
     {
-      "title": "¿Por qué sube hoy la acción de Nordex?",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T09:21:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-nordex-93CH-3975278",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "FTSE 100: Las acciones suben tras el descanso navideño con el petróleo al alza",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T09:21:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/ftse-100-las-acciones-suben-tras-el-descanso-navideno-con-el-petroleo-al-alza-3975277",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLE",
-        "USO",
-        "XOM",
-        "CVX",
-        "TTE.PA"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Las bolsas europeas rondan máximos de 7 semanas entre cautela tecnológica",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T09:21:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-bolsas-europeas-rondan-maximos-de-7-semanas-entre-cautela-tecnologica-3975275",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La bolsa hoy: IBEX 35, Euro Dólar, ataque a Cuba, Fed y Oro",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T09:21:18Z",
-      "link": "https://es.investing.com/news/economy-news/la-bolsa-hoy-ibex-35-euro-dolar-ataque-a-cuba-fed-y-oro-3975270",
+      "title": "The 2026 Stock Market Winners Are Easy to Spot. Here's How I'd Find the 2027 Ones",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T09:22:02Z",
+      "link": "https://www.fool.com/investing/2026/12/29/the-2026-stock-market-winners-are-easy-to-spot-here-s-how-i-d-find-the-2027-ones/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "GLD",
-        "ITX.MC",
-        "IBE.MC",
-        "BBVA.MC",
-        "CABK.MC",
-        "AMS.MC",
-        "TEF.MC",
-        "FER.MC"
-      ],
-      "summary": ""
+      "matched_tickers": [],
+      "summary": "Memory and storage stocks won this year."
     },
     {
       "title": "If Stocks Fall Another 10%, This Is the ETF I'll Continue to Buy",
@@ -317,22 +321,6 @@
         "PLTR"
       ],
       "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses."
-    },
-    {
-      "title": "What Is Tesla (TSLA) Signaling With UK Energy Tariffs And Semi Deliveries?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T04:22:07Z",
-      "link": "https://finance.yahoo.com/energy/articles/tesla-tsla-signaling-uk-energy-042207432.html?.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "TSLA",
-        "PLTR",
-        "LINK-EUR"
-      ],
-      "summary": "Tesla (NasdaqGS:TSLA) plans to launch a UK household energy supply focused on EV and home battery owners, using tailored tariffs. The firm aims to apply its virtual power plant model in the UK by linking residential c..."
     },
     {
       "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
