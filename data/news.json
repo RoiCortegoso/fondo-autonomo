@@ -1,13 +1,64 @@
 {
-  "last_updated": "2026-12-29T17:11:15Z",
-  "overall_sentiment": 0.086,
+  "last_updated": "2026-12-29T17:21:17Z",
+  "overall_sentiment": 0.1,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "¿Por qué se desploma hoy la acción de Arbutus Biopharma?",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T17:21:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-arbutus-biopharma-93CH-3975571",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV",
+        "JNJ",
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "United States Gasoline Fund publica el estado de cuenta de noviembre",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T17:21:17Z",
+      "link": "https://es.investing.com/news/sec-filings/united-states-gasoline-fund-publica-el-estado-de-cuenta-de-noviembre-93CH-3975570",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SOL-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "United States 12 Month Oil Fund publica el estado de cuenta mensual de noviembre",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T17:21:17Z",
+      "link": "https://es.investing.com/news/sec-filings/united-states-12-month-oil-fund-publica-el-estado-de-cuenta-mensual-de-noviembre-93CH-3975564",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLE",
+        "XOM",
+        "CVX",
+        "TTE.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El Fondo de Gas Natural de EE.UU. publica el estado de cuenta de noviembre",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T17:21:17Z",
+      "link": "https://es.investing.com/news/sec-filings/el-fondo-de-gas-natural-de-eeuu-publica-el-estado-de-cuenta-de-noviembre-93CH-3975560",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Las acciones de Moderna suben un 7% tras fallo judicial que evita pago de 1.300 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-29T17:11:15Z",
+      "published": "2026-12-29T17:21:17Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-moderna-suben-un-7-tras-fallo-judicial-que-evita-pago-de-1300-millones-de-dolares-3975556",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -17,7 +68,7 @@
     {
       "title": "El Fondo de Petróleo de EE.UU. publica el estado de cuenta mensual de noviembre",
       "source": "Investing.com ES",
-      "published": "2026-12-29T17:11:15Z",
+      "published": "2026-12-29T17:21:17Z",
       "link": "https://es.investing.com/news/sec-filings/el-fondo-de-petroleo-de-eeuu-publica-el-estado-de-cuenta-mensual-de-noviembre-93CH-3975554",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -33,7 +84,7 @@
     {
       "title": "J&J avanza con un acuerdo de 5.500 millones de dólares por el talco",
       "source": "Investing.com ES",
-      "published": "2026-12-29T17:11:15Z",
+      "published": "2026-12-29T17:21:17Z",
       "link": "https://es.investing.com/news/stock-market-news/jj-avanza-con-un-acuerdo-de-5500-millones-de-dolares-por-el-talco-3975552",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -43,7 +94,7 @@
     {
       "title": "Ejecutivo de New Jersey Resources vende acciones por 229.065 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-29T17:11:15Z",
+      "published": "2026-12-29T17:21:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-new-jersey-resources-vende-acciones-por-229065-dolares-93CH-3975551",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -53,7 +104,7 @@
     {
       "title": "El tesorero de Byline Bancorp compra acciones por 112.395 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-29T17:11:15Z",
+      "published": "2026-12-29T17:21:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-tesorero-de-byline-bancorp-compra-acciones-por-112395-dolares-93CH-3975550",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -63,58 +114,11 @@
     {
       "title": "La acción de A10 Networks alcanza máximos históricos en 47,66 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-29T17:11:15Z",
+      "published": "2026-12-29T17:21:17Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-a10-networks-alcanza-maximos-historicos-en-4766-dolares-93CH-3975549",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Rapport Therapeutics toca mínimos de 52 semanas en 21,89 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T17:11:15Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-rapport-therapeutics-toca-minimos-de-52-semanas-en-2189-dolares-93CH-3975548",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué caen hoy las acciones de Alphabet?",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T17:11:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-alphabet-93CH-3975547",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "GOOGL"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué se dispara hoy la acción de SES AI?",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T17:11:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-ses-ai-93CH-3975546",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Musk, Amodei, Zuckerberg y otros testificarán ante el Congreso de EE.UU. sobre IA el 9 de febrero",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T17:11:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/musk-amodei-zuckerberg-y-otros-testificaran-ante-el-congreso-de-eeuu-sobre-ia-el-9-de-febrero-3975543",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "META"
-      ],
       "summary": ""
     },
     {
@@ -126,6 +130,47 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it."
+    },
+    {
+      "title": "Microsoft Stock Is Approaching a Potential Turning Point. Here’s What Comes Next.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T17:03:12Z",
+      "link": "https://247wallst.com/investing/2026/12/29/microsoft-stock-is-approaching-a-potential-turning-point-heres-what-comes-next/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLK",
+        "MSFT",
+        "PLTR"
+      ],
+      "summary": "Azure just crossed $100 billion and Copilot has 30 million paid seats, yet Microsoft shares are slightly negative for the year. Wall Street sees a big rebound ahead, but a rich valuation and a $170 billion spending bi..."
+    },
+    {
+      "title": "Broadcom CEO Hock Tan Sold $17 Million of Stock Last Week. The Shares Have Surged 29% in a Month. Should Investors Worry?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T17:02:31Z",
+      "link": "https://247wallst.com/investing/2026/12/29/broadcom-ceo-hock-tan-sold-17-million-of-stock-last-week-the-shares-have-surged-29-in-a-month-should-investors-worry/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "AVGO",
+        "SOL-EUR"
+      ],
+      "summary": "Broadcom's CEO cashed out right as the stock caught fire, and he wasn't the only executive heading for the exits. Before you read anything into the timing, see what the bulls and bears each make of it."
+    },
+    {
+      "title": "‘Everyone Has a Tax Loss,’ Says Jim Cramer of NVIDIA. The Stock Has Tumbled 24% This Year. Here’s What It Means for a 65-Year-Old With $200,000 in NVDA",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T17:02:29Z",
+      "link": "https://247wallst.com/investing/2026/12/29/everyone-has-a-tax-loss-says-jim-cramer-of-nvidia-the-stock-has-tumbled-24-this-year-heres-what-it-means-for-a-65-year-old-with-200000-in-nvda/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "Revenue doubled, guidance keeps climbing, and still NVIDIA holders are staring at red ink while rival chip stocks soar. Two investors with the same 1,417 shares face opposite tax problems before December 31, and only..."
     },
     {
       "title": "Prediction: Sandisk Stock Will Be Worth This Much by Year-end 2027.",
@@ -241,20 +286,6 @@
       "summary": "“I have a $700,000 investment account.”"
     },
     {
-      "title": "5 of the most prominent AI CEOs are set to testify before Congress",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T16:25:18Z",
-      "link": "https://finance.yahoo.com/markets/article/5-of-the-most-prominent-ai-ceos-are-set-to-testify-before-congress-162518843.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "PLTR"
-      ],
-      "summary": "The CEOs of Anthropic, OpenAI, and SpaceX will all testify, alongside other tech leaders."
-    },
-    {
       "title": "Warren Buffett’s Favorite Consumer Stock Has 64 Straight Dividend Raises and Is Up 34% This Year. Here’s What a $10,000 Investment Could Generate in Passive Income Next Year.",
       "source": "Yahoo Finance",
       "published": "2026-12-29T16:20:02Z",
@@ -281,31 +312,6 @@
         "TSLA"
       ],
       "summary": "Investor Joseph Carlson sees Amazon (NASDAQ:AMZN) as a better bet on robotics than Tesla (NASDAQ:TSLA). He thinks robots could help Amazon sell more without hiring at the same pace, lifting its profit margins. \"Amazon..."
-    },
-    {
-      "title": "Apple (AAPL) Surged Following Record June Quarter Revenue and iPhone Growth",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T16:16:21Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-surged-following-record-161621864.html?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "DIA",
-        "AAPL"
-      ],
-      "summary": "Calamos Investments, a diversified global asset management firm, released its third-quarter 2026 investor letter for “Calamos Growth Fund”. The letter can be downloaded here. For the quarter ending September 30, 2026,..."
-    },
-    {
-      "title": "S&P Global casts fresh doubt on Nvidia's financial outlook",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T16:15:38Z",
-      "link": "https://www.thestreet.com/investing/nvidia-sp-credit-rating-downgrade?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Record revenue arrived with an unwelcome companion."
     },
     {
       "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
