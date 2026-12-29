@@ -1,13 +1,47 @@
 {
-  "last_updated": "2026-12-29T04:41:20Z",
-  "overall_sentiment": 0.029,
+  "last_updated": "2026-12-29T04:51:18Z",
+  "overall_sentiment": 0.0,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Un juez de EE.UU. cierra el fondo de 40 millones del acuerdo Musk-Tesla con la SEC",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T04:51:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/un-juez-de-eeuu-cierra-el-fondo-de-40-millones-del-acuerdo-musktesla-con-la-sec-3975220",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "TSLA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de CXMT suben tras ser retirada de la lista negra militar de EE.UU.",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T04:51:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-cxmt-suben-tras-ser-retirada-de-la-lista-negra-militar-de-eeuu-3975218",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Los precios de la vivienda en Hong Kong caen por segundo mes consecutivo",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T04:51:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/los-precios-de-la-vivienda-en-hong-kong-caen-por-segundo-mes-consecutivo-93CH-3975217",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Wang Yi se opone a los ataques de EE.UU. contra Cuba y cita el derecho internacional",
       "source": "Investing.com ES",
-      "published": "2026-12-29T04:41:20Z",
+      "published": "2026-12-29T04:51:18Z",
       "link": "https://es.investing.com/news/stock-market-news/wang-yi-se-opone-a-los-ataques-de-eeuu-contra-cuba-y-cita-el-derecho-internacional-93CH-3975216",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +51,7 @@
     {
       "title": "El regulador británico advierte contra compartir contraseñas bancarias con agentes de IA",
       "source": "Investing.com ES",
-      "published": "2026-12-29T04:41:20Z",
+      "published": "2026-12-29T04:51:18Z",
       "link": "https://es.investing.com/news/stock-market-news/el-regulador-britanico-advierte-contra-compartir-contrasenas-bancarias-con-agentes-de-ia-93CH-3975215",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -30,7 +64,7 @@
     {
       "title": "Australia se opone a los ataques de EE.UU. contra Cuba y pide diálogo",
       "source": "Investing.com ES",
-      "published": "2026-12-29T04:41:20Z",
+      "published": "2026-12-29T04:51:18Z",
       "link": "https://es.investing.com/news/stock-market-news/australia-se-opone-a-los-ataques-de-eeuu-contra-cuba-y-pide-dialogo-93CH-3975214",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -40,7 +74,7 @@
     {
       "title": "El yen se acerca al umbral de intervención mientras los ataques a Cuba impulsan al dólar",
       "source": "Investing.com ES",
-      "published": "2026-12-29T04:41:20Z",
+      "published": "2026-12-29T04:51:18Z",
       "link": "https://es.investing.com/news/forex-news/el-yen-se-acerca-al-umbral-de-intervencion-mientras-los-ataques-a-cuba-impulsan-al-dolar-3975213",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -52,7 +86,7 @@
     {
       "title": "Las bolsas asiáticas rebotan mientras los inversores ignoran los ataques a Cuba y las restricciones a los chips",
       "source": "Investing.com ES",
-      "published": "2026-12-29T04:41:20Z",
+      "published": "2026-12-29T04:51:18Z",
       "link": "https://es.investing.com/news/stock-market-news/las-bolsas-asiaticas-rebotan-mientras-los-inversores-ignoran-los-ataques-a-cuba-y-las-restricciones-a-los-chips-3975211",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -67,7 +101,7 @@
     {
       "title": "La app china de IA Tipsy duplica su valoración a más de 1.000 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-29T04:41:20Z",
+      "published": "2026-12-29T04:51:18Z",
       "link": "https://es.investing.com/news/stock-market-news/la-app-china-de-ia-tipsy-duplica-su-valoracion-a-mas-de-1000-millones-de-dolares-3975208",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -77,7 +111,7 @@
     {
       "title": "El director de riesgos de Paysafe, Richard Swales, vende 47.000 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-29T04:41:20Z",
+      "published": "2026-12-29T04:51:18Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-de-riesgos-de-paysafe-richard-swales-vende-47000-dolares-en-acciones-93CH-3975206",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -85,36 +119,19 @@
       "summary": ""
     },
     {
-      "title": "¿Por qué caen hoy las acciones de China Vanke?",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T04:41:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-china-vanke-93CH-3975205",
+      "title": "The Trump Effect: 5 Things The President Said In 2026 That Moved Markets",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T04:34:20Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/the-trump-effect-5-things-the-president-said-in-2026-that-moved-markets/cNdwilcRaaw?.tsrc=rss",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Glenbrook Capital compra 57.704 dólares en acciones de SenesTech",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T04:41:20Z",
-      "link": "https://es.investing.com/news/insider-trading-news/glenbrook-capital-compra-57704-dolares-en-acciones-de-senestech-93CH-3975204",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "China Vanke planea reestructurar bonos domésticos por 1.900 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T04:41:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/china-vanke-planea-reestructurar-bonos-domesticos-por-1900-millones-de-dolares-3975203",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
       "matched_tickers": [
-        "TLT"
+        "XLK",
+        "NVDA",
+        "INTC",
+        "PLTR"
       ],
-      "summary": ""
+      "summary": "From threats to impose tariffs on European countries over Greenland to comments on Intel and Nvidia, U.S. President Donald Trump’s remarks on Truth Social impacted markets in 2026."
     },
     {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -323,23 +340,6 @@
         "TSM"
       ],
       "summary": "Key TakeawaysCoreWeave (CRWV) and Nebius (NBIS) face long-term pricing risks as supplies of Nvidia (NVDA) chips expand. Taiwan Semiconductor Manufacturing (TSM) plans to spend $60 billion to $64 billion on capital exp..."
-    },
-    {
-      "title": "Musk: Superintelligence “Will Exceed Almost All (Maybe All) Humans” in 2027. SpaceX’s Chip Bill Depends on It",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T00:50:15Z",
-      "link": "https://www.tikr.com/blog/musk-superintelligence-will-exceed-almost-all-maybe-all-humans-in-2027-spacexs-chip-bill-depends-on-it?ref=yahoofinance&tlnk=yf-261228-hjpx87wq&.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SMH",
-        "NVDA",
-        "TSLA",
-        "QCOM",
-        "INTC",
-        "TSM"
-      ],
-      "summary": "Key TakeawaysElon Musk wrote on Christmas Day that digital superintelligence will beat almost all humans at everything in 2027. SpaceX is reportedly set to buy about $250 billion of Nvidia chips in 2027, and that bill..."
     },
     {
       "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
