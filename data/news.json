@@ -1,13 +1,79 @@
 {
-  "last_updated": "2026-12-29T06:41:16Z",
-  "overall_sentiment": 0.029,
+  "last_updated": "2026-12-29T06:51:18Z",
+  "overall_sentiment": 0.071,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "¿Por qué la acción de Dominion se dispara hoy?",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T06:51:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-la-accion-de-dominion-se-dispara-hoy-93CH-3975245",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué se dispara hoy la acción de Shaanxi Micot Pharmaceutical?",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T06:51:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-shaanxi-micot-pharmaceutical-93CH-3975244",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV",
+        "JNJ",
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Nordex consigue dos pedidos de energía eólica en España por 165 MW",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T06:51:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/nordex-consigue-dos-pedidos-de-energia-eolica-en-espana-por-165-mw-93CH-3975243",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ENEL.MI"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de SPML Infra?",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T06:51:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-spml-infra-93CH-3975242",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "PMI manufacturero de Rusia sube a 51,9 en diciembre",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T06:51:18Z",
+      "link": "https://es.investing.com/news/economic-indicators/pmi-manufacturero-de-rusia-sube-a-519-en-diciembre-93CH-3975239",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Retrasos en la red eléctrica frenan la transición a autobuses y camiones eléctricos en el Reino Unido",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T06:51:18Z",
+      "link": "https://es.investing.com/news/economy-news/retrasos-en-la-red-electrica-frenan-la-transicion-a-autobuses-y-camiones-electricos-en-el-reino-unido-93CH-3975238",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Bitcoin supera los 49.000 dólares mientras las acciones asiáticas rebotan",
       "source": "Investing.com ES",
-      "published": "2026-12-29T06:41:16Z",
+      "published": "2026-12-29T06:51:18Z",
       "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-supera-los-49000-dolares-mientras-las-acciones-asiaticas-rebotan-3975226",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -19,7 +85,7 @@
     {
       "title": "¿Por qué sube hoy la acción de CXMT?",
       "source": "Investing.com ES",
-      "published": "2026-12-29T06:41:16Z",
+      "published": "2026-12-29T06:51:18Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-cxmt-93CH-3975222",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -29,7 +95,7 @@
     {
       "title": "Un juez de EE.UU. cierra el fondo de 40 millones del acuerdo Musk-Tesla con la SEC",
       "source": "Investing.com ES",
-      "published": "2026-12-29T06:41:16Z",
+      "published": "2026-12-29T06:51:18Z",
       "link": "https://es.investing.com/news/stock-market-news/un-juez-de-eeuu-cierra-el-fondo-de-40-millones-del-acuerdo-musktesla-con-la-sec-3975220",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -41,82 +107,12 @@
     {
       "title": "Las acciones de CXMT suben tras ser retirada de la lista negra militar de EE.UU.",
       "source": "Investing.com ES",
-      "published": "2026-12-29T06:41:16Z",
+      "published": "2026-12-29T06:51:18Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-cxmt-suben-tras-ser-retirada-de-la-lista-negra-militar-de-eeuu-3975218",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
         "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Los precios de la vivienda en Hong Kong caen por segundo mes consecutivo",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T06:41:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/los-precios-de-la-vivienda-en-hong-kong-caen-por-segundo-mes-consecutivo-93CH-3975217",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Wang Yi se opone a los ataques de EE.UU. contra Cuba y cita el derecho internacional",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T06:41:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/wang-yi-se-opone-a-los-ataques-de-eeuu-contra-cuba-y-cita-el-derecho-internacional-93CH-3975216",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El regulador británico advierte contra compartir contraseñas bancarias con agentes de IA",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T06:41:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/el-regulador-britanico-advierte-contra-compartir-contrasenas-bancarias-con-agentes-de-ia-93CH-3975215",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SAN.MC",
-        "BBVA.MC"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Australia se opone a los ataques de EE.UU. contra Cuba y pide diálogo",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T06:41:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/australia-se-opone-a-los-ataques-de-eeuu-contra-cuba-y-pide-dialogo-93CH-3975214",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El yen se acerca al umbral de intervención mientras los ataques a Cuba impulsan al dólar",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T06:41:16Z",
-      "link": "https://es.investing.com/news/forex-news/el-yen-se-acerca-al-umbral-de-intervencion-mientras-los-ataques-a-cuba-impulsan-al-dolar-3975213",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "EWJ"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Las bolsas asiáticas rebotan mientras los inversores ignoran los ataques de EE.UU. a Cuba y las restricciones a los chips",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T06:41:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-bolsas-asiaticas-rebotan-mientras-los-inversores-ignoran-los-ataques-a-cuba-y-las-restricciones-a-los-chips-3975211",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SMH",
-        "QCOM",
-        "INTC",
-        "TSM"
       ],
       "summary": ""
     },
