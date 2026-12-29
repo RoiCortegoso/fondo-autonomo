@@ -1,13 +1,112 @@
 {
-  "last_updated": "2026-12-29T20:11:21Z",
-  "overall_sentiment": 0.119,
+  "last_updated": "2026-12-29T20:21:24Z",
+  "overall_sentiment": 0.129,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Directiva de Genuine Parts Jennifer Hulett vende 288.173 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T20:21:24Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directiva-de-genuine-parts-jennifer-hulett-vende-288173-dolares-en-acciones-93CH-3975622",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Mizuho reitera su calificación de Mejor Rendimiento en Verastem tras actualización de cartera de fin de año",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T20:21:24Z",
+      "link": "https://es.investing.com/news/analyst-ratings/mizuho-reitera-su-calificacion-de-mejor-rendimiento-en-verastem-tras-actualizacion-de-cartera-de-fin-de-ano-93CH-3975621",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Palomar Holdings alcanzan máximos históricos a 178,33 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T20:21:24Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-palomar-holdings-alcanzan-maximos-historicos-a-17833-dolares-93CH-3975620",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Bank OZK alcanza un mínimos de 52 semanas en 13,59 USD",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T20:21:24Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-bank-ozk-alcanza-un-minimos-de-52-semanas-en-1359-usd-93CH-3975619",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Harvard Ave Acquisition pospone su junta anual al 7 de enero para el recuento de votos",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T20:21:24Z",
+      "link": "https://es.investing.com/news/sec-filings/harvard-ave-acquisition-pospone-su-junta-anual-al-7-de-enero-para-el-recuento-de-votos-93CH-3975616",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Extreme Networks alcanzan un máximo de 52 semanas en 34,31 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T20:21:24Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-extreme-networks-alcanzan-un-maximo-de-52-semanas-en-3431-dolares-93CH-3975613",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La minera canadiense Sherritt busca licencia de EE.UU. para reanudar mina de níquel en Cuba",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T20:21:24Z",
+      "link": "https://es.investing.com/news/company-news/la-minera-canadiense-sherritt-busca-licencia-de-eeuu-para-reanudar-mina-de-niquel-en-cuba-3975614",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El rendimiento del bono canadiense a 10 años sube por la venta masiva de deuda global",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T20:21:24Z",
+      "link": "https://es.investing.com/news/economy-news/el-rendimiento-del-bono-canadiense-a-10-anos-sube-por-la-venta-masiva-de-deuda-global-3975615",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Acciones canadienses: el petróleo sube mientras mineras de oro y cannabis caen",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T20:21:24Z",
+      "link": "https://es.investing.com/news/stock-market-news/acciones-canadienses-el-petroleo-sube-mientras-mineras-de-oro-y-cannabis-caen-3975617",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLE",
+        "GLD",
+        "USO",
+        "XOM",
+        "CVX",
+        "TTE.PA"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Chubb nombra nuevo vicepresidente para responsabilidad en IA y ciberseguros",
       "source": "Investing.com ES",
-      "published": "2026-12-29T20:11:21Z",
+      "published": "2026-12-29T20:21:24Z",
       "link": "https://es.investing.com/news/company-news/chubb-nombra-nuevo-vicepresidente-para-responsabilidad-en-ia-y-ciberseguros-93CH-3975609",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,99 +116,18 @@
       "summary": ""
     },
     {
-      "title": "Liberty Star Uranio & Metals aumenta acciones autorizadas y modifica derechos de voto",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T20:11:21Z",
-      "link": "https://es.investing.com/news/sec-filings/liberty-star-uranio--metals-aumenta-acciones-autorizadas-y-modifica-derechos-de-voto-93CH-3975608",
+      "title": "Why AI Could Make Picking Individual Stocks Obsolete",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T20:10:00Z",
+      "link": "https://www.coinage.media/2026/why-ai-could-make-picking-individual-stocks-obsolete?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "META",
-        "ADA-EUR"
+        "XLK",
+        "PLTR",
+        "SOL-EUR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Blue Bird Corp alcanza un mínimos de 52 semanas en 36,18 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T20:11:21Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-blue-bird-corp-alcanza-un-minimos-de-52-semanas-en-3618-dolares-93CH-3975606",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Italia multa a fabricantes de cables con 218 millones de euros por cartel",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T20:11:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/italia-multa-a-fabricantes-de-cables-con-218-millones-de-euros-por-cartel-93CH-3975604",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Francia pierde su estatus libre de gripe aviar tras nuevo brote",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T20:11:21Z",
-      "link": "https://es.investing.com/news/world-news/francia-pierde-su-estatus-libre-de-gripe-aviar-tras-nuevo-brote-93CH-3975602",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El trigo de Euronext sube mientras el euro cae a mínimos de 21 meses",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T20:11:21Z",
-      "link": "https://es.investing.com/news/commodities-news/el-trigo-de-euronext-sube-mientras-el-euro-cae-a-minimos-de-21-meses-93CH-3975601",
-      "sentiment_score": -0.333,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El tesorero de Kroger informa venta de acciones por 63.333 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T20:11:21Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-tesorero-de-kroger-informa-venta-de-acciones-por-63333-dolares-93CH-3975600",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué las acciones de Cisco Systems suben a máximos históricos hoy?",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T20:11:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-cisco-systems-suben-a-maximos-historicos-hoy-93CH-3975599",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué caen hoy las acciones de Uber?",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T20:11:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-uber-93CH-3975598",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "UBER"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Under Armour?",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T20:11:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-under-armour-93CH-3975597",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "Could AI-enabled trading become even more preferred than ETFs?"
     },
     {
       "title": "Should Nvidia Investors Be Worried About Anthropic's Custom Chip Deals?",
@@ -306,20 +324,6 @@
         "PLTR"
       ],
       "summary": "Rigetti Computing builds quantum computers, and if you're thinking about buying the stock, you're paying today for sales that are mostly years away. On its November 10 call, management said it believes the industry is..."
-    },
-    {
-      "title": "How Long Can a Comeback Take? $1,000 in Harley-Davidson From 2006 Is Still Worth Less Than $800 After a More Than 50% Rally This Year",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T19:28:18Z",
-      "link": "https://247wallst.com/investing/2026/12/29/how-long-can-a-comeback-take-1000-in-harley-davidson-from-2006-is-still-worth-less-than-800-after-a-more-than-50-rally-this-year/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "BAC",
-        "LLY"
-      ],
-      "summary": "Harley-Davidson survived a credit crunch, tariff fights and a bankrupt electric spinoff, and its new CEO has the stock roaring. Yet two decades of patient holders still sit underwater while the S&P 500 soared. Can the..."
     },
     {
       "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
