@@ -1,14 +1,68 @@
 {
-  "last_updated": "2026-12-29T09:01:16Z",
-  "overall_sentiment": -0.005,
+  "last_updated": "2026-12-29T09:11:19Z",
+  "overall_sentiment": 0.052,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Nissan retira 196.617 vehículos por un error de software en la cámara trasera",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T09:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/nissan-retira-196617-vehiculos-por-un-error-de-software-en-la-camara-trasera-93CH-3975285",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de Cadeler?",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T09:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-cadeler-93CH-3975284",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de Jubilee Metals?",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T09:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-jubilee-metals-93CH-3975283",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "META"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de ACG Metals?",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T09:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-acg-metals-93CH-3975282",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "META"
+      ],
+      "summary": ""
+    },
+    {
       "title": "¿Por qué la acción de Getech se dispara hoy?",
       "source": "Investing.com ES",
-      "published": "2026-12-29T09:01:16Z",
+      "published": "2026-12-29T09:11:19Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-la-accion-de-getech-se-dispara-hoy-93CH-3975279",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Italia multa a fabricantes de cables con 218 millones de euros por cartel",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T09:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/italia-multa-a-fabricantes-de-cables-con-218-millones-de-euros-por-cartel-3975280",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
@@ -17,7 +71,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Nordex?",
       "source": "Investing.com ES",
-      "published": "2026-12-29T09:01:16Z",
+      "published": "2026-12-29T09:11:19Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-nordex-93CH-3975278",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -27,7 +81,7 @@
     {
       "title": "FTSE 100: Las acciones suben tras el descanso navideño con el petróleo al alza",
       "source": "Investing.com ES",
-      "published": "2026-12-29T09:01:16Z",
+      "published": "2026-12-29T09:11:19Z",
       "link": "https://es.investing.com/news/stock-market-news/ftse-100-las-acciones-suben-tras-el-descanso-navideno-con-el-petroleo-al-alza-3975277",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -43,7 +97,7 @@
     {
       "title": "Las bolsas europeas rondan máximos de 7 semanas entre cautela tecnológica",
       "source": "Investing.com ES",
-      "published": "2026-12-29T09:01:16Z",
+      "published": "2026-12-29T09:11:19Z",
       "link": "https://es.investing.com/news/stock-market-news/las-bolsas-europeas-rondan-maximos-de-7-semanas-entre-cautela-tecnologica-3975275",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -53,7 +107,7 @@
     {
       "title": "La bolsa hoy: IBEX 35, Euro Dólar, ataque a Cuba, Fed y Oro",
       "source": "Investing.com ES",
-      "published": "2026-12-29T09:01:16Z",
+      "published": "2026-12-29T09:11:19Z",
       "link": "https://es.investing.com/news/economy-news/la-bolsa-hoy-ibex-35-euro-dolar-ataque-a-cuba-fed-y-oro-3975270",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -68,60 +122,6 @@
         "TEF.MC",
         "FER.MC"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Finlandia comprará un sistema de radar antidrón por 80 millones de euros",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T09:01:16Z",
-      "link": "https://es.investing.com/news/economy-news/finlandia-comprara-un-sistema-de-radar-antidron-por-80-millones-de-euros-3975269",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Raúl Castro pide a su familia que lo maten antes de ser capturado por EE.UU.",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T09:01:16Z",
-      "link": "https://es.investing.com/news/economy-news/raul-castro-pide-a-su-familia-que-lo-maten-antes-de-ser-capturado-por-eeuu-3975258",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "HSBC recorta el precio objetivo de SolarEdge a 20 dólares por riesgos arancelarios",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T09:01:16Z",
-      "link": "https://es.investing.com/news/analyst-ratings/hsbc-recorta-el-precio-objetivo-de-solaredge-a-20-dolares-por-riesgos-arancelarios-93CH-3975257",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SOL-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "India recurre a importaciones de azúcar ante la caída de precios globales",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T09:01:16Z",
-      "link": "https://es.investing.com/news/economic-indicators/india-recurre-a-importaciones-de-azucar-ante-la-caida-de-precios-globales-93CH-3975253",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Corea del Sur planea cambios en los tramos del IRPF para aliviar el coste de vida",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T09:01:16Z",
-      "link": "https://es.investing.com/news/stock-market-news/corea-del-sur-planea-cambios-en-los-tramos-del-irpf-para-aliviar-el-coste-de-vida-93CH-3975251",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
       "summary": ""
     },
     {
