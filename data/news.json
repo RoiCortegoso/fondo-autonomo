@@ -1,13 +1,80 @@
 {
-  "last_updated": "2026-12-29T14:01:22Z",
-  "overall_sentiment": 0.029,
+  "last_updated": "2026-12-29T14:11:16Z",
+  "overall_sentiment": -0.014,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "¿Por qué sube hoy la acción de Aveanna Healthcare?",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T14:11:16Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-aveanna-healthcare-93CH-3975437",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLV",
+        "UNH"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La matriz de Bass Pro lanza una OPA a 3,05 dólares por acción sobre Sportsman’s Warehouse",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T14:11:16Z",
+      "link": "https://es.investing.com/news/company-news/la-matriz-de-bass-pro-lanza-una-opa-a-305-dolares-por-accion-sobre-sportsmans-warehouse-93CH-3975436",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "OneMedNet obtiene aceptación del cliente en un contrato de datos por 11,5 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T14:11:16Z",
+      "link": "https://es.investing.com/news/company-news/onemednet-obtiene-aceptacion-del-cliente-en-un-contrato-de-datos-por-115-millones-de-dolares-93CH-3975435",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "NeuroThera obtiene licencia de cannabis 2027 para ensayo en autismo en Israel",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T14:11:16Z",
+      "link": "https://es.investing.com/news/company-news/neurothera-obtiene-licencia-de-cannabis-2027-para-ensayo-en-autismo-en-israel-93CH-3975434",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Japón Post vende 1,18 millones de dólares en acciones de Aflac",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T14:11:16Z",
+      "link": "https://es.investing.com/news/insider-trading-news/japon-post-vende-118-millones-de-dolares-en-acciones-de-aflac-93CH-3975433",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "EWJ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Japón Post vende 1,28 millones de dólares en acciones de Aflac",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T14:11:16Z",
+      "link": "https://es.investing.com/news/insider-trading-news/japon-post-vende-128-millones-de-dolares-en-acciones-de-aflac-93CH-3975431",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "EWJ"
+      ],
+      "summary": ""
+    },
+    {
       "title": "PetMeds cierra venta-arrendamiento por 30,75 millones de dólares y apunta a recortes de costes de 20 millones",
       "source": "Investing.com ES",
-      "published": "2026-12-29T14:01:22Z",
+      "published": "2026-12-29T14:11:16Z",
       "link": "https://es.investing.com/news/company-news/petmeds-cierra-ventaarrendamiento-por-3075-millones-de-dolares-y-apunta-a-recortes-de-costes-de-20-millones-93CH-3975430",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +84,7 @@
     {
       "title": "Hoth Therapeutics presenta datos preclínicos de GDNF en enfermedad hepática",
       "source": "Investing.com ES",
-      "published": "2026-12-29T14:01:22Z",
+      "published": "2026-12-29T14:11:16Z",
       "link": "https://es.investing.com/news/company-news/hoth-therapeutics-presenta-datos-preclinicos-de-gdnf-en-enfermedad-hepatica-93CH-3975429",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +94,7 @@
     {
       "title": "Teucrium Commodity Trust liquidará el ETF 7RCC de bitcoin al contado y créditos de carbono",
       "source": "Investing.com ES",
-      "published": "2026-12-29T14:01:22Z",
+      "published": "2026-12-29T14:11:16Z",
       "link": "https://es.investing.com/news/sec-filings/teucrium-commodity-trust-liquidara-el-etf-7rcc-de-bitcoin-al-contado-y-creditos-de-carbono-93CH-3975427",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,7 +106,7 @@
     {
       "title": "SES AI firma una carta de intención para hasta 250.000 celdas de batería para drones",
       "source": "Investing.com ES",
-      "published": "2026-12-29T14:01:22Z",
+      "published": "2026-12-29T14:11:16Z",
       "link": "https://es.investing.com/news/company-news/ses-ai-firma-una-carta-de-intencion-para-hasta-250000-celdas-de-bateria-para-drones-93CH-3975425",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -50,71 +117,89 @@
       "summary": ""
     },
     {
-      "title": "Clearmind completa la dosificación del primer cohorte de pacientes con AUD",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T14:01:22Z",
-      "link": "https://es.investing.com/news/company-news/clearmind-completa-la-dosificacion-del-primer-cohorte-de-pacientes-con-aud-93CH-3975424",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "AMZN"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Fallece inesperadamente Adam Grogan, COO de Maple Leaf Foods",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T14:01:22Z",
-      "link": "https://es.investing.com/news/company-news/fallece-inesperadamente-adam-grogan-coo-de-maple-leaf-foods-93CH-3975423",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Burford Capital actualiza contratos ejecutivos y otorga RSU a largo plazo",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T14:01:22Z",
-      "link": "https://es.investing.com/news/sec-filings/burford-capital-actualiza-contratos-ejecutivos-y-otorga-rsu-a-largo-plazo-93CH-3975421",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Accionistas de Air Industries Group eligen directores y aprueban auditor",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T14:01:22Z",
-      "link": "https://es.investing.com/news/sec-filings/accionistas-de-air-industries-group-eligen-directores-y-aprueban-auditor-93CH-3975420",
+      "title": "Apple vs. Meta: Steady 30% Climb vs. 20% Analyst Upside—Stop Calling Both “Safe” AI Plays",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T13:59:27Z",
+      "link": "https://247wallst.com/investing/2026/12/29/apple-vs-meta-steady-30-climb-vs-20-analyst-upside-stop-calling-both-safe-ai-plays/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "XLK",
+        "AAPL",
+        "META",
         "PLTR"
       ],
-      "summary": ""
+      "summary": "Apple and Meta both posted blowout quarters, yet one is squeezed by memory costs while the other burns cash on data centers. Only one of them looks priced for trouble, and it may not be the one you expect."
     },
     {
-      "title": "BOS presenta oferta para adquirir Dangot Computers por 1 NIS",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T14:01:22Z",
-      "link": "https://es.investing.com/news/company-news/bos-presenta-oferta-para-adquirir-dangot-computers-por-1-nis-93CH-3975419",
+      "title": "TUM and SimForge to Open-Source Munich Digital Twin and 10,000 Autonomous Driving Scenarios Built on NVIDIA Open Models and Libraries",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T13:58:00Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/tum-simforge-open-source-munich-135800976.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "NVDA",
+        "LINK-EUR"
+      ],
+      "summary": "The Technical University of Munich (TUM) and SimForge, a member of the NVIDIA Inception program for startups, today announced plans to open-source a digital twin covering 12 square kilometers of Munich, its high-defin..."
     },
     {
-      "title": "BGC Group reafirma sus previsiones de ingresos y beneficios para el Q4 de 2026",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T14:01:22Z",
-      "link": "https://es.investing.com/news/company-news/bgc-group-reafirma-sus-previsiones-de-ingresos-y-beneficios-para-el-q4-de-2026-93CH-3975418",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "OpenAI Could Own $77 Billion of AMD for Almost Nothing",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T13:52:34Z",
+      "link": "https://247wallst.com/investing/2026/12/29/openai-could-own-77-billion-of-amd-for-almost-nothing/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "AMD",
+        "PLTR"
+      ],
+      "summary": "OpenAI's penny-priced AMD warrant looks like a free lottery ticket, but the real price tag sits somewhere else entirely. Zero shares have vested so far, and the buyer's finances raise a question AMD investors can't ig..."
+    },
+    {
+      "title": "Intel's Cash Can Outlast A Year-Long PC Slump",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T13:50:43Z",
+      "link": "https://www.trefis.com/stock/intc/articles/639806/intel-s-cash-can-outlast-a-year-long-pc-slump/2026-12-29?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SMH",
+        "QCOM",
+        "INTC",
+        "TSM"
+      ],
+      "summary": "Intel stock has lost about half its value since late September, and the fear now is a PC slump that lasts all of 2027. That would hurt, because PC chips are still Intel's biggest business. But Intel holds more cash th..."
+    },
+    {
+      "title": "Michael Burry Spots a Big Problem With Nvidia Stock",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T13:48:33Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/michael-burry-spots-big-problem-134833004.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Nvidia's dependence on Jensen Huang raises uncomfortable questions."
+    },
+    {
+      "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Tuesday as Traders Assess Cuba Developments",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T13:41:09Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-134109778.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "DIA"
+      ],
+      "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was down 0.03% and the actively t"
     },
     {
       "title": "Here’s how to get your spark back at work in the new year",
@@ -233,95 +318,6 @@
         "TSM"
       ],
       "summary": "Some customers of cloud provider Axe Compute (NASDAQ:AGPU) have started asking for alternatives to Nvidia (NASDAQ:NVDA) chips, CEO Chris Miglino told Benzinga. \"To date it’s been all Nvidia, although we have some cust..."
-    },
-    {
-      "title": "Apple near-term technical outlook: neutral momentum at a key decision point",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T13:01:50Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-near-term-technical-outlook-130150263.html?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "AAPL"
-      ],
-      "summary": "Investing.com -- Apple Inc (AAPL) breaking above $348 would strengthen the rebound case. Apple Inc (AAPL) breaking below $338.15 would turn the setup defensive."
-    },
-    {
-      "title": "Some of the wildest stuff tech CEOs said in 2026",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T13:00:00Z",
-      "link": "https://finance.yahoo.com/technology/article/some-of-the-wildest-stuff-tech-ceos-said-in-2026-130000229.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "INTC",
-        "PLTR"
-      ],
-      "summary": "Tech CEOs spent much of 2026 explaining how artificial intelligence would cure diseases, eliminate jobs, and improve your human relationships. A few also had some explaining to do about their own relationships."
-    },
-    {
-      "title": "The Zacks Analyst Blog Highlights Anthropic, Meta Platforms, Alphabet and Microsoft",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T12:51:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/zacks-analyst-blog-highlights-anthropic-125100287.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "GOOGL",
-        "META",
-        "PLTR"
-      ],
-      "summary": "ANT surges 47.5% in a month on growing AI adoption, but stretched valuation, rising compute costs and declining earnings estimates warrant caution."
-    },
-    {
-      "title": "Dropping CXMT From the Blacklist Makes It Easier for Apple to Buy Chinese Memory. Micron’s Phone Pullback Looks Timely",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T12:50:51Z",
-      "link": "https://www.tikr.com/blog/apple-cxmt-chinese-memory-micron-stock?ref=yahoofinance&tlnk=yf-261229-f3c2rchw&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "AAPL",
-        "PLTR",
-        "BAC"
-      ],
-      "summary": "Key TakeawaysMicron Technology (MU:NASDAQ) stock fell 2% today after the Pentagon said it’s removing China’s CXMT from its list of Chinese military companies, which makes it easier for Apple (AAPL:NASDAQ) and HP (HPQ:..."
-    },
-    {
-      "title": "Jim Cramer: Nvidia Is the Rare Stock Where “Everyone Has a Tax Loss.” That Selling Ends December 31st",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T12:50:40Z",
-      "link": "https://www.tikr.com/blog/jim-cramer-nvidia-is-the-rare-stock-where-everyone-has-a-tax-loss-that-selling-ends-december-31st?ref=yahoofinance&tlnk=yf-261229-jj6rq9qc&.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Key TakeawaysJim Cramer says Nvidia is a rare stock where everyone has a tax loss, and investors have until Dec. 31 to book losses for 2026."
-    },
-    {
-      "title": "Apple Stock At $344: What If China Hits Back?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-29T12:50:39Z",
-      "link": "https://www.trefis.com/stock/aapl/articles/639488/apple-stock-at-344-what-if-china-hits-back/2026-12-29?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "AAPL",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "BAC",
-        "TSM"
-      ],
-      "summary": "If you own Apple stock, you own a big business in China. Apple sells $82 billion a year in Greater China, 17% of all its sales. Now China has promised to hit back at a new US law on AI chips. Could Apple be the target."
     },
     {
       "title": "How weak U.S. Treasury auctions are leading global bond markets lower",
