@@ -1,13 +1,38 @@
 {
-  "last_updated": "2026-12-29T03:31:25Z",
-  "overall_sentiment": 0.052,
+  "last_updated": "2026-12-29T03:51:34Z",
+  "overall_sentiment": 0.024,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Las bolsas asiáticas rebotan mientras los inversores ignoran los ataques a Cuba y las restricciones a los chips",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T03:51:34Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-bolsas-asiaticas-rebotan-mientras-los-inversores-ignoran-los-ataques-a-cuba-y-las-restricciones-a-los-chips-3975211",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SMH",
+        "QCOM",
+        "INTC",
+        "TSM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La app china de IA Tipsy duplica su valoración a más de 1.000 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-29T03:51:34Z",
+      "link": "https://es.investing.com/news/stock-market-news/la-app-china-de-ia-tipsy-duplica-su-valoracion-a-mas-de-1000-millones-de-dolares-3975208",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "El director de riesgos de Paysafe, Richard Swales, vende 47.000 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-29T03:31:25Z",
+      "published": "2026-12-29T03:51:34Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-de-riesgos-de-paysafe-richard-swales-vende-47000-dolares-en-acciones-93CH-3975206",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +42,7 @@
     {
       "title": "¿Por qué caen hoy las acciones de China Vanke?",
       "source": "Investing.com ES",
-      "published": "2026-12-29T03:31:25Z",
+      "published": "2026-12-29T03:51:34Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-china-vanke-93CH-3975205",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -27,7 +52,7 @@
     {
       "title": "Glenbrook Capital compra 57.704 dólares en acciones de SenesTech",
       "source": "Investing.com ES",
-      "published": "2026-12-29T03:31:25Z",
+      "published": "2026-12-29T03:51:34Z",
       "link": "https://es.investing.com/news/insider-trading-news/glenbrook-capital-compra-57704-dolares-en-acciones-de-senestech-93CH-3975204",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +62,7 @@
     {
       "title": "China Vanke planea reestructurar bonos domésticos por 1.900 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-29T03:31:25Z",
+      "published": "2026-12-29T03:51:34Z",
       "link": "https://es.investing.com/news/stock-market-news/china-vanke-planea-reestructurar-bonos-domesticos-por-1900-millones-de-dolares-3975203",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -49,7 +74,7 @@
     {
       "title": "El CFO de Ondas vende acciones comunes por 24.320 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-29T03:31:25Z",
+      "published": "2026-12-29T03:51:34Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-ondas-vende-acciones-comunes-por-24320-dolares-93CH-3975200",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -59,7 +84,7 @@
     {
       "title": "El director ejecutivo de Ceva, Amir Panush, vende 105.294 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-29T03:31:25Z",
+      "published": "2026-12-29T03:51:34Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-ceva-amir-panush-vende-105294-dolares-en-acciones-93CH-3975199",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -69,7 +94,7 @@
     {
       "title": "Singapur acusa a Megaspeed por presunto contrabando de chips Nvidia",
       "source": "Investing.com ES",
-      "published": "2026-12-29T03:31:25Z",
+      "published": "2026-12-29T03:51:34Z",
       "link": "https://es.investing.com/news/stock-market-news/singapur-acusa-a-megaspeed-por-presunto-contrabando-de-chips-nvidia-3975201",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -85,33 +110,11 @@
     {
       "title": "El director ejecutivo de Navan vende acciones por 1,47 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-29T03:31:25Z",
+      "published": "2026-12-29T03:51:34Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-navan-vende-acciones-por-147-millones-de-dolares-93CH-3975197",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Standard Chartered sufre su segundo apagón digital en Asia en un mes",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T03:31:25Z",
-      "link": "https://es.investing.com/news/stock-market-news/standard-chartered-sufre-su-segundo-apagon-digital-en-asia-en-un-mes-3975196",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El oro sube levemente por tensiones geopolíticas, pero las apuestas a subidas de tipos limitan las ganancias",
-      "source": "Investing.com ES",
-      "published": "2026-12-29T03:31:25Z",
-      "link": "https://es.investing.com/news/commodities-news/el-oro-sube-levemente-por-tensiones-geopoliticas-pero-las-apuestas-a-subidas-de-tipos-limitan-las-ganancias-3975194",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "GLD"
-      ],
       "summary": ""
     },
     {
