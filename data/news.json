@@ -1,13 +1,59 @@
 {
-  "last_updated": "2026-12-30T16:51:18Z",
-  "overall_sentiment": -0.095,
+  "last_updated": "2026-12-30T17:01:14Z",
+  "overall_sentiment": -0.124,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "El accionista mayoritario Carson compra 22.400 dólares en acciones de Gaia",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T17:01:14Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-accionista-mayoritario-carson-compra-22400-dolares-en-acciones-de-gaia-93CH-3976148",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Arcus Biosciences toca mínimos de 52 semanas en 14,76 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T17:01:14Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-arcus-biosciences-toca-minimos-de-52-semanas-en-1476-dolares-93CH-3976147",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Zillow Group alcanzan mínimos de 52 semanas en 26,62 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T17:01:14Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-zillow-group-alcanzan-minimos-de-52-semanas-en-2662-dolares-93CH-3976146",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Pony Ai alcanzan mínimos de 52 semanas en 2,66 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T17:01:14Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-pony-ai-alcanzan-minimos-de-52-semanas-en-266-dolares-93CH-3976144",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
       "title": "La acción de Commerce Bancshares toca mínimos de 52 semanas en 44,34 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T16:51:18Z",
+      "published": "2026-12-30T17:01:14Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-commerce-bancshares-toca-minimos-de-52-semanas-en-4434-dolares-93CH-3976130",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -17,7 +63,7 @@
     {
       "title": "La acción de Seacoast Banking de Florida toca mínimos de 52 semanas en 26,95 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T16:51:18Z",
+      "published": "2026-12-30T17:01:14Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-seacoast-banking-de-florida-toca-minimos-de-52-semanas-en-2695-dolares-93CH-3976129",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -27,7 +73,7 @@
     {
       "title": "¿Por qué caen hoy las acciones de Lam Research?",
       "source": "Investing.com ES",
-      "published": "2026-12-30T16:51:18Z",
+      "published": "2026-12-30T17:01:14Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-lam-research-93CH-3976128",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -37,7 +83,7 @@
     {
       "title": "¿Por qué cae hoy la acción de Nebius?",
       "source": "Investing.com ES",
-      "published": "2026-12-30T16:51:18Z",
+      "published": "2026-12-30T17:01:14Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-nebius-93CH-3976127",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -47,7 +93,7 @@
     {
       "title": "Freedom Broker inicia cobertura de Cameco con recomendación de compra y objetivo de 81 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T16:51:18Z",
+      "published": "2026-12-30T17:01:14Z",
       "link": "https://es.investing.com/news/analyst-ratings/freedom-broker-inicia-cobertura-de-cameco-con-recomendacion-de-compra-y-objetivo-de-81-dolares-93CH-3976126",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -57,7 +103,7 @@
     {
       "title": "Amazon sube el precio de los chips de Nvidia, pero no el de los suyos",
       "source": "Investing.com ES",
-      "published": "2026-12-30T16:51:18Z",
+      "published": "2026-12-30T17:01:14Z",
       "link": "https://es.investing.com/news/stock-market-news/amazon-sube-el-precio-de-los-chips-de-nvidia-pero-no-el-de-los-suyos-3976125",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -69,53 +115,6 @@
         "INTC",
         "TSM"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Jets de American Airlines sobrevuelan Cuba por primera vez tras los ataques",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T16:51:18Z",
-      "link": "https://es.investing.com/news/economy-news/jets-de-american-airlines-sobrevuelan-cuba-por-primera-vez-tras-los-ataques-3976120",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "AMZN",
-        "PLTR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Hawaiian Electric alcanza su un mínimo anual en 7,37 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T16:51:18Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-hawaiian-electric-alcanza-su-un-minimo-anual-en-737-dolares-93CH-3976119",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Ideaya Biosciences toca mínimos de 52 semanas en 25,44 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T16:51:18Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-ideaya-biosciences-toca-minimos-de-52-semanas-en-2544-dolares-93CH-3976118",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Schmitt Industries transfiere su filial a Sententia y se convierte en empresa fantasma",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T16:51:18Z",
-      "link": "https://es.investing.com/news/sec-filings/schmitt-industries-transfiere-su-filial-a-sententia-y-se-convierte-en-empresa-fantasma-93CH-3976117",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
       "summary": ""
     },
     {
