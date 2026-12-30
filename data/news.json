@@ -1,13 +1,85 @@
 {
-  "last_updated": "2026-12-30T14:31:21Z",
-  "overall_sentiment": 0.057,
+  "last_updated": "2026-12-30T14:41:17Z",
+  "overall_sentiment": 0.014,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "ClearOne programa su junta anual virtual para el 31 de diciembre",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T14:41:17Z",
+      "link": "https://es.investing.com/news/sec-filings/clearone-programa-su-junta-anual-virtual-para-el-31-de-diciembre-93CH-3976026",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Terreno adquiere una propiedad industrial en Alexandria, Virginia por 66 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T14:41:17Z",
+      "link": "https://es.investing.com/news/company-news/terreno-adquiere-una-propiedad-industrial-en-alexandria-virginia-por-66-millones-de-dolares-93CH-3976025",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SIE.DE"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Snap Inc. llega a un acuerdo de 350 millones de dólares con estados de EE.UU. por la seguridad de los adolescentes en Snapchat",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T14:41:17Z",
+      "link": "https://es.investing.com/news/sec-filings/snap-inc-llega-a-un-acuerdo-de-350-millones-de-dolares-con-estados-de-eeuu-por-la-seguridad-de-los-adolescentes-en-snapchat-93CH-3976023",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Ejecutivo de Ametek vende acciones por 1,85 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T14:41:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/ejecutivo-de-ametek-vende-acciones-por-185-millones-de-dolares-93CH-3976022",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "KeyBanc ve el fallo judicial como negativo para Coinbase y neutral para Robinhood",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T14:41:17Z",
+      "link": "https://es.investing.com/news/analyst-ratings/keybanc-ve-el-fallo-judicial-como-negativo-para-coinbase-y-neutral-para-robinhood-93CH-3976021",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "ClearOne amplía el plazo de fusión con Cortigent y Vivani Medical 30 días",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T14:41:17Z",
+      "link": "https://es.investing.com/news/sec-filings/clearone-amplia-el-plazo-de-fusion-con-cortigent-y-vivani-medical-30-dias-93CH-3976018",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de NRG Energy suben tras acuerdo de planta de gas de 1,2 GW en Texas",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T14:41:17Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-nrg-energy-suben-tras-acuerdo-de-planta-de-gas-de-12-gw-en-texas-3976019",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Roth/MKM reitera su calificación de Castle Biosciences tras la claridad en precios de CMS",
       "source": "Investing.com ES",
-      "published": "2026-12-30T14:31:21Z",
+      "published": "2026-12-30T14:41:17Z",
       "link": "https://es.investing.com/news/analyst-ratings/rothmkm-reitera-su-calificacion-de-castle-biosciences-tras-la-claridad-en-precios-de-cms-93CH-3976017",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -19,7 +91,7 @@
     {
       "title": "Las acciones de Permian Basin Royalty Trust suben con plan de recompra de 250 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T14:31:21Z",
+      "published": "2026-12-30T14:41:17Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-permian-basin-royalty-trust-suben-con-plan-de-recompra-de-250-millones-de-dolares-3976016",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -29,7 +101,7 @@
     {
       "title": "China SXT Pharmaceuticals anuncia una consolidación de acciones de 1 por 4",
       "source": "Investing.com ES",
-      "published": "2026-12-30T14:31:21Z",
+      "published": "2026-12-30T14:41:17Z",
       "link": "https://es.investing.com/news/company-news/china-sxt-pharmaceuticals-anuncia-una-consolidacion-de-acciones-de-1-por-4-93CH-3976010",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -42,91 +114,120 @@
       "summary": ""
     },
     {
-      "title": "Sol-Gel Technologies cambia su nombre a Sol-Gel Therapeutics en Nasdaq",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T14:31:21Z",
-      "link": "https://es.investing.com/news/company-news/solgel-technologies-cambia-su-nombre-a-solgel-therapeutics-en-nasdaq-93CH-3976009",
+      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "source": "MarketWatch",
+      "published": "2026-12-30T14:30:00Z",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "QQQ",
-        "SOL-EUR"
+        "WMT"
       ],
-      "summary": ""
+      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy."
     },
     {
-      "title": "La acción de Rafael Holdings cae un 32% tras anunciar una oferta de derechos por 12 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T14:31:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/la-accion-de-rafael-holdings-cae-un-32-tras-anunciar-una-oferta-de-derechos-por-12-millones-de-dolares-3976011",
+      "title": "Microsoft's AI chief makes 15 bold predictions for 2027",
+      "source": "Yahoo Finance",
+      "published": "2026-12-30T14:24:58Z",
+      "link": "https://finance.yahoo.com/video/microsofts-ai-chief-makes-15-bold-predictions-for-2027-142541753.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "MSFT",
+        "PLTR",
+        "LINK-EUR"
+      ],
+      "summary": "Microsoft (MSFT) AI CEO Mustafa Suleyman has unveiled his 15 Predictions for AI in 2027, forecasting a year defined by AI systems outsmarting humans, major medical breakthroughs, widespread automation of white-collar..."
+    },
+    {
+      "title": "Cathie Wood’s Flagship Fund Still Makes Tesla Its Biggest Bet. The Stock Is Down 14% This Year, but Baird Sees Two 2027 Catalysts",
+      "source": "Yahoo Finance",
+      "published": "2026-12-30T14:20:29Z",
+      "link": "https://247wallst.com/investing/2026/12/30/cathie-woods-flagship-fund-still-makes-tesla-its-biggest-bet-the-stock-is-down-14-this-year-but-baird-sees-two-2027-catalysts/?.tsrc=rss",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLK",
+        "TSLA",
+        "PLTR",
+        "CAT"
+      ],
+      "summary": "Tesla is limping toward its first annual loss since 2022, yet Cathie Wood refuses to trim her top holding. A Wall Street note names two milestones for 2027 that could change the story, and one analyst target sits belo..."
     },
     {
-      "title": "Our Bond implementará un contrasplit de acciones 1 por 14 el lunes",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T14:31:21Z",
-      "link": "https://es.investing.com/news/sec-filings/our-bond-implementara-un-contrasplit-de-acciones-1-por-14-el-lunes-93CH-3976007",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de SK Hynix?",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T14:31:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-sk-hynix-93CH-3976005",
+      "title": "Nvidia Stock Could Double Next Year. Here's Why I Still Wouldn't Buy It.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-30T14:20:02Z",
+      "link": "https://www.fool.com/investing/2026/12/30/nvidia-stock-could-double-next-year-here-s-why-i-still-wouldn-t-buy-it/?.tsrc=rss",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "The numbers are in its favor, but there are risks."
     },
     {
-      "title": "Stifel eleva el precio objetivo de Supernus Pharmaceuticals a $42 por la fusión con Indivior",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T14:31:21Z",
-      "link": "https://es.investing.com/news/analyst-ratings/stifel-eleva-el-precio-objetivo-de-supernus-pharmaceuticals-a-42-por-la-fusion-con-indivior-93CH-3976004",
+      "title": "Prediction: This Magnificent Seven Stock Will Beat the Market in 2027",
+      "source": "Yahoo Finance",
+      "published": "2026-12-30T14:20:02Z",
+      "link": "https://www.fool.com/investing/2026/12/30/prediction-this-magnificent-seven-stock-will-beat-the-market-in-2027/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "GOOGL"
+      ],
+      "summary": "Alphabet’s spending has investors worried, but the demand behind it is real."
+    },
+    {
+      "title": "Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips",
+      "source": "Yahoo Finance",
+      "published": "2026-12-30T14:18:46Z",
+      "link": "https://finance.yahoo.com/video/broadcom-reportedly-lending-oracle-157b-to-buy-openai-chips-141846467.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "MSFT",
+        "AVGO",
+        "ORCL",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
+      ],
+      "summary": "Yahoo Finance's Julie Hyman and Jake Conley welcome Interactive Brokers Chief Strategist Steve Sosnick to \"The 8:30\" to discuss The Information reporting that Broadcom (AVGO) is the lender behind the $15.7 billion Ora..."
+    },
+    {
+      "title": "‘That Could Be Very Bad for Anthropic,’ Says Ed Yardeni. The Stock Has Soared 67% in a Month. Here’s the New Threat He Sees",
+      "source": "Yahoo Finance",
+      "published": "2026-12-30T14:17:50Z",
+      "link": "https://247wallst.com/investing/2026/12/30/that-could-be-very-bad-for-anthropic-says-ed-yardeni-the-stock-has-soared-67-in-a-month-heres-the-new-threat-he-sees/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "XLV",
-        "JNJ",
-        "SAN.PA"
+        "XLK",
+        "PLTR"
       ],
-      "summary": ""
+      "summary": "One of Anthropic's own partners is preparing to hand out near-frontier AI models for free, and a veteran strategist says the move could upend the Claude maker's business. Why would a chipmaker undercut the labs it inv..."
     },
     {
-      "title": "Fermi Inc. modifica el contrato de arrendamiento del campus Project Matador con Texas Tech",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T14:31:21Z",
-      "link": "https://es.investing.com/news/sec-filings/fermi-inc-modifica-el-contrato-de-arrendamiento-del-campus-project-matador-con-texas-tech-93CH-3976003",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Stifel rebaja el precio objetivo de Altimmune a 17 dólares por plazos del ensayo",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T14:31:21Z",
-      "link": "https://es.investing.com/news/analyst-ratings/stifel-rebaja-el-precio-objetivo-de-altimmune-a-17-dolares-por-plazos-del-ensayo-93CH-3975999",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Could Anthropic Stock Hit $1,000? Dan Ives Didn’t Say No",
+      "title": "‘You Can’t Put the Genie Back in the Bottle,’ Says Dan Ives. NVIDIA Is Down 24% This Year as Megaspeed Questions Linger Before CES",
       "source": "Yahoo Finance",
-      "published": "2026-12-30T14:07:30Z",
-      "link": "https://247wallst.com/investing/2026/12/30/could-anthropic-stock-hit-1000-dan-ives-didnt-say-no/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": "Dan Ives never ruled out a four-figure Anthropic share price, but the math behind that number gets stranger the closer you look. Share count, a cooling growth rate, and a looming lockup all shape what the stock would..."
+      "published": "2026-12-30T14:17:48Z",
+      "link": "https://247wallst.com/investing/2026/12/30/you-cant-put-the-genie-back-in-the-bottle-says-dan-ives-nvidia-is-down-24-this-year-as-megaspeed-questions-linger-before-ces/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIA",
+        "NVDA",
+        "BAC",
+        "ETH-EUR"
+      ],
+      "summary": "A once-bullish analyst has turned wary of NVIDIA just as Jensen Huang prepares to face questions before CES. With a senator's deadline looming and rivals soaring, one overhang could decide whether the stock rebounds o..."
     },
     {
       "title": "Is Tesla Stock a Buy Below $400 Without a SpaceX Deal? Here's My Honest Take.",
@@ -151,26 +252,6 @@
       "summary": "Juggling retirement planning with saving and paying off debt can be tough — but not impossible."
     },
     {
-      "title": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalapeño chips",
-      "source": "Yahoo Finance",
-      "published": "2026-12-30T13:57:00Z",
-      "link": "https://www.proactiveinvestors.com/companies/news/1104145/oracle-said-to-be-exploring-15-7-billion-broadcom-loan-for-openai-s-jalapeno-chips-1104145.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "MSFT",
-        "AVGO",
-        "ORCL",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": "Oracle Corp (NYSE:ORCL, XETRA:ORC), the cloud computing company, has arranged to borrow up to $15.7 billion from chipmaker Broadcom to buy Jalapeño chips, which Broadcom developed with OpenAI, The Information reported..."
-    },
-    {
       "title": "If You'd Put $10,000 Into Bitcoin and the S&P 500 5 Years Ago, Only 1 Bet Would Have Grown",
       "source": "Yahoo Finance",
       "published": "2026-12-30T13:50:02Z",
@@ -182,20 +263,6 @@
         "BTC-EUR"
       ],
       "summary": "The past five years say more about portfolio roles than about which asset is better."
-    },
-    {
-      "title": "Same Cash For 10 Years: Dividend Fund SCHD Left $434,000 Less Than An S&P 500 Fund",
-      "source": "Yahoo Finance",
-      "published": "2026-12-30T13:41:19Z",
-      "link": "https://www.trefis.com/stock/schd/articles/638555/schd-or-an-s-p-500-fund-for-10-years-of-income/2026-12-30?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "PG",
-        "KO"
-      ],
-      "summary": "Say you stop working with $1 million, and you want it to pay you. Many people pick SCHD. It owns about a hundred US companies that pay steady dividends, such as Procter & Gamble and Coca-Cola."
     },
     {
       "title": "Elon Musk just revealed what makes Tesla and SpaceX different from other companies",
@@ -234,64 +301,6 @@
         "BAC"
       ],
       "summary": "A single unnamed executive says buyers are pulling back at the edge of Nvidia's sales channel, just as the chipmaker has $390 billion in supply promises to honor. Does the weakest Magnificent Seven stock have a real p..."
-    },
-    {
-      "title": "Ackman’s 16-Stock Fortress vs. ARK’s SpaceX Pivot: One Portfolio Is Built to Compound, the Other to Detonate",
-      "source": "Yahoo Finance",
-      "published": "2026-12-30T13:27:55Z",
-      "link": "https://247wallst.com/investing/2026/12/30/ackmans-16-stock-fortress-vs-arks-spacex-pivot-one-portfolio-is-built-to-compound-the-other-to-detonate/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "CAT"
-      ],
-      "summary": "Bill Ackman bets on 16 cash-generating giants while Cathie Wood piles into SpaceX and Rocket Lab. One strategy funds itself, the other burns billions chasing milestones that may slip. Which approach survives 2027?"
-    },
-    {
-      "title": "Nvidia Could Double Even After Growth Slows, Demmert Says",
-      "source": "Yahoo Finance",
-      "published": "2026-12-30T13:25:00Z",
-      "link": "https://finance.yahoo.com/video/nvidia-could-double-even-growth-132500059.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "AVGO",
-        "TXN",
-        "PLTR",
-        "CAT"
-      ],
-      "summary": "James Demmert, chief investment officer of Main Street Research, sees opportunity in semiconductor stocks while arguing against an oversized technology allocation."
-    },
-    {
-      "title": "This Is the Largest Stock in the S&P 500 Index With a 5%+ Dividend Yield",
-      "source": "Yahoo Finance",
-      "published": "2026-12-30T13:24:02Z",
-      "link": "https://www.fool.com/investing/2026/12/30/this-is-the-largest-stock-in-the-s-and-p-500-index-with-a-5-dividend-yield/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "INTC"
-      ],
-      "summary": "Many of the largest stocks in the S&P 500 are high-growth artificial intelligence names, but not this one."
-    },
-    {
-      "title": "Down Nearly 30% From Its High, This Is My Favorite Way to Invest in the AI Chip Boom in 2027.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-30T13:24:02Z",
-      "link": "https://www.fool.com/investing/2026/12/30/down-nearly-30-from-its-high-this-is-my-favorite-way-to-invest-in-the-ai-chip-boom-in-2027/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "DIA",
-        "XLK",
-        "SMH",
-        "PLTR"
-      ],
-      "summary": "One of the biggest beneficiaries of the AI chip boom has become considerably more attractive following a sharp decline in its stock price."
     },
     {
       "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
@@ -387,22 +396,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”"
-    },
-    {
-      "title": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
-      "source": "MarketWatch",
-      "published": "2026-12-30T10:15:00Z",
-      "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "EWJ",
-        "XLK",
-        "PLTR",
-        "SONY",
-        "TM"
-      ],
-      "summary": "“I don’t like the idea of him being retired while I’m still working.”"
     },
     {
       "title": "Kering agrava su desplome en Bolsa con unos polémicos comentarios de su CEO",
