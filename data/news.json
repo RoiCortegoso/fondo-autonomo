@@ -1,13 +1,39 @@
 {
-  "last_updated": "2026-12-30T01:11:20Z",
+  "last_updated": "2026-12-30T01:21:19Z",
   "overall_sentiment": 0.014,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Vance se reúne con el jefe de seguridad israelí mientras Trump evalúa sus próximos pasos sobre Irán",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T01:21:19Z",
+      "link": "https://es.investing.com/news/economy-news/vance-se-reune-con-el-jefe-de-seguridad-israeli-mientras-trump-evalua-sus-proximos-pasos-sobre-iran-3975740",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El petróleo cae por aumento de reservas en EE.UU. y tensiones con Irán",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T01:21:19Z",
+      "link": "https://es.investing.com/news/commodities-news/el-petroleo-cae-por-aumento-de-reservas-en-eeuu-y-tensiones-con-iran-3975738",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLE",
+        "USO",
+        "XOM",
+        "CVX",
+        "TTE.PA"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Director de Expensify Jason Fahr Mills vende acciones por 11.146 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T01:11:20Z",
+      "published": "2026-12-30T01:21:19Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-expensify-jason-fahr-mills-vende-acciones-por-11146-dolares-93CH-3975736",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +43,7 @@
     {
       "title": "Director ejecutivo de Expensify vende acciones por valor de 17.090 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T01:11:20Z",
+      "published": "2026-12-30T01:21:19Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-expensify-vende-acciones-por-valor-de-17090-dolares-93CH-3975735",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +53,7 @@
     {
       "title": "Director de Expensify vende acciones por 15.970 dólares para cubrir impuestos",
       "source": "Investing.com ES",
-      "published": "2026-12-30T01:11:20Z",
+      "published": "2026-12-30T01:21:19Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-expensify-vende-acciones-por-15970-dolares-para-cubrir-impuestos-93CH-3975734",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +63,7 @@
     {
       "title": "Director de Expensify Daniel Vidal vende 10.259 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-30T01:11:20Z",
+      "published": "2026-12-30T01:21:19Z",
       "link": "https://es.investing.com/news/insider-trading-news/director-de-expensify-daniel-vidal-vende-10259-dolares-en-acciones-93CH-3975733",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -47,7 +73,7 @@
     {
       "title": "El CFO de Expensify vende acciones ordinarias por valor de 8.028 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T01:11:20Z",
+      "published": "2026-12-30T01:21:19Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-expensify-vende-acciones-ordinarias-por-valor-de-8028-dolares-93CH-3975732",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -57,7 +83,7 @@
     {
       "title": "El COO de Liftoff Mobile vende 220.536 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-30T01:11:20Z",
+      "published": "2026-12-30T01:21:19Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-coo-de-liftoff-mobile-vende-220536-dolares-en-acciones-93CH-3975731",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -67,7 +93,7 @@
     {
       "title": "El COO de Liftoff Mobile vende acciones por 309.672 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T01:11:20Z",
+      "published": "2026-12-30T01:21:19Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-coo-de-liftoff-mobile-vende-acciones-por-309672-dolares-93CH-3975730",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -77,30 +103,8 @@
     {
       "title": "Tasso Partners compra acciones de PAVmed por 1.014.750 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T01:11:20Z",
+      "published": "2026-12-30T01:21:19Z",
       "link": "https://es.investing.com/news/insider-trading-news/tasso-partners-compra-acciones-de-pavmed-por-1014750-dolares-93CH-3975729",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Los futuros de EE.UU. caen a la espera de las actas de la Fed",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T01:11:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/los-futuros-de-eeuu-caen-a-la-espera-de-las-actas-de-la-fed-3975728",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Director de Dorman Products Steven L. Berman vende 784.989 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T01:11:20Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-dorman-products-steven-l-berman-vende-784989-dolares-en-acciones-93CH-3975726",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
