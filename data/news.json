@@ -1,13 +1,51 @@
 {
-  "last_updated": "2026-12-30T18:51:20Z",
+  "last_updated": "2026-12-30T19:01:30Z",
   "overall_sentiment": -0.233,
   "overall_sentiment_label": "Negativo",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Un juez rechaza la petición de reincorporar a trabajadores de Meta en caso de discriminación por IA",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T19:01:30Z",
+      "link": "https://es.investing.com/news/stock-market-news/un-juez-rechaza-la-peticion-de-reincorporar-a-trabajadores-de-meta-en-caso-de-discriminacion-por-ia-3976200",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "META"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Anthropic frustró intentos de hackeo similares a la brecha de Google",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T19:01:30Z",
+      "link": "https://es.investing.com/news/stock-market-news/anthropic-frustro-intentos-de-hackeo-similares-a-la-brecha-de-google-3976197",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GOOGL"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Airbus, camino de entregar más de 850 aviones en 2026",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T19:01:30Z",
+      "link": "https://es.investing.com/news/stock-market-news/airbus-camino-de-entregar-mas-de-850-aviones-en-2026-3976195",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "AIR.PA"
+      ],
+      "summary": ""
+    },
+    {
       "title": "BlackBau: La nueva era para la inversión inmobiliaria tokenizada",
       "source": "Investing.com ES",
-      "published": "2026-12-30T18:51:20Z",
+      "published": "2026-12-30T19:01:30Z",
       "link": "https://es.investing.com/news/stock-market-news/blackbau-la-nueva-era-para-la-inversion-inmobiliaria-tokenizada-3976192",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -19,7 +57,7 @@
     {
       "title": "La acción de Omnicell alcanza su mínimos de 52 semanas en 31,05 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T18:51:20Z",
+      "published": "2026-12-30T19:01:30Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-omnicell-alcanza-su-minimos-de-52-semanas-en-3105-dolares-93CH-3976191",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -29,7 +67,7 @@
     {
       "title": "Las acciones de Global Net Lease alcanzan mínimos de 52 semanas en 5,84 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T18:51:20Z",
+      "published": "2026-12-30T19:01:30Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-global-net-lease-alcanzan-minimos-de-52-semanas-en-584-dolares-93CH-3976189",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -39,7 +77,7 @@
     {
       "title": "Directora del Renn Fund Anita L. Allen compra 16 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-30T18:51:20Z",
+      "published": "2026-12-30T19:01:30Z",
       "link": "https://es.investing.com/news/insider-trading-news/directora-del-renn-fund-anita-l-allen-compra-16-dolares-en-acciones-93CH-3976188",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -49,7 +87,7 @@
     {
       "title": "¿Por qué las acciones de PBT Land and Minerals se disparan hoy?",
       "source": "Investing.com ES",
-      "published": "2026-12-30T18:51:20Z",
+      "published": "2026-12-30T19:01:30Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-pbt-land-and-minerals-se-disparan-hoy-93CH-3976187",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -59,7 +97,7 @@
     {
       "title": "La acción de Chemours Co alcanza un mínimos de 52 semanas en 10,46 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T18:51:20Z",
+      "published": "2026-12-30T19:01:30Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-chemours-co-alcanza-un-minimos-de-52-semanas-en-1046-dolares-93CH-3976185",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -69,7 +107,7 @@
     {
       "title": "Las acciones de Trustmark Corporation tocan mínimos de 52 semanas en 36,91 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T18:51:20Z",
+      "published": "2026-12-30T19:01:30Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-trustmark-corporation-tocan-minimos-de-52-semanas-en-3691-dolares-93CH-3976184",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -77,39 +115,18 @@
       "summary": ""
     },
     {
-      "title": "Las acciones de PJT Partners tocan mínimos de 52 semanas en 125,0 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T18:51:20Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-pjt-partners-tocan-minimos-de-52-semanas-en-1250-dolares-93CH-3976183",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Abbott suben un 4% tras el alza del 26% en el reembolso de Cologuard Plus",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T18:51:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-abbott-suben-un-4-tras-el-alza-del-26-en-el-reembolso-de-cologuard-plus-3976181",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "EEM"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "B. Riley mantiene su recomendación de compra en SolarBank con objetivo de 78 dólares por la alianza con NVIDIA",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T18:51:20Z",
-      "link": "https://es.investing.com/news/analyst-ratings/b-riley-mantiene-su-recomendacion-de-compra-en-solarbank-con-objetivo-de-78-dolares-por-la-alianza-con-nvidia-93CH-3976180",
+      "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+      "source": "MarketWatch",
+      "published": "2026-12-30T18:54:00Z",
+      "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "NVDA",
-        "SOL-EUR"
+        "XLK",
+        "PLTR",
+        "BAC"
       ],
-      "summary": ""
+      "summary": "Coverage for first aid and safety supplies dropped the most, followed by eyewear"
     },
     {
       "title": "Update: Market Chatter: SpaceX Covertly Used Anthropic AI Models to Train Grok",
@@ -399,16 +416,6 @@
         "PLTR"
       ],
       "summary": "The new names are honest. The trust fund is not: the “standard” benefit is scheduled to pay 78% in late 2032."
-    },
-    {
-      "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-      "source": "MarketWatch",
-      "published": "2026-12-30T15:56:00Z",
-      "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution."
     },
     {
       "title": "Kering agrava su desplome en Bolsa con unos polémicos comentarios de su CEO",
