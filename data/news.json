@@ -1,13 +1,67 @@
 {
-  "last_updated": "2026-12-30T07:51:23Z",
-  "overall_sentiment": 0.01,
+  "last_updated": "2026-12-30T08:01:15Z",
+  "overall_sentiment": 0.052,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "La bolsa hoy: IBEX 35, Euro Dólar, IPC, Actas del FOMC, Cuba y Bonos de EEUU",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T08:01:15Z",
+      "link": "https://es.investing.com/news/economy-news/la-bolsa-hoy-ibex-35-euro-dolar-ipc-actas-del-fomc-cuba-y--bonos-de-eeuu-3975823",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "TLT",
+        "ITX.MC",
+        "IBE.MC",
+        "BBVA.MC",
+        "CABK.MC",
+        "AMS.MC",
+        "TEF.MC",
+        "FER.MC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Baird reitera calificación Neutral para Tesla con perspectivas para 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T08:01:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/baird-reitera-calificacion-neutral-para-tesla-con-perspectivas-para-2027-93CH-3975822",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "VNQ",
+        "TSLA",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Llega la lista de enero: la IA se aleja de la tecnología; 5 acciones desde +65%",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T08:01:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/llega-la-lista-de-enero-la-ia-se-aleja-de-la-tecnologia-5-acciones-desde--65-3975813",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "RS Group detecta un incidente de ciberseguridad en EMEA y Asia Pacífico",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T08:01:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/rs-group-detecta-un-incidente-de-ciberseguridad-en-emea-y-asia-pacifico-3975816",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Hochschild retrasa la decisión de inversión en Monte do Carmo a 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-30T07:51:23Z",
+      "published": "2026-12-30T08:01:15Z",
       "link": "https://es.investing.com/news/stock-market-news/hochschild-retrasa-la-decision-de-inversion-en-monte-do-carmo-a-2027-3975814",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +71,7 @@
     {
       "title": "Reckitt llega a un acuerdo por 425 millones de dólares en demandas NEC de Mead Johnson",
       "source": "Investing.com ES",
-      "published": "2026-12-30T07:51:23Z",
+      "published": "2026-12-30T08:01:15Z",
       "link": "https://es.investing.com/news/stock-market-news/reckitt-llega-a-un-acuerdo-por-425-millones-de-dolares-en-demandas-nec-de-mead-johnson-93CH-3975811",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +81,7 @@
     {
       "title": "Las principales refinerías estatales de India trasladan sus compras de dólares al mercado abierto",
       "source": "Investing.com ES",
-      "published": "2026-12-30T07:51:23Z",
+      "published": "2026-12-30T08:01:15Z",
       "link": "https://es.investing.com/news/stock-market-news/las-principales-refinerias-estatales-de-india-trasladan-sus-compras-de-dolares-al-mercado-abierto-3975809",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,7 +93,7 @@
     {
       "title": "Jio Financial alerta de un incidente cibernético en su filial Jio Payments Bank",
       "source": "Investing.com ES",
-      "published": "2026-12-30T07:51:23Z",
+      "published": "2026-12-30T08:01:15Z",
       "link": "https://es.investing.com/news/stock-market-news/jio-financial-alerta-de-un-incidente-cibernetico-en-su-filial-jio-payments-bank-93CH-3975807",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -52,7 +106,7 @@
     {
       "title": "UBS reitera su recomendación de compra en Signet Jewelers por sus ganancias competitivas",
       "source": "Investing.com ES",
-      "published": "2026-12-30T07:51:23Z",
+      "published": "2026-12-30T08:01:15Z",
       "link": "https://es.investing.com/news/analyst-ratings/ubs-reitera-su-recomendacion-de-compra-en-signet-jewelers-por-sus-ganancias-competitivas-93CH-3975800",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -64,7 +118,7 @@
     {
       "title": "Bitcoin cae mientras los rendimientos del Tesoro superan el 5% y regresan las salidas de los ETF",
       "source": "Investing.com ES",
-      "published": "2026-12-30T07:51:23Z",
+      "published": "2026-12-30T08:01:15Z",
       "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-cae-mientras-los-rendimientos-del-tesoro-superan-el-5-y-regresan-las-salidas-de-los-etf-3975805",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -75,53 +129,18 @@
       "summary": ""
     },
     {
-      "title": "UBS reitera su valoración neutral sobre Moderna ante el análisis del ensayo RCC",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T07:51:23Z",
-      "link": "https://es.investing.com/news/analyst-ratings/ubs-reitera-su-valoracion-neutral-sobre-moderna-ante-el-analisis-del-ensayo-rcc-93CH-3975795",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "VNQ"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Jefferies recorta el precio objetivo de Stora Enso por los retos del sector",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T07:51:23Z",
-      "link": "https://es.investing.com/news/analyst-ratings/jefferies-recorta-el-precio-objetivo-de-stora-enso-por-los-retos-del-sector-93CH-3975793",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El PMI de servicios de Rusia cae a 47,6 en diciembre por la débil demanda",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T07:51:23Z",
-      "link": "https://es.investing.com/news/economic-indicators/el-pmi-de-servicios-de-rusia-cae-a-476-en-diciembre-por-la-debil-demanda-93CH-3975791",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "China acusa a EE.UU. de amenazar la cadena de suministro de chips de Taiwán",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T07:51:23Z",
-      "link": "https://es.investing.com/news/economy-news/china-acusa-a-eeuu-de-amenazar-la-cadena-de-suministro-de-chips-de-taiwan-3975781",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "China Says US Chip Curbs Could Hurt Taiwan’s Chip Supply Chain — TSM, NVDA Gain Overnight In Relief Pump",
+      "source": "Yahoo Finance",
+      "published": "2026-12-30T07:41:39Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/china-says-us-chip-curbs-could-hurt-taiwan-s-chip-supply-chain-tsm-nvda-gain-overnight-in-relief-pump/cNdyromRaQT?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
         "XLK",
-        "SMH",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "TSM"
+        "NVDA",
+        "PLTR"
       ],
-      "summary": ""
+      "summary": "China's Taiwan Affairs Office said Taiwan’s leaders are placing the country’s relationship with Washington above its own economic interests."
     },
     {
       "title": "5 AI Infrastructure Stocks With Massive Upside in 2027",
@@ -302,19 +321,6 @@
         "PLTR"
       ],
       "summary": "Microsoft's CEO and AI chief voiced unease about AI, but Azure growth may matter more for Microsoft stock."
-    },
-    {
-      "title": "Dan Ives Flags ‘Black Cloud’ Over NVDA Stock Ahead Of CES 2027 — Sees More Probes Into Blackwell’s Path To China",
-      "source": "Yahoo Finance",
-      "published": "2026-12-30T04:22:43Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-black-cloud-nvda-stock-ces-2027-probes-blackwell-path-china/cNdynW5Rafo?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA",
-        "ORCL"
-      ],
-      "summary": "Ives called Megaspeed the “elephant in the room” as Jensen Huang prepares to demonstrate his leadership of Nvidia and the broader tech industry heading into 2027."
     },
     {
       "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
