@@ -1,13 +1,43 @@
 {
-  "last_updated": "2026-12-30T18:11:17Z",
-  "overall_sentiment": -0.11,
-  "overall_sentiment_label": "Neutral",
+  "last_updated": "2026-12-30T18:21:18Z",
+  "overall_sentiment": -0.19,
+  "overall_sentiment_label": "Negativo",
   "sources_checked": 4,
   "items": [
     {
+      "title": "La acción de Chemours Co alcanza un mínimos de 52 semanas en 10,46 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T18:21:18Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-chemours-co-alcanza-un-minimos-de-52-semanas-en-1046-dolares-93CH-3976185",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Trustmark Corporation tocan mínimos de 52 semanas en 36,91 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T18:21:18Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-trustmark-corporation-tocan-minimos-de-52-semanas-en-3691-dolares-93CH-3976184",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de PJT Partners tocan mínimos de 52 semanas en 125,0 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T18:21:18Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-pjt-partners-tocan-minimos-de-52-semanas-en-1250-dolares-93CH-3976183",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Las acciones de Abbott suben un 4% tras el alza del 26% en el reembolso de Cologuard Plus",
       "source": "Investing.com ES",
-      "published": "2026-12-30T18:11:17Z",
+      "published": "2026-12-30T18:21:18Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-abbott-suben-un-4-tras-el-alza-del-26-en-el-reembolso-de-cologuard-plus-3976181",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -19,7 +49,7 @@
     {
       "title": "B. Riley mantiene su recomendación de compra en SolarBank con objetivo de 78 dólares por la alianza con NVIDIA",
       "source": "Investing.com ES",
-      "published": "2026-12-30T18:11:17Z",
+      "published": "2026-12-30T18:21:18Z",
       "link": "https://es.investing.com/news/analyst-ratings/b-riley-mantiene-su-recomendacion-de-compra-en-solarbank-con-objetivo-de-78-dolares-por-la-alianza-con-nvidia-93CH-3976180",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -32,7 +62,7 @@
     {
       "title": "Raymond James reitera su calificación de Cogent Biosciences tras retraso de la FDA",
       "source": "Investing.com ES",
-      "published": "2026-12-30T18:11:17Z",
+      "published": "2026-12-30T18:21:18Z",
       "link": "https://es.investing.com/news/analyst-ratings/raymond-james-reitera-su-calificacion-de-cogent-biosciences-tras-retraso-de-la-fda-93CH-3976178",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -44,7 +74,7 @@
     {
       "title": "¿Por qué las acciones de Hawaiian Electric Industries caen a mínimos de 52 semanas?",
       "source": "Investing.com ES",
-      "published": "2026-12-30T18:11:17Z",
+      "published": "2026-12-30T18:21:18Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-hawaiian-electric-industries-caen-a-minimos-de-52-semanas-93CH-3976176",
       "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
@@ -57,7 +87,7 @@
     {
       "title": "La acción de Hancock Whitney Corp toca mínimos de 52 semanas en 49,91 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T18:11:17Z",
+      "published": "2026-12-30T18:21:18Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-hancock-whitney-corp-toca-minimos-de-52-semanas-en-4991-dolares-93CH-3976175",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -67,7 +97,7 @@
     {
       "title": "El director ejecutivo de Ziff Davis vende 126.511 dólares en acciones ordinarias",
       "source": "Investing.com ES",
-      "published": "2026-12-30T18:11:17Z",
+      "published": "2026-12-30T18:21:18Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-ziff-davis-vende-126511-dolares-en-acciones-ordinarias-93CH-3976174",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -77,7 +107,7 @@
     {
       "title": "Acción de GEF toca mínimos de 52 semanas en 57,34 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T18:11:17Z",
+      "published": "2026-12-30T18:21:18Z",
       "link": "https://es.investing.com/news/company-news/accion-de-gef-toca-minimos-de-52-semanas-en-5734-dolares-93CH-3976173",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -85,36 +115,69 @@
       "summary": ""
     },
     {
-      "title": "Las acciones de Floor & Decor alcanzan mínimos de 52 semanas en 42,28 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T18:11:17Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-floor--decor-alcanzan-minimos-de-52-semanas-en-4228-dolares-93CH-3976172",
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "source": "MarketWatch",
+      "published": "2026-12-30T18:15:00Z",
+      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
-      "summary": ""
+      "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”"
     },
     {
-      "title": "Haoxin Holdings recupera el cumplimiento del precio un mínimo en Nasdaq",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T18:11:17Z",
-      "link": "https://es.investing.com/news/company-news/haoxin-holdings-recupera-el-cumplimiento-del-precio-un-minimo-en-nasdaq-93CH-3976171",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "Stock market factors are converging for a 'sloppier mess' in 2027, strategist warns",
+      "source": "Yahoo Finance",
+      "published": "2026-12-30T18:11:53Z",
+      "link": "https://finance.yahoo.com/markets/article/stock-market-factors-are-converging-for-a-sloppier-mess-in-2027-strategist-warns-181153852.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [
-        "QQQ"
+        "XLK",
+        "PLTR"
       ],
-      "summary": ""
+      "summary": "The AI trade could get ugly in 2027, according to Future Standard chief market strategist Troy Gayeski."
     },
     {
-      "title": "Fermi cae un 15% tras advertencia sobre riesgos en el Proyecto Matador",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T18:11:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/fermi-cae-un-15-tras-advertencia-sobre-riesgos-en-el-proyecto-matador-3976170",
-      "sentiment_score": -0.5,
+      "title": "Exchange-Traded Funds Lower as US Equities Drop After Midday",
+      "source": "Yahoo Finance",
+      "published": "2026-12-30T18:09:16Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-us-180916043.html?.tsrc=rss",
+      "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "IWM",
+        "CAT"
+      ],
+      "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I"
+    },
+    {
+      "title": "Does the AI risk feel 'more existential' for the first time?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-30T18:08:45Z",
+      "link": "https://finance.yahoo.com/video/does-the-ai-risk-feel-more-existential-for-the-first-time-180845781.html?.tsrc=rss",
+      "sentiment_score": -0.333,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "ETH-EUR"
+      ],
+      "summary": "Yahoo Finance's Jake Conley and his panel of experts consider whether AI's rapid gains now suggest an \"existential\" risk for the first time, threatening jobs such as accounting, while AI-driven cyberattack risks emerg..."
+    },
+    {
+      "title": "Eaton Has a $20 Billion Backlog and Its Worst Quarter in a Decade",
+      "source": "Yahoo Finance",
+      "published": "2026-12-30T18:02:07Z",
+      "link": "https://247wallst.com/investing/2026/12/30/eaton-has-a-20-billion-backlog-and-its-worst-quarter-in-a-decade/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "BAC",
+        "ETH-EUR"
+      ],
+      "summary": "Record sales, a raised outlook and orders stacking up faster than ever, yet Eaton's stock keeps sliding. One political shock and a crowded AI trade are testing whether the backlog can protect a premium valuation."
     },
     {
       "title": "Hold Intel at $57: Even Warren Buffett Would Demand One Specific Cash-Flow Signal Before Turning This Turnaround Into a Core Position",
@@ -246,52 +309,6 @@
       "summary": "Broadcom's (AVGO) reported agreement to finance an Oracle (ORCL) data center project for OpenAI coul"
     },
     {
-      "title": "SpaceX Is Down 32% From Its June High. What Will It Take to Get Back to $220?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-30T17:09:52Z",
-      "link": "https://www.tikr.com/blog/spacex-is-down-32-from-its-june-high-what-will-it-take-to-get-back-to-220?ref=yahoofinance&tlnk=yf-261230-j7c3x25w&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "DIA",
-        "XLK",
-        "NVDA",
-        "PLTR",
-        "BAC",
-        "ADA-EUR"
-      ],
-      "summary": "Key TakeawaysSpaceX is down 32% from its June 16 intraday high after a rough start as a public company and a fall AI selloff that also hit Nvidia. At about 34x analysts’ 2028 earnings estimate, $220 sits below the mul..."
-    },
-    {
-      "title": "Nvidia, Micron or Broadcom: Where Would $1,000 Go the Furthest?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-30T17:03:10Z",
-      "link": "https://247wallst.com/investing/2026/12/30/nvidia-micron-or-broadcom-where-would-1000-go-the-furthest/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "AVGO",
-        "PLTR"
-      ],
-      "summary": "One AI chip giant has sunk while its rivals have soared, and our price target model rates all three a buy at the same confidence. The real split shows up in how far a $1,000 bet could stretch."
-    },
-    {
-      "title": "Elon Musk’s Tesla has a problem customers may not see coming",
-      "source": "Yahoo Finance",
-      "published": "2026-12-30T17:03:00Z",
-      "link": "https://www.thestreet.com/automotive/elon-musk-tesla-electronic-door-handle-recall-problem-customers-may-not-see-coming?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "TSLA"
-      ],
-      "summary": "A growing federal review has put the electric-car maker under a safety spotlight that’s getting harder to ignore."
-    },
-    {
       "title": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
       "source": "MarketWatch",
       "published": "2026-12-30T17:02:00Z",
@@ -320,22 +337,6 @@
         "LLY"
       ],
       "summary": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death"
-    },
-    {
-      "title": "What Owning a Tesla Actually Costs After 100K Miles",
-      "source": "Yahoo Finance",
-      "published": "2026-12-30T17:00:39Z",
-      "link": "https://moneylion.com/trending/money/what-owning-tesla-actually-costs-after-100k-miles?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "PLTR",
-        "LLY",
-        "ALV.DE"
-      ],
-      "summary": "Owning a Tesla past 100,000 miles could cost about $4,940 a year for electricity, insurance and maintenance. Here's what to expect."
     },
     {
       "title": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one.",
@@ -407,16 +408,6 @@
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": "The Russell 1000 Value Index is on track to trounce the Russell Growth Index this year by the widest margin since 2000."
-    },
-    {
-      "title": "Learn how to moneymaxx in the new year",
-      "source": "MarketWatch",
-      "published": "2026-12-30T15:30:00Z",
-      "link": "https://www.marketwatch.com/story/moneymaxxing-in-the-new-year-a148260e?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "Join the MarketWatch Money Challenge to set yourself up for financial success in 2027."
     },
     {
       "title": "Kering agrava su desplome en Bolsa con unos polémicos comentarios de su CEO",
