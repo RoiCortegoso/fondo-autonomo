@@ -1,13 +1,75 @@
 {
-  "last_updated": "2026-12-30T17:31:22Z",
-  "overall_sentiment": -0.081,
+  "last_updated": "2026-12-30T17:41:18Z",
+  "overall_sentiment": -0.067,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Acción de GEF toca mínimos de 52 semanas en 57,34 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T17:41:18Z",
+      "link": "https://es.investing.com/news/company-news/accion-de-gef-toca-minimos-de-52-semanas-en-5734-dolares-93CH-3976173",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Floor & Decor alcanzan mínimos de 52 semanas en 42,28 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T17:41:18Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-floor--decor-alcanzan-minimos-de-52-semanas-en-4228-dolares-93CH-3976172",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Haoxin Holdings recupera el cumplimiento del precio un mínimo en Nasdaq",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T17:41:18Z",
+      "link": "https://es.investing.com/news/company-news/haoxin-holdings-recupera-el-cumplimiento-del-precio-un-minimo-en-nasdaq-93CH-3976171",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Fermi cae un 15% tras advertencia sobre riesgos en el Proyecto Matador",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T17:41:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/fermi-cae-un-15-tras-advertencia-sobre-riesgos-en-el-proyecto-matador-3976170",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Corteva alcanza un mínimos de 52 semanas en 7,49 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T17:41:18Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-corteva-alcanza-un-minimos-de-52-semanas-en-749-dolares-93CH-3976168",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Independent Bank alcanza un mínimos de 52 semanas en 68,25 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T17:41:18Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-independent-bank-alcanza-un-minimos-de-52-semanas-en-6825-dolares-93CH-3976167",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "First Mid Bancshares recibe aprobación regulatoria para la fusión con Evergreen Bancshares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T17:31:22Z",
+      "published": "2026-12-30T17:41:18Z",
       "link": "https://es.investing.com/news/sec-filings/first-mid-bancshares-recibe-aprobacion-regulatoria-para-la-fusion-con-evergreen-bancshares-93CH-3976157",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -19,7 +81,7 @@
     {
       "title": "El S&P 500 y el Dow registran una ’cruz de la muerte’: ¿llegará el rally de Navidad?",
       "source": "Investing.com ES",
-      "published": "2026-12-30T17:31:22Z",
+      "published": "2026-12-30T17:41:18Z",
       "link": "https://es.investing.com/news/stock-market-news/el-sp-500-y-el-dow-registran-una-cruz-de-la-muerte-llegara-el-rally-de-navidad-3976153",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -33,7 +95,7 @@
     {
       "title": "ChampionsGate Acquisition pospone su junta anual al 8 de enero para el recuento de votos",
       "source": "Investing.com ES",
-      "published": "2026-12-30T17:31:22Z",
+      "published": "2026-12-30T17:41:18Z",
       "link": "https://es.investing.com/news/sec-filings/championsgate-acquisition-pospone-su-junta-anual-al-8-de-enero-para-el-recuento-de-votos-93CH-3976149",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -43,7 +105,7 @@
     {
       "title": "El accionista mayoritario Carson compra 22.400 dólares en acciones de Gaia",
       "source": "Investing.com ES",
-      "published": "2026-12-30T17:31:22Z",
+      "published": "2026-12-30T17:41:18Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-accionista-mayoritario-carson-compra-22400-dolares-en-acciones-de-gaia-93CH-3976148",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -51,69 +113,6 @@
         "XLK",
         "PLTR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Arcus Biosciences toca mínimos de 52 semanas en 14,76 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T17:31:22Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-arcus-biosciences-toca-minimos-de-52-semanas-en-1476-dolares-93CH-3976147",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Zillow Group alcanzan mínimos de 52 semanas en 26,62 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T17:31:22Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-zillow-group-alcanzan-minimos-de-52-semanas-en-2662-dolares-93CH-3976146",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Pony Ai alcanzan mínimos de 52 semanas en 2,66 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T17:31:22Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-pony-ai-alcanzan-minimos-de-52-semanas-en-266-dolares-93CH-3976144",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Commerce Bancshares toca mínimos de 52 semanas en 44,34 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T17:31:22Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-commerce-bancshares-toca-minimos-de-52-semanas-en-4434-dolares-93CH-3976130",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Seacoast Banking de Florida toca mínimos de 52 semanas en 26,95 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T17:31:22Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-seacoast-banking-de-florida-toca-minimos-de-52-semanas-en-2695-dolares-93CH-3976129",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué caen hoy las acciones de Lam Research?",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T17:31:22Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-lam-research-93CH-3976128",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
       "summary": ""
     },
     {
