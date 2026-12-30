@@ -1,13 +1,23 @@
 {
-  "last_updated": "2026-12-30T10:51:19Z",
-  "overall_sentiment": 0.057,
+  "last_updated": "2026-12-30T11:01:21Z",
+  "overall_sentiment": 0.048,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "La libra cae a mínimos de 52 semanas mientras el dólar sube",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T11:01:21Z",
+      "link": "https://es.investing.com/news/forex-news/la-libra-cae-a-minimos-de-52-semanas-mientras-el-dolar-sube-3975885",
+      "sentiment_score": -0.333,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "BofA eleva el precio objetivo de MakeMyTrip a 65 dólares por perspectivas estables en el tercer trimestre",
       "source": "Investing.com ES",
-      "published": "2026-12-30T10:51:19Z",
+      "published": "2026-12-30T11:01:21Z",
       "link": "https://es.investing.com/news/analyst-ratings/bofa-eleva-el-precio-objetivo-de-makemytrip-a-65-dolares-por-perspectivas-estables-en-el-tercer-trimestre-93CH-3975882",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -19,7 +29,7 @@
     {
       "title": "Los rendimientos del euro rondan máximos de un mes al cierre de 2026",
       "source": "Investing.com ES",
-      "published": "2026-12-30T10:51:19Z",
+      "published": "2026-12-30T11:01:21Z",
       "link": "https://es.investing.com/news/forex-news/los-rendimientos-del-euro-rondan-maximos-de-un-mes-al-cierre-de-2026-3975879",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -29,7 +39,7 @@
     {
       "title": "Jefferies reitera su recomendación de compra en Vipshop con objetivo de 16,70 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T10:51:19Z",
+      "published": "2026-12-30T11:01:21Z",
       "link": "https://es.investing.com/news/analyst-ratings/jefferies-reitera-su-recomendacion-de-compra-en-vipshop-con-objetivo-de-1670-dolares-93CH-3975875",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -41,7 +51,7 @@
     {
       "title": "Moderna mantiene calificación de BofA tras fallo favorable de patente",
       "source": "Investing.com ES",
-      "published": "2026-12-30T10:51:19Z",
+      "published": "2026-12-30T11:01:21Z",
       "link": "https://es.investing.com/news/analyst-ratings/moderna-mantiene-calificacion-de-bofa-tras-fallo-favorable-de-patente-93CH-3975874",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -53,7 +63,7 @@
     {
       "title": "BofA eleva el precio objetivo de JFrog a 135 dólares por el crecimiento en seguridad",
       "source": "Investing.com ES",
-      "published": "2026-12-30T10:51:19Z",
+      "published": "2026-12-30T11:01:21Z",
       "link": "https://es.investing.com/news/analyst-ratings/bofa-eleva-el-precio-objetivo-de-jfrog-a-135-dolares-por-el-crecimiento-en-seguridad-93CH-3975873",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -65,7 +75,7 @@
     {
       "title": "Acción de Constellium iniciada en Compra por Freedom Broker con objetivo de 27 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T10:51:19Z",
+      "published": "2026-12-30T11:01:21Z",
       "link": "https://es.investing.com/news/analyst-ratings/accion-de-constellium-iniciada-en-compra-por-freedom-broker-con-objetivo-de-27-dolares-93CH-3975872",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -77,7 +87,7 @@
     {
       "title": "Kaiser Aluminum inicia cobertura con recomendación de compra y precio objetivo de 137 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T10:51:19Z",
+      "published": "2026-12-30T11:01:21Z",
       "link": "https://es.investing.com/news/analyst-ratings/kaiser-aluminum-inicia-cobertura-con-recomendacion-de-compra-y-precio-objetivo-de-137-dolares-93CH-3975870",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -90,7 +100,7 @@
     {
       "title": "B.Riley recorta el precio objetivo de Fiserv a 55 dólares desde 60",
       "source": "Investing.com ES",
-      "published": "2026-12-30T10:51:19Z",
+      "published": "2026-12-30T11:01:21Z",
       "link": "https://es.investing.com/news/analyst-ratings/briley-recorta-el-precio-objetivo-de-fiserv-a-55-dolares-desde-60-93CH-3975869",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -100,23 +110,13 @@
     {
       "title": "Acción de Century Aluminum iniciada en Compra por Freedom Broker con objetivo de 39 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T10:51:19Z",
+      "published": "2026-12-30T11:01:21Z",
       "link": "https://es.investing.com/news/analyst-ratings/accion-de-century-aluminum-iniciada-en-compra-por-freedom-broker-con-objetivo-de-39-dolares-93CH-3975863",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "ADA-EUR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Tras un rendimiento del 140%: nueva lista de selecciones IA para enero llega el viernes",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T10:51:19Z",
-      "link": "https://es.investing.com/news/stock-market-news/tras-un-rendimiento-del-140-nueva-lista-de-selecciones-ia-para-enero-llega-el-viernes-3975881",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
       "summary": ""
     },
     {
