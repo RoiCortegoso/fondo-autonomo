@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 2,
   "eur_usd_rate": 1.0629,
-  "last_updated": "2026-12-30T02:01:15Z",
+  "last_updated": "2026-12-30T02:11:14Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.00).",
   "positions": [
@@ -672,12 +672,12 @@
       "ticker": "ETH-EUR",
       "name": "Ethereum (EUR)",
       "category": "Cripto",
-      "price_eur": 1448.87,
-      "change_1d_pct": -1.69,
-      "rsi_14": 50.41,
-      "momentum_5d": -0.53,
+      "price_eur": 1449.59,
+      "change_1d_pct": -1.64,
+      "rsi_14": 50.5,
+      "momentum_5d": -0.48,
       "sentiment": 0.0,
-      "score": 0.137,
+      "score": 0.139,
       "above_sma20": true
     },
     {
@@ -708,12 +708,12 @@
       "ticker": "BTC-EUR",
       "name": "Bitcoin (EUR)",
       "category": "Cripto",
-      "price_eur": 45303.0,
-      "change_1d_pct": -1.25,
-      "rsi_14": 46.32,
-      "momentum_5d": -1.36,
+      "price_eur": 45335.5,
+      "change_1d_pct": -1.18,
+      "rsi_14": 46.43,
+      "momentum_5d": -1.29,
       "sentiment": 0.0,
-      "score": 0.11,
+      "score": 0.112,
       "above_sma20": true
     },
     {
@@ -741,18 +741,6 @@
       "above_sma20": true
     },
     {
-      "ticker": "SOL-EUR",
-      "name": "Solana (EUR)",
-      "category": "Cripto",
-      "price_eur": 55.88,
-      "change_1d_pct": -0.62,
-      "rsi_14": 46.15,
-      "momentum_5d": -2.3,
-      "sentiment": 0.0,
-      "score": 0.078,
-      "above_sma20": true
-    },
-    {
       "ticker": "DIA",
       "name": "SPDR Dow Jones Industrial",
       "category": "ETF Global",
@@ -761,6 +749,18 @@
       "rsi_14": 53.68,
       "momentum_5d": 1.75,
       "sentiment": 0.188,
+      "score": 0.076,
+      "above_sma20": true
+    },
+    {
+      "ticker": "SOL-EUR",
+      "name": "Solana (EUR)",
+      "category": "Cripto",
+      "price_eur": 55.84,
+      "change_1d_pct": -0.69,
+      "rsi_14": 46.05,
+      "momentum_5d": -2.37,
+      "sentiment": 0.0,
       "score": 0.076,
       "above_sma20": true
     },
@@ -1161,30 +1161,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "LINK-EUR",
-      "name": "Chainlink (EUR)",
-      "category": "Cripto",
-      "price_eur": 6.99,
-      "change_1d_pct": -1.43,
-      "rsi_14": 42.7,
-      "momentum_5d": -5.63,
-      "sentiment": 0.0,
-      "score": -0.25,
-      "above_sma20": false
-    },
-    {
-      "ticker": "ADA-EUR",
-      "name": "Cardano (EUR)",
-      "category": "Cripto",
-      "price_eur": 0.12,
-      "change_1d_pct": -0.22,
-      "rsi_14": 41.07,
-      "momentum_5d": -5.85,
-      "sentiment": 0.0,
-      "score": -0.258,
-      "above_sma20": false
-    },
-    {
       "ticker": "HD",
       "name": "Home Depot Inc.",
       "category": "EEUU Blue Chip",
@@ -1201,9 +1177,33 @@
       "name": "XRP (EUR)",
       "category": "Cripto",
       "price_eur": 0.71,
-      "change_1d_pct": -2.54,
-      "rsi_14": 39.58,
-      "momentum_5d": -7.01,
+      "change_1d_pct": -2.48,
+      "rsi_14": 39.65,
+      "momentum_5d": -6.96,
+      "sentiment": 0.0,
+      "score": -0.263,
+      "above_sma20": false
+    },
+    {
+      "ticker": "ADA-EUR",
+      "name": "Cardano (EUR)",
+      "category": "Cripto",
+      "price_eur": 0.12,
+      "change_1d_pct": -0.4,
+      "rsi_14": 40.84,
+      "momentum_5d": -6.02,
+      "sentiment": 0.0,
+      "score": -0.263,
+      "above_sma20": false
+    },
+    {
+      "ticker": "LINK-EUR",
+      "name": "Chainlink (EUR)",
+      "category": "Cripto",
+      "price_eur": 6.94,
+      "change_1d_pct": -2.15,
+      "rsi_14": 41.76,
+      "momentum_5d": -6.32,
       "sentiment": 0.0,
       "score": -0.263,
       "above_sma20": false
