@@ -1,13 +1,46 @@
 {
-  "last_updated": "2026-12-30T20:51:21Z",
-  "overall_sentiment": -0.014,
+  "last_updated": "2026-12-30T21:01:13Z",
+  "overall_sentiment": -0.043,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Las acciones de Advanced Drainage Systems tocan mínimos de 52 semanas en 110,75 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T21:01:13Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-advanced-drainage-systems-tocan-minimos-de-52-semanas-en-11075-dolares-93CH-3976229",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Director de OFG Bancorp compra acciones por 79.574 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T21:01:13Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-ofg-bancorp-compra-acciones-por-79574-dolares-93CH-3976228",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Wendy’s alcanza un máximo de 52 semanas en 9,91 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T21:01:13Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-wendys-alcanza-un-maximo-de-52-semanas-en-991-dolares-93CH-3976227",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Las acciones de Century Communities alcanzan mínimos de 52 semanas en 41,61 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T20:51:21Z",
+      "published": "2026-12-30T21:01:13Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-century-communities-alcanzan-minimos-de-52-semanas-en-4161-dolares-93CH-3976226",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -17,7 +50,7 @@
     {
       "title": "Las acciones de Mineralys Therapeutics tocan mínimos de 52 semanas en 12,40 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T20:51:21Z",
+      "published": "2026-12-30T21:01:13Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-mineralys-therapeutics-tocan-minimos-de-52-semanas-en-1240-dolares-93CH-3976225",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -27,7 +60,7 @@
     {
       "title": "Las acciones de YETI alcanzan mínimos de 52 semanas en 31,44 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T20:51:21Z",
+      "published": "2026-12-30T21:01:13Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-yeti-alcanzan-minimos-de-52-semanas-en-3144-dolares-93CH-3976224",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -37,7 +70,7 @@
     {
       "title": "La acción de Molson Coors toca mínimos de 52 semanas en 35,52 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T20:51:21Z",
+      "published": "2026-12-30T21:01:13Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-molson-coors-toca-minimos-de-52-semanas-en-3552-dolares-93CH-3976223",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -47,7 +80,7 @@
     {
       "title": "La acción de Zillow toca mínimos de 52 semanas en 26,39 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T20:51:21Z",
+      "published": "2026-12-30T21:01:13Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-zillow-toca-minimos-de-52-semanas-en-2639-dolares-93CH-3976222",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -57,7 +90,7 @@
     {
       "title": "Tarifas spot de camiones cerca de máximos de fin de año por ganancias en linehaul",
       "source": "Investing.com ES",
-      "published": "2026-12-30T20:51:21Z",
+      "published": "2026-12-30T21:01:13Z",
       "link": "https://es.investing.com/news/stock-market-news/tarifas-spot-de-camiones-cerca-de-maximos-de-fin-de-ano-por-ganancias-en-linehaul-93CH-3976221",
       "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
@@ -67,43 +100,13 @@
     {
       "title": "Triple One Metals duplicará su posición en Terranova por 500.000 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T20:51:21Z",
+      "published": "2026-12-30T21:01:13Z",
       "link": "https://es.investing.com/news/company-news/triple-one-metals-duplicara-su-posicion-en-terranova-por-500000-dolares-93CH-3976220",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "META"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Jefferies: mayor confianza del consumidor de cara al Año Nuevo",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T20:51:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/jefferies-mayor-confianza-del-consumidor-de-cara-al-ano-nuevo-93CH-3976219",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Director de Espey Mfg. & Electronics vende 85.925 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T20:51:21Z",
-      "link": "https://es.investing.com/news/insider-trading-news/director-de-espey-mfg--electronics-vende-85925-dolares-en-acciones-93CH-3976218",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Vital Farms?",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T20:51:21Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-vital-farms-93CH-3976217",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
       "summary": ""
     },
     {
