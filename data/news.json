@@ -1,13 +1,75 @@
 {
-  "last_updated": "2026-12-30T19:51:18Z",
-  "overall_sentiment": -0.129,
+  "last_updated": "2026-12-30T20:01:17Z",
+  "overall_sentiment": -0.086,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Las acciones de Lennar Corporation caen a mínimos de 52 semanas",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T20:01:17Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-lennar-corporation-caen-a-minimos-de-52-semanas-93CH-3976214",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de DHI alcanza su mínimos de 52 semanas en 127,76 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T20:01:17Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-dhi-alcanza-su-minimos-de-52-semanas-en-12776-dolares-93CH-3976213",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Mario Gabelli vende 139.030 dólares en acciones del Bancroft Fund",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T20:01:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/mario-gabelli-vende-139030-dolares-en-acciones-del-bancroft-fund-93CH-3976212",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Gestor de BlackRock MuniHoldings compra acciones por 30.087 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T20:01:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/gestor-de-blackrock-muniholdings-compra-acciones-por-30087-dolares-93CH-3976211",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Gestor del BlackRock MuniYield Quality Fund III vende 29.592 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T20:01:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/gestor-del-blackrock-muniyield-quality-fund-iii-vende-29592-dolares-en-acciones-93CH-3976209",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Un director de Sterling Infrastructure compra acciones por 296.606 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T20:01:17Z",
+      "link": "https://es.investing.com/news/insider-trading-news/un-director-de-sterling-infrastructure-compra-acciones-por-296606-dolares-93CH-3976208",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "CAT"
+      ],
+      "summary": ""
+    },
+    {
       "title": "La acción de Unum Group alcanza su mínimos de 52 semanas en 17,91 USD",
       "source": "Investing.com ES",
-      "published": "2026-12-30T19:51:18Z",
+      "published": "2026-12-30T20:01:17Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-unum-group-alcanza-su-minimos-de-52-semanas-en-1791-usd-93CH-3976207",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -17,7 +79,7 @@
     {
       "title": "CannaPharmaRx nombra a Dell Hines en su consejo y crea un comité de auditoría",
       "source": "Investing.com ES",
-      "published": "2026-12-30T19:51:18Z",
+      "published": "2026-12-30T20:01:17Z",
       "link": "https://es.investing.com/news/sec-filings/cannapharmarx-nombra-a-dell-hines-en-su-consejo-y-crea-un-comite-de-auditoria-93CH-3976206",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -31,7 +93,7 @@
     {
       "title": "Casi todos los miembros del comité de política monetaria de la Fed ven probables más subidas de tipos",
       "source": "Investing.com ES",
-      "published": "2026-12-30T19:51:18Z",
+      "published": "2026-12-30T20:01:17Z",
       "link": "https://es.investing.com/news/economy-news/casi-todos-los-participantes-del-comite-de-politica-monetaria-de-la-fed-ven-probables-mas-subidas-de-tipos-3976203",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -43,7 +105,7 @@
     {
       "title": "Un juez rechaza la petición de reincorporar a trabajadores de Meta en caso de discriminación por IA",
       "source": "Investing.com ES",
-      "published": "2026-12-30T19:51:18Z",
+      "published": "2026-12-30T20:01:17Z",
       "link": "https://es.investing.com/news/stock-market-news/un-juez-rechaza-la-peticion-de-reincorporar-a-trabajadores-de-meta-en-caso-de-discriminacion-por-ia-3976200",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -53,75 +115,63 @@
       "summary": ""
     },
     {
-      "title": "Anthropic frustró intentos de hackeo similares a la brecha de Google",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T19:51:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/anthropic-frustro-intentos-de-hackeo-similares-a-la-brecha-de-google-3976197",
+      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "source": "MarketWatch",
+      "published": "2026-12-30T20:00:00Z",
+      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”"
+    },
+    {
+      "title": "Tesla Is Out, SpaceX Is In. Meet the Top 5 Newcomers to Hedge Funds’ Top 30 Heading Into 2027",
+      "source": "Yahoo Finance",
+      "published": "2026-12-30T19:47:38Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-meet-top-5-194738864.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "GOOGL"
+        "TSLA"
       ],
-      "summary": ""
+      "summary": "Philippe Laffont’s hedge fund tripled the number of shares it owned in Elon Musk’s electric carmaker in the third quarter of 2026. It also bought nearly 900,000 more shares of Musk’s rocket company. So how did the roc..."
     },
     {
-      "title": "Airbus, camino de entregar más de 850 aviones en 2026",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T19:51:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/airbus-camino-de-entregar-mas-de-850-aviones-en-2026-3976195",
+      "title": "This AI Infrastructure Company Is Betting on Light to Solve a Growing Data Center Problem",
+      "source": "Yahoo Finance",
+      "published": "2026-12-30T19:42:00Z",
+      "link": "https://www.fool.com/investing/2026/12/30/this-ai-infrastructure-company-is-betting-on-light-to-solve-a-growing-data-center-problem/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "XLK",
+        "SMH",
+        "QCOM",
+        "INTC",
         "PLTR",
-        "AIR.PA"
+        "CAT",
+        "TSM",
+        "SOL-EUR"
       ],
-      "summary": ""
+      "summary": "A better way to move data between AI chips could become a multibillion-dollar business for Lumentum."
     },
     {
-      "title": "BlackBau: La nueva era para la inversión inmobiliaria tokenizada",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T19:51:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/blackbau-la-nueva-era-para-la-inversion-inmobiliaria-tokenizada-3976192",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-30T19:42:00Z",
+      "link": "https://www.fool.com/investing/2026/12/30/amd-stock-has-beaten-nvidia-stock-this-year-can-it-crush-its-rival-once-again-in-2027/?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "ADA-EUR"
+        "XLK",
+        "NVDA",
+        "AMD",
+        "PLTR"
       ],
-      "summary": ""
+      "summary": "AMD's growth is poised to accelerate in 2027, but will that be enough to outperform Nvidia?"
     },
     {
-      "title": "La acción de Omnicell alcanza su mínimos de 52 semanas en 31,05 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T19:51:18Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-omnicell-alcanza-su-minimos-de-52-semanas-en-3105-dolares-93CH-3976191",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Global Net Lease alcanzan mínimos de 52 semanas en 5,84 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T19:51:18Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-global-net-lease-alcanzan-minimos-de-52-semanas-en-584-dolares-93CH-3976189",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Directora del Renn Fund Anita L. Allen compra 16 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T19:51:18Z",
-      "link": "https://es.investing.com/news/insider-trading-news/directora-del-renn-fund-anita-l-allen-compra-16-dolares-en-acciones-93CH-3976188",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Fed officials backed December rate hike, signaled support for future increases after inflation fight ‘stalled,’ minutes show",
+      "title": "Fed officials backed more aggressive rate hikes after inflation fight ‘stalled,’ minutes show",
       "source": "MarketWatch",
       "published": "2026-12-30T19:42:00Z",
       "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
@@ -232,6 +282,20 @@
       "summary": "Wall Street’s ‘fear index’ is flashing complacency just as a flood of economic data approaches"
     },
     {
+      "title": "Why Elon Musk's fanbase may be the key to winning the AI race",
+      "source": "Yahoo Finance",
+      "published": "2026-12-30T19:00:41Z",
+      "link": "https://finance.yahoo.com/video/why-elon-musks-fanbase-may-be-the-key-to-winning-the-ai-race-190041485.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "TSLA",
+        "PLTR"
+      ],
+      "summary": "Yahoo Finance's Jake Conley and his panel of experts weigh in on Elon Musk's SpaceX (SPCX) ability to win the AI race. Today's Market Hang panel consists of Macro Talk News founder Hope King, Zacks Investment Research..."
+    },
+    {
       "title": "Nvidia (NVDA) Rose $39.52 a Share When Jensen Huang Returned as CEO, Then Gave Back $30.12",
       "source": "Yahoo Finance",
       "published": "2026-12-30T19:00:36Z",
@@ -268,6 +332,25 @@
         "BAC"
       ],
       "summary": "Coverage for first aid and safety supplies dropped the most, followed by eyewear"
+    },
+    {
+      "title": "Biggest AI takeaways from 2026 and a 2027 look-ahead for pharma and industrial stocks",
+      "source": "Yahoo Finance",
+      "published": "2026-12-30T18:43:35Z",
+      "link": "https://finance.yahoo.com/video/biggest-ai-takeaways-from-2026-and-a-2027-look-ahead-for-pharma-and-industrial-stocks-184335608.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "DIA",
+        "XLK",
+        "XLV",
+        "PLTR",
+        "JNJ",
+        "SAN.PA",
+        "SIE.DE",
+        "ETH-EUR"
+      ],
+      "summary": "Yahoo Finance's Jake Conley and his panel of experts weigh in on what the biggest AI themes and stories of 2026 were and what they could foreshadow for 2027. The panel considers whether AI's rapid gains now suggest an..."
     },
     {
       "title": "Update: Market Chatter: SpaceX Covertly Used Anthropic AI Models to Train Grok",
@@ -313,85 +396,6 @@
       "summary": "Key TakeawaysA chip export bill becomes law on Jan. 1 without President Trump’s signature, and author Stephen Witt says it stops almost any advanced chip from reaching China."
     },
     {
-      "title": "Amazon and 4 Other Tech Giants Could Outspend the Rest of the S&P 500 and Still Disappoint Wall Street",
-      "source": "Yahoo Finance",
-      "published": "2026-12-30T18:23:19Z",
-      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64513545/big-tech-sp500-spending-2027?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "QQQ",
-        "DIA",
-        "MSFT",
-        "GOOGL",
-        "AMZN",
-        "META",
-        "SAP.DE"
-      ],
-      "summary": "Wall Street expects five tech giants to spend more on capital investments next year than the rest of the S&P 500 combined. Amazon (NASDAQ:AMZN), Alphabet (NASDAQ:GOOGL) (NASDAQ:GOOG), Microsoft (NASDAQ:MSFT), Meta Pla..."
-    },
-    {
-      "title": "Broadcom Will Lend Oracle $15.7 Billion to Buy Broadcom’s Own Chips",
-      "source": "Yahoo Finance",
-      "published": "2026-12-30T18:19:05Z",
-      "link": "https://app.moby.co/home/news/news-broadcom-will-lend-oracle-157-billion-to-buy-broadcoms-own-chips?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SMH",
-        "AVGO",
-        "ORCL",
-        "QCOM",
-        "INTC",
-        "TSM"
-      ],
-      "summary": "Neither company bothered to name themselves in their latest filings, owing to the circularity of the deal."
-    },
-    {
-      "title": "The 10-Year Treasury Yield Is Above 5% and Morgan Stanley Has a Warning for Stock Investors",
-      "source": "Yahoo Finance",
-      "published": "2026-12-30T18:17:39Z",
-      "link": "https://247wallst.com/investing/2026/12/30/the-10-year-treasury-yield-is-above-5-and-morgan-stanley-has-a-warning-for-stock-investors/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "XLK",
-        "TLT",
-        "PLTR"
-      ],
-      "summary": "Stocks keep climbing while Treasurys pay more than the S&P 500 earns. Morgan Stanley's Andrew Sheets says that gap leaves one thing standing between investors and a painful repricing, and retirees holding both assets..."
-    },
-    {
-      "title": "SpaceX shares fall over 3% after Anthropic blocks access to AI models",
-      "source": "Yahoo Finance",
-      "published": "2026-12-30T18:17:00Z",
-      "link": "https://www.proactiveinvestors.com/companies/news/1104153/spacex-shares-fall-over-3-after-anthropic-blocks-access-to-ai-models-1104153.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "INTC",
-        "PLTR"
-      ],
-      "summary": "SpaceX Corp (NASDAQ:SPCX) shares dropped over 3% to $149.19 on Wednesday afternoon after a report that Anthropic (NASDAQ:ANT) had blocked the company's employees from using its artificial intelligence (AI) models foll..."
-    },
-    {
-      "title": "Where Investors Are Moving Their Money After Bitcoin Just Crashed From $120K to $48K",
-      "source": "Yahoo Finance",
-      "published": "2026-12-30T18:16:00Z",
-      "link": "https://247wallst.com/videos/where-investors-are-moving-their-money-after-bitcoin-just-crashed-from-120k-to-48k/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "DIA",
-        "BTC-EUR"
-      ],
-      "summary": "Bitcoin is trending in the wrong direction as 2026 comes to a close. 24/7 Wall St. Analysts Lee Jackson and Doug McIntyre are breaking down some of the reasons for this, and discussing where many investors are opting..."
-    },
-    {
       "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
       "source": "MarketWatch",
       "published": "2026-12-30T18:15:00Z",
@@ -410,22 +414,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”"
-    },
-    {
-      "title": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
-      "source": "MarketWatch",
-      "published": "2026-12-30T17:02:00Z",
-      "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "EWJ",
-        "XLK",
-        "PLTR",
-        "SONY",
-        "TM"
-      ],
-      "summary": "“I don’t like the idea of him being retired while I’m still working.”"
     },
     {
       "title": "Kering agrava su desplome en Bolsa con unos polémicos comentarios de su CEO",
