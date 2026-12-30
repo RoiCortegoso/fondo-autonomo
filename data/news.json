@@ -1,13 +1,78 @@
 {
-  "last_updated": "2026-12-30T08:51:18Z",
-  "overall_sentiment": 0.095,
+  "last_updated": "2026-12-30T09:01:40Z",
+  "overall_sentiment": 0.124,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "FTSE 100: Las acciones suben gracias a los valores defensivos",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T09:01:40Z",
+      "link": "https://es.investing.com/news/stock-market-news/ftse-100-las-acciones-suben-gracias-a-los-valores-defensivos-3975847",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "SK Hynix comprará escáneres DUV de ASML por 6.900 millones de dólares hasta 2028",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T09:01:40Z",
+      "link": "https://es.investing.com/news/stock-market-news/sk-hynix-comprara-escaneres-duv-de-asml-por-6900-millones-de-dolares-hasta-2028-3975845",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ASML.AS"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Recta final de 2026: la IA eligió 5 acciones por encima del +22%, una con +73%",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T09:01:40Z",
+      "link": "https://es.investing.com/news/stock-market-news/recta-final-de-2026-la-ia-eligio-5-acciones-por-encima-del-22-una-con-73-3975843",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué se desploman hoy las acciones de RS Group?",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T09:01:40Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploman-hoy-las-acciones-de-rs-group-93CH-3975842",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de Saipem?",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T09:01:40Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-saipem-93CH-3975841",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué suben hoy las acciones de Stellantis?",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T09:01:40Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-suben-hoy-las-acciones-de-stellantis-93CH-3975840",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Las acciones europeas extienden ganancias a la novena sesión consecutiva",
       "source": "Investing.com ES",
-      "published": "2026-12-30T08:51:18Z",
+      "published": "2026-12-30T09:01:40Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-europeas-extienden-ganancias-a-la-novena-sesion-consecutiva-3975835",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -17,7 +82,7 @@
     {
       "title": "Precios de vivienda en Reino Unido casi dejan de crecer mientras Londres cae, según Nationwide",
       "source": "Investing.com ES",
-      "published": "2026-12-30T08:51:18Z",
+      "published": "2026-12-30T09:01:40Z",
       "link": "https://es.investing.com/news/economic-indicators/precios-de-vivienda-en-reino-unido-casi-dejan-de-crecer-mientras-londres-cae-segun-nationwide-3975834",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -27,7 +92,7 @@
     {
       "title": "Acciones de Orron Energy suben tras elevar guía de capex por acuerdo de 4 GW en Alemania",
       "source": "Investing.com ES",
-      "published": "2026-12-30T08:51:18Z",
+      "published": "2026-12-30T09:01:40Z",
       "link": "https://es.investing.com/news/stock-market-news/acciones-de-orron-energy-suben-tras-elevar-guia-de-capex-por-acuerdo-de-4-gw-en-alemania-3975839",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -39,86 +104,12 @@
     {
       "title": "Las acciones de Saipem suben tras ganar contrato EPCI de 3.000 millones de dólares en África",
       "source": "Investing.com ES",
-      "published": "2026-12-30T08:51:18Z",
+      "published": "2026-12-30T09:01:40Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-saipem-suben-tras-ganar-contrato-epci-de-3000-millones-de-dolares-en-africa-93CH-3975833",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
         "XLK",
-        "PLTR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Reckitt suben tras acuerdo de 425 millones de dólares en EE.UU.",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T08:51:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-reckitt-suben-tras-acuerdo-de-425-millones-de-dolares-en-eeuu-3975831",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Stellantis acuerda vender su 49% en StarPlus Energy a Samsung SDI",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T08:51:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/stellantis-acuerda-vender-su-49-en-starplus-energy-a-samsung-sdi-3975830",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Samsung SDI adquirirá la participación de Stellantis en la JV StarPlus Energy",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T08:51:18Z",
-      "link": "https://es.investing.com/news/company-news/samsung-sdi-adquirira-la-participacion-de-stellantis-en-la-jv-starplus-energy-93CH-3975827",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director ejecutivo de Gucci se disculpa por sus declaraciones en un vídeo filtrado sobre el GG Marmont",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T08:51:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/el-director-ejecutivo-de-gucci-se-disculpa-por-declaraciones-filtradas-sobre-el-gg-marmont-3975824",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La bolsa hoy: IBEX 35, Euro Dólar, IPC, Actas del FOMC, Cuba y Bonos de EEUU",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T08:51:18Z",
-      "link": "https://es.investing.com/news/economy-news/la-bolsa-hoy-ibex-35-euro-dolar-ipc-actas-del-fomc-cuba-y--bonos-de-eeuu-3975823",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TLT",
-        "ITX.MC",
-        "IBE.MC",
-        "BBVA.MC",
-        "CABK.MC",
-        "AMS.MC",
-        "TEF.MC",
-        "FER.MC"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Baird reitera calificación Neutral para Tesla con perspectivas para 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T08:51:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/baird-reitera-calificacion-neutral-para-tesla-con-perspectivas-para-2027-93CH-3975822",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "VNQ",
-        "TSLA",
         "PLTR"
       ],
       "summary": ""
