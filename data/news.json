@@ -1,13 +1,59 @@
 {
-  "last_updated": "2026-12-30T11:11:21Z",
-  "overall_sentiment": 0.048,
+  "last_updated": "2026-12-30T11:21:19Z",
+  "overall_sentiment": 0.033,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "William Blair reitera su calificación de Mejor Rendimiento en Coinbase en pleno invierno cripto",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T11:21:19Z",
+      "link": "https://es.investing.com/news/analyst-ratings/william-blair-reitera-su-calificacion-de-mejor-rendimiento-en-coinbase-en-pleno-invierno-cripto-93CH-3975894",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "VNQ",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Los accionistas de Accelerant Holdings aprueban la fusión con Cherry Tree BidCo",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T11:21:19Z",
+      "link": "https://es.investing.com/news/sec-filings/los-accionistas-de-accelerant-holdings-aprueban-la-fusion-con-cherry-tree-bidco-93CH-3975893",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "ChipMOS obtiene una línea de crédito sindicada de 24.000 millones de NT$",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T11:21:19Z",
+      "link": "https://es.investing.com/news/company-news/chipmos-obtiene-una-linea-de-credito-sindicada-de-24000-millones-de-nt-93CH-3975891",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Cómo InvestingPro detectó la sobrevaloración de DSGN antes de una caída del 44%",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T11:21:19Z",
+      "link": "https://es.investing.com/news/investment-ideas/como-investingpro-detecto-la-sobrevaloracion-de-dsgn-antes-de-una-caida-del-44-93CH-3975890",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "La libra cae a mínimos de 52 semanas mientras el dólar sube",
       "source": "Investing.com ES",
-      "published": "2026-12-30T11:11:21Z",
+      "published": "2026-12-30T11:21:19Z",
       "link": "https://es.investing.com/news/forex-news/la-libra-cae-a-minimos-de-52-semanas-mientras-el-dolar-sube-3975885",
       "sentiment_score": -0.333,
       "sentiment_label": "Negativo",
@@ -17,7 +63,7 @@
     {
       "title": "BofA eleva el precio objetivo de MakeMyTrip a 65 dólares por perspectivas estables en el tercer trimestre",
       "source": "Investing.com ES",
-      "published": "2026-12-30T11:11:21Z",
+      "published": "2026-12-30T11:21:19Z",
       "link": "https://es.investing.com/news/analyst-ratings/bofa-eleva-el-precio-objetivo-de-makemytrip-a-65-dolares-por-perspectivas-estables-en-el-tercer-trimestre-93CH-3975882",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -29,7 +75,7 @@
     {
       "title": "Los rendimientos del euro rondan máximos de un mes al cierre de 2026",
       "source": "Investing.com ES",
-      "published": "2026-12-30T11:11:21Z",
+      "published": "2026-12-30T11:21:19Z",
       "link": "https://es.investing.com/news/forex-news/los-rendimientos-del-euro-rondan-maximos-de-un-mes-al-cierre-de-2026-3975879",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -39,7 +85,7 @@
     {
       "title": "Jefferies reitera su recomendación de compra en Vipshop con objetivo de 16,70 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T11:11:21Z",
+      "published": "2026-12-30T11:21:19Z",
       "link": "https://es.investing.com/news/analyst-ratings/jefferies-reitera-su-recomendacion-de-compra-en-vipshop-con-objetivo-de-1670-dolares-93CH-3975875",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -51,7 +97,7 @@
     {
       "title": "Moderna mantiene calificación de BofA tras fallo favorable de patente",
       "source": "Investing.com ES",
-      "published": "2026-12-30T11:11:21Z",
+      "published": "2026-12-30T11:21:19Z",
       "link": "https://es.investing.com/news/analyst-ratings/moderna-mantiene-calificacion-de-bofa-tras-fallo-favorable-de-patente-93CH-3975874",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -63,7 +109,7 @@
     {
       "title": "BofA eleva el precio objetivo de JFrog a 135 dólares por el crecimiento en seguridad",
       "source": "Investing.com ES",
-      "published": "2026-12-30T11:11:21Z",
+      "published": "2026-12-30T11:21:19Z",
       "link": "https://es.investing.com/news/analyst-ratings/bofa-eleva-el-precio-objetivo-de-jfrog-a-135-dolares-por-el-crecimiento-en-seguridad-93CH-3975873",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -73,51 +119,14 @@
       "summary": ""
     },
     {
-      "title": "Acción de Constellium iniciada en Compra por Freedom Broker con objetivo de 27 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T11:11:21Z",
-      "link": "https://es.investing.com/news/analyst-ratings/accion-de-constellium-iniciada-en-compra-por-freedom-broker-con-objetivo-de-27-dolares-93CH-3975872",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Kaiser Aluminum inicia cobertura con recomendación de compra y precio objetivo de 137 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T11:11:21Z",
-      "link": "https://es.investing.com/news/analyst-ratings/kaiser-aluminum-inicia-cobertura-con-recomendacion-de-compra-y-precio-objetivo-de-137-dolares-93CH-3975870",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "B.Riley recorta el precio objetivo de Fiserv a 55 dólares desde 60",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T11:11:21Z",
-      "link": "https://es.investing.com/news/analyst-ratings/briley-recorta-el-precio-objetivo-de-fiserv-a-55-dolares-desde-60-93CH-3975869",
+      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+      "source": "MarketWatch",
+      "published": "2026-12-30T11:15:00Z",
+      "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Acción de Century Aluminum iniciada en Compra por Freedom Broker con objetivo de 39 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T11:11:21Z",
-      "link": "https://es.investing.com/news/analyst-ratings/accion-de-century-aluminum-iniciada-en-compra-por-freedom-broker-con-objetivo-de-39-dolares-93CH-3975863",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ADA-EUR"
-      ],
-      "summary": ""
+      "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”"
     },
     {
       "title": "1,000 Shares of Apple Can Move From an IRA to a Roth Without Being Sold. At About $341 a Share, That Adds Roughly $341,500 to Your Taxable Income",
@@ -344,16 +353,6 @@
         "ADA-EUR"
       ],
       "summary": "Las tierras raras de Wall Street se activan cada vez que aumenta la tensión comercial o geopolítica entre Estados Unidos y China. Leer"
-    },
-    {
-      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-      "source": "MarketWatch",
-      "published": "2026-12-30T01:45:00Z",
-      "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”"
     },
     {
       "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
