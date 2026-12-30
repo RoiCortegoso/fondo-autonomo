@@ -1,13 +1,49 @@
 {
-  "last_updated": "2026-12-30T17:11:15Z",
-  "overall_sentiment": -0.152,
-  "overall_sentiment_label": "Negativo",
+  "last_updated": "2026-12-30T17:21:21Z",
+  "overall_sentiment": -0.124,
+  "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "First Mid Bancshares recibe aprobación regulatoria para la fusión con Evergreen Bancshares",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T17:21:21Z",
+      "link": "https://es.investing.com/news/sec-filings/first-mid-bancshares-recibe-aprobacion-regulatoria-para-la-fusion-con-evergreen-bancshares-93CH-3976157",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "BAC"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "El S&P 500 y el Dow registran una ’cruz de la muerte’: ¿llegará el rally de Navidad?",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T17:21:21Z",
+      "link": "https://es.investing.com/news/stock-market-news/el-sp-500-y-el-dow-registran-una-cruz-de-la-muerte-llegara-el-rally-de-navidad-3976153",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "LLY"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "ChampionsGate Acquisition pospone su junta anual al 8 de enero para el recuento de votos",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T17:21:21Z",
+      "link": "https://es.investing.com/news/sec-filings/championsgate-acquisition-pospone-su-junta-anual-al-8-de-enero-para-el-recuento-de-votos-93CH-3976149",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "El accionista mayoritario Carson compra 22.400 dólares en acciones de Gaia",
       "source": "Investing.com ES",
-      "published": "2026-12-30T17:11:15Z",
+      "published": "2026-12-30T17:21:21Z",
       "link": "https://es.investing.com/news/insider-trading-news/el-accionista-mayoritario-carson-compra-22400-dolares-en-acciones-de-gaia-93CH-3976148",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -20,7 +56,7 @@
     {
       "title": "La acción de Arcus Biosciences toca mínimos de 52 semanas en 14,76 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T17:11:15Z",
+      "published": "2026-12-30T17:21:21Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-arcus-biosciences-toca-minimos-de-52-semanas-en-1476-dolares-93CH-3976147",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -30,7 +66,7 @@
     {
       "title": "Las acciones de Zillow Group alcanzan mínimos de 52 semanas en 26,62 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T17:11:15Z",
+      "published": "2026-12-30T17:21:21Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-zillow-group-alcanzan-minimos-de-52-semanas-en-2662-dolares-93CH-3976146",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -40,7 +76,7 @@
     {
       "title": "Las acciones de Pony Ai alcanzan mínimos de 52 semanas en 2,66 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T17:11:15Z",
+      "published": "2026-12-30T17:21:21Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-pony-ai-alcanzan-minimos-de-52-semanas-en-266-dolares-93CH-3976144",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -53,7 +89,7 @@
     {
       "title": "La acción de Commerce Bancshares toca mínimos de 52 semanas en 44,34 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T17:11:15Z",
+      "published": "2026-12-30T17:21:21Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-commerce-bancshares-toca-minimos-de-52-semanas-en-4434-dolares-93CH-3976130",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -63,7 +99,7 @@
     {
       "title": "La acción de Seacoast Banking de Florida toca mínimos de 52 semanas en 26,95 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T17:11:15Z",
+      "published": "2026-12-30T17:21:21Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-seacoast-banking-de-florida-toca-minimos-de-52-semanas-en-2695-dolares-93CH-3976129",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -73,7 +109,7 @@
     {
       "title": "¿Por qué caen hoy las acciones de Lam Research?",
       "source": "Investing.com ES",
-      "published": "2026-12-30T17:11:15Z",
+      "published": "2026-12-30T17:21:21Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-lam-research-93CH-3976128",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -81,41 +117,14 @@
       "summary": ""
     },
     {
-      "title": "¿Por qué cae hoy la acción de Nebius?",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T17:11:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-nebius-93CH-3976127",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Freedom Broker inicia cobertura de Cameco con recomendación de compra y objetivo de 81 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T17:11:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/freedom-broker-inicia-cobertura-de-cameco-con-recomendacion-de-compra-y-objetivo-de-81-dolares-93CH-3976126",
+      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+      "source": "MarketWatch",
+      "published": "2026-12-30T17:15:00Z",
+      "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Amazon sube el precio de los chips de Nvidia, pero no el de los suyos",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T17:11:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/amazon-sube-el-precio-de-los-chips-de-nvidia-pero-no-el-de-los-suyos-3976125",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SMH",
-        "NVDA",
-        "AMZN",
-        "QCOM",
-        "INTC",
-        "TSM"
-      ],
-      "summary": ""
+      "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”"
     },
     {
       "title": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
@@ -148,6 +157,67 @@
       "summary": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death"
     },
     {
+      "title": "What Owning a Tesla Actually Costs After 100K Miles",
+      "source": "Yahoo Finance",
+      "published": "2026-12-30T17:00:39Z",
+      "link": "https://moneylion.com/trending/money/what-owning-tesla-actually-costs-after-100k-miles?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "TSLA",
+        "PLTR",
+        "LLY",
+        "ALV.DE"
+      ],
+      "summary": "Owning a Tesla past 100,000 miles could cost about $4,940 a year for electricity, insurance and maintenance. Here's what to expect."
+    },
+    {
+      "title": "Elon Musk Called AI ‘Labs’ ‘Extremely Pretentious’ This Morning. Now SpaceX Is Sliding 3% on a Report It Used Anthropic’s AI to Train Grok",
+      "source": "Yahoo Finance",
+      "published": "2026-12-30T16:57:28Z",
+      "link": "https://247wallst.com/investing/2026/12/30/elon-musk-called-ai-labs-extremely-pretentious-this-morning-now-spacex-is-sliding-3-on-a-report-it-used-anthropics-ai-to-train-grok/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "DIA",
+        "XLK",
+        "TSLA",
+        "PLTR"
+      ],
+      "summary": "Hours before a damaging New York Times report, SpaceX (NASDAQ:SPCX) founder Elon Musk was on X mocking AI companies that call themselves \"labs.\" SpaceX stock is at $149.70 in early trading, down 3%. The selling follow..."
+    },
+    {
+      "title": "4 S&P 500 Consumer Staples Dividend Stocks That Struggled in 2026 and Can Rebound in 2027",
+      "source": "Yahoo Finance",
+      "published": "2026-12-30T16:56:49Z",
+      "link": "https://247wallst.com/investing/2026/12/30/4-sp-500-consumer-staples-dividend-stocks-that-struggled-in-2026-and-can-rebound-in-2027/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "BAC",
+        "PG",
+        "CAT"
+      ],
+      "summary": "While the S&P 500 climbed, four packaged food giants lost double digits, and each one now carries a dated catalyst and a dividend under pressure. Only one has the clearest path back, and its stock fell the least of th..."
+    },
+    {
+      "title": "Companies Have Shifted to “Token Minimization” on AI Bills, per Dan Niles. That’s Bad News for Nvidia and Anthropic",
+      "source": "Yahoo Finance",
+      "published": "2026-12-30T16:52:30Z",
+      "link": "https://www.tikr.com/blog/companies-have-shifted-to-token-minimization-on-ai-bills-per-dan-niles-thats-bad-news-for-nvidia-and-anthropic?ref=yahoofinance&tlnk=yf-261230-qq4368q4&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Key TakeawaysTech investor Dan Niles says AI users have gone from maximizing their token use to minimizing it, as companies set their 2027 budgets. That’s bad news for Nvidia and Anthropic."
+    },
+    {
       "title": "Amazon keeps raising the rent on Nvidia’s chips, but not on its own",
       "source": "Yahoo Finance",
       "published": "2026-12-30T16:51:11Z",
@@ -165,20 +235,6 @@
         "TSM"
       ],
       "summary": "Investing.com -- Amazon rents out two kinds of AI chips: the ones it buys from Nvidia and the ones it designs itself."
-    },
-    {
-      "title": "Nebius Is Worth $27 Billion and Wants to Spend Up to $45 Billion Next Year. Buy or Sell?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-30T16:42:36Z",
-      "link": "https://247wallst.com/investing/2026/12/30/nebius-is-worth-27-billion-and-wants-to-spend-up-to-45-billion-next-year-buy-or-sell/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "CAT"
-      ],
-      "summary": "Nebius has promised a spending spree bigger than the company itself, and one CFO quote makes the funding sound airtight. The fine print, a one-year loan, and a wave of convertible notes tell a more complicated story."
     },
     {
       "title": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one.",
@@ -313,53 +369,6 @@
       "summary": "One of this year’s megacap winners appears to have a more repeatable source of growth than the other."
     },
     {
-      "title": "Jensen Huang Wants Nvidia to Get Paid for the Same AI Chip for Years. Here’s the Catch for NVDA Stock.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-30T16:19:46Z",
-      "link": "https://247wallst.com/investing/2026/12/30/jensen-huang-wants-nvidia-to-get-paid-for-the-same-ai-chip-for-years-heres-the-catch-for-nvda-stock/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "NVDA",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "CAT",
-        "TSM"
-      ],
-      "summary": "Jensen Huang wants to rent Nvidia's most advanced chips instead of selling them, promising steadier revenue and tighter control. But renting shifts costly risks onto Nvidia's own books, and rivals are circling while i..."
-    },
-    {
-      "title": "Jim Cramer Said to Dump Nvidia for SpaceX. Nvidia Is Up 14% Since, SPCX 5%",
-      "source": "Yahoo Finance",
-      "published": "2026-12-30T16:17:04Z",
-      "link": "https://247wallst.com/investing/2026/12/30/jim-cramer-said-to-dump-nvidia-for-spacex-nvidia-is-up-14-since-spcx-5/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Jim Cramer wants investors to walk away from two of the market's hottest chip names and bet on a rocket company for the next decade. The executives running those chipmakers tell a very different story, and their numbe..."
-    },
-    {
-      "title": "Voters Sided Against Data Centers in 40 of 41 Ballot Measures. That’s a Risk to Nvidia’s Buyers",
-      "source": "Yahoo Finance",
-      "published": "2026-12-30T16:11:43Z",
-      "link": "https://www.tikr.com/blog/voters-sided-against-data-centers-in-40-of-41-ballot-measures-thats-a-risk-to-nvidias-buyers?ref=yahoofinance&tlnk=yf-261230-6q5g2hfq&.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysOn Nov. 3, voters sided against data centers in 40 of 41 local ballot measures, and New York is extending its pause on the largest new data centers through 2027."
-    },
-    {
       "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
       "source": "MarketWatch",
       "published": "2026-12-30T16:04:00Z",
@@ -411,18 +420,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "Join the MarketWatch Money Challenge to set yourself up for financial success in 2027."
-    },
-    {
-      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-      "source": "MarketWatch",
-      "published": "2026-12-30T14:30:00Z",
-      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "WMT"
-      ],
-      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy."
     },
     {
       "title": "Kering agrava su desplome en Bolsa con unos polémicos comentarios de su CEO",
