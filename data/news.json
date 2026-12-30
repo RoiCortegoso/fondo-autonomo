@@ -1,13 +1,83 @@
 {
-  "last_updated": "2026-12-30T17:52:08Z",
-  "overall_sentiment": -0.124,
+  "last_updated": "2026-12-30T18:01:20Z",
+  "overall_sentiment": -0.138,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Las acciones de Abbott suben un 4% tras el alza del 26% en el reembolso de Cologuard Plus",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T18:01:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-abbott-suben-un-4-tras-el-alza-del-26-en-el-reembolso-de-cologuard-plus-3976181",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "EEM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "B. Riley mantiene su recomendación de compra en SolarBank con objetivo de 78 dólares por la alianza con NVIDIA",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T18:01:20Z",
+      "link": "https://es.investing.com/news/analyst-ratings/b-riley-mantiene-su-recomendacion-de-compra-en-solarbank-con-objetivo-de-78-dolares-por-la-alianza-con-nvidia-93CH-3976180",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA",
+        "SOL-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Raymond James reitera su calificación de Cogent Biosciences tras retraso de la FDA",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T18:01:20Z",
+      "link": "https://es.investing.com/news/analyst-ratings/raymond-james-reitera-su-calificacion-de-cogent-biosciences-tras-retraso-de-la-fda-93CH-3976178",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué las acciones de Hawaiian Electric Industries caen a mínimos de 52 semanas?",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T18:01:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-hawaiian-electric-industries-caen-a-minimos-de-52-semanas-93CH-3976176",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Hancock Whitney Corp toca mínimos de 52 semanas en 49,91 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T18:01:20Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-hancock-whitney-corp-toca-minimos-de-52-semanas-en-4991-dolares-93CH-3976175",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El director ejecutivo de Ziff Davis vende 126.511 dólares en acciones ordinarias",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T18:01:20Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-ziff-davis-vende-126511-dolares-en-acciones-ordinarias-93CH-3976174",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Acción de GEF toca mínimos de 52 semanas en 57,34 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T17:52:08Z",
+      "published": "2026-12-30T18:01:20Z",
       "link": "https://es.investing.com/news/company-news/accion-de-gef-toca-minimos-de-52-semanas-en-5734-dolares-93CH-3976173",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -17,7 +87,7 @@
     {
       "title": "Las acciones de Floor & Decor alcanzan mínimos de 52 semanas en 42,28 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T17:52:08Z",
+      "published": "2026-12-30T18:01:20Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-floor--decor-alcanzan-minimos-de-52-semanas-en-4228-dolares-93CH-3976172",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -27,7 +97,7 @@
     {
       "title": "Haoxin Holdings recupera el cumplimiento del precio un mínimo en Nasdaq",
       "source": "Investing.com ES",
-      "published": "2026-12-30T17:52:08Z",
+      "published": "2026-12-30T18:01:20Z",
       "link": "https://es.investing.com/news/company-news/haoxin-holdings-recupera-el-cumplimiento-del-precio-un-minimo-en-nasdaq-93CH-3976171",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,80 +109,11 @@
     {
       "title": "Fermi cae un 15% tras advertencia sobre riesgos en el Proyecto Matador",
       "source": "Investing.com ES",
-      "published": "2026-12-30T17:52:08Z",
+      "published": "2026-12-30T18:01:20Z",
       "link": "https://es.investing.com/news/stock-market-news/fermi-cae-un-15-tras-advertencia-sobre-riesgos-en-el-proyecto-matador-3976170",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Corteva alcanza un mínimos de 52 semanas en 7,49 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T17:52:08Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-corteva-alcanza-un-minimos-de-52-semanas-en-749-dolares-93CH-3976168",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Independent Bank alcanza un mínimos de 52 semanas en 68,25 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T17:52:08Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-independent-bank-alcanza-un-minimos-de-52-semanas-en-6825-dolares-93CH-3976167",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "First Mid Bancshares recibe aprobación regulatoria para la fusión con Evergreen Bancshares",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T17:52:08Z",
-      "link": "https://es.investing.com/news/sec-filings/first-mid-bancshares-recibe-aprobacion-regulatoria-para-la-fusion-con-evergreen-bancshares-93CH-3976157",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "BAC"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "El S&P 500 y el Dow registran una ’cruz de la muerte’: ¿llegará el rally de Navidad?",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T17:52:08Z",
-      "link": "https://es.investing.com/news/stock-market-news/el-sp-500-y-el-dow-registran-una-cruz-de-la-muerte-llegara-el-rally-de-navidad-3976153",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "LLY"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "ChampionsGate Acquisition pospone su junta anual al 8 de enero para el recuento de votos",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T17:52:08Z",
-      "link": "https://es.investing.com/news/sec-filings/championsgate-acquisition-pospone-su-junta-anual-al-8-de-enero-para-el-recuento-de-votos-93CH-3976149",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El accionista mayoritario Carson compra 22.400 dólares en acciones de Gaia",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T17:52:08Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-accionista-mayoritario-carson-compra-22400-dolares-en-acciones-de-gaia-93CH-3976148",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
       "summary": ""
     },
     {
