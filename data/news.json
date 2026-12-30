@@ -1,13 +1,37 @@
 {
-  "last_updated": "2026-12-30T19:31:25Z",
-  "overall_sentiment": -0.114,
-  "overall_sentiment_label": "Neutral",
+  "last_updated": "2026-12-30T19:41:29Z",
+  "overall_sentiment": -0.157,
+  "overall_sentiment_label": "Negativo",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Casi todos los participantes del comité de política monetaria de la Fed ven probables más subidas de tipos",
+      "title": "La acción de Unum Group alcanza su mínimos de 52 semanas en 17,91 USD",
       "source": "Investing.com ES",
-      "published": "2026-12-30T19:31:25Z",
+      "published": "2026-12-30T19:41:29Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-unum-group-alcanza-su-minimos-de-52-semanas-en-1791-usd-93CH-3976207",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "CannaPharmaRx nombra a Dell Hines en su consejo y crea un comité de auditoría",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T19:41:29Z",
+      "link": "https://es.investing.com/news/sec-filings/cannapharmarx-nombra-a-dell-hines-en-su-consejo-y-crea-un-comite-de-auditoria-93CH-3976206",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLV",
+        "JNJ",
+        "SAN.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Casi todos los miembros del comité de política monetaria de la Fed ven probables más subidas de tipos",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T19:41:29Z",
       "link": "https://es.investing.com/news/economy-news/casi-todos-los-participantes-del-comite-de-politica-monetaria-de-la-fed-ven-probables-mas-subidas-de-tipos-3976203",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -19,7 +43,7 @@
     {
       "title": "Un juez rechaza la petición de reincorporar a trabajadores de Meta en caso de discriminación por IA",
       "source": "Investing.com ES",
-      "published": "2026-12-30T19:31:25Z",
+      "published": "2026-12-30T19:41:29Z",
       "link": "https://es.investing.com/news/stock-market-news/un-juez-rechaza-la-peticion-de-reincorporar-a-trabajadores-de-meta-en-caso-de-discriminacion-por-ia-3976200",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -31,7 +55,7 @@
     {
       "title": "Anthropic frustró intentos de hackeo similares a la brecha de Google",
       "source": "Investing.com ES",
-      "published": "2026-12-30T19:31:25Z",
+      "published": "2026-12-30T19:41:29Z",
       "link": "https://es.investing.com/news/stock-market-news/anthropic-frustro-intentos-de-hackeo-similares-a-la-brecha-de-google-3976197",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -43,7 +67,7 @@
     {
       "title": "Airbus, camino de entregar más de 850 aviones en 2026",
       "source": "Investing.com ES",
-      "published": "2026-12-30T19:31:25Z",
+      "published": "2026-12-30T19:41:29Z",
       "link": "https://es.investing.com/news/stock-market-news/airbus-camino-de-entregar-mas-de-850-aviones-en-2026-3976195",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -57,7 +81,7 @@
     {
       "title": "BlackBau: La nueva era para la inversión inmobiliaria tokenizada",
       "source": "Investing.com ES",
-      "published": "2026-12-30T19:31:25Z",
+      "published": "2026-12-30T19:41:29Z",
       "link": "https://es.investing.com/news/stock-market-news/blackbau-la-nueva-era-para-la-inversion-inmobiliaria-tokenizada-3976192",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -69,7 +93,7 @@
     {
       "title": "La acción de Omnicell alcanza su mínimos de 52 semanas en 31,05 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T19:31:25Z",
+      "published": "2026-12-30T19:41:29Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-omnicell-alcanza-su-minimos-de-52-semanas-en-3105-dolares-93CH-3976191",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -79,7 +103,7 @@
     {
       "title": "Las acciones de Global Net Lease alcanzan mínimos de 52 semanas en 5,84 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-30T19:31:25Z",
+      "published": "2026-12-30T19:41:29Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-global-net-lease-alcanzan-minimos-de-52-semanas-en-584-dolares-93CH-3976189",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -89,7 +113,7 @@
     {
       "title": "Directora del Renn Fund Anita L. Allen compra 16 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-30T19:31:25Z",
+      "published": "2026-12-30T19:41:29Z",
       "link": "https://es.investing.com/news/insider-trading-news/directora-del-renn-fund-anita-l-allen-compra-16-dolares-en-acciones-93CH-3976188",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -97,24 +121,17 @@
       "summary": ""
     },
     {
-      "title": "¿Por qué las acciones de PBT Land and Minerals se disparan hoy?",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T19:31:25Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-pbt-land-and-minerals-se-disparan-hoy-93CH-3976187",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "source": "MarketWatch",
+      "published": "2026-12-30T19:30:00Z",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Chemours Co alcanza un mínimos de 52 semanas en 10,46 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T19:31:25Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-chemours-co-alcanza-un-minimos-de-52-semanas-en-1046-dolares-93CH-3976185",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses."
     },
     {
       "title": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
@@ -128,6 +145,18 @@
         "HD"
       ],
       "summary": "Handling high housing costs and annoying co-workers were prominent themes in this year’s questions"
+    },
+    {
+      "title": "This Fund Manager Says UBER, LYFT Are Being ‘Disrupted’ Amid Rise In Autonomous Driving",
+      "source": "Yahoo Finance",
+      "published": "2026-12-30T19:19:38Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/this-fund-manager-says-uber-lyft-are-being-disrupted-amid-rise-in-autonomous-driving/cNdzBflRaQz?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "UBER"
+      ],
+      "summary": "Fears over self-driving rivals and shifting market sentiment have pushed Uber and Lyft toward their steepest annual stock drops since 2022."
     },
     {
       "title": "AI threats send CrowdStrike, Okta, and other cybersecurity stocks higher",
@@ -146,7 +175,7 @@
       "summary": "AI now enables attacks \"on an industrial scale,\" France's prime minister warned. Cybersecurity stocks are jumping."
     },
     {
-      "title": "Fed officials backed December rate hike and signaled support for future increases after inflation ’stalled,’ minutes show",
+      "title": "Fed officials backed December rate hike, signaled support for future increases after inflation ‘stalled,’ minutes show",
       "source": "MarketWatch",
       "published": "2026-12-30T19:10:00Z",
       "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
@@ -158,7 +187,7 @@
         "PLTR",
         "BAC"
       ],
-      "summary": "The Federal Reserve was so worried about stubborn U.S. inflation in early December that top officials signaled they were willing to raise interest rates more aggressively to send a clear sign to the public that they w..."
+      "summary": "The Federal Reserve was so worried about unyielding U.S. inflation in early December that top officials signaled they were willing to raise interest rates more aggressively to send a clear message to the public they w..."
     },
     {
       "title": "The VIX is at its lowest level since October — and that could spell trouble for stocks in the new year",
@@ -210,23 +239,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "“He has given them until March 2027 to move out.”"
-    },
-    {
-      "title": "‘To Be Clear, They Did Not Cut Us Off, I Cut Them Off,’ Says Elon Musk. Anthropic Is Up 66% in a Month as Rosenblatt Lifts Its Target",
-      "source": "Yahoo Finance",
-      "published": "2026-12-30T18:55:15Z",
-      "link": "https://247wallst.com/investing/2026/12/30/to-be-clear-they-did-not-cut-us-off-i-cut-them-off-says-elon-musk-anthropic-is-up-66-in-a-month-as-rosenblatt-lifts-its-target/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "DIA",
-        "XLK",
-        "TSLA",
-        "PLTR",
-        "LLY",
-        "NVO"
-      ],
-      "summary": "Two versions of a SpaceX access shutdown are colliding, and one involves accusations of tainted data and Grok training. As Anthropic's rally meets a billion-dollar compute deal, the real question is who benefits from..."
     },
     {
       "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
@@ -412,20 +424,6 @@
         "TM"
       ],
       "summary": "“I don’t like the idea of him being retired while I’m still working.”"
-    },
-    {
-      "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
-      "source": "MarketWatch",
-      "published": "2026-12-30T17:01:00Z",
-      "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "LLY"
-      ],
-      "summary": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death"
     },
     {
       "title": "Kering agrava su desplome en Bolsa con unos polémicos comentarios de su CEO",
