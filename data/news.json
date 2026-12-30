@@ -1,13 +1,117 @@
 {
-  "last_updated": "2026-12-30T16:31:22Z",
-  "overall_sentiment": -0.157,
-  "overall_sentiment_label": "Negativo",
+  "last_updated": "2026-12-30T16:41:18Z",
+  "overall_sentiment": -0.129,
+  "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "La acción de Commerce Bancshares toca mínimos de 52 semanas en 44,34 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T16:41:18Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-commerce-bancshares-toca-minimos-de-52-semanas-en-4434-dolares-93CH-3976130",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Seacoast Banking de Florida toca mínimos de 52 semanas en 26,95 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T16:41:18Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-seacoast-banking-de-florida-toca-minimos-de-52-semanas-en-2695-dolares-93CH-3976129",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué caen hoy las acciones de Lam Research?",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T16:41:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-lam-research-93CH-3976128",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Nebius?",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T16:41:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-nebius-93CH-3976127",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Freedom Broker inicia cobertura de Cameco con recomendación de compra y objetivo de 81 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T16:41:18Z",
+      "link": "https://es.investing.com/news/analyst-ratings/freedom-broker-inicia-cobertura-de-cameco-con-recomendacion-de-compra-y-objetivo-de-81-dolares-93CH-3976126",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Amazon sube el precio de los chips de Nvidia, pero no el de los suyos",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T16:41:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/amazon-sube-el-precio-de-los-chips-de-nvidia-pero-no-el-de-los-suyos-3976125",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SMH",
+        "NVDA",
+        "AMZN",
+        "QCOM",
+        "INTC",
+        "TSM"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Jets de American Airlines sobrevuelan Cuba por primera vez tras los ataques",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T16:41:18Z",
+      "link": "https://es.investing.com/news/economy-news/jets-de-american-airlines-sobrevuelan-cuba-por-primera-vez-tras-los-ataques-3976120",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "AMZN",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Hawaiian Electric alcanza su un mínimo anual en 7,37 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T16:41:18Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-hawaiian-electric-alcanza-su-un-minimo-anual-en-737-dolares-93CH-3976119",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Ideaya Biosciences toca mínimos de 52 semanas en 25,44 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-30T16:41:18Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-ideaya-biosciences-toca-minimos-de-52-semanas-en-2544-dolares-93CH-3976118",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Schmitt Industries transfiere su filial a Sententia y se convierte en empresa fantasma",
       "source": "Investing.com ES",
-      "published": "2026-12-30T16:31:22Z",
+      "published": "2026-12-30T16:41:18Z",
       "link": "https://es.investing.com/news/sec-filings/schmitt-industries-transfiere-su-filial-a-sententia-y-se-convierte-en-empresa-fantasma-93CH-3976117",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -15,104 +119,143 @@
       "summary": ""
     },
     {
-      "title": "La acción de Ocular Therapeutix toca mínimos de 52 semanas en 5,22 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T16:31:22Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-ocular-therapeutix-toca-minimos-de-52-semanas-en-522-dolares-93CH-3976116",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director ejecutivo de AIM ImmunoTech compra 7.750 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T16:31:22Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-aim-immunotech-compra-7750-dolares-en-acciones-93CH-3976115",
+      "title": "SpaceX stopped using Anthropic's AI to train Grok after getting caught, NYT reports",
+      "source": "Yahoo Finance",
+      "published": "2026-12-30T16:40:29Z",
+      "link": "https://finance.yahoo.com/technology/article/spacex-stopped-using-anthropics-ai-to-train-grok-after-getting-caught-nyt-reports-164029343.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "XLK",
+        "TSLA",
         "PLTR"
       ],
-      "summary": ""
+      "summary": "SpaceX (SPCX) and Tesla (TSLA) engineers were told last month they could no longer use Anthropic's (ANT) AI after the Claude maker discovered that SpaceX employees had secretly been using its models to train rival cha..."
     },
     {
-      "title": "EIA: Las reservas de crudo en EE.UU. suben y las de gasolina caen",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T16:31:22Z",
-      "link": "https://es.investing.com/news/economy-news/eia-las-reservas-de-crudo-en-eeuu-suben-y-las-de-gasolina-caen-3976113",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "Nvidia vs. AMD: My Prediction Is That a $5,000 Investment in This One Will Be Worth More by Year-End 2027",
+      "source": "Yahoo Finance",
+      "published": "2026-12-30T16:35:01Z",
+      "link": "https://www.fool.com/investing/2026/12/30/nvidia-vs-amd-my-prediction-is-that-a-usd5-000-investment-in-this-stock-will-be-worth-more-by-year-end-2027/?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "SOL-EUR"
+        "NVDA",
+        "AMD"
       ],
-      "summary": ""
+      "summary": "Nvidia and AMD both have strong upside in 2027, but one looks like the better buy."
     },
     {
-      "title": "La acción de Immunome alcanza su mínimos de 52 semanas a 13,31 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T16:31:22Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-immunome-alcanza-su-minimos-de-52-semanas-a-1331-dolares-93CH-3976112",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de Mechanics Bancorp alcanzan mínimos de 52 semanas en 12,34 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T16:31:22Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-mechanics-bancorp-alcanzan-minimos-de-52-semanas-en-1234-dolares-93CH-3976111",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de SpaceX caen tras informe sobre uso de IA de Anthropic",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T16:31:22Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-spacex-caen-tras-informe-sobre-uso-de-ia-de-anthropic-3976108",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de EHang suben tras obtener su primer certificado eVTOL en el extranjero",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T16:31:22Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-ehang-suben-tras-obtener-su-primer-certificado-evtol-en-el-extranjero-3976107",
+      "title": "Top Midday Stories: SpaceX Covertly Used Anthropic AI Models to Train Grok; Oracle Arranges to Borrow $15.7 Billion to Buy OpenAI Chips",
+      "source": "Yahoo Finance",
+      "published": "2026-12-30T16:34:22Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/top-midday-stories-spacex-covertly-163422215.html?.tsrc=rss",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
       "matched_tickers": [
-        "AMZN"
+        "DIA",
+        "XLK",
+        "SMH",
+        "MSFT",
+        "ORCL",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
       ],
-      "summary": ""
+      "summary": "All three major US stock indexes were down in late-morning trading Wednesday, as investors look ahea"
     },
     {
-      "title": "Las acciones de Aptera Motors caen tras una oferta de acciones de 10 millones de dólares con descuento",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T16:31:22Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-aptera-motors-caen-tras-una-oferta-de-acciones-de-10-millones-de-dolares-con-descuento-3976104",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+      "source": "MarketWatch",
+      "published": "2026-12-30T16:34:00Z",
+      "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "LLY"
+      ],
+      "summary": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up."
     },
     {
-      "title": "Las acciones de Core & Main alcanzan mínimos de 52 semanas en 36,98 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-30T16:31:22Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-core--main-alcanzan-minimos-de-52-semanas-en-3698-dolares-93CH-3976102",
+      "title": "Why this strategist favors Nvidia and Broadcom despite tech fears",
+      "source": "Yahoo Finance",
+      "published": "2026-12-30T16:25:00Z",
+      "link": "https://www.thestreet.com/investing/why-this-strategist-favors-nvidia-and-broadcom-despite-tech-fears?.tsrc=rss",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [
         "XLK",
+        "SMH",
+        "NVDA",
+        "AVGO",
+        "TXN",
+        "PLTR",
+        "CAT"
+      ],
+      "summary": "James Demmert, chief investment officer of Main Street Research, sees opportunity in semiconductor stocks while arguing against an oversized technology allocation."
+    },
+    {
+      "title": "SpaceX shares fall after report it used Anthropic’s AI to train Grok",
+      "source": "Yahoo Finance",
+      "published": "2026-12-30T16:23:21Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/spacex-shares-fall-report-used-162321952.html?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "INTC",
         "PLTR"
       ],
-      "summary": ""
+      "summary": "Investing.com -- Shares of SpaceX fell more than 3% on Wednesday after the New York Times reported that Anthropic had blocked the company from using its artificial intelligence models, following allegations that Space..."
+    },
+    {
+      "title": "Apple and Amazon Went From Worst to First in the \"Magnificent Seven\"",
+      "source": "Yahoo Finance",
+      "published": "2026-12-30T16:20:02Z",
+      "link": "https://www.fool.com/investing/2026/12/30/apple-and-amazon-went-from-worst-to-first-in-the-magnificent-seven/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "AAPL",
+        "AMZN"
+      ],
+      "summary": "One of this year’s megacap winners appears to have a more repeatable source of growth than the other."
+    },
+    {
+      "title": "Jensen Huang Wants Nvidia to Get Paid for the Same AI Chip for Years. Here’s the Catch for NVDA Stock.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-30T16:19:46Z",
+      "link": "https://247wallst.com/investing/2026/12/30/jensen-huang-wants-nvidia-to-get-paid-for-the-same-ai-chip-for-years-heres-the-catch-for-nvda-stock/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "CAT",
+        "TSM"
+      ],
+      "summary": "Jensen Huang wants to rent Nvidia's most advanced chips instead of selling them, promising steadier revenue and tighter control. But renting shifts costly risks onto Nvidia's own books, and rivals are circling while i..."
+    },
+    {
+      "title": "Jim Cramer Said to Dump Nvidia for SpaceX. Nvidia Is Up 14% Since, SPCX 5%",
+      "source": "Yahoo Finance",
+      "published": "2026-12-30T16:17:04Z",
+      "link": "https://247wallst.com/investing/2026/12/30/jim-cramer-said-to-dump-nvidia-for-spacex-nvidia-is-up-14-since-spcx-5/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Jim Cramer wants investors to walk away from two of the market's hottest chip names and bet on a rocket company for the next decade. The executives running those chipmakers tell a very different story, and their numbe..."
     },
     {
       "title": "Chip stocks face further 10% to 15% downside as BofA warns of slowing AI spending",
@@ -131,20 +274,6 @@
         "BAC"
       ],
       "summary": "The Philadelphia Semiconductor Index (SOX) is expected to fall a further 10% to 15%, to between 8,000 and 8,500, with a potential trough in the first quarter of 2027, according to the Bank of America (BofA). The index..."
-    },
-    {
-      "title": "Why the Global X Cybersecurity ETF Jumped Nearly 6% Today",
-      "source": "Yahoo Finance",
-      "published": "2026-12-30T16:09:17Z",
-      "link": "https://www.fool.com/investing/2026/12/30/why-the-global-x-cybersecurity-etf-jumped-nearly-6-today/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "PANW"
-      ],
-      "summary": "Every stock in this cybersecurity ETF is rising today. A grim wave of data breaches explains why."
     },
     {
       "title": "US Stock Market Santa Rally Hopes Struggle Ahead Of Fed Minutes – Bitcoin Tracks First Gain In 5 Sessions, Oil Falls On High Inventory Build",
@@ -195,16 +324,6 @@
       "summary": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting connected — at a time when more services, from Social Security to banking to medical care, are carried out online."
     },
     {
-      "title": "Arm Is Up 56% in 2026 but Slipped This Week. Our Model Sees 42% More Upside",
-      "source": "Yahoo Finance",
-      "published": "2026-12-30T16:03:04Z",
-      "link": "https://247wallst.com/investing/2026/12/30/arm-is-up-56-in-2026-but-slipped-this-week-our-model-sees-42-more-upside/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": "Arm has surged this year, yet a rough week has shaken some holders. A quantitative model now weighs in with a fresh price target and a confidence rating that might change how you view the chip designer's next move."
-    },
-    {
       "title": "Prediction: Here's Where Nvidia Stock Will Be at the End of 2028 If Its Best AI Chips Stay Off-Limits to China",
       "source": "Yahoo Finance",
       "published": "2026-12-30T16:03:02Z",
@@ -223,54 +342,6 @@
       "summary": "The chipmaker's pricing power could have a much bigger impact on the stock than the new export restrictions."
     },
     {
-      "title": "How Far Could Microsoft Stock Fall Next Year?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-30T16:00:04Z",
-      "link": "https://www.trefis.com/stock/msft/articles/640204/how-far-could-microsoft-stock-fall-next-year/2026-12-30?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "MSFT",
-        "PLTR"
-      ],
-      "summary": "On its October 28 earnings call, Microsoft said some outside AI computing capacity it had counted on was delayed to the second half of its fiscal year, while customer demand was still running ahead of its supply. Beca..."
-    },
-    {
-      "title": "Broadcom Agreed To Lend Up To $15.7 Billion, Reportedly To Oracle. The Loan Isn't The Real Risk",
-      "source": "Yahoo Finance",
-      "published": "2026-12-30T16:00:04Z",
-      "link": "https://www.trefis.com/stock/avgo/articles/640080/broadcom-agreed-to-lend-up-to-15-7-billion-to-buy-its-chips-the-loan-isn-t-the-real-risk/2026-12-30?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "XLK",
-        "SMH",
-        "AVGO",
-        "ORCL",
-        "QCOM",
-        "INTC",
-        "PLTR",
-        "TSM"
-      ],
-      "summary": "If you own an S&P 500 fund, you own some Broadcom, the AI chip maker. It has agreed to lend a customer up to $15.7 billion to buy its chips. That customer is reportedly Oracle, according to The Information. If it runs..."
-    },
-    {
-      "title": "Prediction: This Will Be Palantir's Stock Price at the End of 2027",
-      "source": "Yahoo Finance",
-      "published": "2026-12-30T15:59:02Z",
-      "link": "https://www.fool.com/investing/2026/12/30/prediction-this-will-be-palantirs-stock-price-at-the-end-of-2027/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "BAC"
-      ],
-      "summary": "The AI data analytics stock is making a comeback."
-    },
-    {
       "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
       "source": "MarketWatch",
       "published": "2026-12-30T15:57:00Z",
@@ -284,19 +355,6 @@
       "summary": "The new names are honest. The trust fund is not: the “standard” benefit is scheduled to pay 78% in late 2032."
     },
     {
-      "title": "Tesla Just Broke Below $384—Why the 2027 Autonomy Math Makes Bears Look Foolish",
-      "source": "Yahoo Finance",
-      "published": "2026-12-30T15:56:39Z",
-      "link": "https://247wallst.com/investing/2026/12/30/tesla-just-broke-below-384-why-the-2027-autonomy-math-makes-bears-look-foolish/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TSLA",
-        "UBER"
-      ],
-      "summary": "Tesla trades at a valuation that makes skeptics wince, yet FSD subscriptions are surging and robotaxis are rolling out. What would have to go right for the stock to climb 30% in 2027, and which obstacles could still d..."
-    },
-    {
       "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
       "source": "MarketWatch",
       "published": "2026-12-30T15:56:00Z",
@@ -305,33 +363,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution."
-    },
-    {
-      "title": "2 Dirt-Cheap AI Chip Stocks to Buy Hand Over Fist in 2027",
-      "source": "Yahoo Finance",
-      "published": "2026-12-30T15:35:02Z",
-      "link": "https://www.fool.com/investing/2026/12/30/2-dirt-cheap-ai-chip-stocks-to-buy-hand-over-fist-in-2027/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "SMH",
-        "PLTR"
-      ],
-      "summary": "Sometimes it pays to go against market sentiment."
-    },
-    {
-      "title": "Dan Ives Sees ‘Black Cloud’ Over Nvidia Stock Ahead of CES 2027. Here’s Why",
-      "source": "Yahoo Finance",
-      "published": "2026-12-30T15:34:48Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-sees-black-cloud-153448852.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA",
-        "ORCL"
-      ],
-      "summary": "Nvidia (NVDA) stock faces another challenge ahead of CES 2027. Yorkville Ives analyst Dan Ives warned that the Megaspeed controversy could lead to more investigations into the company’s chip sales to China. The 5-star..."
     },
     {
       "title": "The secret to value stocks’ blowout success in 2026 came from an unlikely source",
@@ -396,16 +427,6 @@
         "DIA"
       ],
       "summary": "January can be a good time for investors to get healthy discounts on quality stocks"
-    },
-    {
-      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-      "source": "MarketWatch",
-      "published": "2026-12-30T12:15:00Z",
-      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”"
     },
     {
       "title": "Kering agrava su desplome en Bolsa con unos polémicos comentarios de su CEO",
