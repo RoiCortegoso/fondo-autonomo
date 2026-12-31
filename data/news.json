@@ -1,13 +1,107 @@
 {
-  "last_updated": "2026-12-31T13:21:20Z",
-  "overall_sentiment": 0.124,
+  "last_updated": "2026-12-31T13:31:09Z",
+  "overall_sentiment": 0.067,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Evercore ISI reitera su calificación de Mejor Rendimiento en Xcel Energy",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T13:31:09Z",
+      "link": "https://es.investing.com/news/analyst-ratings/evercore-isi-reitera-su-calificacion-de-mejor-rendimiento-en-xcel-energy-93CH-3976609",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Calificación de Snap reafirmada por B.Riley tras acuerdo sobre seguridad juvenil",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T13:31:09Z",
+      "link": "https://es.investing.com/news/analyst-ratings/calificacion-de-snap-reafirmada-por-briley-tras-acuerdo-sobre-seguridad-juvenil-93CH-3976606",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "B.Riley reafirma su calificación de compra en SharonAI con objetivo de 78 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T13:31:09Z",
+      "link": "https://es.investing.com/news/analyst-ratings/briley-reafirma-su-calificacion-de-compra-en-sharonai-con-objetivo-de-78-dolares-93CH-3976605",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Nuvectis presenta planes para 2027 y cierra 2026 con 134 millones en caja",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T13:31:09Z",
+      "link": "https://es.investing.com/news/company-news/nuvectis-presenta-planes-para-2027-y-cierra-2026-con-134-millones-en-caja-93CH-3976602",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "BLAQclouds lanza la fase 2 de ApolloID con pagos en un solo clic",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T13:31:09Z",
+      "link": "https://es.investing.com/news/company-news/blaqclouds-lanza-la-fase-2-de-apolloid-con-pagos-en-un-solo-clic-93CH-3976601",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "ORCL",
+        "V",
+        "MA",
+        "SOL-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Silexion completa la dosificación del primer grupo en ensayo de cáncer pancreático",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T13:31:09Z",
+      "link": "https://es.investing.com/news/company-news/silexion-completa-la-dosificacion-del-primer-grupo-en-ensayo-de-cancer-pancreatico-93CH-3976600",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "AMZN"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "RenX adquiere tres apiladores radiales en Florida por 375.000 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T13:31:09Z",
+      "link": "https://es.investing.com/news/company-news/renx-adquiere-tres-apiladores-radiales-en-florida-por-375000-dolares-93CH-3976599",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Futuros de Canadá planos en Nochevieja, con una ganancia anual del 11,4%",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T13:31:09Z",
+      "link": "https://es.investing.com/news/stock-market-news/futuros-de-canada-planos-en-nochevieja-y-cierran-con-una-ganancia-anual-del-114-3976596",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "StoneX reitera su recomendación de compra en Mama’s Creations y la elige como su mejor opción del Sector alimentario para 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-31T13:21:20Z",
+      "published": "2026-12-31T13:31:09Z",
       "link": "https://es.investing.com/news/analyst-ratings/stonex-reitera-su-recomendacion-de-compra-en-mamas-creations-y-la-elige-como-su-mejor-opcion-del-sector-alimentario-para-2027-93CH-3976595",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -19,7 +113,7 @@
     {
       "title": "La acción de The Andersons, elegida por StoneX como mejor idea de 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-31T13:21:20Z",
+      "published": "2026-12-31T13:31:09Z",
       "link": "https://es.investing.com/news/analyst-ratings/la-accion-de-the-andersons-elegida-por-stonex-como-mejor-idea-de-2027-93CH-3976594",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,86 +121,45 @@
       "summary": ""
     },
     {
-      "title": "Por qué TD Cowen dice que 2027 comienza con 10 preguntas de política monetaria y poca certeza",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T13:21:20Z",
-      "link": "https://es.investing.com/news/economy-news/por-que-td-cowen-dice-que-2027-comienza-con-10-preguntas-de-politica-monetaria-y-poca-certeza-3976586",
+      "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
+      "source": "MarketWatch",
+      "published": "2026-12-31T13:30:00Z",
+      "link": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube la acción de Coinbase en la víspera de Año Nuevo?",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T13:21:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-la-accion-de-coinbase-en-la-vispera-de-ano-nuevo-93CH-3976585",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué las acciones de Strategy se disparan en Nochevieja?",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T13:21:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-strategy-se-disparan-en-nochevieja-93CH-3976584",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Canaccord mantiene el precio objetivo de Annovis Bio en 17 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T13:21:20Z",
-      "link": "https://es.investing.com/news/analyst-ratings/canaccord-mantiene-el-precio-objetivo-de-annovis-bio-en-17-dolares-93CH-3976581",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Netflix?",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T13:21:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-netflix-93CH-3976579",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
       "matched_tickers": [
-        "NFLX"
+        "LLY"
       ],
-      "summary": ""
+      "summary": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security"
     },
     {
-      "title": "¿Por qué cae hoy la acción de MiMedx?",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T13:21:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-mimedx-93CH-3976578",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Caris Life Sciences?",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T13:21:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-caris-life-sciences-93CH-3976577",
+      "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Oil Surge",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T13:24:57Z",
+      "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-equity-futures-132457833.html?.tsrc=rss",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLE",
+        "XOM",
+        "CVX",
+        "TTE.PA"
+      ],
+      "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was down 0.4%, and the actively t"
     },
     {
-      "title": "Nutriband repasa los avances de 2026 y apunta a presentar el IND en 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T13:21:20Z",
-      "link": "https://es.investing.com/news/company-news/nutriband-repasa-los-avances-de-2026-y-apunta-a-presentar-el-ind-en-2027-93CH-3976575",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "Growth stocks got punched in the mouth in 2026. Don't count them out.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T13:19:02Z",
+      "link": "https://finance.yahoo.com/markets/article/growth-stocks-got-punched-in-the-mouth-in-2026-dont-count-them-out-131902149.html?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "BAC"
+      ],
+      "summary": "Don't rule out a growth stock comeback."
     },
     {
       "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
@@ -131,6 +184,20 @@
       "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”"
     },
     {
+      "title": "2 Stocks That Are Better Buys Than Nvidia Right Now",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T13:12:01Z",
+      "link": "https://www.fool.com/investing/2026/12/31/2-stocks-that-are-better-buys-than-nvidia-right-now/?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLV",
+        "NVDA",
+        "UNH"
+      ],
+      "summary": "Intuitive Surgical and GSK are healthcare stocks that offer less risk than Nvidia."
+    },
+    {
       "title": "El Euríbor despide el año en el 3,335%, su nivel más alto desde julio de 2024",
       "source": "Expansión Mercados",
       "published": "2026-12-31T13:11:38Z",
@@ -143,6 +210,20 @@
         "ADA-EUR"
       ],
       "summary": "El Euríbor, la tasa de referencia del mercado interbancario al que están ligadas la mayoría de las hipotecas a tipo variable de España, ha vuelto a avanzar en términos mensuales, al cerrar diciembre con una media diar..."
+    },
+    {
+      "title": "Missed Fortinet (FTNT)'s 176% Run? Here Is What Holders Saw",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T13:08:40Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/missed-fortinet-ftnt-176-run-130840205.html?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Fortinet’s launch of its FortiAIGate partnership with NVIDIA put a concrete product in front of boards that were suddenly worrying about how to secure AI workloads, not just office networks. Holding Fortinet from the..."
     },
     {
       "title": "The unlikely driver of value stocks’ dramatic outperformance this year",
@@ -218,23 +299,6 @@
       "summary": "Key TakeawaysNvidia (NVDA) closed at $136. 67 on December 30."
     },
     {
-      "title": "Google AI Breach Echoes SolarWinds. Here’s What Cybersecurity Stocks Did in the Year After.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-31T12:39:42Z",
-      "link": "https://247wallst.com/investing/2026/12/31/google-ai-breach-echoes-solarwinds-heres-what-cybersecurity-stocks-did-in-the-year-after/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "GOOGL",
-        "PLTR",
-        "PANW",
-        "LLY",
-        "SOL-EUR"
-      ],
-      "summary": "Cyber stocks added roughly $100 billion after Google disclosed a Gemini code theft, and investors are betting the rally lasts. The last time a trusted tech vendor got breached this loudly, only one of three leaders ca..."
-    },
-    {
       "title": "Advanced Micro Devices vs. Taiwan Semiconductor Manufacturing: Which Stock Is a Better Buy for 2027?",
       "source": "Yahoo Finance",
       "published": "2026-12-31T12:34:02Z",
@@ -280,20 +344,6 @@
       "summary": "Two questions to take into the new year: How did stocks get cheaper without falling? And what do you make of a 10-year Treasury yielding 5% at the end of year?"
     },
     {
-      "title": "Purpose Investments Inc. Announces 2026 Final Annual Capital Gain and Income Distributions for Purpose Mutual Fund Trusts",
-      "source": "Yahoo Finance",
-      "published": "2026-12-31T12:30:00Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/purpose-investments-inc-announces-2026-123000991.html?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "GLD",
-        "PLTR"
-      ],
-      "summary": "TORONTO, Dec. 31, 2026 (GLOBE NEWSWIRE) -- Purpose Investments Inc. (“Purpose”) today announced the final annual capital gain and income distributions for the ETF units of its exchange-traded funds structured as mutua..."
-    },
-    {
       "title": "After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027",
       "source": "MarketWatch",
       "published": "2026-12-31T12:30:00Z",
@@ -319,6 +369,16 @@
       "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”"
     },
     {
+      "title": "Top EV and AV Bets to Turbocharge Your Portfolio in 2027",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T12:10:00Z",
+      "link": "https://finance.yahoo.com/technology/articles/top-ev-av-bets-turbocharge-121000456.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": "From next-generation EVs to advanced LiDAR systems, RIVN, LI and AEVA offer exposure to key technologies shaping the future of transportation."
+    },
+    {
       "title": "Warning for Micron: Apple’s Inventory Just Hit a Record $14.5 Billion. Memory Buyers May Have Bought Ahead",
       "source": "Yahoo Finance",
       "published": "2026-12-31T12:06:52Z",
@@ -342,32 +402,6 @@
       "summary": "Don't look now, but analysts expect auto industry profits to rise faster than vehicle sales growth."
     },
     {
-      "title": "Elon Musk’s Optimus has a customer problem Tesla can’t fix yet",
-      "source": "Yahoo Finance",
-      "published": "2026-12-31T12:03:00Z",
-      "link": "https://www.thestreet.com/technology/elon-musks-optimus-has-a-customer-problem-tesla-cant-fix-yet?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TSLA"
-      ],
-      "summary": "Agility Robotics has $300 million in orders; Xpeng begins humanoid production in January, while Tesla has no named outside customer for its robot line."
-    },
-    {
-      "title": "SuperQ Quantum to Be Featured at CES 2027 Foundry; Unveiling Next-Generation Hardware, Software and Commercial Partnerships",
-      "source": "Yahoo Finance",
-      "published": "2026-12-31T12:00:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/superq-quantum-featured-ces-2027-120000392.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "INTC",
-        "TSM",
-        "TM"
-      ],
-      "summary": "Calgary, Alberta--(Newsfile Corp. - December 31, 2026) - SuperQ Quantum Computing Inc. (CSE: QBTQ) (OTCQB: QBTQF) (FSE: 25X) (\"SuperQ Quantum\", \"SuperQ\", or the \"Company\"), a builder of hybrid quantum-classical comput..."
-    },
-    {
       "title": "Why Elon Musk’s $1 trillion target for SpaceX revenue in 2027 isn’t as ‘outlandish’ as it sounds",
       "source": "MarketWatch",
       "published": "2026-12-31T12:00:00Z",
@@ -385,21 +419,6 @@
       "summary": "Wall Street sees SpaceX as more an AI infrastructure company than a rocket-launch company — and that’s a good thing for the stock."
     },
     {
-      "title": "Michael Burry Says the AI Bubble “Has Been Busted.” Gavin Baker Says Nvidia Is Cheap on Any Metric. Who’s Right?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-31T11:56:50Z",
-      "link": "https://www.tikr.com/blog/michael-burry-vs-gavin-baker-nvidia-stock?ref=yahoofinance&tlnk=yf-261231-h27v5jh6&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysMichael Burry says the AI bubble has burst and sees AI capital spending peaking within a year, while Gavin Baker says Nvidia (NVDA:NASDAQ) valued like dot-com Cisco would be worth $25 trillion to $30 tril..."
-    },
-    {
       "title": "Gucci parent CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
       "source": "MarketWatch",
       "published": "2026-12-31T11:49:00Z",
@@ -411,21 +430,6 @@
         "RMS.PA"
       ],
       "summary": "Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn’t care so much about its wealthiest customers."
-    },
-    {
-      "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
-      "source": "MarketWatch",
-      "published": "2026-12-31T11:40:00Z",
-      "link": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "PANW",
-        "LINK-EUR"
-      ],
-      "summary": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected"
     },
     {
       "title": "El petróleo se dispara ante una posible escalada entre EEUU e Irán",
