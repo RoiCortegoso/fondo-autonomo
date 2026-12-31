@@ -1,41 +1,36 @@
 {
-  "last_updated": "2026-12-31T22:31:19Z",
+  "last_updated": "2026-12-31T22:41:20Z",
   "overall_sentiment": -0.048,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "Petrox Resources cierra el primer tramo de su colocación privada a 0,08 dólares",
+      "title": "El CFO de Surgery Partners vende acciones por 1,1 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-31T22:31:19Z",
-      "link": "https://es.investing.com/news/company-news/petrox-resources-cierra-el-primer-tramo-de-su-colocacion-privada-a-008-dolares-93CH-3976839",
+      "published": "2026-12-31T22:41:20Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-surgery-partners-vende-acciones-por-11-millones-de-dolares-93CH-3976852",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Rendimientos canadienses se disparan en medio de venta masiva de bonos; el de 2 años sube más de 70 pb en 2026",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T22:41:20Z",
+      "link": "https://es.investing.com/news/stock-market-news/rendimientos-canadienses-se-disparan-en-medio-de-venta-masiva-de-bonos-el-de-2-anos-sube-mas-de-70-pb-en-2026-3976850",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "AMZN",
-        "ADA-EUR"
+        "TLT"
       ],
       "summary": ""
     },
     {
-      "title": "Acura Pharmaceuticals prorroga acuerdos clave y recibe financiación adicional",
+      "title": "Microbot Medical recibe aviso de Nasdaq por incumplimiento del precio un mínimo de oferta",
       "source": "Investing.com ES",
-      "published": "2026-12-31T22:31:19Z",
-      "link": "https://es.investing.com/news/sec-filings/acura-pharmaceuticals-prorroga-acuerdos-clave-y-recibe-financiacion-adicional-93CH-3976838",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLV",
-        "JNJ",
-        "SAN.PA"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "MindWalk recibe aviso de Nasdaq por precio un mínimo de cotización",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T22:31:19Z",
-      "link": "https://es.investing.com/news/company-news/mindwalk-recibe-aviso-de-nasdaq-por-precio-un-minimo-de-cotizacion-93CH-3976837",
+      "published": "2026-12-31T22:41:20Z",
+      "link": "https://es.investing.com/news/sec-filings/microbot-medical-recibe-aviso-de-nasdaq-por-incumplimiento-del-precio-un-minimo-de-oferta-93CH-3976848",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
@@ -44,76 +39,93 @@
       "summary": ""
     },
     {
-      "title": "Director de GFL Environmental Ven Poole renuncia por motivos de salud",
+      "title": "iHeartMedia recibe aviso de Nasdaq por posible exclusión de cotización",
       "source": "Investing.com ES",
-      "published": "2026-12-31T22:31:19Z",
-      "link": "https://es.investing.com/news/company-news/director-de-gfl-environmental-ven-poole-renuncia-por-motivos-de-salud-93CH-3976836",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "A2Z amplía su programa de recompra de acciones hasta junio de 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T22:31:19Z",
-      "link": "https://es.investing.com/news/company-news/a2z-amplia-su-programa-de-recompra-de-acciones-hasta-junio-de-2027-93CH-3976835",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Bark, Inc. nombra a Andrew Barton como director financiero interino",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T22:31:19Z",
-      "link": "https://es.investing.com/news/sec-filings/bark-inc-nombra-a-andrew-barton-como-director-financiero-interino-93CH-3976834",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El CFO de Analog Devices vende acciones por 535.215 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T22:31:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-cfo-de-analog-devices-vende-acciones-por-535215-dolares-93CH-3976833",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Gran accionista de LENZ Therapeutics compra 576.163 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T22:31:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/gran-accionista-de-lenz-therapeutics-compra-576163-dolares-en-acciones-93CH-3976832",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director de contabilidad de MasTec vende acciones por 188.756 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T22:31:19Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-contabilidad-de-mastec-vende-acciones-por-188756-dolares-93CH-3976831",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "HeartCore Enterprises rescinde acuerdos con Koei Group y Koei Japón",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T22:31:19Z",
-      "link": "https://es.investing.com/news/sec-filings/heartcore-enterprises-rescinde-acuerdos-con-koei-group-y-koei-japon-93CH-3976830",
+      "published": "2026-12-31T22:41:20Z",
+      "link": "https://es.investing.com/news/sec-filings/iheartmedia-recibe-aviso-de-nasdaq-por-posible-exclusion-de-cotizacion-93CH-3976847",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "EWJ"
+        "QQQ"
       ],
       "summary": ""
+    },
+    {
+      "title": "Jaws Mustang Acquisition liquidará y retirará sus acciones el 14 de enero",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T22:41:20Z",
+      "link": "https://es.investing.com/news/sec-filings/jaws-mustang-acquisition-liquidara-y-retirara-sus-acciones-el-14-de-enero-93CH-3976846",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "AMZN"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Directivo de Nelnet vende acciones por valor de 14.490 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T22:41:20Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-nelnet-vende-acciones-por-valor-de-14490-dolares-93CH-3976845",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Propietario de Vital Farms vende 419.274 dólares en acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T22:41:20Z",
+      "link": "https://es.investing.com/news/insider-trading-news/propietario-de-vital-farms-vende-419274-dolares-en-acciones-93CH-3976844",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Eric Oliver compra 347.806 dólares en Cross Timbers Royalty Trust",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T22:41:20Z",
+      "link": "https://es.investing.com/news/insider-trading-news/eric-oliver-compra-347806-dolares-en-cross-timbers-royalty-trust-93CH-3976843",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El director de Mind Technology, Peter Blum, compra acciones por 35.100 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T22:41:20Z",
+      "link": "https://es.investing.com/news/insider-trading-news/el-director-de-mind-technology-peter-blum-compra-acciones-por-35100-dolares-93CH-3976842",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Change Agents Corporation modifica acuerdos de préstamo y emite warrants prefinanciados",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T22:41:20Z",
+      "link": "https://es.investing.com/news/sec-filings/change-agents-corporation-modifica-acuerdos-de-prestamo-y-emite-warrants-prefinanciados-93CH-3976841",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Gary Marcus calls Tesla's robot soccer 'great demo' but is skeptical about AGI",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T22:22:09Z",
+      "link": "https://finance.yahoo.com/video/gary-marcus-calls-teslas-robot-soccer-great-demo-but-is-skeptical-about-agi-222209755.html?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "TSLA",
+        "INTC",
+        "PLTR"
+      ],
+      "summary": "Gary Marcus, founder of Robust.AI and Geometric Intelligence, joins Yahoo Finance's Deirdre Bosa to discuss how AI is not yet smarter than the smartest human, despite talk that AGI could arrive in 2027."
     },
     {
       "title": "GOP aide: House Democrats' AI agenda will be 'very aggressive'",
@@ -296,20 +308,6 @@
         "UBER"
       ],
       "summary": "Key TakeawaysTesla (TSLA) says its Robotaxi fleet has exceeded 20 million estimated autonomous miles, but the company still doesn’t disclose Robotaxi revenue separately. Alphabet (GOOGL) reports Waymo within its Other..."
-    },
-    {
-      "title": "Musk: Grok Is “Exceeding All Publicly Released Frontier Models” on Some Tests. Grok 5’s Beta Must Prove It",
-      "source": "Yahoo Finance",
-      "published": "2026-12-31T20:20:56Z",
-      "link": "https://www.tikr.com/blog/musk-grok-is-exceeding-all-publicly-released-frontier-models-on-some-tests-grok-5s-beta-must-prove-it?ref=yahoofinance&tlnk=yf-261231-cx8ff392&.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysOn Dec. 30, Elon Musk said SpaceX’s new Grok model beats every publicly released frontier model on some of Tesla’s and SpaceX’s own engineering benchmarks."
     },
     {
       "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
