@@ -1,13 +1,43 @@
 {
-  "last_updated": "2026-12-31T12:41:13Z",
-  "overall_sentiment": 0.081,
-  "overall_sentiment_label": "Neutral",
+  "last_updated": "2026-12-31T12:51:25Z",
+  "overall_sentiment": 0.162,
+  "overall_sentiment_label": "Positivo",
   "sources_checked": 4,
   "items": [
     {
+      "title": "¿Por qué sube la acción de Coinbase en la víspera de Año Nuevo?",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T12:51:25Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-la-accion-de-coinbase-en-la-vispera-de-ano-nuevo-93CH-3976585",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué las acciones de Strategy se disparan en Nochevieja?",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T12:51:25Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-strategy-se-disparan-en-nochevieja-93CH-3976584",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Canaccord mantiene el precio objetivo de Annovis Bio en 17 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T12:51:25Z",
+      "link": "https://es.investing.com/news/analyst-ratings/canaccord-mantiene-el-precio-objetivo-de-annovis-bio-en-17-dolares-93CH-3976581",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "¿Por qué cae hoy la acción de Netflix?",
       "source": "Investing.com ES",
-      "published": "2026-12-31T12:41:13Z",
+      "published": "2026-12-31T12:51:25Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-netflix-93CH-3976579",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -19,7 +49,7 @@
     {
       "title": "¿Por qué cae hoy la acción de MiMedx?",
       "source": "Investing.com ES",
-      "published": "2026-12-31T12:41:13Z",
+      "published": "2026-12-31T12:51:25Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-mimedx-93CH-3976578",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -29,7 +59,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Caris Life Sciences?",
       "source": "Investing.com ES",
-      "published": "2026-12-31T12:41:13Z",
+      "published": "2026-12-31T12:51:25Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-caris-life-sciences-93CH-3976577",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -39,7 +69,7 @@
     {
       "title": "Nutriband repasa los avances de 2026 y apunta a presentar el IND en 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-31T12:41:13Z",
+      "published": "2026-12-31T12:51:25Z",
       "link": "https://es.investing.com/news/company-news/nutriband-repasa-los-avances-de-2026-y-apunta-a-presentar-el-ind-en-2027-93CH-3976575",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -49,7 +79,7 @@
     {
       "title": "Patterson-UTI adquirirá la unidad de perforación de Ensign en Argentina por 45 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-31T12:41:13Z",
+      "published": "2026-12-31T12:51:25Z",
       "link": "https://es.investing.com/news/company-news/pattersonuti-adquirira-la-unidad-de-perforacion-de-ensign-en-argentina-por-45-millones-de-dolares-93CH-3976574",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -59,7 +89,7 @@
     {
       "title": "Vision Lithium cierra segundo tramo y recauda 4,75 millones de dólares en total",
       "source": "Investing.com ES",
-      "published": "2026-12-31T12:41:13Z",
+      "published": "2026-12-31T12:51:25Z",
       "link": "https://es.investing.com/news/company-news/vision-lithium-cierra-segundo-tramo-y-recauda-475-millones-de-dolares-en-total-93CH-3976573",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -69,7 +99,7 @@
     {
       "title": "Raymond James añade Solaris Energy Infrastructure a su lista de favoritos",
       "source": "Investing.com ES",
-      "published": "2026-12-31T12:41:13Z",
+      "published": "2026-12-31T12:51:25Z",
       "link": "https://es.investing.com/news/analyst-ratings/raymond-james-anade-solaris-energy-infrastructure-a-su-lista-de-favoritos-93CH-3976571",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -80,36 +110,97 @@
       "summary": ""
     },
     {
-      "title": "Mineros del cobre y valores de ciberseguridad lideran la última sesión de 2026",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T12:41:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/mineros-del-cobre-y-valores-de-ciberseguridad-lideran-ganancias-en-la-ultima-sesion-de-2026-3976570",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "The unlikely driver of value stocks’ dramatic outperformance this year",
+      "source": "MarketWatch",
+      "published": "2026-12-31T12:48:00Z",
+      "link": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [],
-      "summary": ""
+      "summary": "The Russell 1000 Value Index is on track to trounce the Russell Growth Index this year by the widest margin since 2000."
     },
     {
-      "title": "El futuro del dólar como principal divisa mundial",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T12:41:13Z",
-      "link": "https://es.investing.com/news/forex-news/el-futuro-del-dolar-como-principal-divisa-mundial-3976567",
+      "title": "EXCLUSIVE: Hedging Nvidia Chip Costs on Kalshi Is ‘Pure Gambling,’ AI Cloud CEO Says",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T12:45:31Z",
+      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64525572/kalshi-nvidia-gpu-hedging-gambling?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "V"
+        "QQQ",
+        "XLK",
+        "SMH",
+        "NVDA",
+        "ORCL",
+        "QCOM",
+        "INTC",
+        "PLTR",
+        "TSM"
       ],
-      "summary": ""
+      "summary": "Kalshi has pitched its markets as protection against swings in rental prices for Nvidia (NASDAQ:NVDA) chips. Chris Miglino, whose cloud company rents them out, isn’t convinced. \"I mean, I think that hedging on Kalshi..."
     },
     {
-      "title": "BMO Capital analiza los aranceles de la Administración Trump al cobre y el alza de precios",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T12:41:13Z",
-      "link": "https://es.investing.com/news/stock-market-news/bmo-capital-analiza-los-aranceles-de-la-administracion-trump-al-cobre-y-el-alza-de-precios-93CH-3976566",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "Amazon, Alphabet, or Microsoft: Which Is the Best Pick for 2027?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T12:45:01Z",
+      "link": "https://www.fool.com/investing/2026/12/31/amazon-alphabet-or-microsoft-which-is-the-best-pick-for-2027/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "MSFT",
+        "GOOGL",
+        "AMZN",
+        "ORCL"
+      ],
+      "summary": "Cloud computing is a driving force behind all three."
+    },
+    {
+      "title": "Opinion: AI Faces “a Very Rough Start to the New Year,” per Dan Niles. Nvidia Holders Shouldn’t Rush to Buy",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T12:42:40Z",
+      "link": "https://www.tikr.com/blog/opinion-ai-faces-a-very-rough-start-to-the-new-year-per-dan-niles-nvidia-holders-shouldnt-rush-to-buy?ref=yahoofinance&tlnk=yf-261231-6f9rw9v6&.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "PLTR"
+      ],
+      "summary": "Key TakeawaysNvidia (NVDA) closed at $136. 67 on December 30."
+    },
+    {
+      "title": "Google AI Breach Echoes SolarWinds. Here’s What Cybersecurity Stocks Did in the Year After.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T12:39:42Z",
+      "link": "https://247wallst.com/investing/2026/12/31/google-ai-breach-echoes-solarwinds-heres-what-cybersecurity-stocks-did-in-the-year-after/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "GOOGL",
+        "PLTR",
+        "PANW",
+        "LLY",
+        "SOL-EUR"
+      ],
+      "summary": "Cyber stocks added roughly $100 billion after Google disclosed a Gemini code theft, and investors are betting the rally lasts. The last time a trusted tech vendor got breached this loudly, only one of three leaders ca..."
+    },
+    {
+      "title": "Advanced Micro Devices vs. Taiwan Semiconductor Manufacturing: Which Stock Is a Better Buy for 2027?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T12:34:02Z",
+      "link": "https://www.fool.com/coverage/better-buy/2026/12/31/advanced-micro-devices-vs-taiwan-semiconductor-manufacturing-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "SMH",
+        "AVGO",
+        "TXN",
+        "PLTR",
+        "TSM"
+      ],
+      "summary": "Advanced Micro Devices grew revenue 41.9% over its latest 12 months, while Taiwan Semi turned about 51.1% of its revenue into net income."
     },
     {
       "title": "Forget the ‘death cross.’ The stock market just flashed a buy signal.",
@@ -140,6 +231,20 @@
       "summary": "Two questions to take into the new year: How did stocks get cheaper without falling? And what do you make of a 10-year Treasury yielding 5% at the end of year?"
     },
     {
+      "title": "Purpose Investments Inc. Announces 2026 Final Annual Capital Gain and Income Distributions for Purpose Mutual Fund Trusts",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T12:30:00Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/purpose-investments-inc-announces-2026-123000991.html?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "XLK",
+        "GLD",
+        "PLTR"
+      ],
+      "summary": "TORONTO, Dec. 31, 2026 (GLOBE NEWSWIRE) -- Purpose Investments Inc. (“Purpose”) today announced the final annual capital gain and income distributions for the ETF units of its exchange-traded funds structured as mutua..."
+    },
+    {
       "title": "After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027",
       "source": "MarketWatch",
       "published": "2026-12-31T12:30:00Z",
@@ -165,21 +270,17 @@
       "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”"
     },
     {
-      "title": "Qualcomm Fell 13% in 3 Months: Two Wall Street Analysts Expect Roughly 80% Gains From Here",
+      "title": "Warning for Micron: Apple’s Inventory Just Hit a Record $14.5 Billion. Memory Buyers May Have Bought Ahead",
       "source": "Yahoo Finance",
-      "published": "2026-12-31T12:07:44Z",
-      "link": "https://247wallst.com/investing/2026/12/31/qualcomm-fell-13-in-3-months-two-wall-street-analysts-expect-roughly-80-gains-from-here/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "published": "2026-12-31T12:06:52Z",
+      "link": "https://www.tikr.com/blog/warning-for-micron-apples-inventory-just-hit-a-record-14-5-billion-memory-buyers-may-have-bought-ahead?ref=yahoofinance&tlnk=yf-261231-rfpxq6mc&.tsrc=rss",
+      "sentiment_score": 0.333,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLK",
-        "QCOM",
-        "PLTR",
-        "ETH-EUR"
+        "AAPL",
+        "SAP.DE"
       ],
-      "summary": "Qualcomm's phone business is shrinking fast, yet two analysts see a data center and auto pivot that could change everything. Their bet hinges on a single quarter that will test whether the story holds up."
+      "summary": "Key TakeawaysApple ended its fiscal year in September with a record $14. 5 billion of inventory, about 2."
     },
     {
       "title": "Detroit's Dinosaurs Are Learning New Tricks -- About Time!",
@@ -202,20 +303,6 @@
         "TSLA"
       ],
       "summary": "Agility Robotics has $300 million in orders; Xpeng begins humanoid production in January, while Tesla has no named outside customer for its robot line."
-    },
-    {
-      "title": "Should You Buy Qualcomm Stock For Its Cash Yield?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-31T12:00:15Z",
-      "link": "https://www.trefis.com/stock/qcom/articles/640647/should-you-buy-qualcomm-stock-for-its-cash-yield/2026-12-31?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "QCOM",
-        "PLTR"
-      ],
-      "summary": "Qualcomm produces more free cash flow for its price than most companies. That is the money left after a business pays to run and equip itself. Qualcomm's came to about 5% of its market value over the past year, agains..."
     },
     {
       "title": "SuperQ Quantum to Be Featured at CES 2027 Foundry; Unveiling Next-Generation Hardware, Software and Commercial Partnerships",
@@ -264,20 +351,6 @@
       "summary": "Key TakeawaysMichael Burry says the AI bubble has burst and sees AI capital spending peaking within a year, while Gavin Baker says Nvidia (NVDA:NASDAQ) valued like dot-com Cisco would be worth $25 trillion to $30 tril..."
     },
     {
-      "title": "Netskope's Run Rewarded Patience More Than Foresight",
-      "source": "Yahoo Finance",
-      "published": "2026-12-31T11:50:27Z",
-      "link": "https://www.trefis.com/stock/ntsk/articles/640620/netskope-s-run-rewarded-patience-more-than-foresight/2026-12-31?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "When a stock more than doubles in a year, it's easy to assume nobody could have seen it coming. Netskope returned about 147% between December 29, 2025 and December 30, 2026, against about 7% for the S&P 500. The year..."
-    },
-    {
       "title": "Prediction: Nvidia Stock Will Be Worth This Much by Year-End 2027",
       "source": "Yahoo Finance",
       "published": "2026-12-31T11:50:01Z",
@@ -301,59 +374,6 @@
         "RMS.PA"
       ],
       "summary": "Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn’t care so much about its wealthiest customers."
-    },
-    {
-      "title": "Hyperscale Data's Alliance Cloud Services Announces Existing Neocloud Customer Has Completed First Installation of NVIDIA B300 Servers at Michigan Data Center",
-      "source": "Yahoo Finance",
-      "published": "2026-12-31T11:45:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/hyperscale-datas-alliance-cloud-services-114500938.html?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "ORCL",
-        "INTC",
-        "PLTR"
-      ],
-      "summary": "Hyperscale Data, Inc. (NYSE American: GPUS), an artificial intelligence (\"AI\") data center company (\"Hyperscale Data\" or the \"Company\"), today announced that an existing neocloud customer (the \"Existing Customer\") of..."
-    },
-    {
-      "title": "Where Will SoFi Stock Be in 1 Year? Wall Street’s Answer Might Surprise You.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-31T11:42:02Z",
-      "link": "https://www.fool.com/investing/2026/12/31/where-will-sofi-stock-be-in-1-year-wall-street-s-answer-might-surprise-you/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "DIA"
-      ],
-      "summary": "Analysts aren’t too excited about SoFi, but their price target says otherwise."
-    },
-    {
-      "title": "Should You Buy Barrick Stock Or Gold?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-31T11:40:14Z",
-      "link": "https://www.trefis.com/stock/b/articles/638044/buy-barrick-stock-or-gold-which-did-better/2026-12-31?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "GLD"
-      ],
-      "summary": "You want some gold in your portfolio. You can buy GLD, a fund that holds gold bars. Or you can buy Barrick, a company that digs gold up and sells it. Since 2004, one ended up worth more than three times the other."
-    },
-    {
-      "title": "Prediction: Amazon Will Be a $4 Trillion Company in 2027",
-      "source": "Yahoo Finance",
-      "published": "2026-12-31T11:40:02Z",
-      "link": "https://www.fool.com/investing/2026/12/31/prediction-amazon-will-be-a-usd4-trillion-company-in-2027/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "AMZN"
-      ],
-      "summary": "Amazon's path to $4 trillion is clear."
     },
     {
       "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
@@ -404,18 +424,6 @@
         "TM"
       ],
       "summary": "“I don’t like the idea of him being retired while I’m still working.”"
-    },
-    {
-      "title": "7 celebrities who celebrated their success by buying homes for their parents",
-      "source": "MarketWatch",
-      "published": "2026-12-31T10:02:00Z",
-      "link": "https://www.marketwatch.com/story/7-celebrities-who-celebrated-their-success-by-buying-homes-for-their-parents-0f94b6fc?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "VNQ"
-      ],
-      "summary": "For some of the world’s biggest celebrities, the most meaningful real estate purchases of their careers haven’t been the multimillion-dollar mansions they bought for themselves—but the properties they gifted to their..."
     },
     {
       "title": "El petróleo se dispara ante una posible escalada entre EEUU e Irán",
