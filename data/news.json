@@ -1,108 +1,129 @@
 {
-  "last_updated": "2026-12-31T15:01:15Z",
-  "overall_sentiment": -0.062,
+  "last_updated": "2026-12-31T15:11:19Z",
+  "overall_sentiment": -0.119,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "¿Por qué sube hoy la acción de Circle Internet?",
+      "title": "¿Por qué cae hoy la acción de IonQ?",
       "source": "Investing.com ES",
-      "published": "2026-12-31T15:01:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-circle-internet-93CH-3976649",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
+      "published": "2026-12-31T15:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-ionq-93CH-3976666",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Las acciones del Nuveen Municipal Income Opportunities Fund caen a mínimos de 52 semanas en 8,05 dólares",
+      "title": "¿Por qué caen hoy las acciones de Bloom Energy?",
       "source": "Investing.com ES",
-      "published": "2026-12-31T15:01:15Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-del-nuveen-municipal-income-opportunities-fund-caen-a-minimos-de-52-semanas-en-805-dolares-93CH-3976648",
+      "published": "2026-12-31T15:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-bloom-energy-93CH-3976665",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Acción de Enerpac Tool Group alcanza mínimos de 52 semanas en 32,3 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T15:11:19Z",
+      "link": "https://es.investing.com/news/company-news/accion-de-enerpac-tool-group-alcanza-minimos-de-52-semanas-en-323-dolares-93CH-3976664",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Steven Madden alcanza su mínimos de 52 semanas en 28,26 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T15:11:19Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-steven-madden-alcanza-su-minimos-de-52-semanas-en-2826-dolares-93CH-3976663",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de MUC alcanza su mínimos de 52 semanas en 9,17 USD",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T15:11:19Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-muc-alcanza-su-minimos-de-52-semanas-en-917-usd-93CH-3976662",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Melco Resorts & Entertainment cae a mínimos de 52 semanas en 3,52 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T15:11:19Z",
+      "link": "https://es.investing.com/news/company-news/melco-resorts--entertainment-cae-a-minimos-de-52-semanas-en-352-dolares-93CH-3976661",
       "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
-      "matched_tickers": [],
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
       "summary": ""
     },
     {
-      "title": "La acción de Community Financial System toca mínimos de 52 semanas en 51,61 dólares",
+      "title": "La acción de Texas Capital Bancshares toca mínimos de 52 semanas en 79,05 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-31T15:01:15Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-community-financial-system-toca-minimos-de-52-semanas-en-5161-dolares-93CH-3976647",
+      "published": "2026-12-31T15:11:19Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-texas-capital-bancshares-toca-minimos-de-52-semanas-en-7905-dolares-93CH-3976660",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "La acción de QXO alcanza su mínimos de 52 semanas en 10,01 dólares",
+      "title": "¿Por qué caen hoy las acciones de GE Aerospace?",
       "source": "Investing.com ES",
-      "published": "2026-12-31T15:01:15Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-qxo-alcanza-su-minimos-de-52-semanas-en-1001-dolares-93CH-3976646",
+      "published": "2026-12-31T15:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-ge-aerospace-93CH-3976658",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "BA",
+        "GE",
+        "AIR.PA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Nuveen Municipal Credit Income toca mínimos de 52 semanas en 9,88 USD",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T15:11:19Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-nuveen-municipal-credit-income-toca-minimos-de-52-semanas-en-988-usd-93CH-3976657",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "La acción de FB Financial alcanza un mínimos de 52 semanas en 42,45 dólares",
+      "title": "Las acciones de International Bancshares alcanzan mínimos de 52 semanas a 57,32 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-31T15:01:15Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-fb-financial-alcanza-un-minimos-de-52-semanas-en-4245-dolares-93CH-3976645",
+      "published": "2026-12-31T15:11:19Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-international-bancshares-alcanzan-minimos-de-52-semanas-a-5732-dolares-93CH-3976656",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Las acciones de Figma alcanzan mínimos de 52 semanas a 13,62 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T15:01:15Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-figma-alcanzan-minimos-de-52-semanas-a-1362-dolares-93CH-3976644",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Meritage Homes Corp toca mínimos de 52 semanas en 54,37 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T15:01:15Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-meritage-homes-corp-toca-minimos-de-52-semanas-en-5437-dolares-93CH-3976643",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Wedbush: las fusiones y la IA impulsan la ciberseguridad",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T15:01:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/wedbush-las-fusiones-y-la-ia-impulsan-la-ciberseguridad-93CH-3976642",
+      "title": "Medicare says it’s ‘crushing’ waste, fraud and abuse with AI-backed prior authorizations",
+      "source": "MarketWatch",
+      "published": "2026-12-31T15:03:00Z",
+      "link": "https://www.marketwatch.com/story/medicare-says-its-crushing-waste-fraud-and-abuse-with-ai-backed-prior-authorizations-2d4da186?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Renasant Corporation toca mínimos de 52 semanas en 32,34 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T15:01:15Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-renasant-corporation-toca-minimos-de-52-semanas-en-3234-dolares-93CH-3976641",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Freedom Broker inicia cobertura de Gulfport Energy con compra y objetivo de 208 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T15:01:15Z",
-      "link": "https://es.investing.com/news/analyst-ratings/freedom-broker-inicia-cobertura-de-gulfport-energy-con-compra-y-objetivo-de-208-dolares-93CH-3976640",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "BAC"
+      ],
+      "summary": "Critics are raising concerns about denials of care and lack of information about appeals."
     },
     {
       "title": "Broadcom Is Reportedly Lending Oracle Up to $15.7 Billion",
@@ -387,18 +408,6 @@
         "SOL-EUR"
       ],
       "summary": "Key TakeawaysElon Musk replied “Solid state transformers are the future” to a post arguing that Tesla’s Powercore can decide how fast AI data centers get built. Powercore puts a transformer, an inverter and a breaker..."
-    },
-    {
-      "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
-      "source": "MarketWatch",
-      "published": "2026-12-31T13:30:00Z",
-      "link": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "LLY"
-      ],
-      "summary": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security"
     },
     {
       "title": "El Euríbor despide el año en el 3,335%, su nivel más alto desde julio de 2024",
