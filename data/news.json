@@ -1,13 +1,114 @@
 {
-  "last_updated": "2026-12-31T12:01:19Z",
-  "overall_sentiment": 0.029,
+  "last_updated": "2026-12-31T12:11:10Z",
+  "overall_sentiment": 0.086,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Raymond James añade Solaris Energy Infrastructure a su lista de favoritos",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T12:11:10Z",
+      "link": "https://es.investing.com/news/analyst-ratings/raymond-james-anade-solaris-energy-infrastructure-a-su-lista-de-favoritos-93CH-3976571",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "CAT",
+        "SOL-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Mineros del cobre y valores de ciberseguridad lideran la última sesión de 2026",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T12:11:10Z",
+      "link": "https://es.investing.com/news/stock-market-news/mineros-del-cobre-y-valores-de-ciberseguridad-lideran-ganancias-en-la-ultima-sesion-de-2026-3976570",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El futuro del dólar como principal divisa mundial",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T12:11:10Z",
+      "link": "https://es.investing.com/news/forex-news/el-futuro-del-dolar-como-principal-divisa-mundial-3976567",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "V"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "BMO Capital analiza los aranceles de la Administración Trump al cobre y el alza de precios",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T12:11:10Z",
+      "link": "https://es.investing.com/news/stock-market-news/bmo-capital-analiza-los-aranceles-de-la-administracion-trump-al-cobre-y-el-alza-de-precios-93CH-3976566",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Siddhi Acquisition Corp recibe aviso de Nasdaq por incumplimiento de requisito de accionistas",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T12:11:10Z",
+      "link": "https://es.investing.com/news/sec-filings/siddhi-acquisition-corp-recibe-aviso-de-nasdaq-por-incumplimiento-de-requisito-de-accionistas-93CH-3976564",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Lilly ofrece descuento en Zepbound para pacientes sin seguro en 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T12:11:10Z",
+      "link": "https://es.investing.com/news/company-news/lilly-ofrece-descuento-en-zepbound-para-pacientes-sin-seguro-en-2027-93CH-3976563",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "LLY"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Cliente de Hyperscale Data instala servidores NVIDIA B300 en Míchigan",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T12:11:10Z",
+      "link": "https://es.investing.com/news/company-news/cliente-de-hyperscale-data-instala-servidores-nvidia-b300-en-michigan-93CH-3976562",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Guggenheim mantiene su calificación Neutral en AAR Corp. antes de resultados",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T12:11:10Z",
+      "link": "https://es.investing.com/news/analyst-ratings/guggenheim-mantiene-su-calificacion-neutral-en-aar-corp-antes-de-resultados-93CH-3976561",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "T1 Energy anuncia la dimisión de un consejero y nombra nuevo director de operaciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T12:11:10Z",
+      "link": "https://es.investing.com/news/sec-filings/t1-energy-anuncia-la-dimision-de-un-consejero-y-nombra-nuevo-director-de-operaciones-93CH-3976559",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "Las acciones de Caris Life Sciences suben tras su inclusión en el S&P SmallCap 600",
       "source": "Investing.com ES",
-      "published": "2026-12-31T12:01:19Z",
+      "published": "2026-12-31T12:11:10Z",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-caris-life-sciences-suben-tras-su-inclusion-en-el-sp-smallcap-600-93CH-3976558",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -15,107 +116,33 @@
       "summary": ""
     },
     {
-      "title": "Los accionistas de Celularity aprueban candidato al consejo y plan de acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T12:01:19Z",
-      "link": "https://es.investing.com/news/sec-filings/los-accionistas-de-celularity-aprueban-candidato-al-consejo-y-plan-de-acciones-93CH-3976557",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Morgan Stanley prevé tres subidas de tipos de la Fed en 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T12:01:19Z",
-      "link": "https://es.investing.com/news/economy-news/morgan-stanley-preve-tres-subidas-de-tipos-de-la-fed-en-2027-3976555",
+      "title": "Why Elon Musk’s $1 trillion target for SpaceX revenue in 2027 isn’t as ‘outlandish’ as it sounds",
+      "source": "MarketWatch",
+      "published": "2026-12-31T12:00:00Z",
+      "link": "https://www.marketwatch.com/story/why-elon-musks-1-trillion-target-for-spacex-revenue-in-2027-isnt-as-outlandish-as-it-sounds-5f48c2e1?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "SPY"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Armlogi Holding nombra dos nuevos directores tras varias renuncias",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T12:01:19Z",
-      "link": "https://es.investing.com/news/sec-filings/armlogi-holding-nombra-dos-nuevos-directores-tras-varias-renuncias-93CH-3976554",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "H.C. Wainwright mantiene el precio objetivo de Savara en 9 dólares tras el retraso regulatorio en el Reino Unido",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T12:01:19Z",
-      "link": "https://es.investing.com/news/analyst-ratings/hc-wainwright-mantiene-el-precio-objetivo-de-savara-en-9-dolares-tras-el-retraso-regulatorio-en-el-reino-unido-93CH-3976553",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
+        "SPY",
+        "DIA",
         "XLK",
-        "PLTR"
+        "TSLA",
+        "PLTR",
+        "CAT"
       ],
-      "summary": ""
+      "summary": "Wall Street sees SpaceX as more an AI infrastructure company than a rocket-launch company — and that’s a good thing for the stock."
     },
     {
-      "title": "Genvor suscribe acuerdos de financiación puente por 150.000 dólares con warrants",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T12:01:19Z",
-      "link": "https://es.investing.com/news/sec-filings/genvor-suscribe-acuerdos-de-financiacion-puente-por-150000-dolares-con-warrants-93CH-3976551",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
+      "title": "Prediction: Nvidia Stock Will Be Worth This Much by Year-End 2027",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T11:50:01Z",
+      "link": "https://www.fool.com/investing/2026/12/31/prediction-nvidia-stock-will-be-worth-this-much-by-year-end-2027/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
       "matched_tickers": [
-        "NVO"
+        "NVDA"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Heron Therapeutics recibe aviso de exclusión de Nasdaq y solicita audiencia",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T12:01:19Z",
-      "link": "https://es.investing.com/news/sec-filings/heron-therapeutics-recibe-aviso-de-exclusion-de-nasdaq-y-solicita-audiencia-93CH-3976550",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "SOL-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Flux Power informa sobre su posible retorno al cumplimiento de acciones en Nasdaq tras colocaciones privadas",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T12:01:19Z",
-      "link": "https://es.investing.com/news/sec-filings/flux-power-informa-sobre-su-posible-retorno-al-cumplimiento-de-acciones-en-nasdaq-tras-colocaciones-privadas-93CH-3976549",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "QQQ",
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Xcel Energy firma un acuerdo energético de 20 años con un hiperescalador para un gran centro de datos",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T12:01:19Z",
-      "link": "https://es.investing.com/news/sec-filings/xcel-energy-firma-un-acuerdo-energetico-de-20-anos-con-un-hiperescalador-para-un-gran-centro-de-datos-93CH-3976548",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "News Corp actualiza su programa de recompra de acciones por 1.000 millones de dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T12:01:19Z",
-      "link": "https://es.investing.com/news/sec-filings/news-corp-actualiza-su-programa-de-recompra-de-acciones-por-1000-millones-de-dolares-93CH-3976547",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "Congressional scrutiny of Jensen Huang could matter more than the company's blowout growth."
     },
     {
       "title": "Gucci parent CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
@@ -158,6 +185,18 @@
         "DIA"
       ],
       "summary": "Analysts aren’t too excited about SoFi, but their price target says otherwise."
+    },
+    {
+      "title": "Should You Buy Barrick Stock Or Gold?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T11:40:14Z",
+      "link": "https://www.trefis.com/stock/b/articles/638044/buy-barrick-stock-or-gold-which-did-better/2026-12-31?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "GLD"
+      ],
+      "summary": "You want some gold in your portfolio. You can buy GLD, a fund that holds gold bars. Or you can buy Barrick, a company that digs gold up and sells it. Since 2004, one ended up worth more than three times the other."
     },
     {
       "title": "Prediction: Amazon Will Be a $4 Trillion Company in 2027",
@@ -281,6 +320,18 @@
       "summary": "Key TakeawaysWall Street’s capex consensus for Meta Platforms (META:NASDAQ), Alphabet (GOOG), Amazon (AMZN:NASDAQ), Microsoft (MSFT:NASDAQ) and Oracle across 2026 and 2027 rose about $800 billion this year, to about $..."
     },
     {
+      "title": "Ouch: Nvidia Dead Money “for the Next Two Quarters,” per Bryn Talkington. Cheaper Entry Point Incoming?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T11:08:28Z",
+      "link": "https://www.tikr.com/blog/ouch-nvidia-dead-money-for-the-next-two-quarters-per-bryn-talkington-cheaper-entry-point-incoming?ref=yahoofinance&tlnk=yf-261231-9cxgjj69&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVDA"
+      ],
+      "summary": "Key TakeawaysNvidia (NVDA) closed at $136. 67 on December 30."
+    },
+    {
       "title": "Evercore Sees S&P 500 Surging 18% to 8,800 in 2027 -- Nvidia Could Lead the Rally",
       "source": "Yahoo Finance",
       "published": "2026-12-31T11:07:37Z",
@@ -308,50 +359,6 @@
         "PLTR"
       ],
       "summary": "AMD's $8.5 Billion Data Center Business Could Be Just the Beginning as 2027 Growth Accelerates"
-    },
-    {
-      "title": "Can Tesla Stock Fall 40%?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-31T11:00:20Z",
-      "link": "https://www.trefis.com/stock/tsla/articles/640640/can-tesla-stock-fall-40/2026-12-31?.tsrc=rss",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "XLK",
-        "TSLA",
-        "PLTR"
-      ],
-      "summary": "Tesla stock closed at about $388 on Wednesday, roughly 16% below its highest close of the past year. That slide was Tesla's own, since the S&P 500 gained about 6% over the same year, so a market-wide sell-off now woul..."
-    },
-    {
-      "title": "6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more",
-      "source": "Yahoo Finance",
-      "published": "2026-12-31T11:00:00Z",
-      "link": "https://finance.yahoo.com/technology/article/6-predictions-for-2027-volatility-fed-woes-openai-booming-and-more-110000659.html?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SPY",
-        "XLK",
-        "MSFT",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "From Jensen Huang's ouster to the S&P 500 rocketing to 9000, we have reasons to believe 2027 is going to be a wild year."
-    },
-    {
-      "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
-      "source": "Yahoo Finance",
-      "published": "2026-12-31T11:00:00Z",
-      "link": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "NVDA",
-        "LLY"
-      ],
-      "summary": "Nvidia got knocked off the top of the stock market in 2026. Here's what happened to other top stocks that took similar dives in previous years."
     },
     {
       "title": "7 celebrities who celebrated their success by buying homes for their parents",
@@ -452,20 +459,6 @@
         "FER.MC"
       ],
       "summary": "El Ibex titubea en los últimos minutos de cotización de 2026. Pero hay una compañía que sobresale sobre el resto, con un alza superior al 91% desde el inicio del ejercicio. Cuenta con el apoyo de la mayoría de los exp..."
-    },
-    {
-      "title": "El año de la institucionalización de las criptomonedas",
-      "source": "Expansión Mercados",
-      "published": "2026-12-31T00:11:48Z",
-      "link": "https://www.expansion.com/mercados/criptomonedas/2026/12/31/ano-institucionalizacion-criptomonedas.html",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "BTC-EUR",
-        "ETH-EUR",
-        "SOL-EUR"
-      ],
-      "summary": "La normativa MiCA en Europa ha ayudado a una mayor adopción de los activos digitales por parte de las grandes entidades. En Estados Unidos, los obstáculos a la legislación cripto no han frenado la adopción. Leer"
     }
   ]
 }
