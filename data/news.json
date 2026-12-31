@@ -1,127 +1,114 @@
 {
-  "last_updated": "2026-12-31T21:31:12Z",
-  "overall_sentiment": -0.048,
+  "last_updated": "2026-12-31T21:41:10Z",
+  "overall_sentiment": -0.019,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
-      "title": "AIBotics amplía el plazo de adquisición de Empulser hasta febrero de 2027",
+      "title": "ARK de Cathie Wood vende acciones de Intuitive Machines y compra Rocket Lab",
       "source": "Investing.com ES",
-      "published": "2026-12-31T21:31:12Z",
-      "link": "https://es.investing.com/news/company-news/aibotics-amplia-el-plazo-de-adquisicion-de-empulser-hasta-febrero-de-2027-93CH-3976780",
+      "published": "2026-12-31T21:41:10Z",
+      "link": "https://es.investing.com/news/company-news/ark-de-cathie-wood-vende-acciones-de-intuitive-machines-y-compra-rocket-lab-93CH-3976806",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "XLK",
-        "PLTR"
+        "CAT"
       ],
       "summary": ""
     },
     {
-      "title": "IPG Photonics completa la adquisición de Lumibird Medical",
+      "title": "Los accionistas de TAO Synergies aprueban director y plan de acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-31T21:31:12Z",
-      "link": "https://es.investing.com/news/company-news/ipg-photonics-completa-la-adquisicion-de-lumibird-medical-93CH-3976779",
+      "published": "2026-12-31T21:41:10Z",
+      "link": "https://es.investing.com/news/sec-filings/los-accionistas-de-tao-synergies-aprueban-director-y-plan-de-acciones-93CH-3976804",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Angel Studios modifica su acuerdo de fusión con Black Autumn Show y ajusta los términos de cierre",
+      "title": "Accionistas de Veea aprueban director, plan de acciones y auditor",
       "source": "Investing.com ES",
-      "published": "2026-12-31T21:31:12Z",
-      "link": "https://es.investing.com/news/sec-filings/angel-studios-modifica-su-acuerdo-de-fusion-con-black-autumn-show-y-ajusta-los-terminos-de-cierre-93CH-3976778",
+      "published": "2026-12-31T21:41:10Z",
+      "link": "https://es.investing.com/news/sec-filings/accionistas-de-veea-aprueban-director-plan-de-acciones-y-auditor-93CH-3976802",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Bank of America vende 44.550 dólares en el fondo municipal Neuberger",
+      "title": "Los accionistas de Ensysce aprueban la propuesta de contrasplit",
       "source": "Investing.com ES",
-      "published": "2026-12-31T21:31:12Z",
-      "link": "https://es.investing.com/news/insider-trading-news/bank-of-america-vende-44550-dolares-en-el-fondo-municipal-neuberger-93CH-3976776",
+      "published": "2026-12-31T21:41:10Z",
+      "link": "https://es.investing.com/news/company-news/los-accionistas-de-ensysce-aprueban-la-propuesta-de-contrasplit-93CH-3976801",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Fusión AWK y WTRG recibe aprobación regulatoria en Carolina del Norte",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T21:41:10Z",
+      "link": "https://es.investing.com/news/company-news/fusion-awk-y-wtrg-recibe-aprobacion-regulatoria-en-carolina-del-norte-93CH-3976800",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "UBER",
         "BAC"
       ],
       "summary": ""
     },
     {
-      "title": "Freeport-McMoRan respaldada por Goldman Sachs ante los aranceles al cobre",
+      "title": "Alliance Entertainment obtiene patente y resuelve litigio en Delaware",
       "source": "Investing.com ES",
-      "published": "2026-12-31T21:31:12Z",
-      "link": "https://es.investing.com/news/analyst-ratings/freeportmcmoran-respaldada-por-goldman-sachs-ante-los-aranceles-al-cobre-93CH-3976773",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "GLD",
-        "GS",
-        "ADA-EUR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "CN Healthy Food Tech Group fija fecha de junta anual y plazos para propuestas",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T21:31:12Z",
-      "link": "https://es.investing.com/news/sec-filings/cn-healthy-food-tech-group-fija-fecha-de-junta-anual-y-plazos-para-propuestas-93CH-3976770",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de W P Carey alcanza un mínimos de 52 semanas en 62,17 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T21:31:12Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-w-p-carey-alcanza-un-minimos-de-52-semanas-en-6217-dolares-93CH-3976769",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La FAA firma un nuevo acuerdo tecnológico con Air Space Intelligence",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T21:31:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/la-faa-firma-un-nuevo-acuerdo-tecnologico-con-air-space-intelligence-3976768",
+      "published": "2026-12-31T21:41:10Z",
+      "link": "https://es.investing.com/news/sec-filings/alliance-entertainment-obtiene-patente-y-resuelve-litigio-en-delaware-93CH-3976799",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
         "XLK",
-        "INTC",
         "PLTR"
       ],
       "summary": ""
     },
     {
-      "title": "CTT Pharmaceutical Holdings nombra a Jerry Brocki como miembro independiente del consejo",
+      "title": "Director ejecutivo de Adicet Bio reporta ventas de 684 dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-31T21:31:12Z",
-      "link": "https://es.investing.com/news/sec-filings/ctt-pharmaceutical-holdings-nombra-a-jerry-brocki-como-miembro-independiente-del-consejo-93CH-3976763",
+      "published": "2026-12-31T21:41:10Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutivo-de-adicet-bio-reporta-ventas-de-684-dolares-en-acciones-93CH-3976794",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLV",
-        "JNJ",
-        "SAN.PA"
-      ],
+      "matched_tickers": [],
       "summary": ""
     },
     {
-      "title": "Más allá de Nvidia y Anthropic: 6 acciones para vigilar en 2027",
+      "title": "Director de Dorman Products Steven Berman vende 1,03 millones de dólares en acciones",
       "source": "Investing.com ES",
-      "published": "2026-12-31T21:31:12Z",
-      "link": "https://es.investing.com/news/stock-market-news/mas-alla-de-nvidia-y-anthropic-6-acciones-a-seguir-en-2027-3976764",
+      "published": "2026-12-31T21:41:10Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-dorman-products-steven-berman-vende-103-millones-de-dolares-en-acciones-93CH-3976793",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director ejecutiva de Sound Financial Bancorp vende acciones por 39.294 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T21:41:10Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-ejecutiva-de-sound-financial-bancorp-vende-acciones-por-39294-dolares-93CH-3976792",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Directivo de Blend Labs Winnie Ling vende 2.700 dólares en acciones ordinarias",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T21:41:10Z",
+      "link": "https://es.investing.com/news/insider-trading-news/directivo-de-blend-labs-winnie-ling-vende-2700-dolares-en-acciones-ordinarias-93CH-3976791",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
       "summary": ""
     },
     {
