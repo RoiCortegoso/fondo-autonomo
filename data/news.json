@@ -1,13 +1,62 @@
 {
-  "last_updated": "2026-12-31T10:21:20Z",
-  "overall_sentiment": 0.162,
-  "overall_sentiment_label": "Positivo",
+  "last_updated": "2026-12-31T10:31:17Z",
+  "overall_sentiment": 0.133,
+  "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Calificación de Snap reiterada por B.Riley tras acuerdo sobre seguridad juvenil",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T10:31:17Z",
+      "link": "https://es.investing.com/news/analyst-ratings/calificacion-de-snap-reiterada-por-briley-tras-acuerdo-sobre-seguridad-juvenil-93CH-3976512",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Stifel mantiene su calificación de Hold en Nike por inventario y BPA",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T10:31:17Z",
+      "link": "https://es.investing.com/news/analyst-ratings/stifel-mantiene-su-calificacion-de-hold-en-nike-por-inventario-y-bpa-93CH-3976509",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "SOLAI venderá su centro de datos de minería cripto en Etiopía por 800.000 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T10:31:17Z",
+      "link": "https://es.investing.com/news/company-news/solai-vendera-su-centro-de-datos-de-mineria-cripto-en-etiopia-por-800000-dolares-93CH-3976505",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR",
+        "SOL-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Gamehaus recupera el cumplimiento del precio un mínimo en Nasdaq",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T10:31:17Z",
+      "link": "https://es.investing.com/news/company-news/gamehaus-recupera-el-cumplimiento-del-precio-un-minimo-en-nasdaq-93CH-3976504",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ"
+      ],
+      "summary": ""
+    },
+    {
       "title": "¿Por qué se dispara hoy la acción de Rubrik?",
       "source": "Investing.com ES",
-      "published": "2026-12-31T10:21:20Z",
+      "published": "2026-12-31T10:31:17Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-rubrik-93CH-3976502",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +66,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Cloudflare?",
       "source": "Investing.com ES",
-      "published": "2026-12-31T10:21:20Z",
+      "published": "2026-12-31T10:31:17Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-cloudflare-93CH-3976500",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -29,7 +78,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Palo Alto Networks?",
       "source": "Investing.com ES",
-      "published": "2026-12-31T10:21:20Z",
+      "published": "2026-12-31T10:31:17Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-palo-alto-networks-93CH-3976499",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -41,7 +90,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Okta?",
       "source": "Investing.com ES",
-      "published": "2026-12-31T10:21:20Z",
+      "published": "2026-12-31T10:31:17Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-okta-93CH-3976498",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -51,7 +100,7 @@
     {
       "title": "¿Por qué sube hoy la acción de CrowdStrike?",
       "source": "Investing.com ES",
-      "published": "2026-12-31T10:21:20Z",
+      "published": "2026-12-31T10:31:17Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-crowdstrike-93CH-3976497",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -61,51 +110,8 @@
     {
       "title": "La libra esterlina se encamina a su peor año desde 2022 mientras el dólar domina",
       "source": "Investing.com ES",
-      "published": "2026-12-31T10:21:20Z",
+      "published": "2026-12-31T10:31:17Z",
       "link": "https://es.investing.com/news/forex-news/la-libra-esterlina-se-encamina-a-su-peor-ano-desde-2022-mientras-el-dolar-domina-3976501",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El gas europeo sube por nuevos ataques a Irán y cierra 2026 con un alza del 130%",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T10:21:20Z",
-      "link": "https://es.investing.com/news/commodities-news/el-gas-europeo-sube-por-nuevos-ataques-a-iran-y-cierra-2026-con-un-alza-del-130-3976495",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué las acciones de Teck Resources se disparan hoy?",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T10:21:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-teck-resources-se-disparan-hoy-93CH-3976491",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las acciones de ciberseguridad amplían su rally tras incidentes en Google y Anthropic",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T10:21:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-ciberseguridad-amplian-su-rally-tras-incidentes-en-google-y-anthropic-3976493",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "GOOGL",
-        "LLY"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué las acciones de Freeport-McMoRan se disparan hoy?",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T10:21:20Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-freeportmcmoran-se-disparan-hoy-93CH-3976490",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
