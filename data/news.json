@@ -1,13 +1,106 @@
 {
-  "last_updated": "2026-12-31T11:45:11Z",
-  "overall_sentiment": -0.014,
+  "last_updated": "2026-12-31T11:51:14Z",
+  "overall_sentiment": 0.029,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Las acciones de Caris Life Sciences suben tras su inclusión en el S&P SmallCap 600",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T11:51:14Z",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-caris-life-sciences-suben-tras-su-inclusion-en-el-sp-smallcap-600-93CH-3976558",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Los accionistas de Celularity aprueban candidato al consejo y plan de acciones",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T11:51:14Z",
+      "link": "https://es.investing.com/news/sec-filings/los-accionistas-de-celularity-aprueban-candidato-al-consejo-y-plan-de-acciones-93CH-3976557",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Morgan Stanley prevé tres subidas de tipos de la Fed en 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T11:51:14Z",
+      "link": "https://es.investing.com/news/economy-news/morgan-stanley-preve-tres-subidas-de-tipos-de-la-fed-en-2027-3976555",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Armlogi Holding nombra dos nuevos directores tras varias renuncias",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T11:51:14Z",
+      "link": "https://es.investing.com/news/sec-filings/armlogi-holding-nombra-dos-nuevos-directores-tras-varias-renuncias-93CH-3976554",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "H.C. Wainwright mantiene el precio objetivo de Savara en 9 dólares tras el retraso regulatorio en el Reino Unido",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T11:51:14Z",
+      "link": "https://es.investing.com/news/analyst-ratings/hc-wainwright-mantiene-el-precio-objetivo-de-savara-en-9-dolares-tras-el-retraso-regulatorio-en-el-reino-unido-93CH-3976553",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Genvor suscribe acuerdos de financiación puente por 150.000 dólares con warrants",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T11:51:14Z",
+      "link": "https://es.investing.com/news/sec-filings/genvor-suscribe-acuerdos-de-financiacion-puente-por-150000-dolares-con-warrants-93CH-3976551",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "NVO"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Heron Therapeutics recibe aviso de exclusión de Nasdaq y solicita audiencia",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T11:51:14Z",
+      "link": "https://es.investing.com/news/sec-filings/heron-therapeutics-recibe-aviso-de-exclusion-de-nasdaq-y-solicita-audiencia-93CH-3976550",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "SOL-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Flux Power informa sobre su posible retorno al cumplimiento de acciones en Nasdaq tras colocaciones privadas",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T11:51:14Z",
+      "link": "https://es.investing.com/news/sec-filings/flux-power-informa-sobre-su-posible-retorno-al-cumplimiento-de-acciones-en-nasdaq-tras-colocaciones-privadas-93CH-3976549",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "QQQ",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Xcel Energy firma un acuerdo energético de 20 años con un hiperescalador para un gran centro de datos",
       "source": "Investing.com ES",
-      "published": "2026-12-31T11:45:11Z",
+      "published": "2026-12-31T11:51:14Z",
       "link": "https://es.investing.com/news/sec-filings/xcel-energy-firma-un-acuerdo-energetico-de-20-anos-con-un-hiperescalador-para-un-gran-centro-de-datos-93CH-3976548",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +110,7 @@
     {
       "title": "News Corp actualiza su programa de recompra de acciones por 1.000 millones de dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-31T11:45:11Z",
+      "published": "2026-12-31T11:51:14Z",
       "link": "https://es.investing.com/news/sec-filings/news-corp-actualiza-su-programa-de-recompra-de-acciones-por-1000-millones-de-dolares-93CH-3976547",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -25,91 +118,42 @@
       "summary": ""
     },
     {
-      "title": "SC II Acquisition nombra a Scott Silverman director; Rachel Vidal Regev dimite",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T11:45:11Z",
-      "link": "https://es.investing.com/news/sec-filings/sc-ii-acquisition-nombra-a-scott-silverman-director-rachel-vidal-regev-dimite-93CH-3976545",
+      "title": "Gucci parent CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
+      "source": "MarketWatch",
+      "published": "2026-12-31T11:49:00Z",
+      "link": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "SLV"
+        "MC.PA",
+        "RMS.PA"
       ],
-      "summary": ""
+      "summary": "Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn’t care so much about its wealthiest customers."
     },
     {
-      "title": "BTIG reitera su valoración sobre Praxis Precision Medicine antes de la PDUFA de ulixa",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T11:45:11Z",
-      "link": "https://es.investing.com/news/analyst-ratings/btig-reitera-su-valoracion-sobre-praxis-precision-medicine-antes-de-la-pdufa-de-ulixa-93CH-3976543",
+      "title": "Where Will SoFi Stock Be in 1 Year? Wall Street’s Answer Might Surprise You.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T11:42:02Z",
+      "link": "https://www.fool.com/investing/2026/12/31/where-will-sofi-stock-be-in-1-year-wall-street-s-answer-might-surprise-you/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "VNQ"
+        "SPY",
+        "DIA"
       ],
-      "summary": ""
+      "summary": "Analysts aren’t too excited about SoFi, but their price target says otherwise."
     },
     {
-      "title": "Las acciones de Amphastar subieron un 63% tras la señal de infravaloración de InvestingPro",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T11:45:11Z",
-      "link": "https://es.investing.com/news/investment-ideas/las-acciones-de-amphastar-subieron-un-63-tras-la-senal-de-infravaloracion-de-investingpro-93CH-3976542",
+      "title": "Prediction: Amazon Will Be a $4 Trillion Company in 2027",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T11:40:02Z",
+      "link": "https://www.fool.com/investing/2026/12/31/prediction-amazon-will-be-a-usd4-trillion-company-in-2027/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El nuevo director ejecutivo de TurboGen compra acciones antes de asumir el cargo",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T11:45:11Z",
-      "link": "https://es.investing.com/news/company-news/el-nuevo-director-ejecutivo-de-turbogen-compra-acciones-antes-de-asumir-el-cargo-93CH-3976537",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Astera Labs: Fair Value predijo una caída del 42%",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T11:45:11Z",
-      "link": "https://es.investing.com/news/investment-ideas/astera-labs-fair-value-predijo-una-caida-del-42-93CH-3976536",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
       "matched_tickers": [
-        "XLK",
-        "PLTR"
+        "AMZN"
       ],
-      "summary": ""
-    },
-    {
-      "title": "BTIG eleva el precio objetivo de Quantinuum a 90 dólares por su liderazgo en qubits",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T11:45:11Z",
-      "link": "https://es.investing.com/news/analyst-ratings/btig-eleva-el-precio-objetivo-de-quantinuum-a-90-dolares-por-su-liderazgo-en-qubits-93CH-3976535",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Perspectivas de Citi para acciones de EE.UU. en 2027",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T11:45:11Z",
-      "link": "https://es.investing.com/news/stock-market-news/perspectivas-de-citi-para-acciones-de-eeuu-en-2027-3976538",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Raymond James recorta el precio objetivo de FBK a 58 dólares por pérdidas crediticias",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T11:45:11Z",
-      "link": "https://es.investing.com/news/analyst-ratings/raymond-james-recorta-el-precio-objetivo-de-fbk-a-58-dolares-por-perdidas-crediticias-93CH-3976533",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "summary": "Amazon's path to $4 trillion is clear."
     },
     {
       "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
@@ -309,31 +353,6 @@
       "summary": "A new report raises questions about how a Singapore-based Nvidia customer expanded its AI chip business."
     },
     {
-      "title": "I Asked AI to Pick 7 Stocks for 2027. Surprisingly, the Results Weren’t Half Bad",
-      "source": "Yahoo Finance",
-      "published": "2026-12-31T10:31:02Z",
-      "link": "https://www.fool.com/investing/2026/12/31/i-asked-ai-to-pick-7-stocks-for-2027-surprisingly-the-results-weren-t-half-bad/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Two chatbots, one assignment, four identical picks."
-    },
-    {
-      "title": "Warren Buffett's Successor, Greg Abel, Enters 2027 With 61% of Berkshire Hathaway's $352 Billion Portfolio in 5 Unstoppable Stocks",
-      "source": "Yahoo Finance",
-      "published": "2026-12-31T10:26:02Z",
-      "link": "https://www.fool.com/investing/2026/12/31/warren-buffett-successor-greg-abel-enters-2027-with-61-berkshire-hathaway-352-billion-portfolio-5-unstoppable-stocks/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "BRK-B"
-      ],
-      "summary": "Berkshire’s new boss has more than $215 billion of his company’s assets invested in five time-tested companies."
-    },
-    {
       "title": "7 celebrities who celebrated their success by buying homes for their parents",
       "source": "MarketWatch",
       "published": "2026-12-31T10:02:00Z",
@@ -414,19 +433,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "“He has given them until March 2027 to move out.”"
-    },
-    {
-      "title": "Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
-      "source": "MarketWatch",
-      "published": "2026-12-31T00:22:00Z",
-      "link": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "MC.PA",
-        "RMS.PA"
-      ],
-      "summary": "Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn’t care so much about its wealthiest customers."
     },
     {
       "title": "El mayor goleador del Ibex este 2026 tiene fuerza para subir más del 10%",
