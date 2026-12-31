@@ -1,13 +1,65 @@
 {
-  "last_updated": "2026-12-31T09:21:23Z",
-  "overall_sentiment": 0.157,
-  "overall_sentiment_label": "Positivo",
+  "last_updated": "2026-12-31T09:31:18Z",
+  "overall_sentiment": 0.114,
+  "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "¿Por qué las acciones de Freeport-McMoRan se disparan hoy?",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T09:31:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-freeportmcmoran-se-disparan-hoy-93CH-3976490",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué las acciones de Southern Copper se disparan hoy?",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T09:31:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-southern-copper-se-disparan-hoy-93CH-3976489",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué se dispara hoy la acción Clase B de Teck Resources?",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T09:31:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-clase-b-de-teck-resources-93CH-3976488",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué las acciones de HudBay Minerals se disparan hoy?",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T09:31:18Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-hudbay-minerals-se-disparan-hoy-93CH-3976487",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Halcones de la Fed, tensiones con Irán y aranceles al cobre: qué mueve los mercados",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T09:31:18Z",
+      "link": "https://es.investing.com/news/economy-news/halcones-de-la-fed-tensiones-con-iran-y-aranceles-al-cobre-que-mueve-los-mercados-3976486",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Brunello Cucinelli recibe una demanda de rescate tras un ciberataque",
       "source": "Investing.com ES",
-      "published": "2026-12-31T09:21:23Z",
+      "published": "2026-12-31T09:31:18Z",
       "link": "https://es.investing.com/news/stock-market-news/brunello-cucinelli-recibe-una-demanda-de-rescate-tras-un-ciberataque-3976481",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -19,7 +71,7 @@
     {
       "title": "¿Por qué las acciones de Glencore se disparan hoy?",
       "source": "Investing.com ES",
-      "published": "2026-12-31T09:21:23Z",
+      "published": "2026-12-31T09:31:18Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-glencore-se-disparan-hoy-93CH-3976479",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -29,7 +81,7 @@
     {
       "title": "China aprueba ley financiera para proteger a inversores y frenar actividad ilegal",
       "source": "Investing.com ES",
-      "published": "2026-12-31T09:21:23Z",
+      "published": "2026-12-31T09:31:18Z",
       "link": "https://es.investing.com/news/economy-news/china-aprueba-ley-financiera-para-proteger-a-inversores-y-frenar-actividad-ilegal-3976480",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,7 +91,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Anglo American?",
       "source": "Investing.com ES",
-      "published": "2026-12-31T09:21:23Z",
+      "published": "2026-12-31T09:31:18Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-anglo-american-93CH-3976478",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -49,7 +101,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Fresnillo?",
       "source": "Investing.com ES",
-      "published": "2026-12-31T09:21:23Z",
+      "published": "2026-12-31T09:31:18Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-fresnillo-93CH-3976477",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -57,54 +109,31 @@
       "summary": ""
     },
     {
-      "title": "¿Por qué sube hoy la acción de Rio Tinto?",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T09:21:23Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-rio-tinto-93CH-3976476",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué la acción de Antofagasta se dispara hoy?",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T09:21:23Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-la-accion-de-antofagasta-se-dispara-hoy-93CH-3976475",
+      "title": "New Chip Curbs And Gemini AI Hack Keep Tech Investors On Alert As 2026 Closes",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T09:17:36Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/new-chip-curbs-and-gemini-ai-hack-keep-tech-investors-on-alert-as-2026-closes/cN3bRhLRaXv?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "XLK",
+        "GOOGL",
+        "PLTR"
+      ],
+      "summary": "Washington is tightening its grip on AI exports while investors retreat in a holiday-shortened week."
     },
     {
-      "title": "FTSE 100 apunta a su sexta ganancia anual mientras los mineros suben por el cobre",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T09:21:23Z",
-      "link": "https://es.investing.com/news/stock-market-news/ftse-100-apunta-a-su-sexta-ganancia-anual-mientras-los-mineros-suben-por-el-cobre-3976457",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las bolsas europeas ceden en Nochevieja y cierran 2026 con un alza del 12%",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T09:21:23Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-bolsas-europeas-cierran-2026-con-una-subida-anual-del-12-3976454",
+      "title": "Coinbase CEO Sees Bitcoin At $400,000 By 2030 — Now His Own Strategist Warns The Rally Could Take Years",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T09:13:12Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/coinbase-ceo-sees-bitcoin-at-400-000-by-2030-now-his-own-strategist-warns-the-rally-could-take-years/cN3bRaZRaXH?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Saudi Aramco recorta precios de propano y butano para enero",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T09:21:23Z",
-      "link": "https://es.investing.com/news/stock-market-news/saudi-aramco-recorta-precios-de-propano-y-butano-para-enero-3976451",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "LLY",
+        "BTC-EUR"
+      ],
+      "summary": "Coinbase quant strategist expects BTC prices to stay under pressure early in the year."
     },
     {
       "title": "El petróleo se dispara ante una posible escalada entre EEUU e Irán",
@@ -287,37 +316,6 @@
         "PLTR"
       ],
       "summary": "6 stocks to watch as VanEck names power AI’s biggest bottleneck in 2027, with debt costs deciding who gains."
-    },
-    {
-      "title": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis — Sees AI’s ‘Most Underappreciated’ Trade Taking Off",
-      "source": "Yahoo Finance",
-      "published": "2026-12-31T04:43:31Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/amd-steal-spotlight-nvidia-intel-2027-semianalysis-ai-most-underappreciated-trade-taking-off/cN3GHcuRaXK?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "NVDA",
-        "AMD",
-        "INTC",
-        "PLTR",
-        "LLY"
-      ],
-      "summary": "SemiAnalysis identified growing CPU demand from AI agents as potentially the “most underappreciated” side of the AI trade."
-    },
-    {
-      "title": "Jeff Bezos-backed Tesla rival gives buyers a July 2027 problem",
-      "source": "Yahoo Finance",
-      "published": "2026-12-31T04:33:00Z",
-      "link": "https://www.thestreet.com/automotive/jeff-bezos-backed-tesla-rival-gives-buyers-a-july-2027-problem?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TSLA",
-        "BAC",
-        "LLY"
-      ],
-      "summary": "Slate Auto’s $24,950 pickup is finally rolling off the line. A new order placed today may not reach a driveway until next summer."
     },
     {
       "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
