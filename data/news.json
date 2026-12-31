@@ -1,13 +1,38 @@
 {
-  "last_updated": "2026-12-31T14:21:16Z",
-  "overall_sentiment": 0.043,
+  "last_updated": "2026-12-31T14:31:17Z",
+  "overall_sentiment": 0.038,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Boreal Gold cierra una colocación privada de 60.600 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T14:31:17Z",
+      "link": "https://es.investing.com/news/company-news/boreal-gold-cierra-una-colocacion-privada-de-60600-dolares-93CH-3976619",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "GLD",
+        "ADA-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Rendimiento del bono de EE.UU. a 10 años apunta a cerrar el año por encima del 5% por primera vez desde 2001",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T14:31:17Z",
+      "link": "https://es.investing.com/news/forex-news/rendimiento-del-bono-de-eeuu-a-10-anos-apunta-a-cerrar-el-ano-por-encima-del-5-por-primera-vez-desde-2001-3976618",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "AMZN"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Autonomix Medical recibe patente de la USPTO por tecnología de conductores",
       "source": "Investing.com ES",
-      "published": "2026-12-31T14:21:16Z",
+      "published": "2026-12-31T14:31:17Z",
       "link": "https://es.investing.com/news/company-news/autonomix-medical-recibe-patente-de-la-uspto-por-tecnologia-de-conductores-93CH-3976616",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +42,7 @@
     {
       "title": "La directora de marketing de McDonald’s vende acciones por 514.460 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-31T14:21:16Z",
+      "published": "2026-12-31T14:31:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/la-directora-de-marketing-de-mcdonalds-vende-acciones-por-514460-dolares-93CH-3976615",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -29,7 +54,7 @@
     {
       "title": "Japón Post vende 1,26 millones de dólares en acciones de Aflac",
       "source": "Investing.com ES",
-      "published": "2026-12-31T14:21:16Z",
+      "published": "2026-12-31T14:31:17Z",
       "link": "https://es.investing.com/news/insider-trading-news/japon-post-vende-126-millones-de-dolares-en-acciones-de-aflac-93CH-3976614",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -41,7 +66,7 @@
     {
       "title": "Cerence anuncia la dimisión de una ejecutiva y nuevos acuerdos de retención",
       "source": "Investing.com ES",
-      "published": "2026-12-31T14:21:16Z",
+      "published": "2026-12-31T14:31:17Z",
       "link": "https://es.investing.com/news/sec-filings/cerence-anuncia-la-dimision-de-una-ejecutiva-y-nuevos-acuerdos-de-retencion-93CH-3976613",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -51,7 +76,7 @@
     {
       "title": "Jefferies sobre los aranceles del cobre: \"En resumen: comprar FCX\"",
       "source": "Investing.com ES",
-      "published": "2026-12-31T14:21:16Z",
+      "published": "2026-12-31T14:31:17Z",
       "link": "https://es.investing.com/news/stock-market-news/jefferies-sobre-los-aranceles-del-cobre-en-resumen-comprar-fcx-93CH-3976612",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -61,7 +86,7 @@
     {
       "title": "Nauticus Robotics convierte 2,5 millones de dólares en deuda en acciones preferentes",
       "source": "Investing.com ES",
-      "published": "2026-12-31T14:21:16Z",
+      "published": "2026-12-31T14:31:17Z",
       "link": "https://es.investing.com/news/sec-filings/nauticus-robotics-convierte-25-millones-de-dolares-en-deuda-en-acciones-preferentes-93CH-3976611",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -71,7 +96,7 @@
     {
       "title": "Evercore ISI reitera su calificación de Mejor Rendimiento en Xcel Energy",
       "source": "Investing.com ES",
-      "published": "2026-12-31T14:21:16Z",
+      "published": "2026-12-31T14:31:17Z",
       "link": "https://es.investing.com/news/analyst-ratings/evercore-isi-reitera-su-calificacion-de-mejor-rendimiento-en-xcel-energy-93CH-3976609",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -83,7 +108,7 @@
     {
       "title": "Calificación de Snap reafirmada por B.Riley tras acuerdo sobre seguridad juvenil",
       "source": "Investing.com ES",
-      "published": "2026-12-31T14:21:16Z",
+      "published": "2026-12-31T14:31:17Z",
       "link": "https://es.investing.com/news/analyst-ratings/calificacion-de-snap-reafirmada-por-briley-tras-acuerdo-sobre-seguridad-juvenil-93CH-3976606",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -93,27 +118,51 @@
       "summary": ""
     },
     {
-      "title": "B.Riley reafirma su calificación de compra en SharonAI con objetivo de 78 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T14:21:16Z",
-      "link": "https://es.investing.com/news/analyst-ratings/briley-reafirma-su-calificacion-de-compra-en-sharonai-con-objetivo-de-78-dolares-93CH-3976605",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Nuvectis presenta planes para 2027 y cierra 2026 con 134 millones en caja",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T14:21:16Z",
-      "link": "https://es.investing.com/news/company-news/nuvectis-presenta-planes-para-2027-y-cierra-2026-con-134-millones-en-caja-93CH-3976602",
+      "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
+      "source": "MarketWatch",
+      "published": "2026-12-31T14:30:00Z",
+      "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
-      "summary": ""
+      "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild."
+    },
+    {
+      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+      "source": "MarketWatch",
+      "published": "2026-12-31T14:28:00Z",
+      "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it."
+    },
+    {
+      "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
+      "source": "MarketWatch",
+      "published": "2026-12-31T14:27:00Z",
+      "link": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "DIA"
+      ],
+      "summary": "Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday."
+    },
+    {
+      "title": "Wall Street Thinks Nvidia Will Hit $233 in 2027. I Think It Will Go Far Higher.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T14:20:02Z",
+      "link": "https://www.fool.com/investing/2026/12/31/wall-street-thinks-nvidia-will-hit-usd233-in-2027-i-think-it-will-go-far-higher/?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "NVDA"
+      ],
+      "summary": "The chipmaker's stock is cheap compared to its historical valuation levels, yet its growth outlook is strong."
     },
     {
       "title": "Learn how to moneymaxx in the new year",
@@ -157,6 +206,22 @@
       "sentiment_label": "Positivo",
       "matched_tickers": [],
       "summary": "Go West? Maybe. Go to a military town? Think about it."
+    },
+    {
+      "title": "Dell Is Down 40% From Its September High. What Will It Take to Get Back to $590?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T14:09:41Z",
+      "link": "https://www.tikr.com/blog/dell-is-down-40-from-its-september-high-what-will-it-take-to-get-back-to-590?ref=yahoofinance&tlnk=yf-261231-qx3mjmqw&.tsrc=rss",
+      "sentiment_score": 0.333,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "DIA",
+        "XLK",
+        "NVDA",
+        "PLTR",
+        "BAC"
+      ],
+      "summary": "Key TakeawaysDell is down 40% from its Sept. 18 high in an AI-hardware selloff that also hit Nvidia and Super Micro, even after it raised its fiscal 2027 revenue guide to $202 billion."
     },
     {
       "title": "What Apple needs to do — and not just say — about AI in 2027",
@@ -227,6 +292,21 @@
       "summary": "Let's look back at 2026's wildest advertising moments and most-read stories, beginning with buzz around possible initial public offerings and ads arriving in conversational assistants, triggering unexpected twists and..."
     },
     {
+      "title": "Amazon Is Raising the Rent on Nvidia’s B200 Again. The GPU Glut Isn’t Here Yet",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T13:38:17Z",
+      "link": "https://www.tikr.com/blog/amazon-is-raising-the-rent-on-nvidias-b200-again-the-gpu-glut-isnt-here-yet?ref=yahoofinance&tlnk=yf-261231-754g2p37&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "NVDA",
+        "AMZN",
+        "PLTR"
+      ],
+      "summary": "Key TakeawaysAmazon is raising the price to reserve an Nvidia B200 on AWS by 10% to $15. 63 an hour from Jan."
+    },
+    {
       "title": "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback",
       "source": "Yahoo Finance",
       "published": "2026-12-31T13:37:26Z",
@@ -289,6 +369,23 @@
       "summary": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security"
     },
     {
+      "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Oil Surge",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T13:24:57Z",
+      "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-equity-futures-132457833.html?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLE",
+        "XOM",
+        "CVX",
+        "TTE.PA"
+      ],
+      "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was down 0.4%, and the actively t"
+    },
+    {
       "title": "Super Micro Lawsuit Claims an Nvidia Inspector Was Paid Off to Pass Data Centers",
       "source": "Yahoo Finance",
       "published": "2026-12-31T13:22:21Z",
@@ -306,44 +403,6 @@
       "summary": "One sentence buried in a 257-page complaint accuses someone in the chip supply chain of taking money to wave data centers through. Wall Street shrugged, but the real danger may sit with a partner that never got sued."
     },
     {
-      "title": "Prediction: This Is What a $5,000 Investment in Nvidia Right Now Could Be Worth by the End of 2027 in a Best-Case and Worst-Case Scenario",
-      "source": "Yahoo Finance",
-      "published": "2026-12-31T13:20:02Z",
-      "link": "https://www.fool.com/investing/2026/12/31/prediction-this-is-what-a-usd5-000-investment-in-nvidia-right-now-could-be-worth-by-the-end-of-2027-in-a-best-case-and-worst-case-scenario/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "summary": "Nvidia stock has significant upside potential but also faces meaningful risks."
-    },
-    {
-      "title": "Growth stocks got punched in the mouth in 2026. Don't count them out.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-31T13:19:02Z",
-      "link": "https://finance.yahoo.com/markets/article/growth-stocks-got-punched-in-the-mouth-in-2026-dont-count-them-out-131902149.html?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "BAC"
-      ],
-      "summary": "Don't rule out a growth stock comeback."
-    },
-    {
-      "title": "Why Rates Are The Wrong Guide To Microsoft Stock",
-      "source": "Yahoo Finance",
-      "published": "2026-12-31T13:15:20Z",
-      "link": "https://www.trefis.com/stock/msft/articles/640754/why-rates-are-the-wrong-guide-to-microsoft-stock/2026-12-31?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "TLT",
-        "MSFT"
-      ],
-      "summary": "If you own Microsoft, rising interest rates probably feel like the thing to watch. The federal funds rate, the Fed's own overnight rate, has climbed from about 3.6% in July to about 4.1%, and the 10-year Treasury yiel..."
-    },
-    {
       "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
       "source": "MarketWatch",
       "published": "2026-12-31T13:15:00Z",
@@ -354,30 +413,6 @@
         "WMT"
       ],
       "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy."
-    },
-    {
-      "title": "My financial planner is targeting a 12% return in my 60s. Is that realistic?",
-      "source": "MarketWatch",
-      "published": "2026-12-31T13:15:00Z",
-      "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”"
-    },
-    {
-      "title": "2 Stocks That Are Better Buys Than Nvidia Right Now",
-      "source": "Yahoo Finance",
-      "published": "2026-12-31T13:12:01Z",
-      "link": "https://www.fool.com/investing/2026/12/31/2-stocks-that-are-better-buys-than-nvidia-right-now/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLV",
-        "NVDA",
-        "UNH"
-      ],
-      "summary": "Intuitive Surgical and GSK are healthcare stocks that offer less risk than Nvidia."
     },
     {
       "title": "El Euríbor despide el año en el 3,335%, su nivel más alto desde julio de 2024",
@@ -392,29 +427,6 @@
         "ADA-EUR"
       ],
       "summary": "El Euríbor, la tasa de referencia del mercado interbancario al que están ligadas la mayoría de las hipotecas a tipo variable de España, ha vuelto a avanzar en términos mensuales, al cerrar diciembre con una media diar..."
-    },
-    {
-      "title": "The unlikely driver of value stocks’ dramatic outperformance this year",
-      "source": "MarketWatch",
-      "published": "2026-12-31T12:48:00Z",
-      "link": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": "The Russell 1000 Value Index is on track to trounce the Russell Growth Index this year by the widest margin since 2000."
-    },
-    {
-      "title": "Forget the ‘death cross.’ The stock market just flashed a buy signal.",
-      "source": "MarketWatch",
-      "published": "2026-12-31T12:31:00Z",
-      "link": "https://www.marketwatch.com/story/forget-the-death-cross-the-stock-market-just-flashed-a-buy-signal-dc52bb7e?mod=mw_rss_topstories",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Why I’m buying overlooked companies that benefit from AI-powered trading"
     },
     {
       "title": "El petróleo se dispara ante una posible escalada entre EEUU e Irán",
