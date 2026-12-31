@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 2,
   "eur_usd_rate": 1.0595,
-  "last_updated": "2026-12-31T03:46:38Z",
+  "last_updated": "2026-12-31T03:51:20Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.10).",
   "positions": [
@@ -132,12 +132,12 @@
       "ticker": "ETH-EUR",
       "name": "Ethereum (EUR)",
       "category": "Cripto",
-      "price_eur": 1551.17,
-      "change_1d_pct": 7.31,
-      "rsi_14": 60.56,
-      "momentum_5d": 4.84,
+      "price_eur": 1553.09,
+      "change_1d_pct": 7.44,
+      "rsi_14": 60.71,
+      "momentum_5d": 4.97,
       "sentiment": 0.024,
-      "score": 0.566,
+      "score": 0.57,
       "above_sma20": true
     },
     {
@@ -208,8 +208,8 @@
       "change_1d_pct": 2.44,
       "rsi_14": 70.78,
       "momentum_5d": 3.82,
-      "sentiment": 0.305,
-      "score": 0.476,
+      "sentiment": 0.345,
+      "score": 0.484,
       "above_sma20": true
     },
     {
@@ -477,6 +477,18 @@
       "above_sma20": true
     },
     {
+      "ticker": "ADA-EUR",
+      "name": "Cardano (EUR)",
+      "category": "Cripto",
+      "price_eur": 0.12,
+      "change_1d_pct": 6.33,
+      "rsi_14": 51.17,
+      "momentum_5d": 0.69,
+      "sentiment": 0.774,
+      "score": 0.333,
+      "above_sma20": true
+    },
+    {
       "ticker": "TSLA",
       "name": "Tesla Inc.",
       "category": "Tech EEUU",
@@ -509,18 +521,6 @@
       "rsi_14": 57.28,
       "momentum_5d": 2.41,
       "sentiment": 0.095,
-      "score": 0.324,
-      "above_sma20": true
-    },
-    {
-      "ticker": "ADA-EUR",
-      "name": "Cardano (EUR)",
-      "category": "Cripto",
-      "price_eur": 0.12,
-      "change_1d_pct": 6.07,
-      "rsi_14": 50.82,
-      "momentum_5d": 0.44,
-      "sentiment": 0.774,
       "score": 0.324,
       "above_sma20": true
     },
@@ -561,6 +561,18 @@
       "above_sma20": true
     },
     {
+      "ticker": "BTC-EUR",
+      "name": "Bitcoin (EUR)",
+      "category": "Cripto",
+      "price_eur": 48200.4,
+      "change_1d_pct": 6.65,
+      "rsi_14": 55.74,
+      "momentum_5d": 3.75,
+      "sentiment": 0.024,
+      "score": 0.285,
+      "above_sma20": true
+    },
+    {
       "ticker": "META",
       "name": "Meta Platforms",
       "category": "Tech EEUU",
@@ -570,18 +582,6 @@
       "momentum_5d": -3.69,
       "sentiment": 0.024,
       "score": 0.282,
-      "above_sma20": true
-    },
-    {
-      "ticker": "BTC-EUR",
-      "name": "Bitcoin (EUR)",
-      "category": "Cripto",
-      "price_eur": 48148.1,
-      "change_1d_pct": 6.53,
-      "rsi_14": 55.6,
-      "momentum_5d": 3.64,
-      "sentiment": 0.024,
-      "score": 0.281,
       "above_sma20": true
     },
     {
@@ -621,6 +621,18 @@
       "above_sma20": true
     },
     {
+      "ticker": "XLK",
+      "name": "Technology Select Sector ETF",
+      "category": "ETF Sectorial",
+      "price_eur": 156.0,
+      "change_1d_pct": -0.61,
+      "rsi_14": 51.07,
+      "momentum_5d": 0.33,
+      "sentiment": 0.345,
+      "score": 0.235,
+      "above_sma20": true
+    },
+    {
       "ticker": "SAN.PA",
       "name": "Sanofi S.A.",
       "category": "Europa",
@@ -630,18 +642,6 @@
       "momentum_5d": 3.01,
       "sentiment": 0.095,
       "score": 0.232,
-      "above_sma20": true
-    },
-    {
-      "ticker": "XLK",
-      "name": "Technology Select Sector ETF",
-      "category": "ETF Sectorial",
-      "price_eur": 156.0,
-      "change_1d_pct": -0.61,
-      "rsi_14": 51.07,
-      "momentum_5d": 0.33,
-      "sentiment": 0.305,
-      "score": 0.227,
       "above_sma20": true
     },
     {
@@ -660,12 +660,24 @@
       "ticker": "SOL-EUR",
       "name": "Solana (EUR)",
       "category": "Cripto",
-      "price_eur": 57.72,
-      "change_1d_pct": 3.48,
-      "rsi_14": 51.61,
-      "momentum_5d": 0.95,
+      "price_eur": 57.77,
+      "change_1d_pct": 3.57,
+      "rsi_14": 51.74,
+      "momentum_5d": 1.03,
       "sentiment": 0.024,
-      "score": 0.191,
+      "score": 0.194,
+      "above_sma20": true
+    },
+    {
+      "ticker": "BAC",
+      "name": "Bank of America",
+      "category": "EEUU Blue Chip",
+      "price_eur": 44.09,
+      "change_1d_pct": -1.02,
+      "rsi_14": 46.14,
+      "momentum_5d": 0.38,
+      "sentiment": 0.095,
+      "score": 0.187,
       "above_sma20": true
     },
     {
@@ -678,18 +690,6 @@
       "momentum_5d": 0.48,
       "sentiment": 0.024,
       "score": 0.176,
-      "above_sma20": true
-    },
-    {
-      "ticker": "BAC",
-      "name": "Bank of America",
-      "category": "EEUU Blue Chip",
-      "price_eur": 44.09,
-      "change_1d_pct": -1.02,
-      "rsi_14": 46.14,
-      "momentum_5d": 0.38,
-      "sentiment": 0.024,
-      "score": 0.172,
       "above_sma20": true
     },
     {
@@ -789,6 +789,18 @@
       "above_sma20": true
     },
     {
+      "ticker": "XRP-EUR",
+      "name": "XRP (EUR)",
+      "category": "Cripto",
+      "price_eur": 0.73,
+      "change_1d_pct": 2.99,
+      "rsi_14": 44.81,
+      "momentum_5d": -4.82,
+      "sentiment": 0.095,
+      "score": 0.076,
+      "above_sma20": true
+    },
+    {
       "ticker": "XLE",
       "name": "Energy Select Sector ETF",
       "category": "ETF Sectorial",
@@ -796,18 +808,6 @@
       "change_1d_pct": -0.59,
       "rsi_14": 57.13,
       "momentum_5d": 2.1,
-      "sentiment": 0.095,
-      "score": 0.069,
-      "above_sma20": true
-    },
-    {
-      "ticker": "XRP-EUR",
-      "name": "XRP (EUR)",
-      "category": "Cripto",
-      "price_eur": 0.72,
-      "change_1d_pct": 2.77,
-      "rsi_14": 44.47,
-      "momentum_5d": -5.02,
       "sentiment": 0.095,
       "score": 0.069,
       "above_sma20": true
