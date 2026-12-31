@@ -1,13 +1,45 @@
 {
-  "last_updated": "2026-12-31T16:41:15Z",
-  "overall_sentiment": -0.014,
+  "last_updated": "2026-12-31T16:51:15Z",
+  "overall_sentiment": -0.029,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Las acciones de Dick’s Sporting Goods caen a mínimos de 52 semanas",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T16:51:15Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-dicks-sporting-goods-caen-a-minimos-de-52-semanas-93CH-3976710",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Mizuho reitera su calificación de Mejor Rendimiento en Chewy con precio objetivo de 32 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T16:51:15Z",
+      "link": "https://es.investing.com/news/analyst-ratings/mizuho-reitera-su-calificacion-de-mejor-rendimiento-en-chewy-con-precio-objetivo-de-32-dolares-93CH-3976706",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "La acción NVG toca su mínimos de 52 semanas en 9,89 USD",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T16:51:15Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-nvg-toca-su-minimos-de-52-semanas-en-989-usd-93CH-3976704",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "La acción de BlackRock MuniYield Quality cae a mínimos de 52 semanas en 9,66 USD",
       "source": "Investing.com ES",
-      "published": "2026-12-31T16:41:15Z",
+      "published": "2026-12-31T16:51:15Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-blackrock-muniyield-quality-cae-a-minimos-de-52-semanas-en-966-usd-93CH-3976703",
       "sentiment_score": -1.0,
       "sentiment_label": "Negativo",
@@ -17,7 +49,7 @@
     {
       "title": "Las acciones de Merchants Bancorp alcanzan un mínimo anual en 20,0 USD",
       "source": "Investing.com ES",
-      "published": "2026-12-31T16:41:15Z",
+      "published": "2026-12-31T16:51:15Z",
       "link": "https://es.investing.com/news/company-news/las-acciones-de-merchants-bancorp-alcanzan-un-minimo-anual-en-200-usd-93CH-3976701",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +59,7 @@
     {
       "title": "El activismo temprano y la IA moldearán la temporada de juntas de 2027",
       "source": "Investing.com ES",
-      "published": "2026-12-31T16:41:15Z",
+      "published": "2026-12-31T16:51:15Z",
       "link": "https://es.investing.com/news/stock-market-news/el-activismo-temprano-y-la-ia-moldearan-la-temporada-de-juntas-de-2027-3976700",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -39,7 +71,7 @@
     {
       "title": "¿Por qué las acciones de Bullish están subiendo hoy?",
       "source": "Investing.com ES",
-      "published": "2026-12-31T16:41:15Z",
+      "published": "2026-12-31T16:51:15Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-bullish-estan-subiendo-hoy-93CH-3976698",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -49,7 +81,7 @@
     {
       "title": "¿Por qué sube hoy la acción de Hyperliquid Strategies?",
       "source": "Investing.com ES",
-      "published": "2026-12-31T16:41:15Z",
+      "published": "2026-12-31T16:51:15Z",
       "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-hyperliquid-strategies-93CH-3976697",
       "sentiment_score": 0.5,
       "sentiment_label": "Positivo",
@@ -59,7 +91,7 @@
     {
       "title": "Acción de BlackRock MuniYield Qual Closed III toca mínimos de 52 semanas en 9,3 USD",
       "source": "Investing.com ES",
-      "published": "2026-12-31T16:41:15Z",
+      "published": "2026-12-31T16:51:15Z",
       "link": "https://es.investing.com/news/company-news/accion-de-blackrock-muniyield-qual-closed-iii-toca-minimos-de-52-semanas-en-93-usd-93CH-3976696",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -69,7 +101,7 @@
     {
       "title": "La acción de Tootsie Roll alcanza un mínimos de 52 semanas en 33,45 USD",
       "source": "Investing.com ES",
-      "published": "2026-12-31T16:41:15Z",
+      "published": "2026-12-31T16:51:15Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-tootsie-roll-alcanza-un-minimos-de-52-semanas-en-3345-usd-93CH-3976695",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -77,36 +109,29 @@
       "summary": ""
     },
     {
-      "title": "BP y ConocoPhillips se reincorporan al grupo de presión petrolero de la costa oeste de EE.UU.",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T16:41:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/bp-y-conocophillips-se-reincorporan-al-grupo-de-presion-petrolero-de-la-costa-oeste-de-eeuu-3976694",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "¿Por qué caen hoy las acciones de Shopify?",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T16:41:15Z",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-shopify-93CH-3976691",
+      "title": "Why wealth advisers scrambled to get clients into a strategy that books losses on purpose",
+      "source": "MarketWatch",
+      "published": "2026-12-31T16:47:00Z",
+      "link": "https://www.marketwatch.com/story/why-wealth-advisers-scrambled-to-get-clients-into-a-strategy-that-books-losses-on-purpose-7709e483?mod=mw_rss_topstories",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "SHOP"
-      ],
-      "summary": ""
+      "matched_tickers": [],
+      "summary": "A hot new financial product supercharges tax-loss harvesting."
     },
     {
-      "title": "Las acciones de Huntington Bancshares caen a mínimos de 52 semanas",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T16:41:15Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-huntington-bancshares-caen-a-minimos-de-52-semanas-93CH-3976690",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "ServiceNow stands out on this list of beaten-down stocks expected to recover in 2027",
+      "source": "MarketWatch",
+      "published": "2026-12-31T16:43:00Z",
+      "link": "https://www.marketwatch.com/story/servicenow-stands-out-on-this-list-of-beaten-down-stocks-expected-to-recover-in-2027-000ed415?mod=mw_rss_topstories",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "NOW",
+        "BAC"
+      ],
+      "summary": "Among the S&P 500’s worst 15 performers of 2026, Wall Street analysts expect four to roar back by over 50% in 2027."
     },
     {
       "title": "Rivian Is Betting on Technology Tesla Has Long Dismissed. Here's Why.",
@@ -388,29 +413,6 @@
         "DIA"
       ],
       "summary": "Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday."
-    },
-    {
-      "title": "Learn how to moneymaxx in the new year",
-      "source": "MarketWatch",
-      "published": "2026-12-31T14:16:00Z",
-      "link": "https://www.marketwatch.com/story/moneymaxxing-in-the-new-year-a148260e?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "Join the MarketWatch Money Challenge to set yourself up for financial success in 2027."
-    },
-    {
-      "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
-      "source": "MarketWatch",
-      "published": "2026-12-31T14:14:00Z",
-      "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Worried about awkward silence? Make small talk with the best of MarketWatch."
     },
     {
       "title": "El Euríbor despide el año en el 3,335%, su nivel más alto desde julio de 2024",
