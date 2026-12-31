@@ -1,13 +1,85 @@
 {
-  "last_updated": "2026-12-31T16:01:30Z",
-  "overall_sentiment": -0.014,
+  "last_updated": "2026-12-31T16:11:19Z",
+  "overall_sentiment": -0.076,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "¿Por qué sube hoy la acción de Hyperliquid Strategies?",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T16:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-hyperliquid-strategies-93CH-3976697",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Acción de BlackRock MuniYield Qual Closed III toca mínimos de 52 semanas en 9,3 USD",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T16:11:19Z",
+      "link": "https://es.investing.com/news/company-news/accion-de-blackrock-muniyield-qual-closed-iii-toca-minimos-de-52-semanas-en-93-usd-93CH-3976696",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "La acción de Tootsie Roll alcanza un mínimos de 52 semanas en 33,45 USD",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T16:11:19Z",
+      "link": "https://es.investing.com/news/company-news/la-accion-de-tootsie-roll-alcanza-un-minimos-de-52-semanas-en-3345-usd-93CH-3976695",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "BP y ConocoPhillips se reincorporan al grupo de presión petrolero de la costa oeste de EE.UU.",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T16:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/bp-y-conocophillips-se-reincorporan-al-grupo-de-presion-petrolero-de-la-costa-oeste-de-eeuu-3976694",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué caen hoy las acciones de Shopify?",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T16:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-shopify-93CH-3976691",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SHOP"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Huntington Bancshares caen a mínimos de 52 semanas",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T16:11:19Z",
+      "link": "https://es.investing.com/news/company-news/las-acciones-de-huntington-bancshares-caen-a-minimos-de-52-semanas-93CH-3976690",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué caen hoy las acciones de CoreWeave?",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T16:11:19Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-coreweave-93CH-3976689",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
       "title": "La acción de Whirlpool toca mínimos de 52 semanas en 19,37 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-31T16:01:30Z",
+      "published": "2026-12-31T16:11:19Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-whirlpool-toca-minimos-de-52-semanas-en-1937-dolares-93CH-3976685",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -17,7 +89,7 @@
     {
       "title": "La acción de HubSpot toca mínimos de 52 semanas en 155,45 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-31T16:01:30Z",
+      "published": "2026-12-31T16:11:19Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-hubspot-toca-minimos-de-52-semanas-en-15545-dolares-93CH-3976684",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -27,7 +99,7 @@
     {
       "title": "Innovación en cirugía plástica: cómo la tecnología de última generación está transformando los procedimientos estéticos",
       "source": "Investing.com ES",
-      "published": "2026-12-31T16:01:30Z",
+      "published": "2026-12-31T16:11:19Z",
       "link": "https://es.investing.com/news/stock-market-news/innovacion-en-cirugia-plastica-como-la-tecnologia-de-ultima-generacion-esta-transformando-los-procedimientos-esteticos-3976682",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -35,86 +107,32 @@
       "summary": ""
     },
     {
-      "title": "Las acciones de Joby Aviation caen a mínimos de 52 semanas en 3,20 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T16:01:30Z",
-      "link": "https://es.investing.com/news/company-news/las-acciones-de-joby-aviation-caen-a-minimos-de-52-semanas-en-320-dolares-93CH-3976681",
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "BA",
-        "GE",
-        "AIR.PA"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Slide Insurance recibe calificación de Mantener y precio objetivo de 23 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T16:01:30Z",
-      "link": "https://es.investing.com/news/analyst-ratings/slide-insurance-recibe-calificacion-de-mantener-y-precio-objetivo-de-23-dolares-93CH-3976680",
+      "title": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T15:55:36Z",
+      "link": "https://finance.yahoo.com/markets/article/ai-was-supposed-to-kill-cybersecurity-stocks-now-theyre-2026s-top-ai-trade-155536391.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "ALV.DE"
+        "XLK",
+        "PLTR",
+        "PANW"
       ],
-      "summary": ""
+      "summary": "Memory stocks like Micron led the AI trade for nearly all of the year until cybersecurity names caught up with one session to go."
     },
     {
-      "title": "La acción de Firstsun Capital Bancorp toca mínimos de 52 semanas en 31,78 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T16:01:30Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-firstsun-capital-bancorp-toca-minimos-de-52-semanas-en-3178-dolares-93CH-3976679",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Acción de American Integrity Insurance recibe calificación de Mantener y objetivo de 31 dólares en Freedom Broker",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T16:01:30Z",
-      "link": "https://es.investing.com/news/analyst-ratings/accion-de-american-integrity-insurance-recibe-calificacion-de-mantener-y-objetivo-de-31-dolares-en-freedom-broker-93CH-3976678",
+      "title": "SpaceX Faces Questions Over $120.5 Billion Anthropic Deal",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T15:49:03Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/spacex-faces-questions-over-120-154903205.html?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [
-        "ALV.DE"
+        "XLK",
+        "ORCL",
+        "PLTR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "Heritage Insurance inicia cobertura con recomendación de compra por perspectivas de crecimiento estructural",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T16:01:30Z",
-      "link": "https://es.investing.com/news/analyst-ratings/heritage-insurance-inicia-cobertura-con-recomendacion-de-compra-por-perspectivas-de-crecimiento-estructural-93CH-3976676",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "ALV.DE"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Freedom Broker inicia cobertura de ACIC con recomendación de mantener y precio objetivo de 10 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T16:01:30Z",
-      "link": "https://es.investing.com/news/analyst-ratings/freedom-broker-inicia-cobertura-de-acic-con-recomendacion-de-mantener-y-precio-objetivo-de-10-dolares-93CH-3976675",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Acción de Universal Insurance recibe calificación de mantener y objetivo de 44 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T16:01:30Z",
-      "link": "https://es.investing.com/news/analyst-ratings/accion-de-universal-insurance-recibe-calificacion-de-mantener-y-objetivo-de-44-dolares-93CH-3976674",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ALV.DE"
-      ],
-      "summary": ""
+      "summary": "A dispute over AI training has drawn attention to SpaceX's reliance on its largest cloud computing customer."
     },
     {
       "title": "Las mejores y peores inversiones de 2026",
@@ -127,6 +145,65 @@
         "ADA-EUR"
       ],
       "summary": "Los mercados despiden un 2026 positivo para la Bolsa, a pesar de todas las turbulencias desatadas por las subidas de tipos, la geopolítica y la volatilidad extrema en las inversiones ligadas a la IA. El dólar y el pet..."
+    },
+    {
+      "title": "Your 'Safe' NRG Stock Now Falls With Nvidia",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T15:45:23Z",
+      "link": "https://www.trefis.com/stock/nrg/articles/640747/your-safe-nrg-stock-now-falls-with-nvidia/2026-12-31?.tsrc=rss",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "QQQ",
+        "XLK",
+        "NVDA",
+        "PLTR",
+        "ETH-EUR"
+      ],
+      "summary": "If you own NRG Energy, you probably think of it as the steady part of your money: a power company, a long way from the argument over whether AI stocks are a bubble. The stock hasn't traded that way. Since 2023, on the..."
+    },
+    {
+      "title": "Tesla Stock Has Fallen 16% From Its High. History Offers a Warning for 2027",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T15:42:41Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-fallen-16-high-154241181.html?.tsrc=rss",
+      "sentiment_score": 0.333,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "TSLA"
+      ],
+      "summary": "Tesla Stock Faces Fresh Test as Profit Margin Shrinks to 3.5%"
+    },
+    {
+      "title": "Slate Builds a $24,950 Truck as the Cybertruck Winds Down. That’s Bad News for Ford",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T15:38:53Z",
+      "link": "https://www.tikr.com/blog/slate-builds-a-24950-truck-as-the-cybertruck-winds-down-thats-bad-news-for-ford?ref=yahoofinance&tlnk=yf-261231-wjc9qq4c&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIA",
+        "TSLA",
+        "BAC"
+      ],
+      "summary": "Key TakeawaysFord Motor Company (F) faces a new competitor: Jeff Bezos-backed Slate Auto began building its $24,950 electric pickup on December 21. Tesla (TSLA) plans to wind down Cybertruck production by the end of s..."
+    },
+    {
+      "title": "Lyft Stock at 8 Times Forward Earnings, With 21% of Shares Shorted: Buy the Dip?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T15:38:09Z",
+      "link": "https://247wallst.com/investing/2026/12/31/lyft-stock-at-8-times-forward-earnings-with-21-of-shares-shorted-buy-the-dip/?.tsrc=rss",
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY",
+        "DIA",
+        "XLK",
+        "TSLA",
+        "PLTR",
+        "UBER"
+      ],
+      "summary": "Lyft looks like a bargain on nearly every multiple, yet short sellers keep piling in and Wall Street keeps cutting ratings. A tax-driven profit illusion and a robotaxi forecast for 2028 may explain why the discount re..."
     },
     {
       "title": "U.S. layoffs fell in 2026 to a 57-year low by one measure. There’s good news and bad news.",
@@ -226,43 +303,21 @@
       "summary": "Samsung just posted a record quarter that nearly matched Nvidia's, yet its stock suffered its worst stretch in 26 years. The reason lies in one chip business, and it shapes what Korea ETF holders actually own."
     },
     {
-      "title": "China Knows How To Sell EVs. The US Doesn’t",
+      "title": "Google’s TPU Ramp Is Good News for Lumentum, Where Google Is an Estimated 15% to 20% of Revenue",
       "source": "Yahoo Finance",
-      "published": "2026-12-31T15:18:25Z",
-      "link": "https://247wallst.com/investing/2026/12/31/china-knows-how-to-sell-evs-the-us-doesnt/?.tsrc=rss",
+      "published": "2026-12-31T15:20:53Z",
+      "link": "https://www.tikr.com/blog/googles-tpu-ramp-is-good-news-for-lumentum-where-google-is-an-estimated-15-to-20-of-revenue?ref=yahoofinance&tlnk=yf-261231-786w4f23&.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": "Washington just walled off the world's most affordable electric cars for 15 years, while Beijing is sweetening the deal for its own drivers. Who gets hurt when American buyers face sticker shock and Detroit scrambles..."
-    },
-    {
-      "title": "Is Microsoft (MSFT) Undervalued As AI Spending Clouds Cash Flow?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-31T15:09:44Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-undervalued-ai-spending-150944278.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
       "matched_tickers": [
         "XLK",
-        "MSFT",
-        "ORCL",
+        "SMH",
+        "NVDA",
+        "GOOGL",
         "PLTR",
-        "ETH-EUR"
+        "JPM"
       ],
-      "summary": "Microsoft has delivered a 52.2% gain over the past 5 years, yet the stock has recently cooled, which puts a fresh spotlight on a simple issue for investors to weigh up, whether the current US$462.17 share price is sup..."
-    },
-    {
-      "title": "Markets wrap up trading year, restaurant bankruptcies surge in 2026",
-      "source": "Yahoo Finance",
-      "published": "2026-12-31T15:05:21Z",
-      "link": "https://finance.yahoo.com/video/markets-wrap-up-trading-year-restaurant-bankruptcies-surge-in-2026-150521008.html?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "BAC",
-        "MCD"
-      ],
-      "summary": "Yahoo Finance Executive Editor Brian Sozzi looks back on the floundering restaurant industry after a year full of franchise closures and bankruptcies for various fast food brands. Slatestone Wealth Partner and Chief M..."
+      "summary": "Key TakeawaysGoogle expects its AI chip production to roughly match Nvidia’s in 2027, Reuters reported. JPMorgan forecasts 9."
     },
     {
       "title": "Medicare says it’s ‘crushing’ waste, fraud and abuse with AI-backed prior authorizations",
@@ -277,70 +332,6 @@
         "BAC"
       ],
       "summary": "Critics are raising concerns about denials of care and lack of information about appeals."
-    },
-    {
-      "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-      "source": "Yahoo Finance",
-      "published": "2026-12-31T15:02:57Z",
-      "link": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "SPY",
-        "QQQ",
-        "DIA",
-        "XLE",
-        "XLK",
-        "PLTR",
-        "XOM",
-        "CVX",
-        "TTE.PA"
-      ],
-      "summary": "Oil producers keep winning while the market's biggest AI name keeps sliding, and Iran headlines are pulling yields in two directions. As 2026 winds down, one stock shows how a calm index can hide a deep split underneath."
-    },
-    {
-      "title": "Gold or Bitcoin? The Crisis Hedge Debate Through the Eyes of a 70-Year-Old",
-      "source": "Yahoo Finance",
-      "published": "2026-12-31T15:00:48Z",
-      "link": "https://247wallst.com/personal-finance/2026/12/31/gold-or-bitcoin-the-crisis-hedge-debate-through-the-eyes-of-a-70-year-old/?.tsrc=rss",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "GLD",
-        "BTC-EUR"
-      ],
-      "summary": "A retired engineer with a traditional IRA wants one asset that survives the next market break. Both candidates stumbled this year, but custody rules, RMD deadlines, and a brutal 2022 stress test reveal they are not eq..."
-    },
-    {
-      "title": "Verizon hiking prices on 11 cellphone plans starting next week — some families could pay $240 more a year",
-      "source": "Yahoo Finance",
-      "published": "2026-12-31T15:00:47Z",
-      "link": "https://nypost.com/2026/12/31/business/verizon-hiking-prices-on-11-cellphone-plans-starting-next-week-some-families-could-pay-240-more-a-year/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "CAT",
-        "TEF.MC"
-      ],
-      "summary": "The telecommunications giant will raise monthly rates on 11 older wireless plans by either $1 or $5 per phone line beginning Jan. 7."
-    },
-    {
-      "title": "NVIDIA Is Down 27% in 2026 as the Megaspeed Chip Probe Hangs Over the Stock. What Will It Take to Get NVDA Stock Back to $175?",
-      "source": "Yahoo Finance",
-      "published": "2026-12-31T14:55:56Z",
-      "link": "https://247wallst.com/investing/2026/12/31/nvidia-is-down-27-in-2026-as-the-megaspeed-chip-probe-hangs-over-the-stock-what-will-it-take-to-get-nvda-stock-back-to-175/?.tsrc=rss",
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "DIA",
-        "XLK",
-        "NVDA",
-        "PLTR",
-        "BAC"
-      ],
-      "summary": "Record earnings should have made NVIDIA a winner this year. Instead, a chip-diversion case in Singapore and an empty CEO chair have turned the AI giant into the mega-cap laggard while rivals soar. Can anything reverse..."
     },
     {
       "title": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
