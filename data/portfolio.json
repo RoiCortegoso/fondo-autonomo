@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 2,
   "eur_usd_rate": 1.0589,
-  "last_updated": "2026-12-31T07:11:23Z",
+  "last_updated": "2026-12-31T07:21:23Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7, Europa. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.12).",
   "positions": [
@@ -132,12 +132,12 @@
       "ticker": "ETH-EUR",
       "name": "Ethereum (EUR)",
       "category": "Cripto",
-      "price_eur": 1546.86,
-      "change_1d_pct": 7.01,
-      "rsi_14": 60.21,
-      "momentum_5d": 4.54,
+      "price_eur": 1548.98,
+      "change_1d_pct": 2.94,
+      "rsi_14": 60.65,
+      "momentum_5d": 5.07,
       "sentiment": 0.031,
-      "score": 0.558,
+      "score": 0.575,
       "above_sma20": true
     },
     {
@@ -345,6 +345,18 @@
       "above_sma20": true
     },
     {
+      "ticker": "ADA-EUR",
+      "name": "Cardano (EUR)",
+      "category": "Cripto",
+      "price_eur": 0.12,
+      "change_1d_pct": 2.3,
+      "rsi_14": 50.91,
+      "momentum_5d": 3.01,
+      "sentiment": 0.781,
+      "score": 0.412,
+      "above_sma20": true
+    },
+    {
       "ticker": "QQQ",
       "name": "Invesco QQQ (Nasdaq 100)",
       "category": "ETF Global",
@@ -501,6 +513,18 @@
       "above_sma20": true
     },
     {
+      "ticker": "BTC-EUR",
+      "name": "Bitcoin (EUR)",
+      "category": "Cripto",
+      "price_eur": 48071.7,
+      "change_1d_pct": 2.01,
+      "rsi_14": 55.59,
+      "momentum_5d": 4.38,
+      "sentiment": 0.156,
+      "score": 0.332,
+      "above_sma20": true
+    },
+    {
       "ticker": "CVX",
       "name": "Chevron Corp.",
       "category": "EEUU Blue Chip",
@@ -525,6 +549,18 @@
       "above_sma20": true
     },
     {
+      "ticker": "LINK-EUR",
+      "name": "Chainlink (EUR)",
+      "category": "Cripto",
+      "price_eur": 7.31,
+      "change_1d_pct": 1.69,
+      "rsi_14": 50.5,
+      "momentum_5d": 0.19,
+      "sentiment": 0.781,
+      "score": 0.318,
+      "above_sma20": true
+    },
+    {
       "ticker": "TM",
       "name": "Toyota Motor Corp.",
       "category": "Asia / Global",
@@ -534,30 +570,6 @@
       "momentum_5d": 0.59,
       "sentiment": 0.031,
       "score": 0.313,
-      "above_sma20": true
-    },
-    {
-      "ticker": "ADA-EUR",
-      "name": "Cardano (EUR)",
-      "category": "Cripto",
-      "price_eur": 0.12,
-      "change_1d_pct": 5.64,
-      "rsi_14": 50.23,
-      "momentum_5d": 0.03,
-      "sentiment": 0.781,
-      "score": 0.312,
-      "above_sma20": true
-    },
-    {
-      "ticker": "BTC-EUR",
-      "name": "Bitcoin (EUR)",
-      "category": "Cripto",
-      "price_eur": 48040.3,
-      "change_1d_pct": 6.29,
-      "rsi_14": 55.31,
-      "momentum_5d": 3.4,
-      "sentiment": 0.156,
-      "score": 0.3,
       "above_sma20": true
     },
     {
@@ -597,18 +609,6 @@
       "above_sma20": true
     },
     {
-      "ticker": "LINK-EUR",
-      "name": "Chainlink (EUR)",
-      "category": "Cripto",
-      "price_eur": 7.31,
-      "change_1d_pct": 4.89,
-      "rsi_14": 50.19,
-      "momentum_5d": -1.29,
-      "sentiment": 0.781,
-      "score": 0.268,
-      "above_sma20": true
-    },
-    {
       "ticker": "NVDA",
       "name": "NVIDIA Corp.",
       "category": "Tech EEUU",
@@ -618,6 +618,18 @@
       "momentum_5d": 0.75,
       "sentiment": 0.073,
       "score": 0.257,
+      "above_sma20": true
+    },
+    {
+      "ticker": "SOL-EUR",
+      "name": "Solana (EUR)",
+      "category": "Cripto",
+      "price_eur": 57.52,
+      "change_1d_pct": 0.98,
+      "rsi_14": 51.19,
+      "momentum_5d": 2.74,
+      "sentiment": 0.031,
+      "score": 0.253,
       "above_sma20": true
     },
     {
@@ -665,18 +677,6 @@
       "rsi_14": 53.76,
       "momentum_5d": -0.06,
       "sentiment": 0.124,
-      "score": 0.178,
-      "above_sma20": true
-    },
-    {
-      "ticker": "SOL-EUR",
-      "name": "Solana (EUR)",
-      "category": "Cripto",
-      "price_eur": 57.47,
-      "change_1d_pct": 3.03,
-      "rsi_14": 50.94,
-      "momentum_5d": 0.51,
-      "sentiment": 0.031,
       "score": 0.178,
       "above_sma20": true
     },
@@ -1017,6 +1017,18 @@
       "above_sma20": false
     },
     {
+      "ticker": "XRP-EUR",
+      "name": "XRP (EUR)",
+      "category": "Cripto",
+      "price_eur": 0.72,
+      "change_1d_pct": 0.8,
+      "rsi_14": 43.44,
+      "momentum_5d": -4.13,
+      "sentiment": 0.124,
+      "score": -0.175,
+      "above_sma20": false
+    },
+    {
       "ticker": "RMS.PA",
       "name": "Hermès International",
       "category": "Europa",
@@ -1110,18 +1122,6 @@
       "momentum_5d": 0.26,
       "sentiment": 0.031,
       "score": -0.223,
-      "above_sma20": false
-    },
-    {
-      "ticker": "XRP-EUR",
-      "name": "XRP (EUR)",
-      "category": "Cripto",
-      "price_eur": 0.72,
-      "change_1d_pct": 2.08,
-      "rsi_14": 43.32,
-      "momentum_5d": -5.65,
-      "sentiment": 0.124,
-      "score": -0.226,
       "above_sma20": false
     },
     {
