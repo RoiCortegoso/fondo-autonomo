@@ -1,14 +1,101 @@
 {
-  "last_updated": "2026-12-31T11:21:18Z",
-  "overall_sentiment": 0.119,
+  "last_updated": "2026-12-31T11:31:12Z",
+  "overall_sentiment": 0.014,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Xcel Energy firma un acuerdo energético de 20 años con un hiperescalador para un gran centro de datos",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T11:31:12Z",
+      "link": "https://es.investing.com/news/sec-filings/xcel-energy-firma-un-acuerdo-energetico-de-20-anos-con-un-hiperescalador-para-un-gran-centro-de-datos-93CH-3976548",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "News Corp actualiza su programa de recompra de acciones por 1.000 millones de dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T11:31:12Z",
+      "link": "https://es.investing.com/news/sec-filings/news-corp-actualiza-su-programa-de-recompra-de-acciones-por-1000-millones-de-dolares-93CH-3976547",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "SC II Acquisition nombra a Scott Silverman director; Rachel Vidal Regev dimite",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T11:31:12Z",
+      "link": "https://es.investing.com/news/sec-filings/sc-ii-acquisition-nombra-a-scott-silverman-director-rachel-vidal-regev-dimite-93CH-3976545",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "SLV"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "BTIG reitera su valoración sobre Praxis Precision Medicine antes de la PDUFA de ulixa",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T11:31:12Z",
+      "link": "https://es.investing.com/news/analyst-ratings/btig-reitera-su-valoracion-sobre-praxis-precision-medicine-antes-de-la-pdufa-de-ulixa-93CH-3976543",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "VNQ"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Las acciones de Amphastar subieron un 63% tras la señal de infravaloración de InvestingPro",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T11:31:12Z",
+      "link": "https://es.investing.com/news/investment-ideas/las-acciones-de-amphastar-subieron-un-63-tras-la-senal-de-infravaloracion-de-investingpro-93CH-3976542",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El nuevo director ejecutivo de TurboGen compra acciones antes de asumir el cargo",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T11:31:12Z",
+      "link": "https://es.investing.com/news/company-news/el-nuevo-director-ejecutivo-de-turbogen-compra-acciones-antes-de-asumir-el-cargo-93CH-3976537",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Astera Labs: Fair Value predijo una caída del 42%",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T11:31:12Z",
+      "link": "https://es.investing.com/news/investment-ideas/astera-labs-fair-value-predijo-una-caida-del-42-93CH-3976536",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
       "title": "BTIG eleva el precio objetivo de Quantinuum a 90 dólares por su liderazgo en qubits",
       "source": "Investing.com ES",
-      "published": "2026-12-31T11:21:18Z",
+      "published": "2026-12-31T11:31:12Z",
       "link": "https://es.investing.com/news/analyst-ratings/btig-eleva-el-precio-objetivo-de-quantinuum-a-90-dolares-por-su-liderazgo-en-qubits-93CH-3976535",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Perspectivas de Citi para acciones de EE.UU. en 2027",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T11:31:12Z",
+      "link": "https://es.investing.com/news/stock-market-news/perspectivas-de-citi-para-acciones-de-eeuu-en-2027-3976538",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
       "matched_tickers": [],
@@ -17,7 +104,7 @@
     {
       "title": "Raymond James recorta el precio objetivo de FBK a 58 dólares por pérdidas crediticias",
       "source": "Investing.com ES",
-      "published": "2026-12-31T11:21:18Z",
+      "published": "2026-12-31T11:31:12Z",
       "link": "https://es.investing.com/news/analyst-ratings/raymond-james-recorta-el-precio-objetivo-de-fbk-a-58-dolares-por-perdidas-crediticias-93CH-3976533",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -25,92 +112,23 @@
       "summary": ""
     },
     {
-      "title": "Baird reitera su calificación de Mejor Rendimiento en Bright Minds Biosciences por avances en ensayos",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T11:21:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/baird-reitera-su-calificacion-de-mejor-rendimiento-en-bright-minds-biosciences-por-avances-en-ensayos-93CH-3976532",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "VNQ",
-        "PLTR"
-      ],
-      "summary": ""
-    },
-    {
-      "title": "Carlyle y FM lanzan una oferta de 435 millones de euros para privatizar GPI",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T11:21:18Z",
-      "link": "https://es.investing.com/news/stock-market-news/carlyle-y-fm-lanzan-una-oferta-de-435-millones-de-euros-para-privatizar-gpi-93CH-3976531",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "KeyBanc mantiene precio objetivo de $135 para Robinhood por ganancias en cripto",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T11:21:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/keybanc-mantiene-precio-objetivo-de-135-para-robinhood-por-ganancias-en-cripto-93CH-3976528",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Freedom Broker inicia cobertura de Avita Medical con recomendación de compra y objetivo de 26 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T11:21:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/freedom-broker-inicia-cobertura-de-avita-medical-con-recomendacion-de-compra-y-objetivo-de-26-dolares-93CH-3976526",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "BofA sube el precio objetivo de Pinnacle West a 115 dólares por las perspectivas de beneficios",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T11:21:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/bofa-sube-el-precio-objetivo-de-pinnacle-west-a-115-dolares-por-las-perspectivas-de-beneficios-93CH-3976525",
-      "sentiment_score": 1.0,
+      "title": "Quantum of solace? Bitcoin’s year end rally bursts through $50,000 on cryptography hopes",
+      "source": "MarketWatch",
+      "published": "2026-12-31T11:28:00Z",
+      "link": "https://www.marketwatch.com/story/quantum-of-solace-bitcoins-year-end-rally-bursts-through-50-000-on-cryptography-hopes-3ee7dc6a?mod=mw_rss_topstories",
+      "sentiment_score": 0.333,
       "sentiment_label": "Positivo",
       "matched_tickers": [
-        "BAC"
+        "EEM",
+        "LLY",
+        "BTC-EUR",
+        "ETH-EUR",
+        "SOL-EUR",
+        "XRP-EUR",
+        "ADA-EUR",
+        "LINK-EUR"
       ],
-      "summary": ""
-    },
-    {
-      "title": "MiMedx recibe calificación de compra y precio objetivo de 4,70 dólares de Freedom Broker",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T11:21:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/mimedx-recibe-calificacion-de-compra-y-precio-objetivo-de-470-dolares-de-freedom-broker-93CH-3976521",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Freedom Broker inicia cobertura de Bunge con compra y ve un alza del 46%",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T11:21:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/freedom-broker-inicia-cobertura-de-bunge-con-compra-y-ve-un-alza-del-46-93CH-3976520",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Acción de The Andersons iniciada en Compra por Freedom Broker con objetivo de 57 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T11:21:18Z",
-      "link": "https://es.investing.com/news/analyst-ratings/accion-de-the-andersons-iniciada-en-compra-por-freedom-broker-con-objetivo-de-57-dolares-93CH-3976519",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "ADA-EUR"
-      ],
-      "summary": ""
+      "summary": "An agreement by developers on a combined approach to tackling fears that bitcoin’s cryptography could be hacked might be behind Thursday’s rally."
     },
     {
       "title": "My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?",
@@ -127,6 +145,21 @@
         "TM"
       ],
       "summary": "“I don’t like the idea of him being retired while I’m still working.”"
+    },
+    {
+      "title": "Can Tesla Stock Fall 40%?",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T11:00:20Z",
+      "link": "https://www.trefis.com/stock/tsla/articles/640640/can-tesla-stock-fall-40/2026-12-31?.tsrc=rss",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [
+        "SPY",
+        "XLK",
+        "TSLA",
+        "PLTR"
+      ],
+      "summary": "Tesla stock closed at about $388 on Wednesday, roughly 16% below its highest close of the past year. That slide was Tesla's own, since the S&P 500 gained about 6% over the same year, so a market-wide sell-off now woul..."
     },
     {
       "title": "6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more",
@@ -288,6 +321,20 @@
       "summary": "Investors concerned about headwinds in 2027 have already snapped up most of the market’s most popular dividend stocks. A handful of worthy, affordable options are still out there, though."
     },
     {
+      "title": "New Chip Curbs And Gemini AI Hack Keep Tech Investors On Alert As 2026 Closes",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T09:17:36Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/new-chip-curbs-and-gemini-ai-hack-keep-tech-investors-on-alert-as-2026-closes/cN3bRhLRaXv?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "GOOGL",
+        "PLTR"
+      ],
+      "summary": "Washington is tightening its grip on AI exports while investors retreat in a holiday-shortened week."
+    },
+    {
       "title": "El petróleo se dispara ante una posible escalada entre EEUU e Irán",
       "source": "Expansión Mercados",
       "published": "2026-12-31T09:02:12Z",
@@ -303,36 +350,6 @@
         "ADA-EUR"
       ],
       "summary": "La última jornada del año depara otro acelerón en los precios del petróleo. Las subidas alcanzan por momentos el 5%. Los inversores elevan la prima de riesgo incorporada al barril de Brent al resurgir el temor de nuev..."
-    },
-    {
-      "title": "Up to 303 Million More Anthropic Shares Can Be Sold Starting Jan. 5. Here's What the Stock Did After December's Batch.",
-      "source": "Yahoo Finance",
-      "published": "2026-12-31T08:58:02Z",
-      "link": "https://www.fool.com/investing/2026/12/31/up-to-303-million-more-anthropic-shares-can-be-sold-starting-jan-5-here-s-what-the-stock-did-after-december-s-batch/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR",
-        "SOL-EUR"
-      ],
-      "summary": "Investors expecting a repeat of December's impressive gain should take a closer look at what happened the week those shares became available for sale."
-    },
-    {
-      "title": "Nvidia's Business Strength, Trump Support And Mounting Probes — Wall Street's 2027 Price Targets Show A 167% Chasm",
-      "source": "Yahoo Finance",
-      "published": "2026-12-31T08:31:15Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-business-strength-trump-support-and-mounting-probes-wall-street-s-2027-price-targets-show-a-167-chasm/cN3bGEgRaXu?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "SPY",
-        "DIA",
-        "XLK",
-        "NVDA",
-        "PLTR"
-      ],
-      "summary": "Most Wall Street analysts remain bullish on Nvidia, but the stock projections are all over the place."
     },
     {
       "title": "Valores estrella del sector que llega a 2027 más lanzado",
@@ -434,19 +451,6 @@
         "ADA-EUR"
       ],
       "summary": "La Bolsa española avanza tímidamente en diciembre, lejos del ansiado rally navideño. Sin embargo, hay valores que sí están viviendo una escalada que ha elevado sus cotizaciones entre un 11% y un 29,71%. Leer"
-    },
-    {
-      "title": "El euro cumple 25 años en circulación con una subida del 17% frente al dólar",
-      "source": "Expansión Mercados",
-      "published": "2026-12-31T00:10:29Z",
-      "link": "https://www.expansion.com/mercados/divisas/2026/12/31/euro-cumple-25-anos-circulacion-subida-17-frente-dolar.html",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "V",
-        "MA"
-      ],
-      "summary": "La moneda de la zona euro se ha enfrentando a numerosos retos, desde la crisis de Lehman y la de deuda soberana, hasta la aparición de los pagos digitales y la creación del euro digital. El cambio del euro frente al d..."
     }
   ]
 }
