@@ -1,13 +1,99 @@
 {
-  "last_updated": "2026-12-31T19:21:18Z",
+  "last_updated": "2026-12-31T19:31:22Z",
   "overall_sentiment": -0.071,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Nuveen Amt-Free Muni. Income Fund cae a mínimos de 52 semanas en 9,21 USD",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T19:31:22Z",
+      "link": "https://es.investing.com/news/company-news/nuveen-amtfree-muni-income-fund-cae-a-minimos-de-52-semanas-en-921-usd-93CH-3976758",
+      "sentiment_score": -1.0,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué caen hoy las acciones de Norwegian Cruise Line?",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T19:31:22Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-norwegian-cruise-line-93CH-3976757",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Director de Barrett Business Services compra acciones por 27.420 dólares",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T19:31:22Z",
+      "link": "https://es.investing.com/news/insider-trading-news/director-de-barrett-business-services-compra-acciones-por-27420-dolares-93CH-3976754",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Royal Caribbean?",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T19:31:22Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-royal-caribbean-93CH-3976753",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "El rival de Starlink de Amazon llega tarde y usará un cohete de SpaceX",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T19:31:22Z",
+      "link": "https://es.investing.com/news/stock-market-news/el-rival-de-starlink-de-amazon-llega-tarde-y-usara-un-cohete-de-spacex-3976755",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "AMZN",
+        "LINK-EUR"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué caen hoy las acciones de Carnival?",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T19:31:22Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-carnival-93CH-3976752",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué caen hoy las acciones de Frontier?",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T19:31:22Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-frontier-93CH-3976751",
+      "sentiment_score": -0.5,
+      "sentiment_label": "Negativo",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "¿Por qué se desploman hoy las acciones de JetBlue Airways?",
+      "source": "Investing.com ES",
+      "published": "2026-12-31T19:31:22Z",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploman-hoy-las-acciones-de-jetblue-airways-93CH-3976750",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "XLK",
+        "PLTR"
+      ],
+      "summary": ""
+    },
+    {
       "title": "JetBlue y Frontier caen más del 11% por el alza del petróleo",
       "source": "Investing.com ES",
-      "published": "2026-12-31T19:21:18Z",
+      "published": "2026-12-31T19:31:22Z",
       "link": "https://es.investing.com/news/stock-market-news/jetblue-y-frontier-caen-mas-del-11-por-el-alza-del-petroleo-3976747",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -23,7 +109,7 @@
     {
       "title": "La acción de The Bancorp Inc alcanza un mínimos de 52 semanas en 43,43 dólares",
       "source": "Investing.com ES",
-      "published": "2026-12-31T19:21:18Z",
+      "published": "2026-12-31T19:31:22Z",
       "link": "https://es.investing.com/news/company-news/la-accion-de-the-bancorp-inc-alcanza-un-minimos-de-52-semanas-en-4343-dolares-93CH-3976746",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -31,84 +117,17 @@
       "summary": ""
     },
     {
-      "title": "ZeroStack aclara las opciones de liquidez y monetización del token MemeCore",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T19:21:18Z",
-      "link": "https://es.investing.com/news/company-news/zerostack-aclara-las-opciones-de-liquidez-y-monetizacion-del-token-memecore-93CH-3976745",
+      "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+      "source": "MarketWatch",
+      "published": "2026-12-31T19:21:00Z",
+      "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "GordonMD compra 199.205 dólares en acciones de Pyxis Oncology",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T19:21:18Z",
-      "link": "https://es.investing.com/news/insider-trading-news/gordonmd-compra-199205-dolares-en-acciones-de-pyxis-oncology-93CH-3976743",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Buckle alcanza su mínimos de 52 semanas en 37,85 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T19:21:18Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-buckle-alcanza-su-minimos-de-52-semanas-en-3785-dolares-93CH-3976742",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "El director ejecutivo de First Keystone compra 9.390 dólares en acciones",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T19:21:18Z",
-      "link": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-first-keystone-compra-9390-dolares-en-acciones-93CH-3976741",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción TTAM alcanza un mínimos de 52 semanas en 9,26 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T19:21:18Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-ttam-alcanza-un-minimos-de-52-semanas-en-926-dolares-93CH-3976739",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Osi Systems toca mínimos de 52 semanas en 178,98 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T19:21:18Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-osi-systems-toca-minimos-de-52-semanas-en-17898-dolares-93CH-3976738",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Amkor Tecnología toca mínimos de 52 semanas en 28,94 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T19:21:18Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-amkor-tecnologia-toca-minimos-de-52-semanas-en-2894-dolares-93CH-3976737",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "La acción de Lam Research toca mínimos de 52 semanas en 171,21 dólares",
-      "source": "Investing.com ES",
-      "published": "2026-12-31T19:21:18Z",
-      "link": "https://es.investing.com/news/company-news/la-accion-de-lam-research-toca-minimos-de-52-semanas-en-17121-dolares-93CH-3976736",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "VNQ",
+        "HD"
+      ],
+      "summary": "2026 was supposed to be a reset for the housing market. It wasn’t."
     },
     {
       "title": "Tesla debuts Optimus V3 in action",
@@ -372,19 +391,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”"
-    },
-    {
-      "title": "Three big things that will shape the U.S. economy in 2027",
-      "source": "MarketWatch",
-      "published": "2026-12-31T16:52:00Z",
-      "link": "https://www.marketwatch.com/story/three-big-things-that-will-shape-the-u-s-economy-in-2027-3e4d2133?mod=mw_rss_topstories",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Will inflation slow? Is the AI boom over? What about the “low-hire, low-fire” labor market?"
     },
     {
       "title": "Las mejores y peores inversiones de 2026",
