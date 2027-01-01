@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 2,
   "eur_usd_rate": 1.0552,
-  "last_updated": "2027-01-01T18:51:16Z",
+  "last_updated": "2027-01-01T19:01:12Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7, EEUU. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (+0.01).",
   "positions": [
@@ -108,12 +108,12 @@
       "ticker": "ETH-EUR",
       "name": "Ethereum (EUR)",
       "category": "Cripto",
-      "price_eur": 1533.71,
-      "change_1d_pct": 1.23,
-      "rsi_14": 59.45,
-      "momentum_5d": 4.01,
+      "price_eur": 1530.21,
+      "change_1d_pct": 1.0,
+      "rsi_14": 59.11,
+      "momentum_5d": 3.77,
       "sentiment": 0.566,
-      "score": 0.647,
+      "score": 0.639,
       "above_sma20": true
     },
     {
@@ -381,18 +381,6 @@
       "above_sma20": true
     },
     {
-      "ticker": "ADA-EUR",
-      "name": "Cardano (EUR)",
-      "category": "Cripto",
-      "price_eur": 0.12,
-      "change_1d_pct": 2.9,
-      "rsi_14": 50.64,
-      "momentum_5d": 5.21,
-      "sentiment": 0.129,
-      "score": 0.354,
-      "above_sma20": true
-    },
-    {
       "ticker": "V",
       "name": "Visa Inc.",
       "category": "EEUU Blue Chip",
@@ -417,18 +405,6 @@
       "above_sma20": true
     },
     {
-      "ticker": "SOL-EUR",
-      "name": "Solana (EUR)",
-      "category": "Cripto",
-      "price_eur": 57.69,
-      "change_1d_pct": 1.8,
-      "rsi_14": 51.85,
-      "momentum_5d": 3.3,
-      "sentiment": 0.379,
-      "score": 0.341,
-      "above_sma20": true
-    },
-    {
       "ticker": "SIE.DE",
       "name": "Siemens AG",
       "category": "Europa",
@@ -441,6 +417,18 @@
       "above_sma20": true
     },
     {
+      "ticker": "ADA-EUR",
+      "name": "Cardano (EUR)",
+      "category": "Cripto",
+      "price_eur": 0.12,
+      "change_1d_pct": 2.41,
+      "rsi_14": 49.87,
+      "momentum_5d": 4.7,
+      "sentiment": 0.129,
+      "score": 0.337,
+      "above_sma20": true
+    },
+    {
       "ticker": "PLTR",
       "name": "Palantir Technologies",
       "category": "Tech EEUU",
@@ -450,6 +438,18 @@
       "momentum_5d": 0.65,
       "sentiment": 0.129,
       "score": 0.335,
+      "above_sma20": true
+    },
+    {
+      "ticker": "SOL-EUR",
+      "name": "Solana (EUR)",
+      "category": "Cripto",
+      "price_eur": 57.52,
+      "change_1d_pct": 1.5,
+      "rsi_14": 51.35,
+      "momentum_5d": 2.99,
+      "sentiment": 0.379,
+      "score": 0.33,
       "above_sma20": true
     },
     {
@@ -504,12 +504,12 @@
       "ticker": "LINK-EUR",
       "name": "Chainlink (EUR)",
       "category": "Cripto",
-      "price_eur": 7.15,
-      "change_1d_pct": 1.83,
-      "rsi_14": 47.28,
-      "momentum_5d": -0.7,
+      "price_eur": 7.16,
+      "change_1d_pct": 1.98,
+      "rsi_14": 47.51,
+      "momentum_5d": -0.56,
       "sentiment": 0.753,
-      "score": 0.282,
+      "score": 0.287,
       "above_sma20": true
     },
     {
@@ -561,18 +561,6 @@
       "above_sma20": true
     },
     {
-      "ticker": "BTC-EUR",
-      "name": "Bitcoin (EUR)",
-      "category": "Cripto",
-      "price_eur": 46573.0,
-      "change_1d_pct": -0.43,
-      "rsi_14": 50.69,
-      "momentum_5d": 1.19,
-      "sentiment": 0.379,
-      "score": 0.27,
-      "above_sma20": true
-    },
-    {
       "ticker": "NFLX",
       "name": "Netflix Inc.",
       "category": "Tech EEUU",
@@ -582,6 +570,18 @@
       "momentum_5d": -4.15,
       "sentiment": 0.014,
       "score": 0.264,
+      "above_sma20": true
+    },
+    {
+      "ticker": "BTC-EUR",
+      "name": "Bitcoin (EUR)",
+      "category": "Cripto",
+      "price_eur": 46468.3,
+      "change_1d_pct": -0.65,
+      "rsi_14": 50.31,
+      "momentum_5d": 0.97,
+      "sentiment": 0.379,
+      "score": 0.263,
       "above_sma20": true
     },
     {
@@ -837,18 +837,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "XRP-EUR",
-      "name": "XRP (EUR)",
-      "category": "Cripto",
-      "price_eur": 0.71,
-      "change_1d_pct": 1.77,
-      "rsi_14": 42.85,
-      "momentum_5d": -3.31,
-      "sentiment": 0.379,
-      "score": -0.097,
-      "above_sma20": false
-    },
-    {
       "ticker": "PG",
       "name": "Procter & Gamble",
       "category": "EEUU Blue Chip",
@@ -869,6 +857,18 @@
       "rsi_14": 41.66,
       "momentum_5d": -1.29,
       "sentiment": 0.014,
+      "score": -0.103,
+      "above_sma20": false
+    },
+    {
+      "ticker": "XRP-EUR",
+      "name": "XRP (EUR)",
+      "category": "Cripto",
+      "price_eur": 0.71,
+      "change_1d_pct": 1.59,
+      "rsi_14": 42.52,
+      "momentum_5d": -3.48,
+      "sentiment": 0.379,
       "score": -0.103,
       "above_sma20": false
     },
