@@ -1,13 +1,35 @@
 {
-  "last_updated": "2027-01-01T18:11:17Z",
-  "overall_sentiment": -0.057,
+  "last_updated": "2027-01-01T18:21:15Z",
+  "overall_sentiment": -0.043,
   "overall_sentiment_label": "Neutral",
   "sources_checked": 4,
   "items": [
     {
+      "title": "TechCreate Group nombra a Susan Lim como directora financiera",
+      "source": "Investing.com ES",
+      "published": "2027-01-01T18:21:15Z",
+      "link": "https://es.investing.com/news/company-news/techcreate-group-nombra-a-susan-lim-como-directora-financiera-93CH-3976971",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [],
+      "summary": ""
+    },
+    {
+      "title": "Cisco, la mejor acción del Dow 30 en 2026; Nike, la peor",
+      "source": "Investing.com ES",
+      "published": "2027-01-01T18:21:15Z",
+      "link": "https://es.investing.com/news/stock-market-news/cisco-la-mejor-accion-del-dow-30-en-2026-nike-la-peor-3976969",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "DIA"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Stifel reitera su recomendación de compra en Glaukos tras panel médico sobre Epioxa",
       "source": "Investing.com ES",
-      "published": "2027-01-01T18:11:17Z",
+      "published": "2027-01-01T18:21:15Z",
       "link": "https://es.investing.com/news/analyst-ratings/stifel-reitera-su-recomendacion-de-compra-en-glaukos-tras-panel-medico-sobre-epioxa-93CH-3976949",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -19,7 +41,7 @@
     {
       "title": "Tecnoglass disparó un 62% tras la señal de valor justo de InvestingPro",
       "source": "Investing.com ES",
-      "published": "2027-01-01T18:11:17Z",
+      "published": "2027-01-01T18:21:15Z",
       "link": "https://es.investing.com/news/investment-ideas/tecnoglass-disparo-un-62-tras-la-senal-de-valor-justo-de-investingpro-93CH-3976946",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -29,7 +51,7 @@
     {
       "title": "InvestingPro detectó que Vicor estaba sobrevalorada antes de su caída del 50%",
       "source": "Investing.com ES",
-      "published": "2027-01-01T18:11:17Z",
+      "published": "2027-01-01T18:21:15Z",
       "link": "https://es.investing.com/news/investment-ideas/investingpro-detecto-que-vicor-estaba-sobrevalorada-antes-de-su-caida-del-50-93CH-3976944",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -41,7 +63,7 @@
     {
       "title": "REBAJAS DE AÑO NUEVO: Las selecciones de acciones con IA de enero ya están disponibles. Accede a ellas con un 55% de descuento",
       "source": "Investing.com ES",
-      "published": "2027-01-01T18:11:17Z",
+      "published": "2027-01-01T18:21:15Z",
       "link": "https://es.investing.com/news/stock-market-news/rebajas-de-ano-nuevo-las-acciones-ia-de-enero-ya-estan-disponibles-con-un-55-de-descuento-3976945",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -51,7 +73,7 @@
     {
       "title": "TotalEnergies invertirá 165,82 millones de dólares más en su JV con Adani Green",
       "source": "Investing.com ES",
-      "published": "2027-01-01T18:11:17Z",
+      "published": "2027-01-01T18:21:15Z",
       "link": "https://es.investing.com/news/stock-market-news/totalenergies-invertira-16582-millones-de-dolares-mas-en-su-jv-con-adani-green-93CH-3976919",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -64,7 +86,7 @@
     {
       "title": "Bitcoin se mantiene por debajo de los 50.000 dólares ante más subidas de tipos en 2027",
       "source": "Investing.com ES",
-      "published": "2027-01-01T18:11:17Z",
+      "published": "2027-01-01T18:21:15Z",
       "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-mantiene-por-debajo-de-los-50000-dolares-ante-mas-subidas-de-tipos-en-2027-3976916",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -76,7 +98,7 @@
     {
       "title": "China promete contramedidas ante la prohibición de coches chinos en EE.UU.",
       "source": "Investing.com ES",
-      "published": "2027-01-01T18:11:17Z",
+      "published": "2027-01-01T18:21:15Z",
       "link": "https://es.investing.com/news/economy-news/china-promete-contramedidas-ante-la-prohibicion-de-coches-chinos-en-eeuu-3976914",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -86,7 +108,7 @@
     {
       "title": "NIO registra una caída del 26% en las entregas de vehículos eléctricos en diciembre",
       "source": "Investing.com ES",
-      "published": "2027-01-01T18:11:17Z",
+      "published": "2027-01-01T18:21:15Z",
       "link": "https://es.investing.com/news/stock-market-news/nio-registra-una-caida-del-26-en-las-entregas-de-vehiculos-electricos-en-diciembre-93CH-3976912",
       "sentiment_score": -0.5,
       "sentiment_label": "Negativo",
@@ -94,24 +116,16 @@
       "summary": ""
     },
     {
-      "title": "XPENG anuncia un aumento del 61% en entregas de diciembre",
-      "source": "Investing.com ES",
-      "published": "2027-01-01T18:11:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/xpeng-anuncia-un-aumento-del-61-en-entregas-de-diciembre-93CH-3976911",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
-    },
-    {
-      "title": "Las entregas de Li Auto en diciembre caen un 6%",
-      "source": "Investing.com ES",
-      "published": "2027-01-01T18:11:17Z",
-      "link": "https://es.investing.com/news/stock-market-news/las-entregas-de-li-auto-en-diciembre-caen-un-6-93CH-3976910",
-      "sentiment_score": -0.5,
-      "sentiment_label": "Negativo",
-      "matched_tickers": [],
-      "summary": ""
+      "title": "Worried That the Market Is Overvalued? History Says This Is the Smartest Long-Term Move.",
+      "source": "Yahoo Finance",
+      "published": "2027-01-01T18:05:02Z",
+      "link": "https://www.fool.com/investing/2027/01/01/worried-that-the-market-is-overvalued-history-says-this-is-the-smartest-long-term-move/?.tsrc=rss",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "SPY"
+      ],
+      "summary": "If you’re investing for the long-term future, “today” is almost always a good day to buy the S&P 500."
     },
     {
       "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
@@ -134,6 +148,20 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "“After we married, we both started saving for retirement.”"
+    },
+    {
+      "title": "“Safe” Treasury Bonds Lost More Than Cathie Wood’s ARK Fund Over 5 Years",
+      "source": "Yahoo Finance",
+      "published": "2027-01-01T18:02:45Z",
+      "link": "https://247wallst.com/investing/2027/01/01/safe-treasury-bonds-lost-more-than-cathie-woods-ark-fund-over-5-years/?.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "TLT",
+        "LLY",
+        "CAT"
+      ],
+      "summary": "The bond fund built for safety has stumbled worse than a fund of wild growth stocks since 2021. Change the starting date, though, and the verdict flips, which reveals what risk actually means for your portfolio."
     },
     {
       "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
@@ -350,19 +378,6 @@
       "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy."
     },
     {
-      "title": "3 Reasons to Buy Viking Therapeutics Before 2027 -- and 1 Reason to Wait",
-      "source": "Yahoo Finance",
-      "published": "2027-01-01T16:50:02Z",
-      "link": "https://www.fool.com/investing/2027/01/01/3-reasons-to-buy-viking-therapeutics-before-2027-and-1-reason-to-wait/?.tsrc=rss",
-      "sentiment_score": 0.5,
-      "sentiment_label": "Positivo",
-      "matched_tickers": [
-        "XLK",
-        "PLTR"
-      ],
-      "summary": "Investors need to take a measured view of the company's prospects with VK2735, but that doesn't mean the stock isn't attractive."
-    },
-    {
       "title": "Fallece el expresidente de la CNMV Julio Segura",
       "source": "Expansión Mercados",
       "published": "2027-01-01T16:44:49Z",
@@ -371,20 +386,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "Leer"
-    },
-    {
-      "title": "Rivian Lost 35% in 2026. Now Its Q4 Deliveries Have to Beat a Record by 31%",
-      "source": "Yahoo Finance",
-      "published": "2027-01-01T16:42:49Z",
-      "link": "https://www.tikr.com/blog/rivian-lost-35-in-2026-now-its-q4-deliveries-have-to-beat-a-record-by-31?ref=yahoofinance&tlnk=yf-270101-4x683499&.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "XLK",
-        "TSLA",
-        "PLTR"
-      ],
-      "summary": "Key TakeawaysRivian shares fell 34. 5% in 2026, trailing Tesla’s 11% drop, while fellow EV maker Lucid lost 74."
     },
     {
       "title": "Fallece Julio Segura, expresidente de la CNMV",
