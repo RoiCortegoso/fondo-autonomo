@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 2,
   "eur_usd_rate": 1.0552,
-  "last_updated": "2027-01-01T06:11:24Z",
+  "last_updated": "2027-01-01T06:21:13Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (-0.07).",
   "positions": [
@@ -129,6 +129,18 @@
       "above_sma20": true
     },
     {
+      "ticker": "ETH-EUR",
+      "name": "Ethereum (EUR)",
+      "category": "Cripto",
+      "price_eur": 1516.3,
+      "change_1d_pct": 0.77,
+      "rsi_14": 57.69,
+      "momentum_5d": 2.85,
+      "sentiment": -0.017,
+      "score": 0.492,
+      "above_sma20": true
+    },
+    {
       "ticker": "RACE.MI",
       "name": "Ferrari N.V.",
       "category": "Europa",
@@ -138,18 +150,6 @@
       "momentum_5d": 3.12,
       "sentiment": -0.067,
       "score": 0.491,
-      "above_sma20": true
-    },
-    {
-      "ticker": "ETH-EUR",
-      "name": "Ethereum (EUR)",
-      "category": "Cripto",
-      "price_eur": 1513.64,
-      "change_1d_pct": 0.59,
-      "rsi_14": 57.43,
-      "momentum_5d": 2.67,
-      "sentiment": -0.017,
-      "score": 0.486,
       "above_sma20": true
     },
     {
@@ -552,24 +552,24 @@
       "ticker": "SOL-EUR",
       "name": "Solana (EUR)",
       "category": "Cripto",
-      "price_eur": 56.88,
-      "change_1d_pct": -0.15,
-      "rsi_14": 49.29,
-      "momentum_5d": 1.6,
+      "price_eur": 56.94,
+      "change_1d_pct": -0.04,
+      "rsi_14": 49.47,
+      "momentum_5d": 1.7,
       "sentiment": -0.067,
-      "score": 0.195,
+      "score": 0.198,
       "above_sma20": true
     },
     {
       "ticker": "BTC-EUR",
       "name": "Bitcoin (EUR)",
       "category": "Cripto",
-      "price_eur": 46690.1,
-      "change_1d_pct": -0.92,
-      "rsi_14": 51.14,
-      "momentum_5d": 1.38,
+      "price_eur": 46729.1,
+      "change_1d_pct": -0.84,
+      "rsi_14": 51.28,
+      "momentum_5d": 1.46,
       "sentiment": -0.067,
-      "score": 0.188,
+      "score": 0.19,
       "above_sma20": true
     },
     {
@@ -618,6 +618,18 @@
       "momentum_5d": -1.19,
       "sentiment": -0.1,
       "score": 0.158,
+      "above_sma20": true
+    },
+    {
+      "ticker": "ADA-EUR",
+      "name": "Cardano (EUR)",
+      "category": "Cripto",
+      "price_eur": 0.12,
+      "change_1d_pct": -1.22,
+      "rsi_14": 45.42,
+      "momentum_5d": -0.53,
+      "sentiment": -0.017,
+      "score": 0.134,
       "above_sma20": true
     },
     {
@@ -861,18 +873,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "ADA-EUR",
-      "name": "Cardano (EUR)",
-      "category": "Cripto",
-      "price_eur": 0.12,
-      "change_1d_pct": -1.38,
-      "rsi_14": 45.19,
-      "momentum_5d": -0.7,
-      "sentiment": -0.017,
-      "score": -0.152,
-      "above_sma20": false
-    },
-    {
       "ticker": "GS",
       "name": "Goldman Sachs",
       "category": "EEUU Blue Chip",
@@ -924,12 +924,12 @@
       "ticker": "LINK-EUR",
       "name": "Chainlink (EUR)",
       "category": "Cripto",
-      "price_eur": 7.01,
-      "change_1d_pct": -2.5,
-      "rsi_14": 44.1,
-      "momentum_5d": -3.94,
+      "price_eur": 7.03,
+      "change_1d_pct": -2.3,
+      "rsi_14": 44.38,
+      "momentum_5d": -3.74,
       "sentiment": -0.067,
-      "score": -0.207,
+      "score": -0.201,
       "above_sma20": false
     },
     {
@@ -1130,7 +1130,7 @@
       "category": "Cripto",
       "price_eur": 0.7,
       "change_1d_pct": -1.43,
-      "rsi_14": 40.03,
+      "rsi_14": 40.04,
       "momentum_5d": -6.25,
       "sentiment": -0.067,
       "score": -0.276,
