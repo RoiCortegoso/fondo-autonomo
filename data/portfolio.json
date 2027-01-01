@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 2,
   "eur_usd_rate": 1.0552,
-  "last_updated": "2027-01-01T17:01:12Z",
+  "last_updated": "2027-01-01T17:11:16Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7, EEUU. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (-0.01).",
   "positions": [
@@ -117,6 +117,18 @@
       "above_sma20": true
     },
     {
+      "ticker": "ETH-EUR",
+      "name": "Ethereum (EUR)",
+      "category": "Cripto",
+      "price_eur": 1541.67,
+      "change_1d_pct": 1.76,
+      "rsi_14": 60.21,
+      "momentum_5d": 4.55,
+      "sentiment": -0.014,
+      "score": 0.549,
+      "above_sma20": true
+    },
+    {
       "ticker": "CVX",
       "name": "Chevron Corp.",
       "category": "EEUU Blue Chip",
@@ -124,18 +136,6 @@
       "change_1d_pct": 1.71,
       "rsi_14": 61.05,
       "momentum_5d": 3.97,
-      "sentiment": -0.014,
-      "score": 0.53,
-      "above_sma20": true
-    },
-    {
-      "ticker": "ETH-EUR",
-      "name": "Ethereum (EUR)",
-      "category": "Cripto",
-      "price_eur": 1533.28,
-      "change_1d_pct": 1.2,
-      "rsi_14": 59.41,
-      "momentum_5d": 3.98,
       "sentiment": -0.014,
       "score": 0.53,
       "above_sma20": true
@@ -357,6 +357,18 @@
       "above_sma20": true
     },
     {
+      "ticker": "SOL-EUR",
+      "name": "Solana (EUR)",
+      "category": "Cripto",
+      "price_eur": 57.99,
+      "change_1d_pct": 2.33,
+      "rsi_14": 52.71,
+      "momentum_5d": 3.84,
+      "sentiment": 0.371,
+      "score": 0.357,
+      "above_sma20": true
+    },
+    {
       "ticker": "AMZN",
       "name": "Amazon.com Inc.",
       "category": "Tech EEUU",
@@ -405,18 +417,6 @@
       "above_sma20": true
     },
     {
-      "ticker": "SOL-EUR",
-      "name": "Solana (EUR)",
-      "category": "Cripto",
-      "price_eur": 57.64,
-      "change_1d_pct": 1.71,
-      "rsi_14": 51.7,
-      "momentum_5d": 3.21,
-      "sentiment": 0.371,
-      "score": 0.336,
-      "above_sma20": true
-    },
-    {
       "ticker": "SIE.DE",
       "name": "Siemens AG",
       "category": "Europa",
@@ -457,11 +457,11 @@
       "name": "Cardano (EUR)",
       "category": "Cripto",
       "price_eur": 0.12,
-      "change_1d_pct": 3.4,
-      "rsi_14": 51.38,
-      "momentum_5d": 5.71,
+      "change_1d_pct": 4.13,
+      "rsi_14": 52.43,
+      "momentum_5d": 6.46,
       "sentiment": -0.191,
-      "score": 0.307,
+      "score": 0.317,
       "above_sma20": true
     },
     {
@@ -600,12 +600,12 @@
       "ticker": "BTC-EUR",
       "name": "Bitcoin (EUR)",
       "category": "Cripto",
-      "price_eur": 46628.9,
-      "change_1d_pct": -0.31,
-      "rsi_14": 50.9,
-      "momentum_5d": 1.31,
+      "price_eur": 46745.6,
+      "change_1d_pct": -0.06,
+      "rsi_14": 51.33,
+      "momentum_5d": 1.57,
       "sentiment": -0.004,
-      "score": 0.198,
+      "score": 0.207,
       "above_sma20": true
     },
     {
@@ -645,6 +645,18 @@
       "above_sma20": true
     },
     {
+      "ticker": "LINK-EUR",
+      "name": "Chainlink (EUR)",
+      "category": "Cripto",
+      "price_eur": 7.2,
+      "change_1d_pct": 2.54,
+      "rsi_14": 48.4,
+      "momentum_5d": -0.0,
+      "sentiment": -0.014,
+      "score": 0.152,
+      "above_sma20": true
+    },
+    {
       "ticker": "EWJ",
       "name": "MSCI Japan ETF",
       "category": "ETF Global",
@@ -666,18 +678,6 @@
       "momentum_5d": -0.3,
       "sentiment": -0.004,
       "score": 0.144,
-      "above_sma20": true
-    },
-    {
-      "ticker": "LINK-EUR",
-      "name": "Chainlink (EUR)",
-      "category": "Cripto",
-      "price_eur": 7.16,
-      "change_1d_pct": 2.01,
-      "rsi_14": 47.57,
-      "momentum_5d": -0.52,
-      "sentiment": -0.014,
-      "score": 0.135,
       "above_sma20": true
     },
     {
@@ -897,6 +897,18 @@
       "above_sma20": false
     },
     {
+      "ticker": "XRP-EUR",
+      "name": "XRP (EUR)",
+      "category": "Cripto",
+      "price_eur": 0.72,
+      "change_1d_pct": 2.15,
+      "rsi_14": 43.51,
+      "momentum_5d": -2.96,
+      "sentiment": -0.014,
+      "score": -0.164,
+      "above_sma20": false
+    },
+    {
       "ticker": "XLF",
       "name": "Financial Select Sector ETF",
       "category": "ETF Sectorial",
@@ -930,18 +942,6 @@
       "momentum_5d": -1.12,
       "sentiment": -0.014,
       "score": -0.178,
-      "above_sma20": false
-    },
-    {
-      "ticker": "XRP-EUR",
-      "name": "XRP (EUR)",
-      "category": "Cripto",
-      "price_eur": 0.71,
-      "change_1d_pct": 1.52,
-      "rsi_14": 42.4,
-      "momentum_5d": -3.55,
-      "sentiment": -0.014,
-      "score": -0.184,
       "above_sma20": false
     },
     {
