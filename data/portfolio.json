@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 2,
   "eur_usd_rate": 1.0552,
-  "last_updated": "2027-01-01T12:01:13Z",
+  "last_updated": "2027-01-01T12:11:14Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7, Europa. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (-0.01).",
   "positions": [
@@ -132,12 +132,12 @@
       "ticker": "ETH-EUR",
       "name": "Ethereum (EUR)",
       "category": "Cripto",
-      "price_eur": 1533.92,
-      "change_1d_pct": 1.25,
-      "rsi_14": 59.47,
-      "momentum_5d": 4.02,
+      "price_eur": 1534.28,
+      "change_1d_pct": 1.27,
+      "rsi_14": 59.51,
+      "momentum_5d": 4.05,
       "sentiment": 0.124,
-      "score": 0.559,
+      "score": 0.56,
       "above_sma20": true
     },
     {
@@ -273,6 +273,18 @@
       "above_sma20": true
     },
     {
+      "ticker": "TSLA",
+      "name": "Tesla Inc.",
+      "category": "Tech EEUU",
+      "price_eur": 369.22,
+      "change_1d_pct": 0.53,
+      "rsi_14": 53.37,
+      "momentum_5d": -1.12,
+      "sentiment": 0.186,
+      "score": 0.4,
+      "above_sma20": true
+    },
+    {
       "ticker": "ITX.MC",
       "name": "Inditex",
       "category": "IBEX 35",
@@ -345,27 +357,15 @@
       "above_sma20": true
     },
     {
-      "ticker": "TSLA",
-      "name": "Tesla Inc.",
-      "category": "Tech EEUU",
-      "price_eur": 369.22,
-      "change_1d_pct": 0.53,
-      "rsi_14": 53.37,
-      "momentum_5d": -1.12,
+      "ticker": "ADA-EUR",
+      "name": "Cardano (EUR)",
+      "category": "Cripto",
+      "price_eur": 0.12,
+      "change_1d_pct": 3.65,
+      "rsi_14": 51.74,
+      "momentum_5d": 5.97,
       "sentiment": -0.001,
-      "score": 0.362,
-      "above_sma20": true
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Amazon.com Inc.",
-      "category": "Tech EEUU",
-      "price_eur": 255.61,
-      "change_1d_pct": -0.78,
-      "rsi_14": 57.57,
-      "momentum_5d": -1.29,
-      "sentiment": -0.005,
-      "score": 0.356,
+      "score": 0.354,
       "above_sma20": true
     },
     {
@@ -417,18 +417,6 @@
       "above_sma20": true
     },
     {
-      "ticker": "ADA-EUR",
-      "name": "Cardano (EUR)",
-      "category": "Cripto",
-      "price_eur": 0.12,
-      "change_1d_pct": 3.03,
-      "rsi_14": 50.83,
-      "momentum_5d": 5.34,
-      "sentiment": -0.001,
-      "score": 0.333,
-      "above_sma20": true
-    },
-    {
       "ticker": "AVGO",
       "name": "Broadcom Inc.",
       "category": "Tech EEUU",
@@ -472,8 +460,8 @@
       "change_1d_pct": -1.76,
       "rsi_14": 65.61,
       "momentum_5d": 0.65,
-      "sentiment": 0.04,
-      "score": 0.317,
+      "sentiment": 0.03,
+      "score": 0.315,
       "above_sma20": true
     },
     {
@@ -498,6 +486,18 @@
       "momentum_5d": -0.02,
       "sentiment": -0.005,
       "score": 0.286,
+      "above_sma20": true
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon.com Inc.",
+      "category": "Tech EEUU",
+      "price_eur": 255.61,
+      "change_1d_pct": -0.78,
+      "rsi_14": 57.57,
+      "momentum_5d": -1.29,
+      "sentiment": -0.376,
+      "score": 0.282,
       "above_sma20": true
     },
     {
@@ -552,12 +552,12 @@
       "ticker": "SOL-EUR",
       "name": "Solana (EUR)",
       "category": "Cripto",
-      "price_eur": 57.66,
-      "change_1d_pct": 1.74,
-      "rsi_14": 51.76,
-      "momentum_5d": 3.25,
+      "price_eur": 57.73,
+      "change_1d_pct": 1.87,
+      "rsi_14": 51.97,
+      "momentum_5d": 3.37,
       "sentiment": -0.005,
-      "score": 0.262,
+      "score": 0.266,
       "above_sma20": true
     },
     {
@@ -580,20 +580,20 @@
       "change_1d_pct": -0.34,
       "rsi_14": 53.02,
       "momentum_5d": 2.22,
-      "sentiment": -0.001,
-      "score": 0.229,
+      "sentiment": -0.005,
+      "score": 0.228,
       "above_sma20": true
     },
     {
       "ticker": "BTC-EUR",
       "name": "Bitcoin (EUR)",
       "category": "Cripto",
-      "price_eur": 46970.0,
-      "change_1d_pct": 0.42,
-      "rsi_14": 52.12,
-      "momentum_5d": 2.06,
+      "price_eur": 46984.2,
+      "change_1d_pct": 0.45,
+      "rsi_14": 52.17,
+      "momentum_5d": 2.09,
       "sentiment": -0.001,
-      "score": 0.223,
+      "score": 0.224,
       "above_sma20": true
     },
     {
@@ -684,12 +684,12 @@
       "ticker": "LINK-EUR",
       "name": "Chainlink (EUR)",
       "category": "Cripto",
-      "price_eur": 7.15,
-      "change_1d_pct": 1.93,
-      "rsi_14": 47.44,
-      "momentum_5d": -0.6,
+      "price_eur": 7.17,
+      "change_1d_pct": 2.12,
+      "rsi_14": 47.73,
+      "momentum_5d": -0.42,
       "sentiment": -0.005,
-      "score": 0.134,
+      "score": 0.14,
       "above_sma20": true
     },
     {
@@ -724,8 +724,8 @@
       "change_1d_pct": -1.63,
       "rsi_14": 47.67,
       "momentum_5d": -2.55,
-      "sentiment": 0.04,
-      "score": 0.078,
+      "sentiment": 0.03,
+      "score": 0.076,
       "above_sma20": true
     },
     {
@@ -981,18 +981,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corp.",
-      "category": "Tech EEUU",
-      "price_eur": 127.42,
-      "change_1d_pct": -1.62,
-      "rsi_14": 42.46,
-      "momentum_5d": -4.52,
-      "sentiment": 0.124,
-      "score": -0.188,
-      "above_sma20": false
-    },
-    {
       "ticker": "VNQ",
       "name": "Vanguard Real Estate ETF",
       "category": "ETF Sectorial",
@@ -1014,6 +1002,18 @@
       "momentum_5d": 2.7,
       "sentiment": -0.005,
       "score": -0.211,
+      "above_sma20": false
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp.",
+      "category": "Tech EEUU",
+      "price_eur": 127.42,
+      "change_1d_pct": -1.62,
+      "rsi_14": 42.46,
+      "momentum_5d": -4.52,
+      "sentiment": -0.001,
+      "score": -0.213,
       "above_sma20": false
     },
     {
