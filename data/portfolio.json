@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 2,
   "eur_usd_rate": 1.0552,
-  "last_updated": "2027-01-01T09:51:10Z",
+  "last_updated": "2027-01-01T10:01:16Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7, Europa. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Neutral (-0.09).",
   "positions": [
@@ -129,18 +129,6 @@
       "above_sma20": true
     },
     {
-      "ticker": "ETH-EUR",
-      "name": "Ethereum (EUR)",
-      "category": "Cripto",
-      "price_eur": 1532.24,
-      "change_1d_pct": 1.14,
-      "rsi_14": 59.31,
-      "momentum_5d": 3.91,
-      "sentiment": -0.189,
-      "score": 0.493,
-      "above_sma20": true
-    },
-    {
       "ticker": "RACE.MI",
       "name": "Ferrari N.V.",
       "category": "Europa",
@@ -149,6 +137,18 @@
       "rsi_14": 61.54,
       "momentum_5d": 3.12,
       "sentiment": -0.09,
+      "score": 0.486,
+      "above_sma20": true
+    },
+    {
+      "ticker": "ETH-EUR",
+      "name": "Ethereum (EUR)",
+      "category": "Cripto",
+      "price_eur": 1529.3,
+      "change_1d_pct": 0.94,
+      "rsi_14": 59.02,
+      "momentum_5d": 3.71,
+      "sentiment": -0.189,
       "score": 0.486,
       "above_sma20": true
     },
@@ -489,18 +489,6 @@
       "above_sma20": true
     },
     {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc.",
-      "category": "Tech EEUU",
-      "price_eur": 366.82,
-      "change_1d_pct": -1.68,
-      "rsi_14": 59.29,
-      "momentum_5d": -3.15,
-      "sentiment": -0.21,
-      "score": 0.253,
-      "above_sma20": true
-    },
-    {
       "ticker": "META",
       "name": "Meta Platforms",
       "category": "Tech EEUU",
@@ -541,11 +529,11 @@
       "name": "Cardano (EUR)",
       "category": "Cripto",
       "price_eur": 0.12,
-      "change_1d_pct": 1.38,
-      "rsi_14": 48.21,
-      "momentum_5d": 3.65,
+      "change_1d_pct": 1.15,
+      "rsi_14": 47.83,
+      "momentum_5d": 3.42,
       "sentiment": -0.173,
-      "score": 0.242,
+      "score": 0.234,
       "above_sma20": true
     },
     {
@@ -558,6 +546,18 @@
       "momentum_5d": 2.22,
       "sentiment": -0.022,
       "score": 0.225,
+      "above_sma20": true
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "category": "Tech EEUU",
+      "price_eur": 366.82,
+      "change_1d_pct": -1.68,
+      "rsi_14": 59.29,
+      "momentum_5d": -3.15,
+      "sentiment": -0.398,
+      "score": 0.215,
       "above_sma20": true
     },
     {
@@ -624,12 +624,12 @@
       "ticker": "BTC-EUR",
       "name": "Bitcoin (EUR)",
       "category": "Cripto",
-      "price_eur": 47048.4,
-      "change_1d_pct": 0.59,
-      "rsi_14": 52.39,
-      "momentum_5d": 2.23,
+      "price_eur": 46960.6,
+      "change_1d_pct": 0.4,
+      "rsi_14": 52.08,
+      "momentum_5d": 2.04,
       "sentiment": -0.398,
-      "score": 0.15,
+      "score": 0.143,
       "above_sma20": true
     },
     {
@@ -660,12 +660,12 @@
       "ticker": "SOL-EUR",
       "name": "Solana (EUR)",
       "category": "Cripto",
-      "price_eur": 57.65,
-      "change_1d_pct": 1.73,
-      "rsi_14": 51.73,
-      "momentum_5d": 3.23,
+      "price_eur": 57.59,
+      "change_1d_pct": 1.62,
+      "rsi_14": 51.55,
+      "momentum_5d": 3.12,
       "sentiment": -0.772,
-      "score": 0.108,
+      "score": 0.105,
       "above_sma20": true
     },
     {
@@ -765,18 +765,6 @@
       "above_sma20": true
     },
     {
-      "ticker": "LINK-EUR",
-      "name": "Chainlink (EUR)",
-      "category": "Cripto",
-      "price_eur": 7.14,
-      "change_1d_pct": 1.77,
-      "rsi_14": 47.19,
-      "momentum_5d": -0.75,
-      "sentiment": -0.772,
-      "score": -0.024,
-      "above_sma20": true
-    },
-    {
       "ticker": "PDD",
       "name": "PDD Holdings (Temu)",
       "category": "Asia / Global",
@@ -799,6 +787,18 @@
       "sentiment": -0.09,
       "score": -0.037,
       "above_sma20": false
+    },
+    {
+      "ticker": "LINK-EUR",
+      "name": "Chainlink (EUR)",
+      "category": "Cripto",
+      "price_eur": 7.11,
+      "change_1d_pct": 1.37,
+      "rsi_14": 46.53,
+      "momentum_5d": -1.15,
+      "sentiment": -0.772,
+      "score": -0.038,
+      "above_sma20": true
     },
     {
       "ticker": "COST",
@@ -981,18 +981,6 @@
       "above_sma20": false
     },
     {
-      "ticker": "TXN",
-      "name": "Texas Instruments",
-      "category": "Tech EEUU",
-      "price_eur": 268.78,
-      "change_1d_pct": -1.21,
-      "rsi_14": 48.53,
-      "momentum_5d": -3.43,
-      "sentiment": -0.022,
-      "score": -0.244,
-      "above_sma20": false
-    },
-    {
       "ticker": "JNJ",
       "name": "Johnson & Johnson",
       "category": "EEUU Blue Chip",
@@ -1053,15 +1041,15 @@
       "above_sma20": false
     },
     {
-      "ticker": "SMH",
-      "name": "VanEck Semiconductor ETF",
-      "category": "ETF Sectorial",
-      "price_eur": 407.82,
-      "change_1d_pct": -1.56,
-      "rsi_14": 44.15,
-      "momentum_5d": -4.69,
-      "sentiment": -0.21,
-      "score": -0.261,
+      "ticker": "TXN",
+      "name": "Texas Instruments",
+      "category": "Tech EEUU",
+      "price_eur": 268.78,
+      "change_1d_pct": -1.21,
+      "rsi_14": 48.53,
+      "momentum_5d": -3.43,
+      "sentiment": -0.09,
+      "score": -0.257,
       "above_sma20": false
     },
     {
@@ -1074,6 +1062,18 @@
       "momentum_5d": -0.58,
       "sentiment": -0.09,
       "score": -0.275,
+      "above_sma20": false
+    },
+    {
+      "ticker": "GLD",
+      "name": "SPDR Gold Shares (Oro)",
+      "category": "Materias Primas",
+      "price_eur": 309.95,
+      "change_1d_pct": 1.5,
+      "rsi_14": 41.09,
+      "momentum_5d": -1.28,
+      "sentiment": -0.022,
+      "score": -0.285,
       "above_sma20": false
     },
     {
@@ -1101,14 +1101,14 @@
       "above_sma20": false
     },
     {
-      "ticker": "GLD",
-      "name": "SPDR Gold Shares (Oro)",
-      "category": "Materias Primas",
-      "price_eur": 309.95,
-      "change_1d_pct": 1.5,
-      "rsi_14": 41.09,
-      "momentum_5d": -1.28,
-      "sentiment": -0.09,
+      "ticker": "SMH",
+      "name": "VanEck Semiconductor ETF",
+      "category": "ETF Sectorial",
+      "price_eur": 407.82,
+      "change_1d_pct": -1.56,
+      "rsi_14": 44.15,
+      "momentum_5d": -4.69,
+      "sentiment": -0.398,
       "score": -0.298,
       "above_sma20": false
     },
@@ -1237,11 +1237,11 @@
       "name": "XRP (EUR)",
       "category": "Cripto",
       "price_eur": 0.71,
-      "change_1d_pct": 1.29,
-      "rsi_14": 41.96,
-      "momentum_5d": -3.77,
+      "change_1d_pct": 1.18,
+      "rsi_14": 41.77,
+      "momentum_5d": -3.87,
       "sentiment": -0.772,
-      "score": -0.343,
+      "score": -0.346,
       "above_sma20": false
     },
     {
