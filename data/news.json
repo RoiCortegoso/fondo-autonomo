@@ -1,13 +1,25 @@
 {
-  "last_updated": "2027-01-02T15:31:12Z",
-  "overall_sentiment": 0.152,
+  "last_updated": "2027-01-02T15:41:24Z",
+  "overall_sentiment": 0.167,
   "overall_sentiment_label": "Positivo",
   "sources_checked": 4,
   "items": [
     {
+      "title": "Las ventas de Tesla repuntan en 2026 y superan su récord anterior",
+      "source": "Investing.com ES",
+      "published": "2027-01-02T15:41:24Z",
+      "link": "https://es.investing.com/news/company-news/las-ventas-de-tesla-repuntan-en-2026-y-superan-su-record-anterior-3977003",
+      "sentiment_score": 0.5,
+      "sentiment_label": "Positivo",
+      "matched_tickers": [
+        "TSLA"
+      ],
+      "summary": ""
+    },
+    {
       "title": "Vahidi, de Irán, amenaza con una respuesta contundente tras los ataques",
       "source": "Investing.com ES",
-      "published": "2027-01-02T15:31:12Z",
+      "published": "2027-01-02T15:41:24Z",
       "link": "https://es.investing.com/news/economy-news/vahidi-de-iran-amenaza-con-una-respuesta-contundente-tras-los-ataques-3977001",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -17,7 +29,7 @@
     {
       "title": "Los riesgos del tráfico marítimo en Ormuz aumentan tras la suspensión del apoyo de seguridad de EE.UU.",
       "source": "Investing.com ES",
-      "published": "2027-01-02T15:31:12Z",
+      "published": "2027-01-02T15:41:24Z",
       "link": "https://es.investing.com/news/economy-news/los-riesgos-del-trafico-maritimo-en-ormuz-aumentan-tras-la-suspension-del-apoyo-de-seguridad-de-eeuu-3976997",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -27,7 +39,7 @@
     {
       "title": "EPAM Systems subió un 61% tras la señal de Valor Justo de InvestingPro",
       "source": "Investing.com ES",
-      "published": "2027-01-02T15:31:12Z",
+      "published": "2027-01-02T15:41:24Z",
       "link": "https://es.investing.com/news/investment-ideas/epam-systems-subio-un-61-tras-la-senal-de-valor-justo-de-investingpro-93CH-3976995",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -37,7 +49,7 @@
     {
       "title": "El valor razonable de InvestingPro señaló a Intel como sobrevalorada en mayo de 2026",
       "source": "Investing.com ES",
-      "published": "2027-01-02T15:31:12Z",
+      "published": "2027-01-02T15:41:24Z",
       "link": "https://es.investing.com/news/investment-ideas/el-valor-razonable-de-investingpro-senalo-a-intel-como-sobrevalorada-en-mayo-de-2026-93CH-3976994",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -50,7 +62,7 @@
     {
       "title": "Futuros de petróleo en Hyperliquid se disparan tras ataques en Irán",
       "source": "Investing.com ES",
-      "published": "2027-01-02T15:31:12Z",
+      "published": "2027-01-02T15:41:24Z",
       "link": "https://es.investing.com/news/commodities-news/futuros-de-petroleo-en-hyperliquid-se-disparan-tras-ataques-en-iran-3976991",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -66,7 +78,7 @@
     {
       "title": "Dolce Fioré: el crecimiento de una marca de heladería artesanal con visión de expansión empresarial",
       "source": "Investing.com ES",
-      "published": "2027-01-02T15:31:12Z",
+      "published": "2027-01-02T15:41:24Z",
       "link": "https://es.investing.com/news/stock-market-news/dolce-fiore-el-crecimiento-de-una-marca-de-heladeria-artesanal-con-vision-de-expansion-empresarial-3976989",
       "sentiment_score": 1.0,
       "sentiment_label": "Positivo",
@@ -76,7 +88,7 @@
     {
       "title": "Trump afirma que los ataques pueden haber matado al líder supremo de Irán",
       "source": "Investing.com ES",
-      "published": "2027-01-02T15:31:12Z",
+      "published": "2027-01-02T15:41:24Z",
       "link": "https://es.investing.com/news/general-news/eeuu-e-israel-lanzan-ataques-contra-iran-y-reanudan-operaciones-3976983",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -86,7 +98,7 @@
     {
       "title": "Las mejores acciones de multi-industria e ingeniería de Citi en EE.UU.",
       "source": "Investing.com ES",
-      "published": "2027-01-02T15:31:12Z",
+      "published": "2027-01-02T15:41:24Z",
       "link": "https://es.investing.com/news/analyst-ratings/las-mejores-acciones-de-multiindustria-e-ingenieria-de-citi-en-eeuu-3976981",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -96,7 +108,7 @@
     {
       "title": "El próximo presidente de la Cámara de EE.UU., Jeffries, pide una pausa en el desarrollo de la IA",
       "source": "Investing.com ES",
-      "published": "2027-01-02T15:31:12Z",
+      "published": "2027-01-02T15:41:24Z",
       "link": "https://es.investing.com/news/technology-news/el-presidente-entrante-de-la-camara-de-eeuu-jeffries-pide-una-pausa-en-el-desarrollo-de-la-ia-3976978",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
@@ -104,14 +116,18 @@
       "summary": ""
     },
     {
-      "title": "Camión caja explota en el East Village de Manhattan: 8 heridos",
-      "source": "Investing.com ES",
-      "published": "2027-01-02T15:31:12Z",
-      "link": "https://es.investing.com/news/world-news/camion-caja-explota-en-el-east-village-de-manhattan-y-deja-7-heridos-3976974",
+      "title": "Tesla Has $14 Billion of China Sales Riding on Beijing’s Next Move",
+      "source": "Yahoo Finance",
+      "published": "2027-01-02T15:23:32Z",
+      "link": "https://247wallst.com/investing/2027/01/02/tesla-has-14-billion-of-china-sales-riding-on-beijings-next-move/?.tsrc=rss",
       "sentiment_score": 0.0,
       "sentiment_label": "Neutral",
-      "matched_tickers": [],
-      "summary": ""
+      "matched_tickers": [
+        "XLK",
+        "TSLA",
+        "PLTR"
+      ],
+      "summary": "Beijing has promised revenge for America's new ban on Chinese cars, but it has not said how, when, or against whom. Tesla's China exposure runs deeper than its sales figures show, and another automaker may already be..."
     },
     {
       "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
@@ -151,6 +167,19 @@
         "SHOP"
       ],
       "summary": "The e-commerce giant's sales growth had stalled when its stock bottomed, too. But there was a good reason to expect growth to resume soon."
+    },
+    {
+      "title": "CoreWeave Fell 28% in 2026 While Nebius Rose 3%: Which Is the Better Buy?",
+      "source": "Yahoo Finance",
+      "published": "2027-01-02T15:06:41Z",
+      "link": "https://www.tikr.com/blog/coreweave-fell-31-in-2026-and-nebius-1-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-270102-8vm5hw3p&.tsrc=rss",
+      "sentiment_score": 0.0,
+      "sentiment_label": "Neutral",
+      "matched_tickers": [
+        "MSFT",
+        "META"
+      ],
+      "summary": "Key TakeawaysCoreWeave fell 28% in 2026 while Nebius rose 3%, but both trade far below their 2026 highs. Nebius’s biggest contracts are with Microsoft and Meta, whose 2027 spending matters to both."
     },
     {
       "title": "Got $1,000 to Invest? 1 No-Brainer Quantum Computing Stock to Buy in 2027.",
@@ -320,19 +349,6 @@
       "summary": "Six themes Fools are watching in 2027, from quantum computing to leisure travel."
     },
     {
-      "title": "The Bond Market Did Something in 2026 It Hadn’t Done Since 1994. Here’s What It Could Mean for Stocks in 2027.",
-      "source": "Yahoo Finance",
-      "published": "2027-01-02T12:26:02Z",
-      "link": "https://www.fool.com/investing/2027/01/02/the-bond-market-did-something-in-2026-it-hadn-t-done-since-1994-here-s-what-it-could-mean-for-stocks-in-2027/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "TLT",
-        "ETH-EUR"
-      ],
-      "summary": "The last time Treasury yields rose this fast, it set up one of the best years for stocks in modern history."
-    },
-    {
       "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
       "source": "MarketWatch",
       "published": "2027-01-02T12:15:00Z",
@@ -341,18 +357,6 @@
       "sentiment_label": "Neutral",
       "matched_tickers": [],
       "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”"
-    },
-    {
-      "title": "Apple Is The World’s Largest Company By a Long Shot. Will It Stay That Way in 2027?",
-      "source": "Yahoo Finance",
-      "published": "2027-01-02T12:10:01Z",
-      "link": "https://www.fool.com/investing/2027/01/02/apple-is-the-world-s-largest-company-by-a-long-shot-will-it-stay-that-way-in-2027/?.tsrc=rss",
-      "sentiment_score": 0.0,
-      "sentiment_label": "Neutral",
-      "matched_tickers": [
-        "AAPL"
-      ],
-      "summary": "Apple is the world's largest company due to its premium valuation."
     },
     {
       "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
