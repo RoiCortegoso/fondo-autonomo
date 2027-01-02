@@ -13,7 +13,7 @@
   "winning_trades": 0,
   "losing_trades": 2,
   "eur_usd_rate": 1.0597,
-  "last_updated": "2027-01-02T15:51:14Z",
+  "last_updated": "2027-01-02T16:01:13Z",
   "last_run_status": "OK",
   "last_run_summary": "Mercado analizado (100 activos, 35 noticias). Mercados activos: Cripto 24/7. Sin operaciones bajo las reglas de riesgo actuales. Sentimiento global: Positivo (+0.17).",
   "positions": [
@@ -597,6 +597,18 @@
       "above_sma20": true
     },
     {
+      "ticker": "BTC-EUR",
+      "name": "Bitcoin (EUR)",
+      "category": "Cripto",
+      "price_eur": 44603.7,
+      "change_1d_pct": -0.57,
+      "rsi_14": 44.38,
+      "momentum_5d": -2.78,
+      "sentiment": 0.417,
+      "score": 0.208,
+      "above_sma20": true
+    },
+    {
       "ticker": "EWJ",
       "name": "MSCI Japan ETF",
       "category": "ETF Global",
@@ -765,6 +777,18 @@
       "above_sma20": true
     },
     {
+      "ticker": "SOL-EUR",
+      "name": "Solana (EUR)",
+      "category": "Cripto",
+      "price_eur": 54.2,
+      "change_1d_pct": -2.33,
+      "rsi_14": 41.72,
+      "momentum_5d": -3.61,
+      "sentiment": 0.792,
+      "score": -0.024,
+      "above_sma20": false
+    },
+    {
       "ticker": "OR.PA",
       "name": "L'Oréal S.A.",
       "category": "Europa",
@@ -774,18 +798,6 @@
       "momentum_5d": -0.28,
       "sentiment": 0.167,
       "score": -0.031,
-      "above_sma20": false
-    },
-    {
-      "ticker": "SOL-EUR",
-      "name": "Solana (EUR)",
-      "category": "Cripto",
-      "price_eur": 53.96,
-      "change_1d_pct": -2.76,
-      "rsi_14": 41.13,
-      "momentum_5d": -4.04,
-      "sentiment": 0.792,
-      "score": -0.039,
       "above_sma20": false
     },
     {
@@ -834,18 +846,6 @@
       "momentum_5d": -1.5,
       "sentiment": 0.167,
       "score": -0.072,
-      "above_sma20": false
-    },
-    {
-      "ticker": "BTC-EUR",
-      "name": "Bitcoin (EUR)",
-      "category": "Cripto",
-      "price_eur": 44281.8,
-      "change_1d_pct": -1.28,
-      "rsi_14": 43.43,
-      "momentum_5d": -3.48,
-      "sentiment": 0.417,
-      "score": -0.095,
       "above_sma20": false
     },
     {
@@ -1053,6 +1053,18 @@
       "above_sma20": false
     },
     {
+      "ticker": "ETH-EUR",
+      "name": "Ethereum (EUR)",
+      "category": "Cripto",
+      "price_eur": 1422.91,
+      "change_1d_pct": -3.03,
+      "rsi_14": 46.5,
+      "momentum_5d": -3.45,
+      "sentiment": 0.167,
+      "score": -0.207,
+      "above_sma20": false
+    },
+    {
       "ticker": "INTC",
       "name": "Intel Corp.",
       "category": "Tech EEUU",
@@ -1092,10 +1104,10 @@
       "ticker": "XRP-EUR",
       "name": "XRP (EUR)",
       "category": "Cripto",
-      "price_eur": 0.67,
-      "change_1d_pct": -2.51,
-      "rsi_14": 34.83,
-      "momentum_5d": -6.89,
+      "price_eur": 0.68,
+      "change_1d_pct": -1.91,
+      "rsi_14": 35.49,
+      "momentum_5d": -6.32,
       "sentiment": 0.167,
       "score": -0.229,
       "above_sma20": false
@@ -1104,10 +1116,10 @@
       "ticker": "LINK-EUR",
       "name": "Chainlink (EUR)",
       "category": "Cripto",
-      "price_eur": 6.6,
-      "change_1d_pct": -3.36,
-      "rsi_14": 36.83,
-      "momentum_5d": -7.04,
+      "price_eur": 6.64,
+      "change_1d_pct": -2.73,
+      "rsi_14": 37.5,
+      "momentum_5d": -6.43,
       "sentiment": 0.167,
       "score": -0.229,
       "above_sma20": false
@@ -1122,18 +1134,6 @@
       "momentum_5d": -0.19,
       "sentiment": 0.042,
       "score": -0.235,
-      "above_sma20": false
-    },
-    {
-      "ticker": "ETH-EUR",
-      "name": "Ethereum (EUR)",
-      "category": "Cripto",
-      "price_eur": 1409.47,
-      "change_1d_pct": -3.95,
-      "rsi_14": 45.19,
-      "momentum_5d": -4.36,
-      "sentiment": 0.167,
-      "score": -0.237,
       "above_sma20": false
     },
     {
@@ -1285,11 +1285,11 @@
       "name": "Cardano (EUR)",
       "category": "Cripto",
       "price_eur": 0.11,
-      "change_1d_pct": -4.45,
-      "rsi_14": 37.48,
-      "momentum_5d": -4.06,
+      "change_1d_pct": -3.79,
+      "rsi_14": 38.21,
+      "momentum_5d": -3.41,
       "sentiment": 0.042,
-      "score": -0.364,
+      "score": -0.343,
       "above_sma20": false
     },
     {
